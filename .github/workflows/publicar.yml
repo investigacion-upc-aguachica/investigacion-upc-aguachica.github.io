@@ -1,0 +1,64 @@
+name: Actualizar y publicar
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 9 3 * *"      # día 3 de cada mes, 4:17 a. m. en Colombia
+  workflow_dispatch:          # a mano, desde la pestaña Actions
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Instalar paquetes de R
+        run: install.packages(c("knitr", "rmarkdown", "jsonlite"))
+        shell: Rscript {0}
+
+      # Al subir cambios solo se publica; los datos se traen en la corrida mensual o a mano
+      - name: Traer los datos de ScienTI
+        id: datos
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: Rscript R/actualizar.R
+      - name: Guardar los datos nuevos
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos
+          git diff --cached --quiet || (git commit -m "Datos de ScienTI actualizados" && git push)
+
+      - name: Generar el sitio
+        run: quarto render
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v5
+        id: pagina
+
+      # El sitio queda publicado con los últimos datos buenos, y la corrida sale en rojo para avisar
+      - name: Avisar si ScienTI falló
+        if: steps.datos.outcome == 'failure'
+        run: |
+          echo "::error::ScienTI no entregó los datos. El sitio se publicó con los de la vez anterior."
+          exit 1
