@@ -17,6 +17,20 @@ TIPOS_ORDEN <- c("Artículos científicos", "Otros artículos", "Libros", "Capí
 # Productos listos para mostrar: separa los artículos y une los repetidos aprobados en
 # contenido/<id>/repetidos.csv (solo las filas con unir = si). Los datos originales no se tocan.
 clave_t <- function(x) gsub("[^A-Z0-9]", "", toupper(chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", x)))
+# Eventos: un mismo encuentro registrado con varios nombres queda una vez. contenido/<id>/eventos.csv
+# trae, por evento, el año y el patrón que reconoce sus nombres (sin tildes ni signos, en mayúscula).
+unir_eventos <- function(p, id) {
+  f <- file.path(RAIZ, "contenido", id, "eventos.csv")
+  if (!file.exists(f)) return(p)
+  e <- leer("contenido", id, "eventos.csv"); e <- e[e$unir == "si", ]
+  n <- toupper(chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", p$titulo))
+  n <- trimws(gsub("[^A-Z0-9]+", " ", n))
+  de <- rep(NA_integer_, nrow(p))
+  for (i in seq_len(nrow(e))) de[is.na(de) & p$tipo == "Eventos científicos" & p$anio == e$anio[i] & grepl(e$patron[i], n, perl = TRUE)] <- i
+  k <- !is.na(de)
+  p$titulo[k] <- e$evento[de[k]]; p$medio[k] <- e$lugar[de[k]]
+  p[!(k & duplicated(paste(k, p$anio, p$titulo))), ]
+}
 productos <- function(id) {
   p <- leer("datos", id, "productos.csv")
   if (file.exists(file.path(RAIZ, "contenido", id, "repetidos.csv"))) {
@@ -38,6 +52,7 @@ productos <- function(id) {
     for (k in names(mostrar)) p$titulo[as.integer(k)] <- mostrar[[k]]
     if (length(quitar)) p <- p[-quitar, ]
   }
+  p <- unir_eventos(p, id)
   solas <- lengths(regmatches(p$titulo, gregexpr("\"", p$titulo))) == 1        # comilla suelta al inicio o al final
   p$titulo[solas] <- trimws(gsub("^\"|\"[.,]*$", "", p$titulo[solas]))
   p$tipo[p$tipo == "Artículos"] <- ifelse(p$seccion[p$tipo == "Artículos"] == "Otros artículos publicados", "Otros artículos", "Artículos científicos")
@@ -121,7 +136,7 @@ graficas <- function(id, anios = 10) {
            '<line x1="0" x2="', W, '" y1="', H, '" y2="', H, '"/>', paste0(zona, collapse = ""), paste0(eti, collapse = ""),
            '<text class="e" x="3" y="', H + 14, '">', a[1], '</text><text class="e fin" x="', W - 3, '" y="', H + 14, '">', fin, "</text></svg></figure>")
   }
-  html('<div class="graficas">', paste0(vapply(intersect(TIPOS_ORDEN, p$tipo), una, ""), collapse = ""), '</div><p class="nota">Cada gráfica tiene su propia escala y rotula el año más alto. El último año aún puede crecer.</p>')
+  html('<div class="graficas">', paste0(vapply(intersect(TIPOS_ORDEN, p$tipo), una, ""), collapse = ""), '</div><p class="nota">Cada gráfica tiene su propia escala y rotula el año más alto. El último año aún puede crecer. Un evento cuenta una vez, aunque hayan participado varios integrantes.</p>')
 }
 buscador <- function(id) {
   p <- productos(id); an <- sort(unique(p$anio[p$anio != ""]), decreasing = TRUE); t <- intersect(TIPOS_ORDEN, p$tipo)

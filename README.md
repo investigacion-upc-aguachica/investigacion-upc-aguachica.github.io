@@ -18,6 +18,7 @@ Si ScienTI falla, el sitio sigue publicado con los últimos datos buenos y la co
 | `contenido/econfi/mision.md` | Texto de "Qué hacemos" |
 | `contenido/econfi/semilleros.csv` | Semilleros del grupo |
 | `contenido/econfi/repetidos.csv` | Productos registrados dos veces con títulos distintos. Solo se unen las filas con `unir = si` |
+| `contenido/econfi/eventos.csv` | Eventos registrados con varios nombres. Cada fila trae el nombre que se muestra, el año y el patrón que reconoce sus variantes. Solo se unen las filas con `unir = si` |
 
 Lo que está en `datos/` lo escribe el script; no se edita a mano. Para corregir un dato, se corrige en el CvLAC o el GrupLAC.
 
