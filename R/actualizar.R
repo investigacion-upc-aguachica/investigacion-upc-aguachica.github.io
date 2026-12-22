@@ -17,6 +17,7 @@
 URL_G <- "https://scienti.minciencias.gov.co/gruplac/jsp/visualiza/visualizagr.jsp?nro="
 URL_C <- "https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh="
 options(timeout = 180)
+Sys.setenv(TZ = "America/Bogota")        # la fecha de actualización es la de Colombia
 
 # --- Utilidades ---------------------------------------------------------
 leer_html <- function(f) {
@@ -36,12 +37,18 @@ limpiar <- function(x) {
 }
 sin_tilde <- function(x) chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", x)
 clave <- function(x) gsub("[^A-Z0-9]", "", toupper(sin_tilde(x)))
-# ScienTI cambia comillas y guiones por "¿": ¿texto¿ -> “texto”; palabra¿ -> palabra –
+# ScienTI cambia comillas y guiones por "¿" o "?": ¿texto¿ o ?texto? -> “texto”; palabra ¿ palabra -> palabra – palabra
+# Las preguntas de verdad (¿...?) no se tocan.
 arreglar_signos <- function(x) {
-  x <- gsub("(^|[\\s(])¿(\\S[^¿?]*)¿", "\\1“\\2”", x, perl = TRUE)
-  trimws(gsub("(?<=[^\\s(])\\s?¿\\s?", " – ", x, perl = TRUE)) -> y
-  y <- gsub("(?i)covid – 19", "COVID-19", gsub("(?<=\\d) – (?=\\d)", "–", y, perl = TRUE), perl = TRUE)
-  ifelse(grepl("?", x, fixed = TRUE), x, sub(" –$", "", sub("^¿", "", y)))
+  y <- gsub("(^|[\\s(])\\?(?=\\S)([^¿?]*[^¿?\\s])\\?", "\\1“\\2”", x, perl = TRUE)
+  y <- gsub("(?<=\\s)\\?(?=\\s)|(?<=[\\p{L}\\d])\\?(?=[\\p{L}\\d])", "–", y, perl = TRUE)
+  y <- gsub("(^|[\\s(])¿(\\S[^¿?]*)¿", "\\1“\\2”", y, perl = TRUE)
+  k <- !grepl("?", y, fixed = TRUE)
+  z <- gsub("(?<=[^\\s(])\\s?¿\\s?", " – ", y, perl = TRUE)
+  z <- sub("\\s*–\\s*$", "", sub("^¿", "", z))
+  y <- ifelse(k, z, y)
+  y <- gsub("(?<=\\d) ?– ?(?=\\d)", "–", y, perl = TRUE)
+  trimws(gsub("covid ?– ?19", "COVID-19", y, ignore.case = TRUE, perl = TRUE))
 }
 extraer <- function(x, patron) {            # primer grupo de captura, o ""
   m <- regmatches(x, regexec(patron, x, perl = TRUE))
