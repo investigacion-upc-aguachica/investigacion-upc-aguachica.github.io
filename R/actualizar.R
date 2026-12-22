@@ -3,8 +3,9 @@
 #   Entrada : grupos.csv (solo los grupos con activo = si)
 #   Salida  : datos/<id>/grupo.csv, lineas.csv, integrantes.csv, productos.csv,
 #             proyectos.csv, redes.csv
+#             datos/<id>/cv/<cod_rh>.json   hojas de vida de contenido/<id>/fichas.csv (publicar = si)
 #   Uso     : Rscript R/actualizar.R              descarga de ScienTI
-#             Rscript R/actualizar.R carpeta      lee <carpeta>/<nro>.html ya descargados
+#             Rscript R/actualizar.R carpeta      lee <carpeta>/<nro>.html y <cod_rh>.html ya descargados
 #
 #   Reglas
 #   - Solo se usa información pública. No se guardan los nombres de los estudiantes de los
@@ -12,7 +13,7 @@
 #   - Un producto registrado por varios integrantes (mismo tipo, título y año) cuenta una vez.
 #   - Si la página llega vacía o con muchos menos datos que la vez anterior, se conservan
 #     los datos anteriores y el script termina con error.
-#   Solo R base.
+#   R base y jsonlite.
 # =====================================================================
 URL_G <- "https://scienti.minciencias.gov.co/gruplac/jsp/visualiza/visualizagr.jsp?nro="
 URL_C <- "https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh="
@@ -32,6 +33,8 @@ ENT <- c(aacute = "á", eacute = "é", iacute = "í", oacute = "ó", uacute = "�
 limpiar <- function(x) {
   x <- gsub("<[^>]*>", " ", x, perl = TRUE)
   for (e in names(ENT)) x <- gsub(paste0("&", e, ";"), ENT[[e]], x, fixed = TRUE)
+  if (any(grepl("&#[0-9]+;", x))) x <- vapply(x, function(z) {
+    for (n in unique(regmatches(z, gregexpr("&#[0-9]+;", z))[[1]])) z <- gsub(n, intToUtf8(as.integer(gsub("\\D", "", n))), z, fixed = TRUE); z }, "", USE.NAMES = FALSE)
   x <- gsub("[[:cntrl:]\u00a0]+", " ", x, perl = TRUE)
   trimws(gsub("\\s+", " ", x, perl = TRUE))
 }
@@ -217,27 +220,33 @@ procesar <- function(html, fecha = Sys.Date()) {
 }
 
 # --- Recorrido por los grupos activos ---------------------------------------
+descargar <- function(url, minimo = 5000) {
+  f <- tempfile(fileext = ".html")
+  for (intento in 1:3) {
+    e <- tryCatch(download.file(url, f, mode = "wb", quiet = TRUE, method = "libcurl",
+                    headers = c("User-Agent" = "Mozilla/5.0 (Grupos de investigacion UPC Aguachica)")),
+                  error = function(e) 1L, warning = function(w) 1L)
+    if (identical(as.integer(e), 0L) && file.size(f) > minimo) break
+    if (intento < 3) Sys.sleep(20 * intento)
+  }
+  if (!file.exists(f) || file.size(f) < minimo) stop("ScienTI no respondió")
+  f
+}
+fecha_de <- function(f) as.Date(format(file.mtime(f), "%Y-%m-%d"))     # fecha en que se descargó la página
+
 if (sys.nframe() == 0) {
+  source("R/cvlac.R", encoding = "UTF-8")
   arg <- commandArgs(trailingOnly = TRUE)
+  traer <- function(url, archivo, minimo = 5000) if (length(arg)) file.path(arg[1], archivo) else { Sys.sleep(3); descargar(url, minimo) }
   g <- leer("grupos.csv"); g <- g[g$activo == "si" & g$nro != "", ]
   fallos <- character()
   for (i in seq_len(nrow(g))) {
-    message(g$sigla[i])
+    message(g$sigla[i]); dir <- file.path("datos", g$id[i])
     ok <- tryCatch({
-      if (length(arg)) f <- file.path(arg[1], paste0(g$nro[i], ".html")) else {
-        f <- tempfile(fileext = ".html")
-        for (intento in 1:3) {
-          e <- tryCatch(download.file(paste0(URL_G, g$nro[i]), f, mode = "wb", quiet = TRUE, method = "libcurl",
-                          headers = c("User-Agent" = "Mozilla/5.0 (Grupos de investigacion UPC Aguachica)")),
-                        error = function(e) 1L, warning = function(w) 1L)
-          if (identical(as.integer(e), 0L) && file.size(f) > 5000) break
-          Sys.sleep(20 * intento)
-        }
-        if (!file.exists(f) || file.size(f) < 5000) stop("ScienTI no respondió")
-      }
-      d <- procesar(leer_html(f), as.Date(format(file.mtime(f), "%Y-%m-%d")))   # fecha en que se descargó la página
+      f <- traer(paste0(URL_G, g$nro[i]), paste0(g$nro[i], ".html"))
+      d <- procesar(leer_html(f), fecha_de(f))
       if (!nrow(d$integrantes) || !nrow(d$productos)) stop("la página llegó sin integrantes o sin productos")
-      dir <- file.path("datos", g$id[i]); ant <- file.path(dir, "productos.csv")
+      ant <- file.path(dir, "productos.csv")
       if (file.exists(ant) && nrow(d$productos) < 0.7 * nrow(leer(ant)))
         stop("llegaron muchos menos productos que la vez anterior; se conservan los datos anteriores")
       dir.create(dir, recursive = TRUE, showWarnings = FALSE)
@@ -245,7 +254,25 @@ if (sys.nframe() == 0) {
       TRUE
     }, error = function(e) { message("  ERROR: ", conditionMessage(e)); FALSE })
     if (!ok) fallos <- c(fallos, g$sigla[i])
-    if (!length(arg)) Sys.sleep(3)
+
+    # hojas de vida de los integrantes con ficha
+    ff <- file.path("contenido", g$id[i], "fichas.csv")
+    if (!file.exists(ff) || !file.exists(file.path(dir, "productos.csv"))) next
+    fi <- leer(ff); fi <- fi[fi$publicar == "si", ]
+    nombres <- unique(clave(unlist(strsplit(leer(file.path(dir, "productos.csv"))$autores, ", "))))
+    dir.create(file.path(dir, "cv"), showWarnings = FALSE)
+    for (j in seq_len(nrow(fi))) {
+      ok <- tryCatch({
+        f <- traer(paste0(URL_C, fi$cod_rh[j]), paste0(fi$cod_rh[j], ".html"), 2000)
+        cv <- procesar_cv(leer_html(f), fecha_de(f), nombres)
+        sal <- file.path(dir, "cv", paste0(fi$cod_rh[j], ".json"))
+        if (is.null(cv$productos)) cv$productos <- data.frame()
+        if (file.exists(sal) && nrow(cv$productos) < 0.5 * NROW(jsonlite::fromJSON(sal)$productos)) stop("llegaron muchos menos productos que la vez anterior")
+        con <- file(sal, open = "w", encoding = "UTF-8"); writeLines(jsonlite::toJSON(cv, pretty = 1), con); close(con)
+        message("  CvLAC ", fi$nombre[j], ": ", nrow(cv$productos), " productos"); TRUE
+      }, error = function(e) { message("  ERROR en el CvLAC de ", fi$nombre[j], ": ", conditionMessage(e)); FALSE })
+      if (!ok) fallos <- c(fallos, fi$nombre[j])
+    }
   }
   if (length(fallos)) { message("Sin actualizar: ", paste(fallos, collapse = ", ")); quit(status = 1) }
 }

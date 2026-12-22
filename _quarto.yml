@@ -1,7 +1,8 @@
 project:
   type: website
   output-dir: _site
-  render: ["*.qmd", "econfi/*.qmd"]
+  pre-render: R/fichas.R
+  render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd"]
   resources: ["estilos/sitio.js"]
 
 lang: es

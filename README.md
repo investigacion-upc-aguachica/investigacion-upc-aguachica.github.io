@@ -19,6 +19,7 @@ Si ScienTI falla, el sitio sigue publicado con los últimos datos buenos y la co
 | `contenido/econfi/semilleros.csv` | Semilleros del grupo |
 | `contenido/econfi/repetidos.csv` | Productos registrados dos veces con títulos distintos. Solo se unen las filas con `unir = si` |
 | `contenido/econfi/eventos.csv` | Eventos registrados con varios nombres. Cada fila trae el nombre que se muestra, el año y el patrón que reconoce sus variantes. Solo se unen las filas con `unir = si` |
+| `contenido/econfi/fichas.csv` | Integrantes con ficha propia: número de CvLAC, nombre en la dirección y nombre que se muestra. Solo salen las filas con `publicar = si` |
 
 Lo que está en `datos/` lo escribe el script; no se edita a mano. Para corregir un dato, se corrige en el CvLAC o el GrupLAC.
 
@@ -32,6 +33,6 @@ Lo que está en `datos/` lo escribe el script; no se edita a mano. Para corregir
 
 ## Reglas de los datos
 
-- Solo información pública. No se publican nombres de estudiantes de trabajos dirigidos ni actividades de jurado.
+- Solo información pública. No se publican nombres de estudiantes de trabajos dirigidos ni actividades de jurado. En las fichas tampoco se publican nacionalidad, sexo ni experiencia laboral.
 - Un producto registrado por varios integrantes, con el mismo tipo, título y año, cuenta una vez.
 - "Artículos científicos" son los de la sección "Artículos publicados" del GrupLAC, incluidos los resúmenes cortos. Los de divulgación, prensa, reseñas y columnas van en "Otros artículos".

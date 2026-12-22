@@ -19,14 +19,18 @@ TIPOS_ORDEN <- c("Artículos científicos", "Otros artículos", "Libros", "Capí
 clave_t <- function(x) gsub("[^A-Z0-9]", "", toupper(chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", x)))
 # Eventos: un mismo encuentro registrado con varios nombres queda una vez. contenido/<id>/eventos.csv
 # trae, por evento, el año y el patrón que reconoce sus nombres (sin tildes ni signos, en mayúscula).
+cual_evento <- function(titulo, anio, e) {       # fila de eventos.csv que corresponde a cada título
+  n <- toupper(chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", titulo))
+  n <- trimws(gsub("[^A-Z0-9]+", " ", n))
+  de <- rep(NA_integer_, length(n))
+  for (i in seq_len(nrow(e))) de[is.na(de) & anio == e$anio[i] & grepl(e$patron[i], n, perl = TRUE)] <- i
+  de
+}
 unir_eventos <- function(p, id) {
   f <- file.path(RAIZ, "contenido", id, "eventos.csv")
   if (!file.exists(f)) return(p)
   e <- leer("contenido", id, "eventos.csv"); e <- e[e$unir == "si", ]
-  n <- toupper(chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", p$titulo))
-  n <- trimws(gsub("[^A-Z0-9]+", " ", n))
-  de <- rep(NA_integer_, nrow(p))
-  for (i in seq_len(nrow(e))) de[is.na(de) & p$tipo == "Eventos científicos" & p$anio == e$anio[i] & grepl(e$patron[i], n, perl = TRUE)] <- i
+  de <- ifelse(p$tipo == "Eventos científicos", cual_evento(p$titulo, p$anio, e), NA)
   k <- !is.na(de)
   p$titulo[k] <- e$evento[de[k]]; p$medio[k] <- e$lugar[de[k]]
   p[!(k & duplicated(paste(k, p$anio, p$titulo))), ]
@@ -71,10 +75,10 @@ cubos <- function() {                          # trama isométrica, a partir del
   }
   paste0('<svg class="cubos" viewBox="0 0 624 560" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">', s, "</svg>")
 }
-nav_grupo <- function(id, actual) {
+nav_grupo <- function(id, actual, base = "") {
   p <- c("index" = "El grupo", "integrantes" = "Integrantes", "produccion" = "Producción", "proyectos" = "Proyectos y semilleros")
   paste0('<nav class="nav-grupo" aria-label="Secciones del grupo">',
-         paste0('<a href="', names(p), '.html"', ifelse(names(p) == actual, ' aria-current="page"', ""), ">", p, "</a>", collapse = ""), "</nav>")
+         paste0('<a href="', base, names(p), '.html"', ifelse(names(p) == actual, ' aria-current="page"', ""), ">", p, "</a>", collapse = ""), "</nav>")
 }
 encabezado <- function(id, actual, titulo = NULL, texto = NULL) {
   g <- grupo_datos(id)
@@ -119,6 +123,9 @@ fuente <- function(id) {
 }
 integrantes <- function(id) {
   i <- leer("datos", id, "integrantes.csv")
+  f <- fichas(id); k <- match(sub(".*cod_rh=", "", i$cvlac), f$cod_rh)
+  i$nombre[!is.na(k)] <- f$nombre[k[!is.na(k)]]
+  i$cvlac[!is.na(k)] <- paste0("integrante/", f$slug[k[!is.na(k)]], ".html")
   html('<ul class="integrantes">', paste0('<li><a href="', esc(i$cvlac), '">', esc(i$nombre), "</a><span>",
        ifelse(i$lider == "si", "Líder del grupo, desde ", "Desde "), i$desde, "</span></li>", collapse = ""), "</ul>")
 }
@@ -171,4 +178,65 @@ portada_general <- function() {
     paste0('<a class="grupo" href="', on$id[i], '/index.html"><h2>', esc(on$sigla[i]), "</h2><p>", esc(on$nombre[i]), '</p><p class="ficha">Categoría ', d$categoria, " · ",
            nrow(leer("datos", on$id[i], "integrantes.csv")), " integrantes · ", num(sum(p$tipo == "Artículos científicos")), " artículos científicos</p></a>") }, ""), collapse = ""), "</div>")
   if (nrow(off)) html('<h2 class="prox">Próximamente</h2><ul class="proximos">', paste0("<li><strong>", esc(off$sigla), "</strong>", ifelse(off$nombre == off$sigla, "", paste0("<span>", esc(off$nombre), "</span>")), "</li>", collapse = ""), "</ul>")
+}
+
+# --- Ficha de un integrante, con los datos de su CvLAC -------------------------
+fichas <- function(id) {
+  if (!file.exists(file.path(RAIZ, "contenido", id, "fichas.csv"))) return(data.frame(cod_rh = character(), slug = character(), nombre = character()))
+  f <- leer("contenido", id, "fichas.csv")
+  f[f$publicar == "si" & file.exists(file.path(RAIZ, "datos", id, "cv", paste0(f$cod_rh, ".json"))), ]
+}
+propio <- function(x) {                        # nombres de instituciones escritos todo en mayúscula
+  y <- gsub("(*UCP)(^|[\\s-])(\\w)", "\\1\\U\\2", tolower(x), perl = TRUE)
+  y <- gsub("(*UCP)(?<=\\s)(De|Del|La|Las|Los|Y|En|E)(?=\\s)", "\\L\\1", y, perl = TRUE)
+  ifelse(x == toupper(x), y, x)
+}
+FICHA_ORDEN <- c("Artículos científicos", "Otros artículos", "Libros", "Capítulos de libro", "Otras publicaciones", "Proyectos",
+                 "Ponencias y eventos", "Tecnología e innovación", "Consultorías e informes", "Apropiación social", "Trabajos dirigidos", "Cursos dictados")
+ficha <- function(id, cod) {
+  g <- grupo_datos(id); f <- fichas(id); f <- f[f$cod_rh == cod, ]
+  d <- fromJSON(file.path(RAIZ, "datos", id, "cv", paste0(cod, ".json")))
+  i <- leer("datos", id, "integrantes.csv"); i <- i[endsWith(i$cvlac, cod), ]
+  p <- d$productos; tab <- function(x) if (is.data.frame(x)) x else data.frame()
+  if (NROW(p)) {
+    # el CvLAC a veces trae solo al dueño como autor: se completan los coautores que sí registra el grupo
+    q <- productos(id); rep <- if (file.exists(file.path(RAIZ, "contenido", id, "repetidos.csv"))) leer("contenido", id, "repetidos.csv") else NULL
+    m <- match(clave_t(p$titulo), clave_t(rep$conservar)); k <- !is.na(m) & rep$titulo_mostrar[m] != ""; k[is.na(k)] <- FALSE
+    p$titulo[k] <- rep$titulo_mostrar[m[k]]
+    m <- match(paste(p$tipo, clave_t(p$titulo)), paste(q$tipo, clave_t(q$titulo)))
+    k <- !is.na(m) & lengths(strsplit(q$autores[m], ", ")) > lengths(strsplit(p$autores, ", ")); p$autores[k] <- q$autores[m[k]]
+    if (file.exists(file.path(RAIZ, "contenido", id, "eventos.csv"))) {
+      e <- leer("contenido", id, "eventos.csv"); e <- e[e$unir == "si", ]
+      m <- cual_evento(p$evento, p$anio, e); p$evento[!is.na(m)] <- e$evento[m[!is.na(m)]]
+      m <- ifelse(p$tipo == "Ponencias y eventos" & p$evento == "", cual_evento(p$titulo, p$anio, e), NA); p$titulo[!is.na(m)] <- e$evento[m[!is.na(m)]]
+    }
+    p$medio <- sub("Coturor", "Cotutor", ifelse(p$evento == "", p$medio, paste0(p$evento, ifelse(p$medio == "", "", " · "), p$medio)))
+    a <- strsplit(p$autores, ", "); yo <- clave_t(f$nombre)
+    p$autores <- vapply(a, function(x) if (length(x) < 2) "" else paste(ifelse(clave_t(x) == yo, f$nombre, x), collapse = ", "), "")
+  }
+  en <- tab(d$enlaces); en <- rbind(if (NROW(en)) en[c("url", "red")], data.frame(url = i$cvlac, red = "CvLAC"))
+  html('<header class="portada corta">', cubos(), '<div class="ancho"><p class="sigla"><a href="../integrantes.html">', esc(g$sigla), '</a></p><p class="titulo" role="heading" aria-level="1">',
+       esc(f$nombre), '</p><p class="lema">', if (nzchar(d$categoria)) paste0(esc(d$categoria), " de Minciencias. "),
+       if (i$lider == "si") "Líder del grupo" else "Integrante del grupo", " desde ", i$desde, '.</p><p class="enlaces">',
+       paste0('<a href="', esc(en$url), '">', esc(en$red), "</a>", collapse = ""), "</p></div></header>", nav_grupo(id, "integrantes", "../"))
+  fo <- tab(d$formacion); if (NROW(fo)) fo <- fo[grepl("^(Posdoc|Doctorado|Maestr|Especiali|Pregrado|T[eé]cn)", fo$nivel) & fo$titulo != "", ]
+  rec <- d$reconocimientos
+  html('<div class="perfil">',
+       if (NROW(fo)) paste0("<section><h2>Formación</h2><ul>", paste0('<li><strong>', esc(oracion(fo$titulo)), "</strong><span>", esc(sub("/.*", "", fo$nivel)), " · ", esc(propio(fo$institucion)),
+         ifelse(fo$anio == "", "", paste0(" · ", fo$anio)), "</span></li>", collapse = ""), "</ul></section>"),
+       if (length(d$lineas)) paste0("<section><h2>Líneas de investigación</h2><ul>", paste0("<li><strong>", esc(oracion(d$lineas)), "</strong></li>", collapse = ""), "</ul></section>"),
+       if (length(rec)) paste0("<section><h2>Reconocimientos</h2><ul>", paste0("<li><strong>", esc(sub(",[^,]*$", "", rec)), "</strong><span>",
+         esc(propio(sub(" - [^-]*$", "", sub(".*,", "", rec)))), " · ", esc(tolower(sub(".* - ", "", rec))), "</span></li>", collapse = ""), "</ul></section>"), "</div>")
+  tp <- intersect(FICHA_ORDEN, p$tipo); ancla <- function(t) tolower(gsub("[^A-Za-z]+", "-", chartr("áéíóúñ", "aeioun", t)))
+  if (length(tp)) html('<nav class="indice" aria-label="Producción">', paste0('<a href="#', ancla(tp), '">', tp, " <span>", vapply(tp, function(t) sum(p$tipo == t), 0L), "</span></a>", collapse = ""), "</nav>")
+  for (t in tp) {
+    z <- p[p$tipo == t, ]; n <- 6
+    fila <- vapply(seq_len(nrow(z)), function(j) { y <- z[j, ]
+      paste0('<li><span class="anio">', ifelse(y$anio == "", "s. f.", y$anio), '</span><div><p class="tit">', esc(y$titulo), "</p>",
+        if (nzchar(y$medio)) paste0('<p class="meta">', esc(y$medio), "</p>"), if (nzchar(y$autores)) paste0('<p class="aut">', esc(y$autores), "</p>"),
+        if (nzchar(y$doi)) paste0('<a class="doi" href="https://doi.org/', esc(y$doi), '">Ver publicación</a>'), "</div></li>") }, "")
+    html('<h2 id="', ancla(t), '">', t, '</h2><ul class="productos">', paste0(head(fila, n), collapse = ""), "</ul>",
+         if (length(fila) > n) paste0('<details class="resto"><summary>Ver ', length(fila) - n, ' más</summary><ul class="productos">', paste0(fila[-(1:n)], collapse = ""), "</ul></details>"))
+  }
+  html('<p class="fuente">Fuente: <a href="', esc(i$cvlac), '">CvLAC de ', esc(f$nombre), "</a>, Minciencias. Reúne toda su producción registrada, no solo la del grupo. Datos actualizados el ", fecha_larga(d$actualizado), ".</p>")
 }
