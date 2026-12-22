@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Liliana Maria Casteblanco Martinez"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Liliana Maria Casteblanco Martinez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?hl=es&user=AYP6RN4AAAAJ&view_op=list_works&gmla=AJsN-F7TutFRapdRaQfvZ8GzjD2aijh87yq7MD2v5kBrZ2qwBPT52q_H5RACufc_werXKlcZpTbSywEYZy057v0FHaThUKusykJAu4soS51ZQ9HO2xwkvDJ0-RiZK03FJoeS2zhxK511agRtiAnk_8MJYcoKCgXS6aZZWYkKE5ARP6M0q1L_FiTZ8hAmURUwJ-ePRWMX4zW2GRV-_3Nm5soqgHYvAdO9Wg",
@@ -46,15 +40,8 @@
    "anio": "2005"
   }
  ],
- "lineas": [
-  "Gestión Organizacional",
-  "Desarrollo Económico y Social",
-  "Gestión Funcional"
- ],
- "reconocimientos": [
-  "Participación del Seminario Metodología de la Investigación,S4L COLOMBIA S.A.S. - Diciembre de 2022",
-  "Participación en Seminario de Epistemología,S4L COLOMBIA S.A.S. - Diciembre de 2022"
- ],
+ "lineas": ["Gestión Organizacional", "Desarrollo Económico y Social", "Gestión Funcional"],
+ "reconocimientos": ["Participación del Seminario Metodología de la Investigación,S4L COLOMBIA S.A.S. - Diciembre de 2022", "Participación en Seminario de Epistemología,S4L COLOMBIA S.A.S. - Diciembre de 2022"],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -76,20 +63,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Modelo de negocio como herramienta estratégica que impacta en la gestión comercial: caso de estudio Aguachica ESPA",
-   "anio": "2025",
-   "medio": "Revista CEA",
-   "autores": "Liliana Maria Casteblanco Martinez",
-   "doi": "10.22430/24223182.3315",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Situación laboral de la juventud en colombia frente a los lineamientos de la política pública",
    "anio": "2025",
    "medio": "Mundo Fesc",
    "autores": "Liliana Maria Casteblanco Martinez, Ivan Antonio Omeara Casteblanco, Yiceth Alejandra Gonzalez Duarte",
    "doi": "10.61799/2216-0388.2018",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelo de negocio como herramienta estratégica que impacta en la gestión comercial: caso de estudio Aguachica ESPA",
+   "anio": "2025",
+   "medio": "Revista CEA",
+   "autores": "Liliana Maria Casteblanco Martinez",
+   "doi": "10.22430/24223182.3315",
    "evento": ""
   },
   {
@@ -409,4 +396,3 @@
   }
  ]
 }
-

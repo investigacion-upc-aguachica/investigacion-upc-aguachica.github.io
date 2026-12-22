@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "María Camila Amaya Badillo"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["María Camila Amaya Badillo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?view_op=list_works&hl=es&authuser=2&user=NGJdVLsAAAAJ",
@@ -34,12 +28,8 @@
    "anio": ""
   }
  ],
- "lineas": [
-  "EDUCACIÓN UNIVERSITARIA"
- ],
- "reconocimientos": [
-
- ],
+ "lineas": ["EDUCACIÓN UNIVERSITARIA"],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Artículos científicos",
@@ -259,4 +249,3 @@
   }
  ]
 }
-

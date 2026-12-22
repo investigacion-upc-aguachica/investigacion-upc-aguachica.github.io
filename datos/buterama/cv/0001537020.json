@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Yiceth Alejandra Gonzalez Duarte"
- ],
- "categoria": [
-  "Investigador Junior (IJ)"
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Yiceth Alejandra Gonzalez Duarte"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?user=E61x9iAAAAAJ&hl=es",
@@ -34,14 +28,8 @@
    "anio": "2003"
   }
  ],
- "lineas": [
-  "GESTIÓN FUNCIONAL"
- ],
- "reconocimientos": [
-  "POR SU CAPACIDAD DE ENTREGA, DEDICACIÓN Y FORTALECIMIENTO DEL PROGRAMA DE ADMINISTRACIÓN DE EMPRESAS ,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2017",
-  "POR SUS APORTES COMO DOCENTE EN EL FORTALECIMIENTO ACADÉMICO DEL PROGRAMA DE ADMINISTRACIÓN DE EMPRESAS ,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017",
-  "EXALTA LA LABOR COMO DOCENTE Y SU COMPROMISO CON EL PROGRAMA ADMINISTRACION DE EMPRESAS ,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017"
- ],
+ "lineas": ["GESTIÓN FUNCIONAL"],
+ "reconocimientos": ["POR SU CAPACIDAD DE ENTREGA, DEDICACIÓN Y FORTALECIMIENTO DEL PROGRAMA DE ADMINISTRACIÓN DE EMPRESAS ,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2017", "POR SUS APORTES COMO DOCENTE EN EL FORTALECIMIENTO ACADÉMICO DEL PROGRAMA DE ADMINISTRACIÓN DE EMPRESAS ,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017", "EXALTA LA LABOR COMO DOCENTE Y SU COMPROMISO CON EL PROGRAMA ADMINISTRACION DE EMPRESAS ,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017"],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -369,4 +357,3 @@
   }
  ]
 }
-

@@ -1,28 +1,16 @@
 {
- "nombre": [
-  "Nerys Amparo Martinez Mier"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Nerys Amparo Martinez Mier"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0005-9757-6982",
    "red": "ORCID"
   }
  ],
- "formacion": {
-
- },
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Libros",
@@ -71,4 +59,3 @@
   }
  ]
 }
-

@@ -1,28 +1,16 @@
 {
- "nombre": [
-  "Judith Madrid de Arco"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Judith Madrid de Arco"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0001-6449-7496",
    "red": "ORCID"
   }
  ],
- "formacion": {
-
- },
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -62,4 +50,3 @@
   }
  ]
 }
-

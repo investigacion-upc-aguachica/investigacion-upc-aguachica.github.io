@@ -1,0 +1,120 @@
+{
+ "nombre": ["Ramon de Jesus Ramos Sanchez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "EVALUACION EN EDUCACION",
+   "institucion": "Universidad Santo Tomás - Chiquinquirá",
+   "anio": "2002"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "DOCENCIA UNIVERSITARIA",
+   "institucion": "UNIVERSIDAD SANTO TOMAS",
+   "anio": "1999"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "1983"
+  }
+ ],
+ "lineas": ["ORGANIZACION INDUSTRIA Y POLITICA GUBERNAMENTAL", "INNOVACION EN GESTION DE LA INVESTIGACION Y EL DESARROLLO", "ORGANIZACION INDUSTRIA Y POLITICA GUBERNAMENTAL"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DEL MERCADO PARA LA CREACION DE UNA EMPRESA DE TURISMO ECOLOGICO DE LA RESERVA NATURAL BOSQUE DEL AGUIL AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISIO DESDE LATINO AMERICA"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA PARA LA CREACIÓN DE UNA EMPRESA DE TURISMO ECOLÓGICO DE LA RESERVA NATURAL BOSQUE DEL AGÜIL, EN EL MUNICIPIO DE AGUACHICA, CESAR. D",
+   "anio": "2021",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA EMPRESA DE TRANSPORTE POR CABLE ENTRE EL BOSQUE DEL AGÜIL Y EL CERRO DE LA CRUZ DE AGUACHICA, CESAR",
+   "anio": "2018",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA MODALIDAD DE LOS CICLOS PROPEDEUTICOS EN EDUCACION TECNICA Y TECNOLOGICA, EN LA CARRERA DE ADMINISTRACION, EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL, AGUACHICA.",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de Ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA MODALIDAD DE LOS CICLOS PROPEDEUTICOS EN LA EDUCACIÓN TÉCNICA Y TECNOLOGICA, EN LA CARRERA DE ADMINISTRACIÓN DE EMPRESAS, EN LA UNIVERSIDAD POPULAR DEL CESAR - SECCIONAL AGUACHICA",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de Ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "LA INVESTIGACION, LA INNOVACION UN PROCESO HACIA EL DESARROLLO Y LA PRODUCTIVIDAD",
+   "anio": "2018",
+   "medio": "Nexo Universitario",
+   "autores": "Ramon de Jesus Ramos Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "LA MODALIDAD DE LOS CICLOS PROPEDEUTICOS EN LA EDUCACIÓN TÉCNICA Y TECNOLÓGICA, EN LA CARRERA DE ADMINISTRACIÓN DE EMPRESAS, EN LA UNIVERSIDAD POPULAR DEL CESAR -SECCIONAL AGUACICA",
+   "anio": "2018",
+   "medio": "(DINAMO EMPRESARIAL ADMINISTRACIÓN DE EMPRESAS",
+   "autores": "Ramon de Jesus Ramos Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE UN MANUAL DE PROCESOS Y PROCEDIMIENTOS DEL AREA DE LABORATORIO Y RAYOS X EN EL HOSPITAL JOSE DAVID PADILLA VILLAFAÑE EN EL MUNICIPIO DE AGUACHICA, CESAR.",
+   "anio": "2009",
+   "medio": "Extensión y responsabilidad social CTI · Desde 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DIAGNOSTICO SOCIO-ECONOMICO DEL SUR DEL CESAR",
+   "anio": "2008",
+   "medio": "Investigación y desarrollo · Desde 2008",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CREACION DE LA COOPERATIVA DE EBANISTAS DEL SENA - AGUACHICA",
+   "anio": "2002",
+   "medio": "Investigación, desarrollo e Innovación · 2002–2004",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

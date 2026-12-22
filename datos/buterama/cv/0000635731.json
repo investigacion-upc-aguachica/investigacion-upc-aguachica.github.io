@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Sandra Lago Padilla"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Sandra Lago Padilla"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://www.researchgate.net/profile/Sandra-Lago?ev=hdr_xprf",
@@ -38,14 +32,8 @@
    "anio": "2003"
   }
  ],
- "lineas": [
-  "INNOVACION",
-  "GESTION",
-  "Desarrollo empresarial sostenible"
- ],
- "reconocimientos": [
-
- ],
+ "lineas": ["INNOVACION", "GESTION", "Desarrollo empresarial sostenible"],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Artículos científicos",
@@ -427,4 +415,3 @@
   }
  ]
 }
-

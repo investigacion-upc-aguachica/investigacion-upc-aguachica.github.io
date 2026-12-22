@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Lisbeth Katerine Escalante Rincón"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Lisbeth Katerine Escalante Rincón"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -31,12 +23,8 @@
    "anio": "2018"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -67,20 +55,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Competencias Básicas Ambientales en los Estudiantes de la IED San Miguel, Sede La Victoria para Mitigar la Deforestación- Departamento del Cesar, municipio de Aguachica",
-   "anio": "2025",
-   "medio": "Ciencia Latina",
-   "autores": "Lisbeth Katerine Escalante Rincon",
-   "doi": "10.37811/cl_rcm.v9i1",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "VIABILIDAD TÉCNICO-ECONÓMICA PARA LA FABRICACIÓN DE BLOQUES DE CONSTRUCCIÓN A BASE DE CASCARILLA DE ARROZ (Oryza sativa)",
    "anio": "2025",
    "medio": "Mundo Fesc",
    "autores": "Lisbeth Katerine Escalante Rincon, Laura Talia Picon Gonzalez, Luisa Fernanda Villalobos Perez, Brandon Abdul Barrero Holguin",
    "doi": "10.61799/2216-0388.2002",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Competencias Básicas Ambientales en los Estudiantes de la IED San Miguel, Sede La Victoria para Mitigar la Deforestación- Departamento del Cesar, municipio de Aguachica",
+   "anio": "2025",
+   "medio": "Ciencia Latina",
+   "autores": "Lisbeth Katerine Escalante Rincon",
+   "doi": "10.37811/cl_rcm.v9i1",
    "evento": ""
   },
   {
@@ -94,4 +82,3 @@
   }
  ]
 }
-

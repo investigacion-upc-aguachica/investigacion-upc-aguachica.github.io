@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Yeraldin Smir Vides Guerrero"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Yeraldin Smir Vides Guerrero"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0009-5113-2947",
@@ -34,12 +28,8 @@
    "anio": "2016"
   }
  ],
- "lineas": [
-  "Gerencia digital, toma de decisiones, gestión "
- ],
- "reconocimientos": [
-
- ],
+ "lineas": ["Gerencia digital, toma de decisiones, gestión "],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -115,4 +105,3 @@
   }
  ]
 }
-

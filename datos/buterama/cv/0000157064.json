@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Wilton Albeiro Quiñones Bermudez"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Wilton Albeiro Quiñones Bermudez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -37,12 +29,8 @@
    "anio": "1988"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Capítulos de libro",
@@ -91,4 +79,3 @@
   }
  ]
 }
-

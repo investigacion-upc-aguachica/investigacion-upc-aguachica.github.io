@@ -1,0 +1,65 @@
+{
+ "nombre": ["Laura Marcela Felizzola Conde"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INNOVACIÓN EDUCATIVA CON EL USO DE TIC",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "ECO SISTEMAS, TECNOLÒGICOS, AGROINDUSTRIALES Y AMBIENTALES \"LA INGENIERÍA EN LA EDUCACIÒN 4.0\"",
+   "anio": "2021",
+   "medio": "UNIVERSIDAD POPULAR DELCESAR",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "PLAN ESTRATEGICO DE EDUCACIÓN RURAL PARA EL DEPARTAMENTO DEL CESAR",
+   "anio": "2020",
+   "medio": "UNIVERSIDAD POPULAR DELCESAR",
+   "autores": "Laura Marcela Felizzola Conde, Sergio Andres Rojas Ferreira, Luis Hernando Serna Cardona, Daneisy Ibarra Carvajalino, Luis Hernando Restrepo Sierra, Betty Ramona Solano Espinosa, Wilson Antonio Sanchez Hernandez, Ingris Yohana Hernandez Martinez, Lauren Yinett Gomez Quintero, Erimar Carolina Bracho Colina",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA EMPRESA PRODUCTORA Y COMERCIALIZADORA DE ARTÍCULOS DECORATIVOS PARA EL HOGAR EN MATERIALES RECICLABLES Y ORGÁNICOS EN EL MUNICIPIO DE AGUACHIA CESAR",
+   "anio": "2019",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE ESTRATEGIAS PARA EL POSICIONAMIENTO DE LA EMPRESA DE PUBLICIDAD IMPRESIONES NACIONALES EN AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO FINANCIERO DE LA EMPRESA MATERIALES ELÉCTRICOS SAN MARCOS \"JENNY GUZMAN GUERRERO\" EN AGUACHICA CESAR",
+   "anio": "2017",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

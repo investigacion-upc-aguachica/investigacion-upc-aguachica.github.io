@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Katherine Isabel Soto Ascanio"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Katherine Isabel Soto Ascanio"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://www.linkedin.com/in/katherine-isabel-soto-ascanio-4a541127a/",
@@ -34,12 +28,8 @@
    "anio": "2001"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Artículos científicos",
@@ -232,4 +222,3 @@
   }
  ]
 }
-

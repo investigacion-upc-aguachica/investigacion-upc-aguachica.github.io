@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Brandon Abdul Barrero Holguin"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Brandon Abdul Barrero Holguin"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0004-9548-9431",
@@ -28,13 +22,8 @@
    "anio": "2015"
   }
  ],
- "lineas": [
-  "INDUSTRIAL 4.0",
-  "DESARROLLO Y SOSTENIBILIDAD"
- ],
- "reconocimientos": [
-
- ],
+ "lineas": ["INDUSTRIAL 4.0", "DESARROLLO Y SOSTENIBILIDAD"],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -65,4 +54,3 @@
   }
  ]
 }
-

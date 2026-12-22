@@ -1,0 +1,141 @@
+{
+ "nombre": ["Darly Brineth Chiquillo Bacca"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialista en TIC para el Diseño de Estrategias Didácticas en Educación",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACIÓN DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2023"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "4to Encuentro Nacional de Semilleros y Joven Investigador “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”",
+   "anio": "2026",
+   "medio": "Aguachica · Asistente , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Coloquio Internacional Interuniversitario de Investigación en Administración “Las nuevas tendencias del Emprendimiento en el Contexto Global”",
+   "anio": "2026",
+   "medio": "Aguachica · Asistente , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Simposio Internacional “Tras la Huella Agropecuaria”",
+   "anio": "2026",
+   "medio": "Aguachica · Asistente , Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "3er Coloquio Infantil de Investigación “Pequeñas manos, grandes mentes en el mundo de la investigación”",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Manejo psicobiológico en el ganado Interracial: experiencia en la finca El gran Kayros (Cesar, Colombia)",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación En Ingenierías II Jornada de Investigación de Ingeniería Agropecuaria \"Innovación Tecnológica y Sostenibilidad: el rol de las Ingenierías en la construcción de una sociedad integral\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Identificación del ganado bovino tipo Brahman mediante la evaluación morfométrica en la ganadería rancho El Ajedrez del Sur del Cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación En Ingenierías II Jornada de Investigación de Ingeniería Agropecuaria \"Innovación Tecnológica y Sostenibilidad: el rol de las Ingenierías en la construcción de una sociedad integral\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Coloquio Infantil de Investigación “Semillas de Investigación Generadores de Futuro”",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACIÓN WEB STARTUP COMO PROMOTORA DE CRECIMIENTO Y SOSTENIBILIDAD EMPRESARIAL DESDE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2024",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Encuentro Internacional de investigación de ingenierías",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Encuentro internacional de Investigación CACE",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo Empresarial de Base Tecnológica como promotor de desarrollo económico local",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Darly Brineth Chiquillo Bacca, Yiceth Alejandra Gonzalez Duarte, Liliana Maria Casteblanco Martinez, Luisa Fernanda Villalobos Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APLICACIÓN WEB STARTUP COMO PROMOTORA DE CRECIMIENTO Y SOSTENIBILIDAD EMPRESARIAL DESDE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DE LOS SERVICIOS ACADÉMICOS DE INGENIERÍA AGROINDUSTRIAL Y ADMINISTRACIÓN DE EMPRESAS EN LA UPCSA 2022-I",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros y Joven Investigador"
+  }
+ ]
+}

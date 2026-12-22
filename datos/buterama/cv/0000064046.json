@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Erimar Carolina Bracho Colina"
- ],
- "categoria": [
-  "Investigador Asociado (I)"
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Erimar Carolina Bracho Colina"],
+ "categoria": ["Investigador Asociado (I)"],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.es/citations?hl=es&user=H5f7yM4AAAAJ",
@@ -77,45 +71,19 @@
   },
   {
    "nivel": "Perfeccionamiento",
-   "titulo": "DIPLOMADO EN INVESTIGACIÓN CUALITATIVA",
-   "institucion": "Fondo Editorial Universitario de la Universidad Nacional Experimental del Sur del Lago de Maracaibo Jesús María Semprum.",
-   "anio": "2021"
-  },
-  {
-   "nivel": "Perfeccionamiento",
    "titulo": "DIPLOMADO EN DOCENCIA UNIVERSITARIA",
    "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
    "anio": "2018"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "DIPLOMADO EN INVESTIGACIÓN CUALITATIVA",
+   "institucion": "Fondo Editorial Universitario de la Universidad Nacional Experimental del Sur del Lago de Maracaibo Jesús María Semprum.",
+   "anio": "2021"
   }
  ],
- "lineas": [
-  "MERCADEO",
-  "Innovación en la gestión de la investigacion y el desarrollo.",
-  "DESARROLLO DELAS MIPYME",
-  "EPISTEMOLOGÍA DE LA ADMINISTRACIÓN",
-  "CRECIMIENTO Y DESARROLLO ECONÓMICO",
-  "DESARROLLO EMPRESARIAL COMPETITIVO",
-  "CIENCIAS HUMANAS",
-  "FINANZAS",
-  "EVALUACIÓN Y FORMULACIÓN DE PROYECTOS",
-  "ECONOMÍA Y DESARROLLO SOCIAL",
-  "SOCIEDAD Y AMBIENTE"
- ],
- "reconocimientos": [
-  "III EXPOADMINISTRACIÓN,Colegio Universitario Monseñor de Talavera - Mayo de 2001",
-  "I FERIA BANCARIA, ASESOR ACADÉMICO,Colegio Universitario Monseñor de Talavera - Mayo de 2002",
-  "IV EXPOADMINISTRACIÓN,Colegio Universitario Monseñor de Talavera - Noviembre de 2001",
-  "PROMOCIÓN INSTITUCIONAL, COMITÉ ORGANIZADOR,Colegio Universitario Monseñor de Talavera - Noviembre de 2001",
-  "Representación de la Universidad Santo Tomás, seccional Bucaramanga en la Red de Investigadores de Ascolfa, capítulo Oriente RIACO ,La red de investigadores de ASCOLFA Capítulo Oriente, Red Riaco - Diciembre de 2025",
-  "Organizador del VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN CACE 2024,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
-  "Evaluador en el \"VI Congreso Internacional de Investigación\", organizado por la Universidad de Santander UDES, la Universidad de Investigación y Desarrollo UDI, y la Red de Investigadores de ASCOLFA Capítulo Oriente 04 y 05 de marzo de 2026,ASCOLFA CAPITULO ORIENTE - Marzo de 2026",
-  "ORGANIZADORA DEL II CONVERSATORIO INTERNACIONAL VIRTUAL,Universidad Santo Tomás Bucaramanga - Junio de 2024",
-  "INVESTIGADOR JUNIOR,Ministerio de Ciencia, Tecnología e Innovación - Minciencias - Diciembre de 2021",
-  "DIPLOMADO EN INVESTIGACIÓN CUALITATIVA, Universidad Nacional Experimental del Sur del Lago de Maracaibo Jesús María Semprum - Agosto de 2021",
-  "DESTACADO DESEMPEÑO EN LOS PROCESOS DE INVESTIGACIÓN DEL PROGRAMA EN ÉPOCA DE LA PANDEMIA COVID 19,UNIVERSIDAD POPULAR DEL CESAR - Agosto de 2021",
-  "CERTIFICADO DE APROBACIÓN,SERVICIO NACIONAL DE APRENDIZAJE SENA - Agosto de 2021",
-  "DIPLOMADO EN DOCENCIA UNIVERSITARIA,UNIVERSIDAD POPULAR DEL CESAR - Octubre de 2018"
- ],
+ "lineas": ["MERCADEO", "Innovación en la gestión de la investigacion y el desarrollo.", "DESARROLLO DELAS MIPYME", "EPISTEMOLOGÍA DE LA ADMINISTRACIÓN", "CRECIMIENTO Y DESARROLLO ECONÓMICO", "DESARROLLO EMPRESARIAL COMPETITIVO", "CIENCIAS HUMANAS", "FINANZAS", "EVALUACIÓN Y FORMULACIÓN DE PROYECTOS", "ECONOMÍA Y DESARROLLO SOCIAL", "SOCIEDAD Y AMBIENTE"],
+ "reconocimientos": ["III EXPOADMINISTRACIÓN,Colegio Universitario Monseñor de Talavera - Mayo de 2001", "I FERIA BANCARIA, ASESOR ACADÉMICO,Colegio Universitario Monseñor de Talavera - Mayo de 2002", "IV EXPOADMINISTRACIÓN,Colegio Universitario Monseñor de Talavera - Noviembre de 2001", "PROMOCIÓN INSTITUCIONAL, COMITÉ ORGANIZADOR,Colegio Universitario Monseñor de Talavera - Noviembre de 2001", "Representación de la Universidad Santo Tomás, seccional Bucaramanga en la Red de Investigadores de Ascolfa, capítulo Oriente RIACO ,La red de investigadores de ASCOLFA Capítulo Oriente, Red Riaco - Diciembre de 2025", "Organizador del VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN CACE 2024,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024", "Evaluador en el \"VI Congreso Internacional de Investigación\", organizado por la Universidad de Santander UDES, la Universidad de Investigación y Desarrollo UDI, y la Red de Investigadores de ASCOLFA Capítulo Oriente 04 y 05 de marzo de 2026,ASCOLFA CAPITULO ORIENTE - Marzo de 2026", "ORGANIZADORA DEL II CONVERSATORIO INTERNACIONAL VIRTUAL,Universidad Santo Tomás Bucaramanga - Junio de 2024", "INVESTIGADOR JUNIOR,Ministerio de Ciencia, Tecnología e Innovación - Minciencias - Diciembre de 2021", "DIPLOMADO EN INVESTIGACIÓN CUALITATIVA, Universidad Nacional Experimental del Sur del Lago de Maracaibo Jesús María Semprum - Agosto de 2021", "DESTACADO DESEMPEÑO EN LOS PROCESOS DE INVESTIGACIÓN DEL PROGRAMA EN ÉPOCA DE LA PANDEMIA COVID 19,UNIVERSIDAD POPULAR DEL CESAR - Agosto de 2021", "CERTIFICADO DE APROBACIÓN,SERVICIO NACIONAL DE APRENDIZAJE SENA - Agosto de 2021", "DIPLOMADO EN DOCENCIA UNIVERSITARIA,UNIVERSIDAD POPULAR DEL CESAR - Octubre de 2018"],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -146,20 +114,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Red urbana de huertas como alternativa de economía verde y estrategia sostenible de seguridad alimentaria en comunidades vulneradas de Floridablanca y Aguachica",
-   "anio": "2026",
-   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
-   "autores": "Erimar Carolina Bracho Colina, Yiceth Alejandra Gonzalez Duarte, Tatiana Alexandra Castaneda Sanchez, Tilcia Yaneth Ardila Pinto, Maria Delma Pineda Moreno, July Vanessa Rivero Gutierrez",
-   "doi": "10.17533/udea.rccp.e363698",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Pobreza y calidad de vida de las personas con discapacidad en Colombia: una revisión documental integrativa",
    "anio": "2026",
    "medio": "Mundo Fesc",
    "autores": "Laudy Patricia Reyes Ibarra, Erimar Carolina Bracho Colina",
    "doi": "10.61799/2216-0388.2081",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Red urbana de huertas como alternativa de economía verde y estrategia sostenible de seguridad alimentaria en comunidades vulneradas de Floridablanca y Aguachica",
+   "anio": "2026",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Erimar Carolina Bracho Colina, Yiceth Alejandra Gonzalez Duarte, Tatiana Alexandra Castaneda Sanchez, Tilcia Yaneth Ardila Pinto, Maria Delma Pineda Moreno, July Vanessa Rivero Gutierrez",
+   "doi": "10.17533/udea.rccp.e363698",
    "evento": ""
   },
   {
@@ -272,11 +240,11 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Estudio de mercado para la creación de una empresa productora y comercializadora de Sales Mineralizadas Para Bovinos en la Provincia de García Rovira",
+   "titulo": "Caracterización de la generación millennials para la inserción laboral͏, socio-profesional y la empleabilidad",
    "anio": "2025",
-   "medio": "Revista Eia",
-   "autores": "Erimar Carolina Bracho Colina, Laura Vanessa Alvarez Palomino, Tilcia Yaneth Ardila Pinto, Jose Luis Castellanos Prada",
-   "doi": "10.24050/reia",
+   "medio": "Mundo Fesc",
+   "autores": "Angely Yulianna Hernandez Arias, Erimar Carolina Bracho Colina",
+   "doi": "10.61799/2216-0388.2012",
    "evento": ""
   },
   {
@@ -290,11 +258,11 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Caracterización de la generación millennials para la inserción laboral͏, socio-profesional y la empleabilidad",
+   "titulo": "Estudio de mercado para la creación de una empresa productora y comercializadora de Sales Mineralizadas Para Bovinos en la Provincia de García Rovira",
    "anio": "2025",
-   "medio": "Mundo Fesc",
-   "autores": "Angely Yulianna Hernandez Arias, Erimar Carolina Bracho Colina",
-   "doi": "10.61799/2216-0388.2012",
+   "medio": "Revista Eia",
+   "autores": "Erimar Carolina Bracho Colina, Laura Vanessa Alvarez Palomino, Tilcia Yaneth Ardila Pinto, Jose Luis Castellanos Prada",
+   "doi": "10.24050/reia",
    "evento": ""
   },
   {
@@ -479,24 +447,6 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "AUGMENTED REALITY: A TOOL THAT ENCOURAGES TEACHING - LEARNING",
-   "anio": "2024",
-   "medio": "Revista de Gestao Social e Ambiental",
-   "autores": "Erimar Carolina Bracho Colina, Calletana Lopez Baleta, Miguel Alberto Rincon Pinzon, Ingris Yohana Hernandez Martinez, Maria Fernanda Toscano Galvis, Karen Lorena Leon Perez",
-   "doi": "10.24857/rgsa.v18n11-153",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
-   "titulo": "Factores que afectan la rotación de trabajadores de las generaciones X y Y en las Pymes de Antioquia y Santander",
-   "anio": "2024",
-   "medio": "Revista En Contexto",
-   "autores": "Erimar Carolina Bracho Colina, Henry Fernandez Pinto, Stephanie Prada Villamizar, Tatiana Alexandra Castaneda Sanchez, July Vanessa Rivero Gutierrez",
-   "doi": "10.53995/23463279.1647",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Análisis de la producción de mango sobre el crecimiento económico en el departamento del Cesar en el periodo comprendido entre el año 2007 a 2022",
    "anio": "2024",
    "medio": "Mundo Fesc",
@@ -511,6 +461,24 @@
    "medio": "Mundo Fesc",
    "autores": "Erimar Carolina Bracho Colina",
    "doi": "10.61799/2216-0388.1595",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "AUGMENTED REALITY: A TOOL THAT ENCOURAGES TEACHING - LEARNING",
+   "anio": "2024",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Erimar Carolina Bracho Colina, Calletana Lopez Baleta, Miguel Alberto Rincon Pinzon, Ingris Yohana Hernandez Martinez, Maria Fernanda Toscano Galvis, Karen Lorena Leon Perez",
+   "doi": "10.24857/rgsa.v18n11-153",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Factores que afectan la rotación de trabajadores de las generaciones X y Y en las Pymes de Antioquia y Santander",
+   "anio": "2024",
+   "medio": "Revista En Contexto",
+   "autores": "Erimar Carolina Bracho Colina, Henry Fernandez Pinto, Stephanie Prada Villamizar, Tatiana Alexandra Castaneda Sanchez, July Vanessa Rivero Gutierrez",
+   "doi": "10.53995/23463279.1647",
    "evento": ""
   },
   {
@@ -884,20 +852,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "La globalización y la industrialización como herramientas para impulsar el desarrollo agroindustrial del César, Colombia",
-   "anio": "2023",
-   "medio": "Ciencia Y Sociedad",
-   "autores": "Erimar Carolina Bracho Colina, Anyule Asael Gutierrez Cervera",
-   "doi": "",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Estrategias de mercado para actividades emprendedoras en cárceles",
    "anio": "2023",
    "medio": "Revista Estrategia Organizacional",
    "autores": "Erimar Carolina Bracho Colina, Ginna Marcela Rincon Avila, Ignacio Sarabia Urquijo",
    "doi": "10.22490/25392786.6699",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La globalización y la industrialización como herramientas para impulsar el desarrollo agroindustrial del César, Colombia",
+   "anio": "2023",
+   "medio": "Ciencia Y Sociedad",
+   "autores": "Erimar Carolina Bracho Colina, Anyule Asael Gutierrez Cervera",
+   "doi": "",
    "evento": ""
   },
   {
@@ -1145,6 +1113,15 @@
   },
   {
    "tipo": "Artículos científicos",
+   "titulo": "Madurez Tecnológica de las empresas avícolas de Maracaibo, Estado Zulia, Venezuela",
+   "anio": "2021",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Erimar Carolina Bracho Colina, Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.17533/udea.rccp",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
    "titulo": "Presencia de Riesgo Moral en la estructura contractual de la producción de sal en Manaure-La Guajira, Colombia",
    "anio": "2021",
    "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
@@ -1158,15 +1135,6 @@
    "anio": "2021",
    "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
    "autores": "Erimar Carolina Bracho Colina, Ingris Yohana Hernandez Martinez, Eliana Cristina Lopez Martinez, Margarita del Rosario Salazar Sanchez",
-   "doi": "10.17533/udea.rccp",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
-   "titulo": "Madurez Tecnológica de las empresas avícolas de Maracaibo, Estado Zulia, Venezuela",
-   "anio": "2021",
-   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
-   "autores": "Erimar Carolina Bracho Colina, Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez",
    "doi": "10.17533/udea.rccp",
    "evento": ""
   },
@@ -1892,4 +1860,3 @@
   }
  ]
 }
-

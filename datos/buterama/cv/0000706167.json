@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Jaime Arturo Hernandez Espinosa"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Jaime Arturo Hernandez Espinosa"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -31,12 +23,8 @@
    "anio": "2001"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Capítulos de libro",
@@ -301,4 +289,3 @@
   }
  ]
 }
-

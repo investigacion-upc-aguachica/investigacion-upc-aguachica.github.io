@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Javier Enrique Cruz Herrera"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Javier Enrique Cruz Herrera"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0000-0001-5328-9096",
@@ -40,12 +34,8 @@
    "anio": "2013"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-  "MATRICULA DE HONOR MEJOR PROMEDIO ESTUDIANTE DE LA TECNOLOGIA EN GESTIÓN DE OBRAS CIVILES Y CONSTRUCCIONES,UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - Septiembre de 2012"
- ],
+ "lineas": [],
+ "reconocimientos": ["MATRICULA DE HONOR MEJOR PROMEDIO ESTUDIANTE DE LA TECNOLOGIA EN GESTIÓN DE OBRAS CIVILES Y CONSTRUCCIONES,UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - Septiembre de 2012"],
  "productos": [
   {
    "tipo": "Trabajos dirigidos",
@@ -436,4 +426,3 @@
   }
  ]
 }
-

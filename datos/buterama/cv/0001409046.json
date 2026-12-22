@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Jairo Humberto Narvaez Valet"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Jairo Humberto Narvaez Valet"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -25,12 +17,8 @@
    "anio": "2004"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Libros",
@@ -124,4 +112,3 @@
   }
  ]
 }
-

@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "German Sanchez Vargas"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["German Sanchez Vargas"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -31,13 +23,8 @@
    "anio": "1999"
   }
  ],
- "lineas": [
-  "desarrollo empresarial competitivo",
-  "desarrollo empresarial competitivo"
- ],
- "reconocimientos": [
-  "certificación,UNIVERSIDAD POPULAR DEL CESAR - Enero de 2023"
- ],
+ "lineas": ["desarrollo empresarial competitivo", "desarrollo empresarial competitivo"],
+ "reconocimientos": ["certificación,UNIVERSIDAD POPULAR DEL CESAR - Enero de 2023"],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -320,4 +307,3 @@
   }
  ]
 }
-

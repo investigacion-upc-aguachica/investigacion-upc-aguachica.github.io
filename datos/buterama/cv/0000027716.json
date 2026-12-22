@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Angel Humberto Jurado Uribe"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Angel Humberto Jurado Uribe"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Pregrado/Universitario",
@@ -19,12 +11,8 @@
    "anio": "2020"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Capítulos de libro",
@@ -73,4 +61,3 @@
   }
  ]
 }
-
