@@ -1,0 +1,189 @@
+{
+ "nombre": ["Miguel Antonio Piñerez Florez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN CIENCIAS CONTABLES",
+   "institucion": "UNIVERSIDAD SANTO TOMAS",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN TECNOLÓGICA EN PLANEACIÓN TRIBUTARIA",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "Contabilidad y Finanzas",
+   "institucion": "Servicio Nacional De Aprendizaje Sena Regional Cesar",
+   "anio": "2002"
+  }
+ ],
+ "lineas": ["LEGISLACION TRIBUTARIA Y POLITICA FISCAL"],
+ "reconocimientos": ["Labor Docente,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación del cumplimiento contable y tributario: estudio comparativo entre contadores públicos y administradores de empresas",
+   "anio": "2025",
+   "medio": "Revista CEA",
+   "autores": "Miguel Antonio Pinerez Florez, Henry Ali Montes Montealegre, Angelina Fonseca Solano, Clara Fernanda Jacome Castro",
+   "doi": "10.22430/24223182.3336",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Razonamientos Legales de la Contratación Estatal en Colombia Contra la Corrupción",
+   "anio": "2024",
+   "medio": "Revista Economía y Política",
+   "autores": "Miguel Antonio Pinerez Florez, Fabian Leonardo Mendoza Rangel, Henry Ali Montes Montealegre",
+   "doi": "10.25097/rep.n39.2024.04",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Perfil del Contador Público de la Universidad Popular del Cesar Seccional Aguachica - Cesar - Colombia y su inserción en el mercado laboral",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Henry Ali Montes Montealegre, Miguel Antonio Pinerez Florez, Ricardo Jesus Guerrero Diaz, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL CUMPLIMIENTO Y RESPONSABILIDAD EN LA PRESENTACIÓN DE LA INFORMACIÓN CONTABLE Y TRIBUTARIA DE LOS ADMINISTRADORES Y CONTADORES PÚBLICOS DE LAS SOCIEDADES EN AGUACHICA, CESAR.",
+   "anio": "2023",
+   "medio": "Contaduría Pública · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTOS DE APLICACIÓN POR PRIMERA VEZ DE LA NIIF 16, EN COLOMBIA MEDIANTE CASO DE ESTUDIO",
+   "anio": "2023",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS , CONTABLES Y ECONÓMICAS-CACE"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "VALORACIÓN DE INSTRUMENTOS FINANCIEROS, los movimientos de los precios de los activos financieros y las técnicas para evaluar el mercado local o internacional",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "PERSPECTIVA SOBRE LA CALIDAD DEL SERVICIO ACADEMICO EN INGENIERIA AGROINDUSTRIAL DE LA UPCSA 2022-I",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Miguel Antonio Pinerez Florez, Henry Ali Montes Montealegre, Hector Camilo Alvernia Verjel, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Soluciones financieras para la generación de valor que contribuyan al fortalecimiento empresarial",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del cumplimiento y responsabilidad en la presentación de la información contable y tributaria de los administradores y contadores públicos de las sociedades en Aguachica, Cesar",
+   "anio": "2022",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN DE CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONÓMICAS CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DEL CUMPLIMIENTO Y RESPONSABILIDAD EN LA PRESENTACIÓN DE LA INFORMACIÓN CONTABLE Y TRIBUTARIA DE LOS ADMINISTRADORES Y CONTADORES PÚBLICOS DE LAS SOCIEDADES EN AGUACHICA, CESAR.",
+   "anio": "2022",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS-CACE"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis del cumplimiento y responsabilidad en la presentación de la información contable y tributaria de los administradores y contadores públicos de las sociedades en Aguachica, Cesar",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Eficiencia en el recaudo de los impuestos establecidos en el estatuto de rentas en el municipio de Aguachica Cesar",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS - CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tributos a cargo de las empresas de Aguachica, Cesar, según Clasificación de Actividades Económicas – CIIU",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS - CACE"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LA CARGA TRIBUTARIA DE LAS EMPRESAS DE AGUACHICA, CESAR DE ACUERDO A LAS CLASIFICACIÓN DE ACTIVIDADES ECONÓMICAS SEÑALADAS EN LA RESOLUCIÓN 0139 DE 2012- DIAN",
+   "anio": "2020",
+   "medio": "Contaduria Publica",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS COSTO-BENEFICIO DE LA GENERACION DE RESIDUOS EN EL MERCADO PUBLICO DE AGUACHICA - CESAR.",
+   "anio": "2020",
+   "medio": "Contaduria Publica",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la estructura tributaria contenida en el estatuto de rentas del municipio de Aguachica Cesar",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONOMICAS"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "INGRESO BASE PARA CALCULAR Y PAGAR SEGURIDAD SOCIAL LAS PERSONAS NATURALES Y JURICAS",
+   "anio": "2017",
+   "medio": "CONTABILIDAD IMPUESTO FINANZAS",
+   "autores": "Miguel Antonio Pinerez Florez",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

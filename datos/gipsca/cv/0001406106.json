@@ -1,0 +1,93 @@
+{
+ "nombre": ["Wilson Antonio Sanchez Hernandez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "TECNOLOGIA AGROPECUARIA",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER - OCAÑA",
+   "anio": "2009"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Simposio Internacional “Tras la Huella Agropecuaria”",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis Del Rol De La Revisoría Fiscal En La Prevención Del Fraude Corporativo En Colombia: Estudio De La Normativa Vigente, Jurisprudencia Y Casos Empresariales",
+   "anio": "2025",
+   "medio": "Especialización En Revisoria Fiscal - Nai · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Auditoría Y Revisoría Fiscal En La Era Digital: Desafíos Y Adaptación De Los Controles Y Normas A Las Nuevas Tecnologías",
+   "anio": "2025",
+   "medio": "Especialización En Revisoria Fiscal - Nai · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Identificación del ganado bovino tipo brahman mediante la evaluación morfométrica en la ganadería rancho el ajedrez del Sur del Cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías - II Jornada de Investigación de Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "UTILIZACION DE SISTEMAS SILVOPASTORILES NATURALES EN EL PASTOREO ROTACIONAL EN GANADO DE LEVANTE",
+   "anio": "2025",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III simposio de la red iberoamericana sobre los recursos zoogenómicos y su resiliencia"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "PLAN ESTRATEGICO DE EDUCACION RURAL PARA EL DEPARTAMENTO DEL CESAR",
+   "anio": "2020",
+   "medio": "Ediciones Unicesar",
+   "autores": "Wilson Antonio Sanchez Hernandez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACION REPRODUCTIVA DE TOROS EN HATOS GANADEROS DOBLE PROPOSITO DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2008",
+   "medio": "Investigación y desarrollo · 2008–2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "nombre": ["Katerine Beleño Caselles"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0001-7345-1935",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "GESTIÓN DE PROYECTOS INFORMÁTICOS",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "PRÁCTICA DOCENTE UNIVERSITARIA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "1998"
+  }
+ ],
+ "lineas": ["Automatización y Control", "Telemática", "Ingeniería de Software"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelo de planificación de la calidad en la incorporación de plataformas tecnológicas en la educación básica y media",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Darwin Navarro Pino, Cesar Augusto Ramos Pineda, Katerine Beleno Caselles, Carlos Andres Tamayo Benjumea",
+   "doi": "10.61799/2216-0388.1999",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Plataforma web para cumplir normativas del sistema educativo colombiano en la administración académica de establecimientos oficiales en aguachica – cesar",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Darwin Navarro Pino, Katerine Beleno Caselles",
+   "doi": "10.61799/2216-0388.1722",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "USO DE CURSOS VIRTUALES PARA EL DESARROLLO CURRICULAR EN ELECTRÓNICA EN EL INSTITUTO TÉCNICO LAUREANO GÓMEZ CASTRO DE AGUACHICA CESAR",
+   "anio": "2024",
+   "medio": "Tendencias en la Investigación Universitaria una visión desde Latinoamérica",
+   "autores": "Katerine Beleno Caselles, Darwin Navarro Pino, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis demográfico del egresado de ingeniería de sistemas y su impacto en el desarrollo empresarial.",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Modelo de Indicadores para el Diseño de Aplicaciones Web",
+   "anio": "2023",
+   "medio": "Universidad Nacional Experimental Sur del Lago – Jesús María Semprúm",
+   "autores": "Katerine Beleno Caselles, Miguel Alberto Rincon Pinzon, Jhon Timi Lopez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Encuentro Nacional de Semilleros y Joven Investigador",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Los principios de la relatividad vistos en realidad mixta.",
+   "anio": "2021",
+   "medio": "Perote · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional en Informática y Ciencias de la Computación."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelos de calidad para el producto software: estado del arte",
+   "anio": "2020",
+   "medio": "Perote · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "1er. Congreso Internacional en Informática y Ciencias de la Computación."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE CALIDAD PARA LA FASE DE DISEÑO DE APLICACIONES WEB A PARTIR DE UN MODELO BASADO EN LA NORMA ISO/IEC 9126",
+   "anio": "2020",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Latinoamericano de Ingeniería; Ingenio 2020"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROPUESTA DE UN INDICADOR PARA LA MEDICIÓN DE LOS ARTEFACTOS EN LA FASE DE DISEÑO DE LAS APLICACIONES WEB",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones CIINATIC 2020"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EVALUACIÓN DE CALIDAD PARA LA FASE DE DISEÑO DE APLICACIONES WEB A PARTIR DE UN MODELO BASADO EN LA NORMA ISO/IEC 9126",
+   "anio": "2020",
+   "medio": "cccccccccccccc",
+   "autores": "Katerine Beleno Caselles, Miguel Alberto Rincon Pinzon, Jhon Timi Lopez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB PARA LA GESTIÓN DE UNA REVISTA EN EL PROGRAMA DE INGENIERIA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL - AGUACHICA",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Propuesta de indicadores para medir el estado de la calidad interna de las aplicaciones de escritorio desarrolladas como proyectos de grado de la Universidad Popular del Cesar Seccional Aguachica aplicando la norma ISO/IEC 25000",
+   "anio": "2018",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Conferencia Internacional de Ingeniería"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Propuesta de indicadores para medir el estado de la calidad interna de las aplicaciones de escritorio desarrolladas como proyectos de grado de la Universidad Popular del Cesar Seccional Aguachica aplicando la norma ISO/IEC 25000.",
+   "anio": "2018",
+   "medio": "libro prueba ingenio",
+   "autores": "Katerine Beleno Caselles, Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTADO DE LA CALIDAD INTERNA DE LAS APLICACIONES DE ESCRITORIO DESARROLLADAS COMO PROYECTOS DE GRADO DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA APLICANDO LA NORMA ISO 25000",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Investigación y Extensión denominado Política de Extensión y el Sector Productivo para el desarrollo de la paz en Colombia"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTADO DE LA CALIDAD INTERNA DE LAS APLICACIONES DE ESCRITORIO CARACTERIZADAS COMO PROYECTOS DE GRADO DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA APLICANDO LA NORMA ISO/IEC 25000",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN APLICATIVO WEB QUE GESTIONE LA INFORMACIÓN GENERADA POR LA OFICINA DE CONSEJO DE PROGRAMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2015",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ALGUNAS REFLEXIONES SOBRE LA GRÁFICA x-t, EN UN MOVIMIENTO RECTILINEO",
+   "anio": "2014",
+   "medio": "CONGRESO IBEROAMERICANO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN",
+   "autores": "Katerine Beleno Caselles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN SOFTWARE Y UN PROTOTIPO DE TECLADO DE COMPUTADOR QUE ENTRENE A LOS DISCAPACITADOS VISUALES EN EL APRENDIZAJE DE ESTA HERRAMIENTA",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DETERMINACIÓN DE LAS MÉTRICAS QUE SE DEBEN USAR EN EL DESARROLLO DE LOS PRODUCTOS SOFTWARE DE LOS PROYECTOS DE GRADO DEL PROGRAMA DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2011",
+   "medio": "Memorias: Iii Jornada De Investigacion, Ii Encuentro Universidad Empresa, I Jornada Face",
+   "autores": "Katerine Beleno Caselles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN PROTOTIPO DE SISTEMA TORNO CNC (CONTROL NUMÉRICO COMPUTARIZADO) PARA DIBUJO Y TORNEADO DE PIEZAS EN MADERA.",
+   "anio": "2010",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primera Jornada de Investigación e Innovación Educativa \"Camino Hacia al concimiento\""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN PROTOTIPO DE SISTEMA TORNO CNC (CONTROL NUMÉRICO COMPUTARIZADO) PARA DIBUJO Y TORNEADO DE PIEZAS EN MADERA.\" Memorias De La Primera Jornada De Investigación E Innovación Educativa \"Camino Hacia El Conocimiento",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Katerine Beleno Caselles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estrategia para la incorporación de las TIC´s en las practicas docentes de la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · Desde 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN PROTOTIPO DE SISTEMA TORNO CNC (CONTROL NUMÉRICO COMPUTARIZADO) PARA DIBUJO Y TORNEADO DE PIEZAS EN MADERA.",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009–2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO DE LAS MÉTRICAS DE DISEÑO APLICADAS A LOS PRODUCTOS SOFTWARE DE LOS PROYECTOS DESARROLLADOS EN EL PROGRAMA DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009–2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tercer encuentro Departamental de Semilleros de Investigación Nodo Cesar",
+   "anio": "2006",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Tutuorial que instruya a los estudiantes de 1º. Semestre en cinco casos de factorización.",
+   "anio": "2006",
+   "medio": "Extensión y responsabilidad social CTI · 2006–2007",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Octavo Encuentro Nacional y II Internacional de Semilleros de Investigación",
+   "anio": "2005",
+   "medio": "Pasto · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Segundo Encuentro Departamental de Semilleros de Investigación Nodo Cesar",
+   "anio": "2005",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Tutuorial que instruya a los estudiantes de 1º. Semestre en cinco casos de factorización.",
+   "anio": "2005",
+   "medio": "",
+   "autores": "Katerine Beleno Caselles, Carlos Alberto Acevedo Rey, Jhon Timi Lopez, Luis Alfonso Contreras Rincon, Wilmer Gregorio Castro Ponton, Katia Milena Vargas Moreno, Yasser Holguin Uribe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Segundo Encuentro de Ciencias Físicas",
+   "anio": "2004",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Primeras Jornadas de Cpacitación sobre Control Interno en las Entidades del Estado",
+   "anio": "1999",
+   "medio": "Santa Marta · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Encuentro de Estudiantes de Ingeniería de Sistemas",
+   "anio": "1997",
+   "medio": "Bucaramanga · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROTOTIPO DE SISTEMA BASADO EN EL CONOCIMIENTO EN EL AREA LABORAL CONTRACTUAL",
+   "anio": "1997",
+   "medio": "",
+   "autores": "Katerine Beleno Caselles, Carlos Alberto Acevedo Rey",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,853 @@
+{
+ "nombre": ["Miguel Alberto Rincon Pinzon"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com.mx/citations?user=wqsZ0QQAAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Miguel-A-Rincon-Pinzon",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://independent.academia.edu/MiguelAlbertoRinc%C3%B3nPinz%C3%B3n",
+   "red": "Academia.edu"
+  },
+  {
+   "url": "https://www.linkedin.com/in/miguel-rincón",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=79810227",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-6827-5209",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Ciencias de la educación",
+   "institucion": "Universidad Cuauhtémoc Aguascalientes",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Gestión de la Tecnología Educativa",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Administración de la Inf'ormatica Educativa",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Licenciatura en lengua extranjera: ingles",
+   "institucion": "UNIVERSIDAD SANTO TOMAS",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2007"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Diplomado Gerencia de Sistemas de Gestión Integral y Modelos de Excelencia",
+   "institucion": "Servicio Nacional De Aprendizaje Sena Regional Cesar",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "FORMADOR PEDAGOGICO ESPECIALIZADO EN FORMACION PROFESIONAL CON BASE EN COMPETENCIAS LABORALES",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2012"
+  }
+ ],
+ "lineas": ["Gestión de la Investigación y el Desarrollo", "Telemática", "Automatización y Control", "Ingeniería de Software"],
+ "reconocimientos": ["Docente Investigador,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017", "INVESTIGADOR JUNIOR (IJ),Ministerio de Ciencia, Tecnología e Innovación - Minciencias - Diciembre de 2018"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un sistema de análisis de peligros y puntos críticos de control con soporte en el registro digital de información en la planta de tratamiento y envasado de agua potable",
+   "anio": "2026",
+   "medio": "Itagüí · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL: evidencias, retos, y perspectivas en ESG"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de los tiempos de espera en el Hospital Local de Aguachica y propuestas de mejora",
+   "anio": "2026",
+   "medio": "Itagüí · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL: evidencias, retos, y perspectivas en ESG"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Bibliometric analysis of gamification in teacher education during the generative AI era: historical trends, present status, and future trajectories",
+   "anio": "2026",
+   "medio": "F1000RESEARCH",
+   "autores": "Miguel Alberto Rincon Pinzon, Ana Dolores Vargas Sanchez, Leonardo David Glasserman Morales",
+   "doi": "10.12688/f1000research.178620.2",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evolution of teacher training in gamification: a bibliometric analysis of global trends and collaborations",
+   "anio": "2026",
+   "medio": "SOCIAL SCIENCES AND HUMANITIES OPEN",
+   "autores": "Ana Dolores Vargas Sanchez, Miguel Alberto Rincon Pinzon",
+   "doi": "10.1016/j.ssaho.2026.102657",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Gamification in teacher education: trend or sustainable transformation?",
+   "anio": "2026",
+   "medio": "FRONTIERS IN EDUCATION",
+   "autores": "Ana Dolores Vargas Sanchez, Miguel Alberto Rincon Pinzon",
+   "doi": "10.3389/feduc.2026.1837318",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Inteligencia artificial aplicada a la detección temprana del Alzheimer: desarrollo de una solución tecnológica en el ámbito hospitalario",
+   "anio": "2026",
+   "medio": "Fondo Editorial PLAGCIS",
+   "autores": "Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero, Jairo Humberto Narvaez Valet",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Fortalecimiento del aprendizaje de Microbiología Agroindustrial mediante simulador de laboratorio en Ingeniería Agroindustrial, Universidad Popular del Cesar",
+   "anio": "2026",
+   "medio": "Fondo Editorial PLAGCIS",
+   "autores": "Miguel Alberto Rincon Pinzon, Viviana Julieth Martinez Quintero, Norberto Diaz Plata",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Fortalecimiento de la explicación de fenómenos científicos con pensamiento computacional y Moodle en primaria",
+   "anio": "2026",
+   "medio": "TECNOLOGÍA, APRENDIZAJE E INNOVACIÓN",
+   "autores": "Miguel Alberto Rincon Pinzon, Viviana Julieth Martinez Quintero, Ana Dolores Vargas Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "De la exploración a la evaluación: la gamificación en la profesionalización docente",
+   "anio": "2025",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Encuentro Latinoamericano de Metodología de las Ciencias Sociales"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Desarrollo de un software para la detección temprana de alzheimer aplicando técnicas de inteligencia artificial",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Luis Alfonso Munoz Morales, Miguel Alberto Rincon Pinzon, Danny Jhoan Rios Barona, Luis Manuel Palmera Quintero",
+   "doi": "10.61799/2216-0388.2011",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Pensamiento computacional como secuencia didáctica y su incidencia en el fortalecimiento de la comprensión lectora en inglés",
+   "anio": "2024",
+   "medio": "Aguascalientes · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso Internacional y VII Seminario de Investigación e Innovación Educativa"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis e implementación de clustering en casos de dengue mediante algoritmo de aprendizaje no supervisado",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez, Erney Alberto Ramirez Camargo, Lina Marcela Arevalo Vergel",
+   "doi": "10.24054/rcta.v2i44.3021",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Control de acceso vehicular mediante machine learning",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Miguel Alberto Rincon Pinzon, Luis Octavio Ramirez Orellano, Luis Manuel Palmera Quintero",
+   "doi": "10.24054/rcta.v2i44.3023",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aplicación de machine learning y metodología CRISP-DM para la clasificación precisa de severidad en casos de dengue",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez, Luis Manuel Palmera Quintero, Lina Marcela Arevalo Vergel",
+   "doi": "10.24054/1692-7257",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Prototipo de control de acceso remoto utilizando técnicas de inteligencia artificial a instalaciones en canteras ladrilleras de colombia",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Yasser Holguin Uribe",
+   "doi": "10.61799/v14.n30.2024",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Aplicativo web y móvil para el control de variables esenciales en la aplicación de recubrimientos como apoyo al control de calidad en empresas petrolerasAplicativo web y móvil para el control de variables esenciales en la aplicación de recubrimientos como apoyo al control de calidad en empresas petroleras",
+   "anio": "2024",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Miguel Alberto Rincon Pinzon, Didier Fernando Guerrero Sumalave, Carlos Alberto Mejia Rodriguez, Edwin Gabriel Vides Herrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Técnicas de gamificación apoyada en un software educativo como estrategia para el proceso de enseñanza – aprendizaje en el área de matemáticas",
+   "anio": "2024",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Miguel Alberto Rincon Pinzon, Erney Alberto Ramirez Camargo, Luis Alfonso Munoz Morales, Yasser Holguin Uribe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Técnicas de Inteligencia Artificial para el Reconocimiento de Patrones",
+   "anio": "2024",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Miguel Alberto Rincon Pinzon, Juan Andres Yaneth Rincon, Jesus Eduardo Espinel Blanco",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelos de regresión en R para la predicción del peso al nacer y tipo de parto: caso de estudio nacidos vivos en Guadalajara de Buga, Colombia",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA, UNA VISIÓN DESDE LATINOAMÉRICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONTROL DE ACCESO VEHÍCULAR MEDIANTE MACHINE LEARNING",
+   "anio": "2023",
+   "medio": "Villa del Rosario · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelos de regresión en R para predicción de peso al nacer y tipo de parto",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez, Monica Urbina Vargas Ramos, Deider Alfonso Diaz Vergel",
+   "doi": "10.61799/2216-0388.1349",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Modelo de Indicadores para el Diseño de Aplicaciones Web",
+   "anio": "2023",
+   "medio": "FONDO EDITORIAL de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Miguel Alberto Rincon Pinzon, John Timi Lopez Gomez, Katerine Beleno Caselles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Plataforma educativa Inglés Kids",
+   "anio": "2023",
+   "medio": "FONDO EDITORIAL de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero, Carlos Alberto Mejia Rodriguez, Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Uso del software educativo para el fortalecimiento del pensamiento numérico en matemáticas",
+   "anio": "2023",
+   "medio": "FONDO EDITORIAL de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez, Danny Jhoan Rios Barona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE RECONOCIMIENTO DE PLACAS VEHICULARES MEDIANTE TÉCNICAS DE MACHINE LEARNING",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tercerización de servicios de TI en empresas públicas del sector eléctrico",
+   "anio": "2022",
+   "medio": "Santa Bárbara · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional Virtual de Gestión del Conocimiento 2022: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EBOOK PARA EL FORTALECIMIENTO DEL INGLÉS TÉCNICO I EN ESTUDIANTES DE INGENIERÍA DE SISTEMAS UPC AGUACHICA",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Moodle como herramienta e-learning en la educación superior: caso preguntas calculadas para estadística",
+   "anio": "2022",
+   "medio": "Mundo Fesc",
+   "autores": "Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez, Luis Manuel Palmera Quintero, Lina Marcela Arevalo Vergel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "APLICACIÓN WEB PARA LA ADMINISTRACIÓN DE PUBLICIDAD UTILIZANDO EL ALGORITMO DE INTELIGENCIA ARTIFICIAL K-MEANS, COMO APOYO A LA IMPLEMENTACIÓN DE UNA CANECA DE RECICLAJE INTELIGENTE",
+   "anio": "2022",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Miguel Alberto Rincon Pinzon, Edwin Barrientos Avendano, Fabian Ranulfo Cuesta Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La importancia de la seguridad de la información en el sector público en Colombia",
+   "anio": "2022",
+   "medio": "RISTI - Revista Iberica de Sistemas e Tecnologias de Informacao",
+   "autores": "Miguel Alberto Rincon Pinzon, Erney Alberto Ramirez Camargo",
+   "doi": "10.17013/risti.46.87¿99",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "PROTOTIPO IOT PARA MONITOREAR VARIABLES AGROAMBIENTALES DETERMINANTES EN LA PRODUCTIVIDAD DE FINCAS AGROPECUARIAS",
+   "anio": "2022",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Miguel Alberto Rincon Pinzon, Darwin Navarro Pino, Luis Octavio Ramirez Orellano, Jhon Elier Arango Trillos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Outsourcing of IT services in public companies in the electricity sector",
+   "anio": "2022",
+   "medio": "Libro 49 de Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Miguel Alberto Rincon Pinzon, Didier Fernando Guerrero Sumalave, Carlos Alberto Mejia Rodriguez, Luis Manuel Palmera Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Innovación educativa con uso de TIC",
+   "anio": "2021",
+   "medio": "Aguachica · Compilador de memorias , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicativo web para gestionar la liquidación, asignación académica y certificación de docente en la Universidad Popular Del Cesar Seccional Aguachica",
+   "anio": "2021",
+   "medio": "Pasto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Quinto Congreso Andino en Computación, Informática y Educación - CACIED 2021"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aplicación web para la enseñanza en el uso básico de las TIC: caso la población adulta",
+   "anio": "2021",
+   "medio": "Mundo Fesc",
+   "autores": "Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez, Monica Urbina Vargas Ramos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "SISTEMA IOT PARA EL MONITOREO DE VARIABLES FÍSICAS AGROAMBIENTALES DETERMINANTES EN LA PRODUCCIÓN AGROPECUARIA",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Miguel Alberto Rincon Pinzon, Darwin Navarro Pino, Didier Fernando Guerrero Sumalave, Jhon Elier Arango Trillos, Luis Octavio Ramirez Orellano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "SISTEMA DE CONTROL BASADO EN IOT PARA EL ACCESO A LOS LABORATORIOS DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Miguel Alberto Rincon Pinzon, Didier Fernando Guerrero Sumalave, Luis Manuel Palmera Quintero, Luis Octavio Ramirez Orellano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "APLICACIÓN WEB TECBIOMED",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SOFTWARE ACADEMICO PARA GESTIONAR LA LIQUIDACIÓN, CARGA ACADÉMICA Y CERTIFICACIÓN DE DOCENTE EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon, Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SOFTPADIB1- ENTORNO WEB COMO ESTRATEGIA LÚDICA PARA LA ENSEÑANZA - APRENDIZAJE DE LA ASIGNATURA INGLÉS (NIVEL B1)",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Sistema de reconocimiento de placas vehiculares mediante técnicas de Machine Learning para el control de acceso de vehículos a la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2021",
+   "medio": "Investigación, desarrollo e Innovación · 2021–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERÍAS",
+   "anio": "2020",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones (CIINATIC 2020)",
+   "anio": "2020",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de una plataforma de E-commerce para el sector de alimentos",
+   "anio": "2020",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Conferencia Internacional de Ingeniería IⁿNGENIO 2020"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Learning mediated by technologies of information and communication at the basic, secondary and high-level education institutes",
+   "anio": "2020",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Miguel Alberto Rincon Pinzon, Calletana Lopez Baleta, Jaime Manuel Perez Gutierrez",
+   "doi": "10.1088/1742-6596/1513/1/012015",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación de calidad para la fase de diseño de aplicaciones web a partir de un modelo basado en la norma ISO/IEC 9126",
+   "anio": "2020",
+   "medio": "cccccccccccccc",
+   "autores": "Miguel Alberto Rincon Pinzon, Katerine Beleno Caselles, John Timi Lopez Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño de una plataforma de E-commerce para el sector de alimentos",
+   "anio": "2020",
+   "medio": "cccccccccccccc",
+   "autores": "Miguel Alberto Rincon Pinzon, Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EVALUACIÓN DE VARIABLES PARA LA IMPLEMENTACIÓN DE CONDICIONES ÓPTIMAS EN LA PRODUCCIÓN DE FORRAJE VERDE HIDROPÓNICO EN EL INVERNADERO DEL ITSPE",
+   "anio": "2020",
+   "medio": "Innovación en Biotecnología II",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "PROPUESTA DE ARQUITECTURA DE SISTEMA WEB PARA MONITOREO DE POZOS GEOTÉRMICOS",
+   "anio": "2020",
+   "medio": "INNOVACIÓN TECNOLÓGICA. CASOS Y APLICACIONES",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Prototipo de finca inteligente utilizando tecnologías iot como estrategia para mejorar la productividad agropecuaria",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Software para gestionar la liquidación, carga académica y certificación de docente en la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de un curso virtual en la plataforma Moodle para apoyar la enseñanza de la lengua extranjera – nivel 2 lectura (Reading) en La Universidad Popular Del Cesar – Seccional Aguachica",
+   "anio": "2019",
+   "medio": "Ocaña · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Entorno web como estrategia lúdica para la enseñanza inglés nivel b1 Institución Educativa Nacionalizada Integrada Pelaya-Cesar",
+   "anio": "2019",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Desarrollo de un curso virtual en la plataforma Moodle para apoyar la enseñanza de la lengua extranjera – nivel 2 lectura (Reading) en la Universidad Popular del Cesar – Seccional Aguachica",
+   "anio": "2019",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Miguel Alberto Rincon Pinzon, Daniela Ardila Jimenez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PLATAFORMA WEB PARA AYUDAR AL CUMPLIMIENTO DE LA NORMATIVA EN LOS PROCESOS DE ADMINISTRACIÓN ACADÉMICA ADMEDUSOFT",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE INFORMACIÓN ESTADÍSTICO WEB PARA COMERCIALIZACIÓN DE PRODUCTOS AGROPECUARIOS",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "COOK SOLUTION SOFTWARE",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "APLICACIÓN WEB MÓVIL TATA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "APLICATIVO WEB PROCESOS DE VENTA PALACIO HINDU",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SOFTWARE PARA LOS PROCESOS ADMINISTRATIVOS CEMAD",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "APLICATIVO WEB, PARA LA GESTIÓN DE VENTAS, E INVENTARIO DE LA EMPRESA GAFAS, GORRAS Y CORREAS EN EL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE INFORMACIÓN ERP PARA EL HOTEL CALLE REAL EN AGUACHICA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SOFTWARE OLIVAR SUR S.A.S DE AGUACHICA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon, John Timi Lopez Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Entorno web como estrategia lúdica para la enseñanza - aprendizaje de la asignatura inglés (nivel b1) grado 10º en la institución educativa nacionalizada integrada del municipio de pelaya, cesar",
+   "anio": "2018",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transformaciones en la enseñanza aprendizaje derivadas del diseño implementación de un curso de inglés en Moodle",
+   "anio": "2018",
+   "medio": "Buenos Aires · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Tecnología e Innovación + Ciencia e Investigación, CITICI2018"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Propuesta de indicadores para medir el estado de la calidad interna de las aplicaciones de escritorio desarrolladas como proyectos de grado de la Universidad Popular del Cesar Seccional Aguachica aplicando la norma ISO/IEC 25000",
+   "anio": "2018",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Conferencia internacional de ingenierías InNGENIO 2018"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Memorias Primer Encuentro Internacional de Investigación en Ingenierías",
+   "anio": "2018",
+   "medio": "Aguachica · Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UNA SOLUCIÓN WEB QUE PERMITA LA GESTIÓN DE PEDIDOS, VENTAS Y CONTROL DE INVENTARIOS",
+   "anio": "2018",
+   "medio": "Aguachica · Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Propuesta de indicadores para medir el estado de la calidad interna de las aplicaciones de escritorio, desarrolladas como proyectos de grado en la Universidad Popular del Cesar Seccional Aguachica aplicando la norma ISO/IEC 25000",
+   "anio": "2018",
+   "medio": "libro prueba ingenio",
+   "autores": "Miguel Alberto Rincon Pinzon, Katerine Beleno Caselles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Contribuciones en la enseñanza aprendizaje derivadas del diseño implementación de un curso de inglés en Moodle\" La investigación aplicada en la sociedad de la información: – Innovación y Desarrollo",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon, Norberto Diaz Plata",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IMPLEMENTACIÓN DE UNA APLICACIÓN WEB PARA LA GESTIÓN INFORMATIVA DE LOS SERVICIOS PREVENTIVOS Y CORRECTIVOS DE EQUIPOS BIOMÉDICOS DE LA EMPRESA TECBIOMED LIMITADA (INGENIERÍA BIOMÉDICA)",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UNA HERRAMIENTA LÚDICA DE ENTORNO WEB COMO ESTRATEGIA DE APRENDIZAJE ENFOCADA A LA ASIGNATURA DE INGLÉS NIVEL A2.1 DE LOS ESTUDIANTES DE QUINTO GRADO DE PRIMARIA PARA LA INSTITUCIÓN EDUCATIVA SOR MATILDE SASTOQUE EN EL MUNICIPIO DE SAN MARTÍN, CESAR",
+   "anio": "2017",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN APLICATIVO WEB, PARA LA GESTION DE VENTAS, E INVENTARIOS DE LA EMPRESA \" GAFAS Y CORREAS\" EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2017",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño e implementación de un curso virtual ingles nivel 1 en la plataforma Moodle",
+   "anio": "2017",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Simposio Investigación Aplicada e Innovación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Herramienta lúdica de entorno web de la asignatura de inglés nivel A2.1",
+   "anio": "2017",
+   "medio": "Pasto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Andino de Computación Informática y Educación CACIED 2017"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Diseño e implementación de un curso virtual ingles nivel 1 en la plataforma Moodle",
+   "anio": "2017",
+   "medio": "INNOCAE",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Herramienta lúdica de entorno web de la asignatura inglés nivel A2.1",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel Alberto Rincon Pinzon, Jorge Andres Londono Ortiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implications and transformations arisen during the development of an English course under the parameters of Communicative Language Teaching within a Moodle platform",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Annual Conference 51st Technology in ELT"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño e implementación de un curso virtual en la plataforma Moodle para apoyar la enseñanza del inglés nivel 1 en la Universidad Popular del Cesar – seccional Aguachica",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Investigación y Extensión denominado Política de Extensión y el Sector Productivo para el Desarrollo de la Paz en Colombia"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN CURSO VIRTUAL EN LA PLATAFORMA MOODLE PARA APOYAR LA ENSEÑANZA DEL INGLÉS NIVEL 1 EN LA UNIVERSIDAD POPULAR DEL CESAR – SECCIONAL AGUACHICA",
+   "anio": "2016",
+   "medio": "CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación de una herramienta lúdica de entorno web como estrategia de aprendizaje enfocada a la asignatura de inglés nivel A2.1 de los estudiantes de quinto grado de primaria para la Institución Educativa Sor Matilde Sastoque",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implicaciones y transformaciones que surgen durante el desarrollo de un curso (nivel 1) para la enseñanza del Inglés bajo los parámetros del enfoque comunicativo en la enseñanza de los idiomas con la inclusión de la plataforma Moodle",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACION DE UN CURSO VIRTUAL EN LA PLATAFORMA MOODLE PARA APOYAR LA ENSEÑANZA DEL INGLES NIVEL 1 EN LA UNIVERSIDAD POPULAR DEL CESAR – SECCIONAL AGUACHICA",
+   "anio": "2015",
+   "medio": "Investigación, desarrollo e Innovación · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACION DEL PLAN DE MEJORAMIENTO PARA EL USO Y APLICACIÓN DE TIC EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2013",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACION Y EVALUACION EN EL PROCESO DE PLANEACION PARA LA CONSTRUCCION DE UN EDIFICIO INTELIGENTE PARA LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2012",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Language Forum ICT in Teaching",
+   "anio": "2010",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

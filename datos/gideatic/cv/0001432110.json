@@ -1,0 +1,108 @@
+{
+ "nombre": ["Cesar Augusto Ramos Pineda"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "INGENIERÍAS Y ARQUITECTURA",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION",
+   "institucion": "UNIVERSIDAD DEL TOLIMA",
+   "anio": "2002"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2010"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA",
+   "institucion": "Universidad Autónoma De Colombia",
+   "anio": "1999"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelo de planificación de la calidad en la incorporación de plataformas tecnológicas en la educación básica y media",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Cesar Augusto Ramos Pineda, Katerine Beleno Caselles, Darwin Navarro Pino",
+   "doi": "10.61799/2216-0388.1999",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Educacion virtual en Robotica: Implementación del steam, scratch y arduino para el pensamiento computacional del bachillerato",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Propuesta para el diseño de un objeto virtual de aprendizaje en Moodle Para ingles en la Universidad Popular Del Cesar, Aguachica",
+   "anio": "2024",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEMOGRÁFICO DEL EGRESADO DE INGENIERÍA DE SISTEMAS Y SU IMPACTO EN EL DESARROLLO EMPRESARIAL",
+   "anio": "2023",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis demográfico del egresado de ingeniería de sistemas y su impacto en el desarrollo empresarial",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Cesar Augusto Ramos Pineda",
+   "doi": "10.61799/2216-0388.1354",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "USO DE LAS TICS EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "MODELO ORGANIZACION PARA LA GESTION EN LOS PROCESOS DE EDUCACION VIRTUAL EN LA BASICA SECUNDARIA Y MEDIA DE LAS INSTITUCIONES EDUCATICAS",
+   "anio": "2010",
+   "medio": "Investigación, desarrollo e Innovación · 2010–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "SISTEMA DE INFOEMACION PARA EL RECAUDO DE INDUSTRIA Y COMERCIO Y PREDIAL UNIFICADO PARA EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "1999",
+   "medio": "Investigación, desarrollo e Innovación · 1999",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

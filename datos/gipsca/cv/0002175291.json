@@ -1,0 +1,273 @@
+{
+ "nombre": ["Luis Francisco Pereira Florez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Ingenierías",
+   "institucion": "UNVERSIDAD INTERNACIONAL DE LA RIOJA UNIR (España)",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en Control e Instrumentación Industrial",
+   "institucion": "UNIVERSIDAD PONTIFICIA BOLIVARIANA SECCIONAL BUCARAMANGA",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA ELECTRONICA",
+   "institucion": "UNIVERSIDAD PONTIFICIA BOLIVARIANA SECCIONAL BUCARAMANGA",
+   "anio": "2009"
+  }
+ ],
+ "lineas": ["Instrumentación, Automatización y Control virtual "],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑO, IMPLEMENTACIÓN Y VALIDACIÓN DE UN SISTEMA INFORMÁTICO PARA LA GESTIÓN PRODUCTIVA Y ADMINISTRATIVA DE UNA EMPRESA GANADERA",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Luis Francisco Pereira Florez, Ingris Yohana Hernandez Martinez, Carlos Alberto Rodriguez Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de los Efectos de las Comunidades Bacterianas y Planctónicas en la Calidad del Agua en Cultivos de Tilapia Roja (Oreochromis Sp) en Tecnología Biofloc",
+   "anio": "2026",
+   "medio": "Revista Eia",
+   "autores": "Luis Francisco Pereira Florez, Ingris Yohana Hernandez Martinez, Juanita Trejos Suarez, Nayibe Tatiana Sanchez Alvarez",
+   "doi": "10.24050/reia.v23i45.1919",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Escanear para cuidar: la huella de carbono como decisión de compra",
+   "anio": "2026",
+   "medio": "Revista Científica Horizontes Multidisciplinarios",
+   "autores": "Luis Francisco Pereira Florez, Wilfer Escalante Coronel, Kelly Viviana Duarte Chaudruc",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA INFORMÁTICO PARA LA GESTIÓN PRODUCTIVA Y ADMINISTRATIVA DE UNA EMPRESA GANADERA",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Carlos Alberto Rodriguez Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "SISTEMA INFORMÁTICO PARA LA GESTIÓN PRODUCTIVA Y ADMINISTRATIVA DE UNA EMPRESA GANADERA",
+   "anio": "2026",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diseño e implementación de un sistema automatizado para piscicultura con tecnología biofloc",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Luis Francisco Pereira Florez, Ingris Yohana Hernandez Martinez, Ramon Yesid Reyes Canizares, Cesar Augusto Uron Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Evaluación de eficiencia energética, calidad del agua y desempeño productivo",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Luis Francisco Pereira Florez, Ramon Yesid Reyes Canizares, Cesar Augusto Uron Castro, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AUTOMATIZACIÓN Y EFICIENCIA ENERGÉTICA EN SISTEMA PISCÍCOLA CON TECNOLOGÍA BIOFLOC MEDIANTE PLC",
+   "anio": "2025",
+   "medio": "Pereira · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL DE CIENCIAS AGRARIAS Y AMBIENTA-LES (CICAA) 2025"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "4to Encuentro Nacional de Semilleros de Investigación y Joven Investigador",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador , Traductor simultaneo",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de tecnología IOT para el monitoreo y control de sistemas de refrigeración no inteligentes",
+   "anio": "2025",
+   "medio": "Trujillo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congreso internacional de semilleros de investigación e innovación 2025"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "SISTEMA DE GESTIÓN DE HORARIOS ACADÉMICOS GESTHOR",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comparación de la Eficiencia Productiva de Tilapia Roja en Sistemas de Geomembrana con Tecnología Biofloc y Raceways",
+   "anio": "2025",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Luis Francisco Pereira Florez, Margarita del Rosario Salazar Sanchez, Ingris Yohana Hernandez Martinez",
+   "doi": "10.24054/bistua.v23i1.2936",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Optimización del consumo energético en sistema piscícola con tecnología Biofloc mediante un controlador lógico programable (PLC)",
+   "anio": "2025",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Luis Francisco Pereira Florez, Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Wilfer Escalante Coronel",
+   "doi": "10.24054/rcta.v2i46.3561",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE GESTIÓN DE HORARIOS ACADÉMICOS GESTHOR",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Luis Francisco Pereira Florez, Ingris Yohana Hernandez Martinez, Karen Puerto Rey, Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Implementación de un sistema automatizado basado en PLC para la gestión eficiente de sistemas Biofloc en el cultivo de tilapia roja (Oreochromis sp.)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Luis Francisco Pereira Florez, Ingris Yohana Hernandez Martinez, Cesar Augusto Uron Castro, Ramon Yesid Reyes Canizares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "RELACIÓN OCUPACIÓN DEL CONSUMO ENERGÉTICO EN UNIVERSIDADES: ENFOQUE PREDICTIVO CON REDES NEURONALES",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE UN SISTEMA AUTOMATIZADO BASADO EN PLC PARA OPTIMIZAR LA EFICIENCIA ENERGÉTICA Y LA CALIDAD DEL AGUA EN SISTEMAS BIOFLOC PARA EL CULTIVO DE TILAPIA ROJA (Oreochromis Sp.)",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · 2025–2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PLATAFORMA WEB PARA GESTIONAR Y MONITOREAR EL SISTEMA DE CLIMATIZACIÓN EN LA UPC AGUACHICA, BASADA EN IOT.",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del consumo energético y su relacion con las ocupaciones de los salones universitarios basado en redes neuronales",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en ingenierías y Primera jornada de investigación: Ingenierías agropecuaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementación de un controlador lógico programable para automatizar el consumo energético en sistema piscícola con tecnología biofloc",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en ingenierías y Primera jornada de investigación: Ingenierías agropecuaria"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de la producción de tilapia roja (oreochromis sp) criados con tecnología biofloc",
+   "anio": "2024",
+   "medio": "Revista Eia",
+   "autores": "Luis Francisco Pereira Florez, Yesly Dayana Quintero Sanchez, Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Erimar Carolina Bracho Colina",
+   "doi": "10.24050/reia.v21i42.1761",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE LA TILAPIA ROJA (OREOCHROMIS SP) CRIADO EN UN SISTEMA BIOFLOC",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estudio de la Viabilidad de un Sistema de Detección y Caracterización de Metales Disueltos en Soluciones utilizando el Principio de la Permeabilidad Magnética",
+   "anio": "2008",
+   "medio": "REVISTA COLOMBIANA DE SOCIOLOGIA",
+   "autores": "Luis Francisco Pereira Florez",
+   "doi": "10.13140/RG.2.1.3079.7687",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design and Implementation of an Electromagnetic Sensor for Wastewater Monitoring towards Process Optimisation of Electrocoagulation Treatment",
+   "anio": "2008",
+   "medio": "METALS",
+   "autores": "Luis Francisco Pereira Florez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FIRA Congress & RobotGames",
+   "anio": "2007",
+   "medio": "San Francisco · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estudio de viabilidad de una nueva metodología para el desarrollo de un sensor que permita la detección de la concentración iónica de metales presentes en agua residual industrial",
+   "anio": "2007",
+   "medio": "Investigación y desarrollo · 2007–2008",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "2da Olimpiada de Robótica ATI,",
+   "anio": "2006",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

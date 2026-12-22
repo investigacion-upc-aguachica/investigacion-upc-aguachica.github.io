@@ -1,0 +1,378 @@
+{
+ "nombre": ["Wilfer Escalante Coronel"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Educación",
+   "institucion": "Utel Universidad",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN TIC PARA LA EDUCACIÓN",
+   "institucion": "Universidad de Investigación y Desarrollo UDI",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN APLICACIÓN DE TIC PARA LA ENSEÑANZA",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+   "anio": "2004"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Haber logrado el primer puesto en la categoria de Ingenieria: 4o Encuentro Nacional de Semilleros y Joven Investigador \"La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital\",UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2025", "Haber logrado el primer puesto en el 4o Encuentro Nacional de Semilleros y Joven Investigador \"La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital\",UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2025"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Sistema Inteligente para la Conversión de Voz a Lengua de Señas mediante Procesamiento del Lenguaje Natural",
+   "anio": "2026",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "BLUECHAT: APLICATIVO MÓVIL BASADA EN BLUETOOTH PARA LA COMUNICACIÓN ENTRE SOBREVIVIENTES EN ESCENARIOS DE DESASTRES NATURALES",
+   "anio": "2026",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plataforma predictiva basada en redes neuronales para la estimación de enfermedades y factores de riesgo asociados a variables climáticas en la región Caribe",
+   "anio": "2026",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Festival Latinoamericano de Instalación de Software Libre FLISOL 2026",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comparación de modelos predictivos: regresión lineal y Gradient Boosting para la estimación de la temperatura de rocío en condiciones variables",
+   "anio": "2026",
+   "medio": "Paris · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX CONGRESO INTERNACIONAL: Tendencias en la Investigación Universitaria. Una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Gestión web de tutorías académicas en Ingeniería de Sistemas: diseño e implementación en la Universidad Popular del Cesar",
+   "anio": "2026",
+   "medio": "Paris · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX CONGRESO INTERNACIONAL: Tendencias en la Investigación Universitaria. Una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aplicación móvil para la optimización en el agendamiento de citas médicas en estudiantes de universidades públicas",
+   "anio": "2026",
+   "medio": "Mundo Fesc",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "10.61799/2216-0388.2128",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Herramienta tecnológica para modernizar el registro de asistencia docente en la universidad popular del cesar seccional aguachica utilizando tecnología rfid",
+   "anio": "2026",
+   "medio": "Mundo Fesc",
+   "autores": "Wilfer Escalante Coronel, Juan David Sanchez Rubiano, Wilmer Alexander Beltran Trillos",
+   "doi": "10.61799/2216-0388.2009",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Escanear para cuidar: la huella de carbono como decisión de compra",
+   "anio": "2026",
+   "medio": "Revista Científica Horizontes Multidisciplinarios",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Congreso Internacional: Tendencia en la investigaciòn universitaria, una visiòn desde latinoamèrica",
+   "anio": "2025",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Congreso Internacional \"Tendencias en la Investigación Universitaria, una Visión desde Latinoamérica",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Optimización del Proceso de Ingreso a la Universidad Popular del Cesar Seccional Aguachica mediante Sistemas RFID y Tarjetas Inteligentes",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4o Encuentro Nacional de Semilleros y Joven Investigador \"La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "App móvil para agendamiento eficiente de citas médicas en estudiantes universitarios",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4o Encuentro Nacional de Semilleros y Joven Investigador \"La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Semana Tecnológica de Ingeniería de Sistemas e Inteligencia Artificial UPAO 2025",
+   "anio": "2025",
+   "medio": "Trujillo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sistema de gestión de horarios académicos GESTHOR",
+   "anio": "2025",
+   "medio": "Alicante · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4º International Congress: Education and Knowledge (ICON-edu 2025) [4º Congreso Internacional: Educación y Conocimiento]"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Encuentro Internacional de Investigación en Ingenierías",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Optimization of energy consumption in a pisciculture system with Biofloc technology using a programmable logic controller (PLC)",
+   "anio": "2025",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "10.24054/rcta.v2i46.3561",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "OPTIMIZACIÓN DEL REGISTRO DE ASISTENCIA DOCENTE: APLICATIVO WEB PARA LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2025",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamerica Volumen XXV",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Sistema de Seguimiento de Resultados de Aprendizaje MERA",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Sistemas de Información de Historias Clínicas SISCLIN",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Karen Puerto Rey, Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE GESTIÓN DE HORARIOS ACADÉMICOS GESTHOR",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Wilfer Escalante Coronel, Karen Puerto Rey, Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementación de un controlador lógico programable para automatizar el consumo energético en sistema Pscícola con tecnologia BIOFLOC",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingenierías - I Jornada de Investigación: Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del consumo energético y su relación con la ocupación de los salones universitarios basado en redes neuronales.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingenierías - I Jornada de Investigación: Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OPTIMIZACIÓN DEL REGISTRO DE ASISTENCIA DOCENTE: APLICATIVO WEB PARA LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2024",
+   "medio": "Bello · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional: Tendencias en la Investigación Universitaria una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "HERRAMIENTA TECNOLÓGICA PARA OPTIMIZAR EL REGISTRO DE ASISTENCIA DOCENTE EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA UTILIZANDO TECNOLOGÍA RFID",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACIÓN MÓVIL PARA EL MONITOREO EFICIENTE DEL TRANSPORTE UNIVERSITARIO EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Semillero de Investigación Tecnológico y Económico (SINTEC)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estrategia didáctica mediada por la plataforma code.org para la enseñanza del pensamiento computacional en estudiantes de la institución educativa técnica Andrés Bello",
+   "anio": "2024",
+   "medio": "Actualidades Pedago´gicas",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "10.19052/ap.vol1.iss82.6",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE REGISTRO DE ASISTENCIA DE PROFESORES SIRAP",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Herramienta Tecnológica para optimizar el registro de asistencia docente en la Universidad Popular d",
+   "anio": "2024",
+   "medio": "Investigación, desarrollo e Innovación · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diseño de una solución Web y creación de Base de datos encargada de la automatización de los procesos de registro de historia y valoraciones clínicas para el Centro de Rehabilitación Integral San Pío IPS SAS",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diseño de una solución Web y creación de Base de datos encargada de la automatización de los procesos relacionados con la liquidación de fruto de Palma de aceite en la Asociación de Palmicultores de Patiño",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución Web para el proceso de Historias y Valoraciones Clínicas del Centro de Rehabilitación Integral San Pio SAS",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución web para el proceso de liquidación de fruto de palma de aceite.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Sistema de registro y control de asistencia escolar con notificaciones automáticas a los padres de los estudiantes ausentes.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Solución web para el proceso de liquidación de fruto de palma de aceite para la Asociación de Palmicultores de Patiño ASPALPA",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Solución Web para el proceso de Historias y Valoraciones Clínicas del Centro de Rehabilitación Integral San Pio SAS",
+   "anio": "2023",
+   "medio": "Investigación, desarrollo e Innovación · 2023–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño e Implementación de un sistema de timbre automático para el control de horario de clases en la Institución Educativa Técnica Andrés Bello",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Wilfer Escalante Coronel",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

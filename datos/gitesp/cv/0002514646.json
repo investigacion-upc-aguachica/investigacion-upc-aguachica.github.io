@@ -1,0 +1,44 @@
+{
+ "nombre": ["Jose Alfonso Manosalva Trillos"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0005-7476-7620",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "GERENCIA E INTERVENTORIA DE OBRAS CIVILES",
+   "institucion": "UNIVERSIDAD PONTIFICIA BOLIVARIANA SECCIONAL BUCARAMANGA",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA CIVIL",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "INSTITUTO TECNICO INDUSTRIAL LAUREANO GOMEZ CASTRO",
+   "anio": "2018"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "De la inclusión declarada a la inclusión vivida",
+   "anio": "2026",
+   "medio": "Hacer escuela hoy: Enseñar, incluir y permanecer",
+   "autores": "Erikc Herrera Paez, Jose Alfonso Manosalva Trillos",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

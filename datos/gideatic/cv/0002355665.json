@@ -1,0 +1,33 @@
+{
+ "nombre": ["Leandro Iván Meza Salazar"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialista en Alta Gerencia",
+   "institucion": "UNIVERSIDAD MILITAR NUEVA GRANADA",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingeniero de Sistemas",
+   "institucion": "Corporación Unificada Nacional de Educación Superior CUN",
+   "anio": "2016"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "Técnicas de Inteligencia Artificial para el Reconocimiento de Patrones",
+   "anio": "2024",
+   "medio": "FONDO EDITORIAL DE LA Universidad Nacional Experimental Sur del Lago Jesús María Semprúm",
+   "autores": "Leandro Ivan Meza Salazar, Miguel Alberto Rincon Pinzon, Juan Andres Yaneth Rincon, Jesus Eduardo Espinel Blanco",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

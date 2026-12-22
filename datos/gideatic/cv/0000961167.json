@@ -1,0 +1,158 @@
+{
+ "nombre": ["Luis Alfonso Muñoz Morales"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0003-3578-3212",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN GOBIERNO DE TECNOLOGÍA DE LA INFORMACIÓN",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN AUDITORIA DE SISTEMAS",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN TIC PARA EL DISEÑO DE ESTRATEGIAS DIDÁCTICAS EN EDUCACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2011"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Impacto de las estrategias didácticas para el desarrollo del pensamiento computacional en estudiantes de secundaria",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de un software para la detección temprana de Alzheimer aplicando técnicas de inteligencia artificial",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional \"Tendencias en la Investigación Universitaria, una visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Técnicas de gamificación apoyada en un software educativo como estrategia para el proceso de enseñanza – aprendizaje en el área de matemáticas.",
+   "anio": "2024",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Innovación Educativa mediante un MOOC para estadística descriptiva en la Universidad Popular del Cesar - Colombia",
+   "anio": "2024",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Vol. 61",
+   "autores": "Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Objeto virtual de aprendizaje para la enseñanza: instrumento de apoyo para la inclusión de la informática en niños con discapacidad.",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Luis Alfonso Munoz Morales, Luis Manuel Palmera Quintero, Didier Fernando Guerrero Sumalave, Yasser Holguin Uribe",
+   "doi": "10.61799/2216-0388.1322",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Plataforma educativa \"Inglés Kids\"",
+   "anio": "2023",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Luis Alfonso Munoz Morales, Luis Manuel Palmera Quintero, Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo de gestión de TI para el apoyo en los procesos de tecnologia de la información en Pymes de Aguachia - Cesar",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Luis Alfonso Munoz Morales, Luis Octavio Ramirez Orellano, Luis Manuel Palmera Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "TRANSFORMACIÓN DEL FUTURO EMPRESARIAL: LA GESTIÓN DEL CAMBIO COMO FACTOR DE INNOVACIÓN PARA IMPULSAR LAS PYMES EN COLOMBIA",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño de un curso virtual de Alfabetización digital utilizando Moodle para adultos Mayores",
+   "anio": "2023",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Moodle como Herramienta E-Learning en la Educación Media: caso enseñanza de la robótica",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional Virtual de Gestión del Conocimiento 2022: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Software educativo para apoyar la enseñanza en estudiantes de la Universidad Popular del Cesar",
+   "anio": "2022",
+   "medio": "Tendencias en la investigación universitaria: Una visión desde latinoamérica",
+   "autores": "Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLEMENTACIÓN DE LA RED DE ÁREA LOCAL (LAN) EN LA INSTITUCIÓN EDUCATIVA DE VILLA DE SAN ANDRES, DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "ANALISIS DE REQUERIMIENTOS PARA LA IMPLEMENTACION DE UN ESQUEMA DE SEGURIDAD EN LA ACTUAL RED CORPORATIVA DE LA U.P.C. AGUACHICA",
+   "anio": "2007",
+   "medio": "",
+   "autores": "Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

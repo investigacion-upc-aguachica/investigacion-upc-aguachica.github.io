@@ -1,0 +1,48 @@
+{
+ "nombre": ["Yullieth Patricia Galvis Ramos"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Educacion",
+   "institucion": "Universidad Santo Tomás de Aquino",
+   "anio": "2001"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD CENTRAL",
+   "anio": "1996"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Psicología",
+   "institucion": "Universidad Nacional Abierta y a Distancia - UNAD",
+   "anio": "2020"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ChamiloCiences: una herramienta didáctica para facilitar el desarrollo de las habilidades científicas y el pensamiento creativo en los estudiantes de grado noveno",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ChamiloCiences: una herramienta didáctica para facilitar el desarrollo de las habilidades científicas y el pensamiento creativo en los estudiantes de grado noveno",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Yullieth Patricia Galvis Ramos",
+   "doi": "10.61799/2216-0388.1350",
+   "evento": ""
+  }
+ ]
+}

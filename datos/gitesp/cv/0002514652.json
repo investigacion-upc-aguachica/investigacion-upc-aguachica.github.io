@@ -1,0 +1,29 @@
+{
+ "nombre": ["Leidy Andrea Badillo Cobos"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Plataforma Web como apoyo para fortalecer el proceso de enseñanza-aprendizaje en lógica computacional en estudiantes de grado 11 de la Institución Educativa Colcarmen de Aguachica, Cesar",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Simposio Internacional de Sostenibilidad Global"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de una Plataforma E-learning que cumpla con los niveles de Accesibilidad WCAG 2.2 para personas con discapacidad visual en el Departamento del Cesar",
+   "anio": "2026",
+   "medio": "Sincelejo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional Ciencia, Educación e Innovación"
+  }
+ ]
+}

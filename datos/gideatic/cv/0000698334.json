@@ -1,0 +1,706 @@
+{
+ "nombre": ["Francisco Chinchilla Torres"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?view_op=list_works&hl=es&user=VuzW0sQAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "http://www.linkedin.com/in/chinchilla-torres-francisco-a907a4256",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0001-9549-7387",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN CONTROLES INDUSTRIALES",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "practica docente universitaria",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2008"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA ELECTRONICA",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2004"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "ingeniería en sistemas",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2006"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "TÉCNICO PROFESIONAL",
+   "institucion": "Centro Agroempresarial",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Instituto Nacional Jose Maria Camposerrano",
+   "anio": "1996"
+  },
+  {
+   "nivel": "Primaria",
+   "titulo": "",
+   "institucion": "Centro Cultural Jorge Eliecer Gaitán",
+   "anio": "1989"
+  }
+ ],
+ "lineas": ["Telemática", "Automatización y Control", "Ingeniería de Software"],
+ "reconocimientos": ["APORTES AL GRUPO DE INVESTIGACIÓN GIDEACTIC ,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2007", "Ponencia realizada : SISTEMA DE AUTOMATIZACIÓN Y CONTROL PARA LA INCUBACIÓN DE HUEVOS DE BABILLA,Instituto superior tecnológico de perote - Noviembre de 2017", "ROL JEFE DE EQUIPO REGIONAL CESAR ESTRATEGIA WORLDSKILLS ,SENA - Octubre de 2015", "POR PONENCIA DESARROLLO DE UN LABORATORIO EXPERIMENTAL AUTOMATIZADO, PARA EVALUAR EL COMPORTAMIENTO DE LOS CULTIVOS TRANSITORIOS, QUE SE PRODUCEN, BAJO CONDICIONES CLIMÁTICAS EXTREMAS EN LA REGIÓN SUR DEL CESAR,Instituto superior tecnológico de perote - Noviembre de 2017", "1 puesto aplicacion especifica 3 encuentro nacional de electronica y microbotica,SENA REGIONAL QUINDO - de 2007"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la viabilidad tecnológica y funcional para el desarrollo de una incubadora automatizada destinada a mejorar la eclosión de huevos de reptiles en cautiverio",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE POSGRADO"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA PORTABLE DE MONITOREO AMBIENTAL Y EDAFICO, PARA OPTIMIZAR EL ENTORNO AGRICOLA DEL CULTIVO DE YUCA EN EL SUR DEL CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro nacional de semilleros y joven investigador. la proyección social y la investigación formativa como puente entre la academia y la industria en la era de la trasformación digital"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "sistema web de sugerencias de estrategias tic adaptadas a estilos de aprendizaje y su pedagogía",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Prototipo de incubadora automatizada para optimizar la eclosión y reducir riesgos en huevos de babilla (Crocodilus)",
+   "anio": "2025",
+   "medio": "Cantón de San Carlos · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Congreso Internacional de Ingeniería Agroindustrial costa rica 2025"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA PORTABLE DE MONITOREO AMBIENTAL Y EDÁFICO PARA OPTIMIZAR EL ENTORNO AGRÍCOLA DEL CULTIVO DE YUCA EN EL SUR DEL CESAR",
+   "anio": "2025",
+   "medio": "Trujillo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congreso Internacional de Semilleros de Investigación e Innovación – Educación sostenible: Sembrando cambios, cultivando futuros"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "XI CONGRESO INTERNACIONAL DE INGENIERÍA DE AGROINDUSTRIAL Y VI FORO CENTROAMERICANO DE AGROINDUSTRIA",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SOFTWARE DE GESTIÓN, INVENTARIO Y FACTURACIÓN, PARA EL MICROMERCADO PROVISIONES DYLAN DE LA CIUDAD DE VALLEDUPAR,CESAR.",
+   "anio": "2024",
+   "medio": "Ingenieria de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sistema web de recomendación de estrategias TIC a partir de los estilos de aprendizaje y su didádtica",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL: TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA, UNA VISIÓN DESDE LATINOAMÉRICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA DE MONITOREO Y CONTROL INTELIGENTE PARA EL RIEGO EN CULTIVOS AGROINDUSTRIALE",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA DE MONITOREO Y CONTROL INTELIGENTE PARA EL RIEGO EN CULTIVOS AGROINDUSTRIALES",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3ER ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR “INVESTIGACIÓN E INNOVACIÓN, PILAR DEL DESARROLLO SOSTENIBLE”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN APLICATIVO MOVIL CON NODE.JS PARA LA VENTA DE PRODUCTOS AGRICOLAS EN MIPYMES",
+   "anio": "2024",
+   "medio": "Itagüí · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN \"Globalización e interconexión procesos claves entre naciones para el logro de los objetivos de desarrollo sostenible (00S)"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Sistema Web De Recomendación De Estrategias Tic A Partir De Los Estilos De Aprendizaje Y Su Didáctica",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "10.61799/2216-0388.1729",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "DESARROLLO DE UN APLICATIVO MOVIL CON NODE.JS PARA LA VENTA DE PRODUCTOS AGRÍCOLAS EN MIPYMES",
+   "anio": "2024",
+   "medio": "Revista Temario Científico",
+   "autores": "Francisco Chinchilla Torres, Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Estrategia didáctica para el fortalecimiento delpensamiento computacional como eje de innovaciónen la gestión educativa",
+   "anio": "2024",
+   "medio": "Advances in Engineering and Innovation",
+   "autores": "Francisco Chinchilla Torres, Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Maria Fernanda Toscano Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA WEB DE RECOMENDACIÓN PARA EL USO DE ESTRATEGIAS TIC A PARTIR DE LOS ESTILOS DE APRENDIZAJE Y SU DIDÁCTICA, EN LOS ESTUDIANTES DEL PRIMER SEMESTRE DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CÉSAR SECCIONAL AGUACHICA",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNCIONAL DE INVESTIGACION EN INGENIERIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO Y ELABORACION DE UN PROTOTIPO DE INCUBADORA PARA EL CONTROL DE PRODUCCIÓN DE BABILLAS Y ASI GARANTIZAR UNA MEJOR SOSTENIBILIDAD EN LOS PROCESOS Y EN LA VIDA SILVESTRE DE LA REGIÓN",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño y elaboración de un prototipo de incubadora para el control de producción de babillas garantizando la sostenibilidad en los procesos y en la vida silvestre de la región",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE ESTRATEGIAS DIDÁCTICAS A PARTIR DE ESTILOS DE APRENDIZAJE PARA LA ENSEÑANZA EN LA ASIGNATURA CIRCUITOS LÓGICOS DE LA UPCA, APOYADOS EN ELEMENTOS ROBÓTICOS Y DE COMUNICACIONES ANDROID",
+   "anio": "2022",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Francisco Chinchilla Torres, Victor Manuel Trigos Buendia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SISTEMA WEB DE RECOMENDACIÓN PARA EL USO DE ESTRATEGIAS TIC A PARTIR DE LOS ESTILOS DE APRENDIZAJE Y SU DIDÁCTICA, EN LOS ESTUDIANTES DEL PRIMER SEMESTRE DE INGENIERIA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CÉSAR SECCIONAL AGUACHICA",
+   "anio": "2021",
+   "medio": "Ingenieria En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OPTIMIZACIÓN PRODUCTIVA DE CERDOS CON SISTEMAS AUTÓNOMOS",
+   "anio": "2021",
+   "medio": "Ingenieria En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "segundo congreso internacional en informática y ciencias de la computación",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE LABORATORIO EXPERIMENTAL AUTOMATIZADO, PARA EVALUAR EL COMPORTAMIENTO DE CULTIVOS TRANSITORIOS, BAJO CONDICIONES CLIMÁTICAS EXTREMAS",
+   "anio": "2021",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones (CIINATIC 2021)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE ESTRATEGIAS DIDÁCTICAS A PARTIR DE ESTILOS DE APRENDIZAJE PARA LA ENSEÑANZA EN LA ASIGNATURA CIRCUITOS LÓGICOS DE LA UPCA, APOYADOS EN ELEMENTOS ROBÓTICOS Y DE COMUNICACIONES ANDROID",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones-CIINATIC 2020"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELADO Y SIMULACION DE SISTEMAS ELECTRONICOS CON MATLAB",
+   "anio": "2020",
+   "medio": "Perote · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMER CONGRESO INTERNACIONAL EN INFORMATICA Y CIENCIAS DE LA COMPUTACION"
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "MEJORAMIENTO Y ASISTENCIA TECNICA DE AMBIENTES DEL AREA DE TELEINFORMATICA EN LA INSTITUCION EDUCATIVA INSTITUCIÓN TÉCNICA EDUCATIVA – NUESTRA SEÑORA DEL CARMEN CEDE PRINCIPAL MUNICIPIO AGUACHICA CESAR.",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE UNA ARAÑA ROBÓTICA, PARA LA ENSEÑANZA DE LOS PROCESOS EN CIRCUITOS COMPUTACIONALES A ESTUDIANTES DE INGENIERÍA EN SISTEMAS, APOYADOS EN ELEMENTOS MECÁNICOS, ELECTRÓNICOS Y DE COMUNICACIONES ANDROID",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE UNA ARAÑA ROBÓTICA, PARA LA ENSEÑANZA DE LOS PROCESOS EN CIRCUITOS COMPUTACIONALES A ESTUDIANTES DE INGENIERÍA EN SISTEMAS, APOYADOS EN ELEMENTOS MECÁNICOS, ELECTRÓNICOS",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE ESTRATEGIAS DIDÁCTICAS A PARTIR DE ESTILOS DE APRENDIZAJE PARA LA ENSEÑANZA EN LA ASIGNATURA CIRCUITOS LÓGICOS, APOYADOS EN ELEMENTOS ROBÓTICOS Y DE COMUNICACIONES ANDROID",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional de Innovación y apropiación de las Tecnologías de la Información y las comunicaciones (CIINATIC 2019)"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DESARROLLO DE UN OBJETO VIRTUAL DE APRENDIZAJE (OVA) 3D QUE PERMITA CONOCER Y APRENDER SOBRE LOS SERVICIOS QUE BRINDA LA UPCA",
+   "anio": "2019",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Francisco Chinchilla Torres, Yilber Jose Toro Manosalva",
+   "doi": "10.24054/16927257",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE UNA ARAÑA ROBÓTICA, PARA LA ENSEÑANZA DE LOS PROCESOS EN CIRCUITOS COMPUTACIONALES A ESTUDIANTES DE INGENIERÍA EN SISTEMAS, APOYADOS EN ELEMENTOS MECÁNICOS, ELECTRÓNICOS Y DE COMUNICACIONES ANDROID",
+   "anio": "2019",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de un objeto virtual de aprendizaje (ova) en tres dimensiones, que permita conocer y aprender sobre los servicios que brinda la Universidad Popular del Cesar, seccional Aguachica",
+   "anio": "2018",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Innovación Tecnológica"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Como evitar el calor al interior de nuestras casas.",
+   "anio": "2018",
+   "medio": "Nexo Universitario",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Desarrollo de un OVA en 3D para el aprendizaje de los servicios de la UPC Aguachica",
+   "anio": "2018",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "DESARROLLO DE UN OBJETO VIRTUAL DE APRENDIZAJE (OVA) EN TRES DIMENCIONES, QUE PERMITA CONOCER Y APRENDER SOBRE LOS SERVICIOS QUE BRINDA LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2018",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Desarrollo De Un Módulo De Comunicación Y Adquisición Para La Visualización Y Registro De Datos En Tiempo Real, Adaptable A Sistemas Industriales.",
+   "anio": "2018",
+   "medio": "The Expo 2015",
+   "autores": "Francisco Chinchilla Torres, Victor Manuel Trigos Buendia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AUTOMATION AND CONTROL SYSTEM FOR THE BABILLA (CAIMAN CROCODYLUS FUSCUS) EGGS INCUBATION",
+   "anio": "2017",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XII Congreso Internacional \"Electrónica y Tecnologías de Avanzada"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA DE AUTOMATIZACIÓN Y CONTROL PARA LA INCUBACIÓN DE HUEVOS DE BABILLA",
+   "anio": "2017",
+   "medio": "Duitama · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Segunda Jornada de Investigación, Desarrollo Tecnológico e Innovación. CEDEAGRO"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN LABORATORIO EXPERIMENTAL AUTOMATIZADO, PARA EVALUAR EL COMPORTAMIENTO DE LOS CULTIVOS TRANSITORIOS, QUE SE PRODUCEN, BAJO CONDICIONES CLIMÁTICAS EXTREMAS EN LA REGIÓN SUR DEL CESAR",
+   "anio": "2017",
+   "medio": "Xalapa · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "1ERA JORNADA ACADÉMICA INTERNACIONAL EN CIENCIAS COMPUTACINALES MÉXICO-COLOMBIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA DE AUTOMATIZACIÓN Y CONTROL PARA LA INCUBACIÓN DE HUEVOS DE BABILLA",
+   "anio": "2017",
+   "medio": "Xalapa · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "1ERA JORNADA ACADÉMICA INTERNACIONAL EN CIENCIAS COMPUTACIONALES MÉXICO-COLOMBIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN LABORATORIO EXPERIMENTAL AUTOMATIZADO, PARA EVALUAR EL COMPORTAMIENTO DE LOS CULTIVOS TRANSITORIOS, QUE SE PRODUCEN, BAJO CONDICIONES CLIMÁTICAS EXTREMAS EN LA REGIÓN SUR DEL CESAR",
+   "anio": "2017",
+   "medio": "Xalapa · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "1ERA JORNADA ACADÉMICA INTERNACIONAL EN CIENCIAS COMPUTACIONALES MÉXICO-COLOMBIA"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "RECIENTES AVANCES EN LA ELECTRONICA Y TECNOLOGIAS DE AVANZADA, EN SISTEMAS ELECTRICOS, MECATRONICOS, INFORMATICOS E INGENIERIA DEL CONOCIMIENTO",
+   "anio": "2017",
+   "medio": "Unipamplona",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "La investigación como inclusión para la paz y desarrollo sostenible",
+   "anio": "2017",
+   "medio": ": Universidad Popular del Cesar (/catalogo.php–mode=busqueda_menu&id_editor=12401)",
+   "autores": "Francisco Chinchilla Torres, Victor Manuel Trigos Buendia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE UN LABORATORIO EXPERIMENTAL AUTOMATIZADO, PARA EVALUAR EL COMPORTAMIENTO DE LOS CULTIVOS TRANSITORIOS, QUE SE PRODUCEN, BAJO CONDICIONES CLIMÁTICAS EXTREMAS EN LA REGIÓN SUR DEL CESAR.",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": " DESARROLLO DE UN OBJETO VIRTUAL DE APRENDIZAJE (OVA) EN TRES DIMENCIONES, QUE PERMITA CONOCER Y APRENDER SOBRE LOS SERVICIOS QUE BRINDA LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2016",
+   "medio": "Ingeniería En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN APLICATIVO WEB PARA LA ASIGNATURA TÉCNICA EN AGROINDUSTRIA ALIMENTARIA, QUE SIRVA DE APOYO PARA ADQUIRIR CONOCIMIENTOS EN LA ELABORACIÓN DE PRODUCTOS LÁCTEOS, CÁRNICOS, FRUTAS Y HORTALIZAS, A LOS ESTUDIANTES DEL GRADO DECIMO Y ONCE DE LA INSTITUCIÓN EDUCATIVA DE PROMOCIÓN SOCI",
+   "anio": "2016",
+   "medio": "Ingeniería En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo De Un Laboratorio Experimental Automatizado, Para Evaluar El Comportamiento De Los Cultivos Transitorios, Bajo Condiciones Climáticas Extremas Que Se Producen En La Región Sur Del Cesar",
+   "anio": "2016",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII JORNADA DE INVESTIGACIÓN “Una Estrategia Glocal por la Investigación del Siglo XXI”"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE UNA ARAÑA ROBÓTICA PARA LA ENSEÑANZA DE PROCESOS DE AUTOMATIZACIÓN CONTROL A ESTUDIANTES DE INGENIERÍA EN SISTEMAS, APOYADOS EN ELEMENTOS MECÁNICOS, ELECTRÓNICOS Y DE COMUNICACIONES",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN SISTEMA DE SUMINISTRO DE ENERGÍA ELÉCTRICA A PARTIR DE TÉCNICAS FOTOVOLTAICAS PARA MÓVILES EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2015",
+   "medio": "Ing En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROTOTIPO DE INCUBADORA AUTOMATIZADA PARA MEJORAR LA ECLOSIÓN Y DISMINUIR LOS FACTORES DE RIESGO EN EL PROCESO DE GESTACIÓN EN HUEVOS DE BABILLA",
+   "anio": "2015",
+   "medio": "Ing En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": " IMPLEMENTACION DE UN SISTEMA DE INFORMACIÓN ENTERPRISE RESOURCE PLANNING PARA LA ADMINISTRACION DE LOS PROCESOS DE RESERVA, CLIENTES, INVENTARIO, FACTURACION Y PROVEEDORES DEL HOTEL CALLE REAL DE LA CIUDAD DE AGUACHICA CESAR",
+   "anio": "2015",
+   "medio": "Ingeniería En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "desarrollo de un prototipo de incubadora automatizada para mejorar la eclosión y disminuir los factores de riesgo en el proceso de gestación de huevos de babilla",
+   "anio": "2015",
+   "medio": "The Expo 2015",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO Y ELABORACIÓN DE UN PROTOTIPO PARA EL CONTROL INDUSTRIAL DE LA INCUBACIÓN DE HUEVOS DE BABILLA.",
+   "anio": "2012",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III JORNADA DE INVESTIGACIÓN, II ENCUENTRO UNIVERSIDAD EMPRESA"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "diseño y elaboración de un prototipo de incubadora para el control industrial de la incubación de huevos de babilla",
+   "anio": "2012",
+   "medio": "Upciencia",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo para el control industrial de la incubación de huevos de babilla",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Adquisición de datos de sistemas de humedad y temperatura para el control invernal, de una incubadora.",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PROTOTIPO PARA EL CONTROL INDUSTRIAL DE LA INCUBACIÓN DE HUEVOS DE BABILLA",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMAS DE AUTOMATIZACION",
+   "anio": "2011",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMERA JORNADA NACIONAL VIII DE ING AGROINDUSTRIAL Y DE SISTEMAS"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "sistema de adquisicion y control de datos para monitoreo de oxigeno",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PROTOTIPO DOMOTICO EN EL AMBITO CONFORT, PROTECCION PATRIMONIAL Y LAS COMUNICACIONES EN SU HOGAR",
+   "anio": "2010",
+   "medio": "Ing En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Sistema de control automatico para la incubacion de huevos de babilla",
+   "anio": "2010",
+   "medio": "Ing En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño E implementacion De Un Portal Informativo Para El Periodico El Nuevo Sur De Aguachica Cesar",
+   "anio": "2009",
+   "medio": "Ing En Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1er CONGRESO NACIONAL DE FORMACION DE DOCENTES DE SEMILLEROS DE INVESTIGACION",
+   "anio": "2008",
+   "medio": "Bogotá, D.c. · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tercer Torneo Nacional De Robótica Y Electrónica",
+   "anio": "2007",
+   "medio": "Armenia · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PEDAGOGIA ACTIVA",
+   "anio": "2007",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TERCER TORNEO NACIONAL DE ROBOTICA",
+   "anio": "2007",
+   "medio": "Armenia · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "diseño prototipo domotico",
+   "anio": "2006",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "2 jornada de ingenieria en sistemas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estrategias De Aprendizaje En La Educación Superior",
+   "anio": "2006",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III congreso internacional – electrónica y tecnologías de avanzada",
+   "anio": "2002",
+   "medio": "Pamplona · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II CONGRESO INTERNACIONAL DE ELECTRONICA Y TECNOLOGIAS DE AVANZADA",
+   "anio": "2002",
+   "medio": "Pamplona · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1RA feria nacional de soluciones informáticas",
+   "anio": "",
+   "medio": "Medellín · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "seminario taller Motivación y Liderazgo",
+   "anio": "",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

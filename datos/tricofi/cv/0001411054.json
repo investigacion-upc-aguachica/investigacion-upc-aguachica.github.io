@@ -1,0 +1,105 @@
+{
+ "nombre": ["Fabian Leonardo Mendoza Rangel"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.linkedin.com/in/fabian-leonardo-mendoza-rangel-1996a770/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-1325-9364",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN TRIBUTACIÓN Y POLÍTICA FISCAL",
+   "institucion": "UNIVERSIDAD DE MEDELLIN",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN DERECHO ADMINISTRATIVO",
+   "institucion": "Corporacion Universitaria Republicana",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "GERENCIA PUBLICA",
+   "institucion": "Universidad De Santander - Campus Cúcuta",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "DERECHO",
+   "institucion": "Corporación Universitaria De Ciencia Y Desarrollo - UNICIENCIA",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2003"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Capítulo 7: La fe pública contable como fundamento de la seguridad jurídica en Colombia (2026-06-22)",
+   "anio": "2026",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria (Libro 89)",
+   "autores": "Fabian Leonardo Mendoza Rangel, Ingri Lorena Castro Vergel, Jorge Mario Guerrero Camacho, Jesus Emrio Perez Becerra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Razonamientos Legales de la Contratación Estatal en Colombia Contra la Corrupción.",
+   "anio": "2024",
+   "medio": "Revista Economía y Política",
+   "autores": "Fabian Leonardo Mendoza Rangel, Henry Ali Montes Montealegre, Miguel Antonio Pinerez Florez",
+   "doi": "10.25097/rep.n39.2024.04",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Consecuencias del COVID-19, en la Rentabilidad de los Restaurantes: una Mirada desde Colombia.",
+   "anio": "2023",
+   "medio": "Ciencia latina",
+   "autores": "Fabian Leonardo Mendoza Rangel, Oscar Orlando Hormaza Fajardo, Juvenal Florez Vergara, Yulieth Lopez Ortiz, Luis Hernando Serna Cardona, Uberty Escalante Manosalva",
+   "doi": "10.37811/cl_rcm.v4i1",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Responsabilidad penal de contadores públicos y contribuyentes por no presentación de tributos en Colombia",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DE LAS OBLIGACIONES CONTABLES Y TRIBUTARIAS DEL SECTOR EXPENDEDOR DE CARNE BOVINA EN AGUACHICA",
+   "anio": "2021",
+   "medio": "Contaduria Publica",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE UN MODELO TEORICO PARA EL MANEJO DE LA TITURARIZACION DE ACTIVOS FIJOS EN LAS EMPRESAS OFICIALES Y PRIVADAS DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2002",
+   "medio": "Extensión y responsabilidad social CTI · 2002–2003",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "nombre": ["Didier Fernando Guerrero Sumalave"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN TIC PARA EL DISEÑO DE ESTRATEGIAS DIDÁCTICAS EN EDUCACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "AUDITORIA DE SISTEMAS",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2015"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Innovación Educativa mediante un Massive Open Online Course para estadística descriptiva en la Universidad Popular del Cesar - Colombia",
+   "anio": "2024",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Vol. 61",
+   "autores": "Didier Fernando Guerrero Sumalave, Danny Jhoan Rios Barona, Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales, Carlos Alberto Mejia Rodriguez, Luis Octavio Ramirez Orellano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE APLICACIÓN WEB Y MÓVIL PARA EL CONTROL DE VARIABLES ESENCIALES EN LA APLICACIÓN DE RECUBRIMIENTOS COMO APOYO AL CONTROL DE CALIDAD EN EMPRESAS PETROLERAS: CASO ESTUDIO CYGNUS TECNOLOGY",
+   "anio": "2023",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Objeto virtual de aprendizaje para la enseñanza: instrumento de apoyo para la inclusión de la informática en niños con discapacidad",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Didier Fernando Guerrero Sumalave, Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales, Yasser Holguin Uribe",
+   "doi": "10.61799/2216-0388",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN SOFTWARE PARA LA GESTIÓN Y RESERVAS EN UNA CANCHA SINTÉTICA USANDO DJANGO COMO FRAMEWORK DE DESARROLLO, CASO ESTUDIO CANCHA LA MONUMENTAL DE LA CIUDAD DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Sistema de control basado en IOT para el acceso a los laboratorios de sistemas",
+   "anio": "2022",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Didier Fernando Guerrero Sumalave, Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero, Luis Octavio Ramirez Orellano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN SISTEMA DE CONTROL DE ACCESO BASADO EN IOT PARA EL PERSONAL QUE INGRESA A LOS LABORATORIOS DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2021",
+   "medio": "Pasto · Compilador de memorias , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Quinto Congreso Andino en Computación, Informática y Educación - CACIED 2021"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "SOFTWARE EDUCATIVO PARA APOYAR LA ENSEÑANZA EN ESTUDIANTES DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria: Una visión desde latinoamérica",
+   "autores": "Didier Fernando Guerrero Sumalave, Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales, Carlos Alberto Mejia Rodriguez, Luis Octavio Ramirez Orellano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Sistema IOT para el monitoreo de variables físicas agroambientales determinantes en la producción agropecuaria",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Didier Fernando Guerrero Sumalave, Luis Octavio Ramirez Orellano, Jhon Elier Arango Trillos, Darwin Navarro Pino, Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN SISTEMA DE CONTROL DE ACCESO BASADO EN IOT PARA EL PERSONAL QUE INGRESA A LOS LABORATORIOS DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2020",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE UN PROTOTIPO LECTOR RFID PARA EL CONTROL DE ASISTENCIA DE LOS ESTUDIANTES EN LOS LABORATORIOS DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Prototipo de finca inteligente utilizando tecnologías iot como estrategia para mejorar la productividad agropecuaria",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · Desde 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "“OVES” Aplicación web para la orientación vocacional en la universidad popular del cesar seccional Aguachica",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MODELO PARA LA IMPLEMENTACIÓN DE LA INFRAESTRUCTURA DE RED LAN EN INSTITUCIONES EDUCATIVAS PÚBLICAS DE COLOMBIA, QUE LE PERMITAN EL USO EFICIENTE DE TODOS LOS EQUIPOS INFORMÁTICOS",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE LAS NORMAS ISO 27001 PARA LA GESTIÓN DE SEGURIDAD DE LA INFORMACIÓN ORIENTADA A LAS OFICINAS DE REGISTRO Y CONTROL ACADÉMICO, DIVISIÓN ADMINISTRATIVA Y FINANCIERA Y DE GESTIÓN TIC DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

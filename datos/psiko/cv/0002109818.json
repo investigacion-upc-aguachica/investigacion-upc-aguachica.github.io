@@ -1,0 +1,81 @@
+{
+ "nombre": ["Andrés Alfonso Álvarez Galezo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Psicoterapias de Tercera Generación",
+   "institucion": "Universidad Internacional de la Rioja UNIR",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN PSICOLOGIA CLINICA",
+   "institucion": "Universidad Pontificia Bolivariana - Sede Floridablanca",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Psicología",
+   "institucion": "Universidad Nacional Abierta y a Distancia - UNAD",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Técnico - nivel medio",
+   "titulo": "salud ocupacional",
+   "institucion": "Servicio Nacional De Aprendizaje Sena Regional Cesar",
+   "anio": "2013"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Factor psicológico y eficiencia operativa en la filtración de aceite crudo de palmiste",
+   "anio": "2026",
+   "medio": "Barranca · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "XII Congreso Internacional de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X Foro de Desarrollo Económico Agroempresarial del Sur del Cesar",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PLAN DE INTERVENCIÓN PEDAGÓGICA PARA ESTUDIANTES DE ECONOMÍA EN LA UPC, SECCIONAL AGUACHICA",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Encuentro Internacional de Investigación y Espíritu Empresarial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Encuentro Internacional de Investigación",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Disfunción ejecutiva relacionada con la esquizofrenia: estudio de revisión",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación"
+  }
+ ]
+}

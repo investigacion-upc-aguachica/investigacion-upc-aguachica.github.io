@@ -1,0 +1,47 @@
+{
+ "nombre": ["Oswaldo Alexander Numa Castro"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "VIII Encuentro Internacional de Investigación CACE",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA",
+   "anio": "2024",
+   "medio": "Bello · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estudio Socioeconómico Para La Viabilidad De Una Plaza De Mercado Satélite En Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Oswaldo Alexander Numa Castro",
+   "doi": "10.61799/2216-0388.1720",
+   "evento": ""
+  }
+ ]
+}

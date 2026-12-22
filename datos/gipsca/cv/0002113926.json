@@ -1,0 +1,84 @@
+{
+ "nombre": ["Lisbeth Katerine Escalante Rincón"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN PEDAGOGÍA AMBIENTAL PARA EL DESARROLLO SOSTENIBLE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "pedagogia ambiental",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2018"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMER SIMPOSIO INTERNACIONAL \" TRAS LA HUELLA AGROPECUARIA",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN",
+   "anio": "2026",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIABILIDAD TÉCNICO-ECONÓMICA PARA LA FABRICACIÓN DE BLOQUES DE CONSTRUCCIÓN A BASE DE CASCARILLA DE ARROZ (Oryza sativa)",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional \"Tendencias en la investigación universitaria , Una visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "VIABILIDAD TÉCNICO-ECONÓMICA PARA LA FABRICACIÓN DE BLOQUES DE CONSTRUCCIÓN A BASE DE CASCARILLA DE ARROZ (Oryza sativa)",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Lisbeth Katerine Escalante Rincon, Laura Talia Picon Gonzalez, Luisa Fernanda Villalobos Perez, Brandon Abdul Barrero Holguin",
+   "doi": "10.61799/2216-0388.2002",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Competencias Básicas Ambientales en los Estudiantes de la IED San Miguel, Sede La Victoria para Mitigar la Deforestación- Departamento del Cesar, municipio de Aguachica",
+   "anio": "2025",
+   "medio": "Ciencia Latina",
+   "autores": "Lisbeth Katerine Escalante Rincon",
+   "doi": "10.37811/cl_rcm.v9i1",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La evolución de las estrategias didácticas en el siglo XXI: una revisión de enfoques innovadores en entornos inmersivos",
+   "anio": "2024",
+   "medio": "METAVERSE BASIC AND APPLIED RESEARCH",
+   "autores": "Lisbeth Katerine Escalante Rincon",
+   "doi": "10.56294/mr2024.101",
+   "evento": ""
+  }
+ ]
+}

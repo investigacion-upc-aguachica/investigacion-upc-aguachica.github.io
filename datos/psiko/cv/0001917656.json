@@ -1,0 +1,78 @@
+{
+ "nombre": ["Ingrid Paola Acevedo Ramirez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN NEUROPSICOLOGÍA CLÍNICA",
+   "institucion": "Universidad de Investigación y Desarrollo UDI",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "PSICOLOGIA",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2014"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Fortalecimiento de la participación en elecciones comunales y la inclusión socioeconómica de jóvenes con misión y visión de desarrollo en barrios del municipio de Aguachica, Cesar.",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento de la participación en elecciones comunales y la inclusión socioeconómica de jóvenes",
+   "anio": "2026",
+   "medio": "Investigación-Creación · 2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Gloria (La Mata)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Disfunción ejecutiva relacionada con la esquizofrenia: estudio de revisión.",
+   "anio": "2025",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Andres Alfonso Alvarez Galezo, Ingrid Paola Acevedo Ramirez, Edith Patricia Uribe Santamaria, Judith Madrid de Arco",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar",
+   "anio": "2025",
+   "medio": "Investigación-Creación · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Disfuncion Ejecutiva Relacionada con la Esquizofrenia Estudio de Revision",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION"
+  }
+ ]
+}

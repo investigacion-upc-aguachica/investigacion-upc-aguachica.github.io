@@ -1,0 +1,56 @@
+{
+ "nombre": ["Lizeth Badillo Duran"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPLEMENTACIÓN DE PROYECTOS INTEGRADORES COMO ESTRATEGIA DIDACTICA PARA LA EVALUACION DE LOS RESULTADOS DE APRENDIZAJE DEL PROGRAMA (RAP)",
+   "anio": "2025",
+   "medio": "Trujillo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓN E INNOVACIÓN UPAO 2025"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INNOVACIÓN EDUCATIVA EN MATEMÁTICAS BÁSICAS MEDIANTE EL USO DE TECNOLOGÍAS DIGITALES: UNA PROPUESTA PEDAGÓGICA PARA MOTIVAR A ESTUDIANTES",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Didáctica para el desarrollo del pensamiento Geométrico - métrico en la educación media",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. VISIÓN DESDE LATINOAMÉRICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Didáctica Para El Desarrollo Del Pensamiento Geométrico – Métrico En La Educación Media",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Lizeth Badillo Duran, Jesus Eduardo Espinel Blanco, Leidy Ximena Cortes Velasquez",
+   "doi": "10.61799/22160388.1724",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Plataforma para el aprendizaje eléctrico (E-learning): un aporte a la formación continua en la educación superior",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Lizeth Badillo Duran",
+   "doi": "10.61799/2216-0388.1323",
+   "evento": ""
+  }
+ ]
+}

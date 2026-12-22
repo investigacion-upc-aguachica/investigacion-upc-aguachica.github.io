@@ -1,0 +1,116 @@
+{
+ "nombre": ["Luis Angel Velosa Moncada"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=jPlMhhQAAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Luis-Velosa",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/luis-angel-velosa-036bbb250/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-2090-0837",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Materiales y Nanociencia",
+   "institucion": "Universidad Veracruzana",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Ingeniernía Mecánica",
+   "institucion": "Universidad De Guanajuato",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA MECANICA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "ESCUELA NORMAL SUPERIOR FEDERICO LLERAS ACOSTA",
+   "anio": "2008"
+  }
+ ],
+ "lineas": ["Propiedades Elásticas de Películas Delgadas", "Sistemas Microelectromecánicos (MEMS)"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estimation of the Young – s Modulus of Nanometer-Thick Films Using Residual Stress-Driven Bilayer Cantilevers",
+   "anio": "2022",
+   "medio": "NANOMATERIALS",
+   "autores": "Luis Angel Velosa Moncada",
+   "doi": "10.3390/nano12020265",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Dispositivo Para el Torneado de Piezas Largas y Delgadas Mediante Tensión",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Luis Angel Velosa Moncada",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Analytical Modeling of the Mechanical Behavior of MEMS/NEMS-Multilayered Resonators With Variable Cross-Sections for Sensors and Energy Harvesters",
+   "anio": "2021",
+   "medio": "IEEE ACCESS",
+   "autores": "Luis Angel Velosa Moncada",
+   "doi": "10.1109/ACCESS.2021.3084600",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Electromechanical Modeling of MEMS-Based Piezoelectric Energy Harvesting Devices for Applications in Domestic Washing Machines",
+   "anio": "2020",
+   "medio": "ENERGIES",
+   "autores": "Luis Angel Velosa Moncada",
+   "doi": "10.3390/en13030617",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Analytical modeling of mechanical behavior for MEMS/NEMS-based single-clamped multilayer resonators with symmetrical complex shapes",
+   "anio": "2020",
+   "medio": "MICROSYSTEM TECHNOLOGIES MICRO AND NANOSYSTEMS INFORMATION STORAGE AND PROCESSING SYSTEMS",
+   "autores": "Luis Angel Velosa Moncada",
+   "doi": "10.1007/s00542-020-05030-1",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design of a Novel MEMS Microgripper with Rotatory Electrostatic Comb-Drive Actuators for Biomedical Applications",
+   "anio": "2018",
+   "medio": "SENSORS",
+   "autores": "Luis Angel Velosa Moncada",
+   "doi": "10.3390/s18051664",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Dispositivo Para Corte de Piedra",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Luis Angel Velosa Moncada",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,851 @@
+{
+ "nombre": ["Cesar Augusto Uron Castro"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.es/citations?hl=es&user=-S1lZLMAAAAJ",
+   "red": "Google Scholar"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "PRACTICA PEDAGOGICA",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN PRACTICA DOCENTE UNIVERSITARIA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2010"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ZOOTECNIA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "1998"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "TECNOLOGIA EN PRODUCCION AGROPECUARIA",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER - OCAÑA",
+   "anio": "1995"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Trabajo de grado Meritorio,UNIVERSIDAD FRANCISCO DE PAULA SANTANDER - OCAÑA - Diciembre de 2015", "Producción Científica ,UNIVERSIDAD FRANCISCO DE PAULA SANTANDER - OCAÑA - Marzo de 2016"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Simposio Internacional “Tras la Huella Agropecuaria”",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "adhesivo a base de almidón de yuca para control de animales rastreros",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN DISPENSADOR ELECTRONICO DE CONCENTRADO PARA AVES DE TRASPATIO",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "manejo psicobiologico en el ganado interracial experiencia en la finca el gran Kayros cesar colombia",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO DE INVESTIGACIÓN INGENIERÍAS Y II JORNADA DE INVESTIGACIÓN: INGENIERÍA AGROPECUARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN JABÓN POTÁSICO COMO ALTERNATIVA ECOLÓGICA PARA EL CONTROL DE PLAGAS EN LA UNIVERSIDAD POPULAR DEL CESAR -- SECCIONAL AGUACHICA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTO DE LEVADURA DE CERVEZA (Saccharomyces cerevisiae) EN LA GANANCIA DE PESO EN TERNEROS",
+   "anio": "2025",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III SIMPOSIO DE LA RED IBEROAMERICANA SOBRE LOS RECURSOS ZOOGENÓMICOS Y SU RESILIENCIA XXVI SIMPOSIO IBEROAMERICANO SOBRE CONSERVACIÓN Y UTILIZACIÓN DE RECURSOS ZOOGENÉTICOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "efecto de la levadura de cerveza (Saccharomyces cerevisae) en la ganancia de peso en terneros",
+   "anio": "2025",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III SIMPOSIO DE LA RED IBEROAMERICANA SOBRE LOS RECURSOS ZOOGENÓMICOS Y SU RESILIENCIA XXVI SIMPOSIO IBEROAMERICANO SOBRE CONSERVACIÓN Y UTILIZACIÓN DE RECURSOS ZOOGENÉTICOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROTOTIPO DISPOSITIVO ETOLÓGICO PARA GANADO BOVINO",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROTOTIPO ESTACIÓN METEOROLÓGICA PARA CALCULAR BIOMASA FORRAJERA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "utilizacion de sistemas silvopastoriles naturales en el pastoreo rotacional en el ganado de levante",
+   "anio": "2025",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III SIMPOSIO DE LA RED IBEROAMERICANA SOBRE LOS RECURSOS ZOOGENÓMICOS Y SU RESILIENCIA XXVI SIMPOSIO IBEROAMERICANO SOBRE CONSERVACIÓN Y UTILIZACIÓN DE RECURSOS ZOOGENÉTICOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "utilizacion de sistemas silvopastoriles naturales en pastoreo rotacional en ganado de levante",
+   "anio": "2025",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III SIMPOSIO DE LA RED IBEROAMERICANA SOBRE LOS RECURSOS ZOOGENÓMICOS Y SU RESILIENCIA XXVI SIMPOSIO IBEROAMERICANO SOBRE CONSERVACIÓN Y UTILIZACIÓN DE RECURSOS ZOOGENÉTICOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE BOMBA CASERA PARA EL BAÑO DEL GANADO CONTRA LAS MOSCAS Y LAS GARRAPATAS",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "identificacion del ganado bovino tipo brahman mediante la evaluacion zoometrica de la ganaderia en el rancho el ajedrez",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO DE INVESTIGACIÓN INGENIERÍAS Y II JORNADA DE INVESTIGACIÓN: INGENIERÍA AGROPECUARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BLOQUE MULTINUTRICIONAL A BASE DE CASCARA DE NARANJA COMO SUPLEMENTACIÓN EN GANADO BOVINO",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ADITIVOS FOTOGÉNICOS COMPUESTOS POR ESENCIAS PARA REGULAR EL SISTEMA DIGESTIVO DE LOS BOVINOS",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROTOTIPO BOMBA DE ARIETE CON SENSOR DE FLUJO",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "caracterización de praderas mejoradas con tres fertilizantes orgánicos en el suelo para el aumento de materia orgánica disponible en el sur del cesar",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA GANADERIA COMO CADENA PRODUCTIVA ESTARTEGICA PARA EL DESARROLLO SOSTENIBLE",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII FORO DE DESAROLLO Y CRECIMIENTO ECONOMICO REGIONAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACIÓN DE LA ETOLOGÍA BOVINA EN SISTEMAS DE PASTOREO EN RASTROJO COMO MITIGACIÓN DE GASES DE EFECTO INVERNADERO (G.E.I)",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO DE INVESTIGACIÓN INGENIERÍAS Y I JORNADA DE INVESTIGACIÓN: INGENIERÍA AGROPECUARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ORGANIZADOR",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO DE INVESTIGACIÓN INGENIERÍAS Y I JORNADA DE INVESTIGACIÓN: INGENIERÍA AGROPECUARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\"",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Caracterización social de pequeños y medianos sistemas productivos bovinos en el departamento norte de santander, colombia.",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "10.61799/2216-0388.1586",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Aplicación de la etología bovina en sistemas de pastoreo en rastrojo como mitigación de Gases de Efecto Invernadero",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Cesar Augusto Uron Castro, Roque Mauricio Rincon Galvis, Ramon Yesid Reyes Canizares, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Caracterización social de pequeños y medianos sistemas productivos bovinos en el departamento Norte de Santander, colombia.",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "10.61799/2216-0388.1365",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Caracterización bromatológica de pastos en seis municipios del Departamento de Norte de Santander; Colombia",
+   "anio": "2022",
+   "medio": "Scientia Et Technica",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "10.22517/23447214.24725",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de fertilidad de suelo con orientación ganadera en el departamento Norte de Santander",
+   "anio": "2022",
+   "medio": "Mundo Fesc",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "10.61799/2216-0388.1364",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Manual de Procesos y Procedimientos del Proyecto Bovino Criollo",
+   "anio": "2022",
+   "medio": "Eco e ediciones",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IDENTIFICACIÓN Y ANÁLISIS DE LOS FACTORES GENÉTICOS, NUTRICIONALES Y SANITARIOS QUE AFECTAN LOS ÍNDICES DE GESTACIÓN A PARTIR DE EMBRIONES IN VITRO EN BOVINOS EN EL DEPARTAMENTO DE NORTE DE SANTANDER.",
+   "anio": "2021",
+   "medio": "Extensión y responsabilidad social CTI · 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LA IMPLEMENTACION DE PASTOREO DE ULTRA ALTA DENSIDAD CON BOVINOS BLANCO OREJINEGRO EN LA GRANJA EXPERIMENTAL DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2020",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Utilización de la zoometría como herramienta de evaluación en el ganado criollo blanco orejinegro de la Universidad Francisco de Paula Santander Ocaña",
+   "anio": "2020",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Utilización de anabólico (Zeranol) en bovinos destinados a la producción de carne",
+   "anio": "2020",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LA IMPLEMENTACION DE PASTOREO DE ULTRA ALTA DENSIDAD CON BOVINOS BLANCO OREJINEGRO EN LA GRANJA EXPERIMENTAL DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2019",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización de los sistemas de producción bovino para iniciar el proceso de vacas receptoras en el municipio de Ocaña del proyecto identificación y análisis de los factores genéticos, nutricionales y sanitarios que afectan los índices de gestación a partir de embriones in vitro en bovinos",
+   "anio": "2019",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XIX CONGRESO MUNDIAL BRAHMAN",
+   "anio": "2018",
+   "medio": "Bucaramanga · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "EL GESTO ETOLOGICO A LA COMUNICACIÓN CON LOS ANIMALES",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CARACTERIZACIÓN PRODUCTIVA DE LAS VACAS BON DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2017",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANEJO DE CRIAS EN GANADO CRIOLLO ROMOSINUANO Y COSTEÑO CON CUERNOS Y SUS CRUCES F1, EN LA PARCELA LA TROYA DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2017",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFECTOS EN LA PRODUCCIÓN PORCINA EN AMBIENTES REGULADOS CON ALIMENTACIÓN DE PRECISIÓN Y ALIMENTACIÓN BALANCEADA DE ANIMALES DE ENGORDE",
+   "anio": "2017",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANEJO ZOOTECNICO EN EL LEVANTE DE TERNEROS DE LA RAZA GYR PUROS EN LA HACIENDA EL PARAISO",
+   "anio": "2017",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GUIA PARA LA EVALUACIÓN DE PROCESOS Y PROCEDIMIENTOS ZOOTECNICOS REALIZADOS EN EL PROYECTO DE ZOOGENETICA NATIVA EN LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2017",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LAS CARACTERÍSTICAS FENOTIPICAS DEL GANADO ROMOSINUANO EN LA AGROPECUARIA LA TROYA DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2017",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANEJO INTEGRAL DE PLAGAS ECTOPARÁSITO A BASE DE LA MACERACIÓN DE LA HOJA DE FIQUE",
+   "anio": "2017",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "COMPORTAMIENTO ETOLÓGICO DEL GANADO ROMOSINIANO EN LA AGROPECUARIA LA TROYA",
+   "anio": "2017",
+   "medio": "Chiquimula · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVIII SIMPOSIO IBEROAMERICANO SOBRE CONSERVACIÓN Y UTILIZACIÓN DE RECURSOS ZOOGENÉTICOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN LINEAL DEL GANADO BLANCO OREJINEGRO EN LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2017",
+   "medio": "Chiquimula · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVIII SIMPOSIO IBEROAMERICANO SOBRE CONSERVACIÓN Y UTILIZACIÓN DE RECURSOS ZOOGENÉTICOS"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LAS CARACTERÍSTICAS FENOTÍPICAS DEL GANADO BLANCO OREJINEGRO (BON) EN LA GRANJA EXERIMENTAL DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2016",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA GANANCIA DE PESO SUPLEMENTANDO CON GLICEROL EN VACAS BON DE LA UFPSO",
+   "anio": "2016",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANEJO EN EL LEVANTE DE LOS CRUCES F1 DE GANADO CRIOLLO ROMOSINUANO Y COSTEÑO CON CUERNOS EN LA PARCELA LA TROYA DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2016",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SUPLEMENTACION ESTRATEGICA CON BLOQUES PROTEICOS ENERGETICOS EN GANADO BLANCO OREJINEGRO (BON) EN LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2016",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SUPLEMENTACION ALIMENTICIA EN CERDOS EN LA ETAPA DE LEVANTE EN LA FINCA VILLA MARCELLY DE RIO DE ORO - CESAR",
+   "anio": "2016",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS PRODUCTIVO DE LA LECHERIA EN LA EMPRESA J.M.A.",
+   "anio": "2016",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LOS CRUCES DE GANADO BLANCO OREJINEGRO CON RAZAS ESPECIALIZADAS EN LA PROVINCIA DE OCAÑA COLOMBIA",
+   "anio": "2016",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso Internacional CATATUMBARÍ: Producción Animal y Gestión Ambiental"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE GANANCIA DE PESO MEDIANTE UN SAR, EN NOVILLAS DE LEVANTE DE LA UFPSO",
+   "anio": "2016",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso Internacional CATATUMBARÍ: Producción Animal y Gestión Ambiental"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACIÓN QUÍMICA Y NUTRICIONAL DE LOS SUELOS Y FORRAJES DEL ÁREA DE MANEJO DEL GANADO CRIOLLO DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2016",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso Internacional CATATUMBARÍ: Producción Animal y Gestión Ambiental"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III ENCUENTRO NACIONAL DE COMITÉS DE CURRÍCULO DE ZOOTECNIA",
+   "anio": "2016",
+   "medio": "San Juan de Pasto · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LOS CRUCES CON GANADO BLANCO OREJINEGRO Y RAZAS ESPECIALIZADAS EN LA UFPSO",
+   "anio": "2016",
+   "medio": "Chiquimula · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVII SIMPOSIO IBEROAMERICANO SOBRE CONSERVACIÓN Y UTILIZACIÓN DE RECURSOS ZOOGENÉTICOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA PROYECCIÓN SOCIAL EN EL PROCESO DE FORMACIÓN ACADÉMICA DEL ZOOTECNISTA DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2016",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DOSSIER 2016"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DESARROLLO DE LAS COMPETENCIAS COMUNICATIVAS EN ESTUDIANTES DE ZOOTECNIA DE LA UFPSO",
+   "anio": "2016",
+   "medio": "Revista Ingenio Ufpso",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE GANANCIA DE PESO MEDIANTE UN SAR, EN NOVILLAS DE LEVANTE DE LA UFPSO",
+   "anio": "2016",
+   "medio": "Revista De Investigación Agraria Y Ambiental",
+   "autores": "Cesar Augusto Uron Castro, Jose Efrain Salcedo Paredes",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "EVALUACION DE GANANCIA DE PESO MEDIANTE UN SAR, EN NOVILLAS DE LEVANTE DE LA UFPSO",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "EVALUACION DE LOS CRUCES DE GANADO BLANCO OREJINEGRO CON RAZAS ESPECIALIZADAS EN LA PROVINCIA DE OCAÑA COLOMBIA",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE PARÁMETROS PRODUCTIVOS DE LOS CRUCES CON GANADOS CRIOLLOS BLANCO OREJINEGRO Y ROMOSINUANO BAJO CONDICIONES DE PASTOREO EN LAS PRADERAS MEJORADAS, DE LA UFPSO",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la ganancia en peso mdiante un sistema de activación rumial(SAR) como suplemento alimenticio en hembras bovinas de levante de la granja experimental de la UFPSO",
+   "anio": "2015",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANEJO EN EL LEVANTE DE LOS CRUCES F1 CON GANADO BLANCO OREJINEGRO (BON) EN LA GRANJA EXPERIMENTAL DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2015",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA GANANCIA DE PESO SUPLEMENTANDO CON SEMILLA DE ALGODON EN TERNERAS BLANCO OREJINEGRO DE LA UFPSO",
+   "anio": "2015",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APLICACION DE BUENAS PRACTICAS GANADERAS EN LA PRODUCCION DE LECHE EN LA EMPRESA \"GANADEROS S\" EN EL MUNICIPIO DE SAN ALBERTO - CESAR",
+   "anio": "2015",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "JUZGAMIENTO Y SELECCION DE BOVINOS DE LA RAZA GUZERAT CON CARACTERISTICAS DE ANIMALES ELITE EN LA HACIENDA TEORONIO EN MADALENA - CEARA BRASIL",
+   "anio": "2015",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACION DEL COMPORTAMIENTO SOCIAL EN EL NUCLEO BLANCO OREJINEGRO EN LA UFPSO",
+   "anio": "2015",
+   "medio": "Pereira · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO COLOMBIANO DE ZOOTECNIA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Desarrollo de un software para aplicar zoometria en bovinos",
+   "anio": "2015",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Cesar Augusto Uron Castro, Julian Andres Picon Rincon, Alveiro Alonso Rosado Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACION DEL COMPORTAMIENTO SOCIAL EN EL NUCLEO BLANCO OREJINEGRO EN LA UFPSO",
+   "anio": "2015",
+   "medio": "Revista Colombiana De Zootecnia",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN ZOOTECNICA DE NOVILLAS DE VIENTRE PARA MEJORAMIENTO GENETICO DL HATO EN LA HACIENDA LAS FLORES",
+   "anio": "2014",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de un suplemento nutricional a base de levadura de cerveza Sacharomices cerevisiae para ganancia en peso de ternenros en la granja experimental de UFPSO",
+   "anio": "2014",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "UTILIZACIÓN DE NUCLEOS PROTEICOS A BASE DE SEMILLA DE ALGODON EN TERNERAS BLANCO OREJINEGRO DE LA UFPSO PARA MEJORAR LA GANANCIA DE PESO",
+   "anio": "2014",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION ZOOTECNICA DE NOVILLAS DE VIENTRE PARA MEJORAMIENTO GENETICO DEL HATO EN LA HACIENDA EL PORVENIR",
+   "anio": "2014",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANEJO ZOOTECNICO DE LA ZOOGENETICA NATIVA DE LAS RAZAS COSTEÑO CON CUERNOS Y EL ROMOSINUANO EN LA PARCELA LA TROYA DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2014",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANEJO DE TERNEROS EN MEDIA PENSION DEL BON Y DEL HATO LECHERO GRANJA EXPERIMENTAL DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2014",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESCRIPCION DE LA METODOLOGIA DEL SISTEMA WEENDE UTILIZADA EN LABORATORIO, PARA EL ANALISIS DE ALIMENTOS PARA ANIMALES",
+   "anio": "2014",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "TECNIFICACIÓN DEL PROYECTO PORCINO DE LA GRANJA VILLA MARCELLY",
+   "anio": "2014",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANTENIMIENTO DE LA PRODUCCIÓN LÁCTEA EN ÉPOCA SECA, CON ALIMENTOS BASADOS EN MATERIAS PRIMAS MAS ABUNDANTE EN LA ZONA DE GANADERÍA VILLEGAS",
+   "anio": "2014",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ZOOGENÉTICA NATIVA GANADO BLANCO OREJINEGRO UFPSO",
+   "anio": "2014",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V JORNADA DE TECNOLOGÍA AGROPECUARIA \"TRABAJAR EL PRESENTE PARA MEJORAR EL FUTURO\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN SOFTWARE PARA APLICAR ZOOMETRIA EN BOVINOS",
+   "anio": "2014",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er ENCUENTRO INTERNACIONAL DE INNOVACIÓN TECNOLÓGICA"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "IMPORTANCIA Y PERTINENCIA DE LAS PRACTICAS ACADÉMICAS DE LA FACULTAD DE CIENCIAS AGRARIAS Y DEL AMBIENTE",
+   "anio": "2014",
+   "medio": "Revista De La Facultad De Ciencias Agrarias Y Del Ambiente",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACION Y CLASIFICACION DEL COMPORTAMIENTO SOCIAL DEL NUCLEO BLANCO OREJINEGRO BAJO CONDICIONES DE PASTOREO DE LA UFPSO",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SEMINARIO: DIAGNOSTICO SOBRE LAS PRACTICAS DE MANEJO Y BIOSEGURIDAD DE ESPECIES MENORES REALIZADAS POR LOS PRODUCTORES DE LA VEREDA BERMEJAL MUNICIPIO DE OCAÑA NORTE DE SANTANDER",
+   "anio": "2012",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE PARÁMETROS ZOOTÉCNICOS EN EL GANADO CRIOLLO BLANCO OREJINEGRO",
+   "anio": "2012",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "TERCERA JORNADA DE TECNOLOGÍA AGROPECUARIA \"A TRAVÉS DE LA PALABRA Y EL INGENIO CONSTRUIMOS PAZ\""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE MANEJO Y MEJORAMIENTO EN LA PRODUCCION DE GANADERIA DE DOBLE PROPOSITO EN LA FINCA LAS ACACIAS",
+   "anio": "2011",
+   "medio": "Tecnologia En Produccion Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EFECTO DE LA ADMINISTRACION DE ADENOHIPOFISIS BOVINA LIOFILIZADA EN POLLOS DE ENGORDE",
+   "anio": "2011",
+   "medio": "Revista Ingenio Ufpso",
+   "autores": "Cesar Augusto Uron Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACION DE PARAMETROS PRODUCTIVOS DEL BLANCO OREJINEGRO BAJO CONDICIONES DE PASTOREO EN LAS PRADERAS MEJORADAS DE LA UFPSO",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DEL USO DE TINTURA DE HOJA DE GUAYABA EN LA DIETA DE POLLOS DE ENGORDE EN EL MUNICIPIO DE OCAÑA",
+   "anio": "2010",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INOCUIDAD DE LOS ALIMENTOS",
+   "anio": "2010",
+   "medio": "Tecnologia En Produccion Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRODUCCIÓN Y MANEJO DE SEMILLA SUPERELITE Y ELITE DE YUCA",
+   "anio": "2001",
+   "medio": "Zona Bananera · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "nombre": ["Luis Octavio Ramirez Orellano"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=ahpScuMAAAAJ&hl=es&authuser=2",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Luis-Orellano",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/octavio-ramirez-orellano",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-3844-3256",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN GOBIERNO DE TECNOLOGÍA DE LA INFORMACIÓN",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN AUDITORIA DE SISTEMAS",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN TIC PARA EL DISEÑO DE ESTRATEGIAS DIDÁCTICAS EN EDUCACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": ""
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DEVELOPMENT OF FACIAL RECOGNITION SOFTWARE BASED ON MACHINE LEARNING FOR ACCESS CONTROL TO EDUCATIONAL INSTITUTIONS",
+   "anio": "2026",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IPMA Research Conference"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Control de acceso vehicular mediante machine learning",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Luis Octavio Ramirez Orellano, Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero",
+   "doi": "10.24054/rcta.v2i44.3023",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "x congreso internacional de innovación y apropiación de las tecnologías de la información y las comunicaciones",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X CONGRESO INTERNACIONAL DE INNOVACION Y APROPIACION DE LAS TECNOLOGIAS DE LA INFORMACION Y LAS COMUNICACIONES - CIINATIC",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IX Congreso internacional Gestion del conocimiento: una perspectiva multidisciplinaria",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DISEÑO DE UN CURSO VIRTUAL DE ALFABETIZACIÓN DIGITAL UTILIZANDO MOODLE PARA ADULTOS MAYORES",
+   "anio": "2023",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Luis Octavio Ramirez Orellano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "TRANSFORMACIÓN DEL FUTURO EMPRESARIAL: LA GESTIÓN DEL CAMBIO COMO FACTOR DE INNOVACIÓN PARA IMPULSAR LAS PYMES EN COLOMBIA",
+   "anio": "2023",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Luis Octavio Ramirez Orellano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Innovación Educativa mediante un MOOC para estadística descriptiva en la Universidad Popular del Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Libro 49 de Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Luis Octavio Ramirez Orellano, Danny Jhoan Rios Barona, Luis Alfonso Munoz Morales, Carlos Alberto Mejia Rodriguez, Luis Manuel Palmera Quintero, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo de gestión de ti para el apoyo en los procesos de tecnología de la información en PYMES de Aguachica – Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Libro 49 de Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Luis Octavio Ramirez Orellano, Luis Alfonso Munoz Morales, Luis Manuel Palmera Quintero, Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Moodle como Herramienta E-Learning en la Educación Media: caso enseñanza de la robótica",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional Virtual de Gestión del Conocimiento 2022: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "PROTOTIPO IOT PARA MONITOREAR VARIABLES AGROAMBIENTALES DETERMINANTES EN LA PRODUCTIVIDAD DE FINCAS AGROPECUARIAS",
+   "anio": "2022",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Luis Octavio Ramirez Orellano, Darwin Navarro Pino, Miguel Alberto Rincon Pinzon, Jhon Elier Arango Trillos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "SOFTWARE EDUCATIVO PARA APOYAR LA ENSEÑANZA EN ESTUDIANTES DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2022",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Luis Octavio Ramirez Orellano, Luis Alfonso Munoz Morales, Didier Fernando Guerrero Sumalave, Luis Manuel Palmera Quintero, Carlos Alberto Mejia Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Moodle como herramienta E-learning en la educacion Media: caso enseñanza de la robotica",
+   "anio": "2022",
+   "medio": "Libro 49 de Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Luis Octavio Ramirez Orellano, Luis Alfonso Munoz Morales, Luis Manuel Palmera Quintero, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de monitoreo de variables fisicas para el mejoramiento de la produccion agropecuaria en la finca del centro agroempresarial Aguachica",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Luis Octavio Ramirez Orellano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Diplomado Mision Tic",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Luis Octavio Ramirez Orellano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII congreso internacional de innovación y apropiación de las tecnologías de la información y las comunicaciones CIINATIC",
+   "anio": "2021",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Sistema de control basado en IOT para el acceso a los laboratorios de sistemas",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Luis Octavio Ramirez Orellano, Didier Fernando Guerrero Sumalave, Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "SISTEMA IOT PARA EL MONITOREO DE VARIABLES FÍSICAS AGROAMBIENTALES DETERMINANTES EN LA PRODUCCIÓN AGROPECUARIA",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Luis Octavio Ramirez Orellano, Didier Fernando Guerrero Sumalave, Darwin Navarro Pino, Miguel Alberto Rincon Pinzon, Jhon Elier Arango Trillos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE SISTEMA DE INFORMACIÓN PARA EL DEPARTAMENTO GESTIÓN DE RELACIÓN DE CLIENTES CASO: GRUPO EMPRESARIAL PREVENIR S.A.S EN AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN APLICATIVO WEB, PARA LA GESTIÓN, CONTROL Y SEGUIMIENTO DE CLIENTES, GARANTÍAS Y SOPORTES TÉCNICOS EN LA EMPRESA ELECTRO ESTUFAS EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

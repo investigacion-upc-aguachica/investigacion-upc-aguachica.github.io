@@ -1,0 +1,57 @@
+{
+ "nombre": ["Edgardo Lozano Niz"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN PARA EL DESARROLLO SOCIOCULTURAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN TIC PARA EL DISEÑO DE ESTRATEGIAS DIDÁCTICAS EN EDUCACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2017"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Impacto de una plataforma e-learning interactiva en el rendimiento académico y la motivación de estudiantes de secundaria en zonas rurales",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Predicción de tendencias térmicas en edificios inteligentes mediante aprendizaje automático: estudio de caso",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Edgardo Lozano Niz, Lina Marcela Arevalo Vergel, Carlos Alberto Mejia Rodriguez, Leidy Ximena Cortes Velasquez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Predicción de tendencias térmicas en edificios inteligentes mediante aprendizaje automático: Estudio de caso en la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingenierías"
+  }
+ ]
+}

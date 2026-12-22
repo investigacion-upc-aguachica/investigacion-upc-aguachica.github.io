@@ -1,0 +1,228 @@
+{
+ "nombre": ["Yasser Holguin Uribe"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN GESTION DE PROYECTOS INFORMATICOS",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN PRACTICA DOCENTE UNIVERSITARIA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2008"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "LICENCIATURA EN MATEMATICAS Y COMPUTACION",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "1998"
+  }
+ ],
+ "lineas": ["Desarrollo de Sofware educativo, Desarrollo de cursos virtuales"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Enfoque integral para mejorar la calidad educativa a través del pensamiento complejo: Revisión bibliográfica",
+   "anio": "2024",
+   "medio": "Revista Temario Científico",
+   "autores": "Yasser Holguin Uribe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“Análisis del nivel de cumplimiento de la Responsabilidad Social Empresarial de la Cámara De Comercio de Aguachica ” Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Gestión del Conocimiento Perspectiva Multidisciplinaria",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OBJETO VIRTUAL DE APRENDIZAJE PARA LA ENSEÑANZA: CASO INSTRUMENTO DE APOYO PARA LA INCLUSION DE LA INFROMATICA EN NIÑOS CON DISCAPACIDAD",
+   "anio": "2023",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Objeto virtual de aprendizaje para la enseñanza: instrumento de apoyo para la inclusión de la informática en niños con discapacidad",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Yasser Holguin Uribe, Didier Fernando Guerrero Sumalave, Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales",
+   "doi": "10.61799/2216-0388.1354",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis del nivel de cumplimiento de la Responsabilidad Social Empresarial de la Cámara De Comercio de Aguachica – Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Yasser Holguin Uribe, Angel Humberto Jurado Uribe, Edwin Gabriel Vides Herrera, Katherine Isabel Soto Ascanio, Yesid Ramos Perez, Maria Camila Amaya Badillo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPORTANCIA DEL ALGEBRA BÁSICA EN EL DESARROLLO DE LOS PROCESOS COGNITIVOS EN LOS CALCULOS EN INGENIERÍA",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "COLOQUIO REGIONAL DE MATEMATICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL IMPACTO DEL USO DE SOFTWARE EDUCATIVO EN EL APRENDIZAJE DE LAS MATEMÁTICAS EN EL TEMA LÍMITES INDETERMINADOS",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones-CIINATIC 2020"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DEL IMPACTO DEL USO DE SOFTWARE EDUCATIVO EN EL APRENDIZAJE DE LAS MATEMATICAS EN EL TEMA LIMITES INDETERMINADOS",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Segundo congreso internacional virtual de investigadores LASIRC"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ANÁLISIS DEL IMPACTO DEL USO DE SOFTWARE EDUCATIVO EN EL APRENDIZAJE DE LAS MATEMÁTICAS EN EL TEMA LÍMITES INDETERMINADOS",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Yasser Holguin Uribe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "CONSTRUCCIÓN DE UN OVA QUE FACILITE EL PROCESO DE ENSEÑANZA DEL CALCULO DIFERENCIAL:LIMITES INDETERMINADOS",
+   "anio": "2018",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Yasser Holguin Uribe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "CONSTRUCCIÓN E IMPLEMENTACIÓN DE UN OBJETO VIRTUAL DE APRENDIZAJE EN LA PLATAFORMA MOODLE, QUE FACILITE EL PROCESO DE ENSEÑANZA- APRENDIZAJE DE LA ASIGNATURA CÁLCULO UNO, UNIDAD FORMATIVA: LIMITES INDETERMINADOS, PARA LOS ESTUDIANTES DE PRIMER SEMESTRE DE INGENIERÍAS DE LA UNIVERSIDAD POPULAR DEL CE",
+   "anio": "2016",
+   "medio": "CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Yasser Holguin Uribe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "construccion e implementacion de un objeto virtual en la plataforma moodle que facilite el proceso enseñanza aprendizaje de la asignatura calculo 1",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Construcción e implementación de un objeto virtual de aprendizaje en la plataforma moodle, para facilitar el proceso de enseñanza – aprendizaje de las asignatura de ciencias básicas I( calculo I), unidad formativa: Derivadas para el primer semestre de los",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UNA OVA COMO HERRAMIENTA EN LA ENSEÑANZA DEL CÁLCULO DIFERENCIAL EN EL PRIMER SEMESTRE DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UNA OVA COMO HERRAMIENTA EN LA ENSEÑANZA DEL CÁLCULO MULTIVARIABLE PARA LOS ESTUDIANTES DE TERCER SEMESTRE DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño y aplicacion de un Software que interprete los resultados arrojados por radares que capten el volumen de ruido en diversos sitios y horas en el municipio de Aguachica",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE ACREDITACION DE CALIDAD EN E-LEARNING PARA COLOMBIA",
+   "anio": "2011",
+   "medio": "Calaboso · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMER CONGRESO INTERNACIONAL EDUCACIÓN LATINOAMERICANA AVANCES Y PROSPECTIVA"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "MODELO DE ACREDITACIÓN DE CALIDAD EN E-LEARNING PARA COLOMBIA",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · Desde 2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN CURSO VIRTUAL DE PRE-CÁLCULO PARA LOS ESTUDIANTES DE PRIMER SEMESTRE DE LA UPC SECCIONAL AGUACHICA",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Yasser Holguin Uribe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN CURSO E-LEARNING PARA APOYAR A LOS DOCENTES EN LOS PROCESOS DE PRODUCCIÓN DE OVAS Y CURSOS PARA EL AULA VIRTUAL DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2009",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN CURSO VIRTUAL DE PRE-CÁLCULO PARA LOS ESTUDIANTES DE PRIMER SEMESTRE DE LA UPC SECCIONAL AGUACHICA",
+   "anio": "2008",
+   "medio": "Investigación y desarrollo · 2008–2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

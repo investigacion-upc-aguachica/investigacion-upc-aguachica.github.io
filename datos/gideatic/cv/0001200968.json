@@ -1,0 +1,954 @@
+{
+ "nombre": ["Edwin Barrientos Avendaño"],
+ "categoria": ["Investigador Asociado (I)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=11212",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-4126-5246",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Ingeniería de Sistemas y Computación",
+   "institucion": "Universidad Simón Bolívar - Sede Barranquilla y Sede Cúcuta",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Informática Educativa",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Práctica Docente Universitaria",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2010"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+   "anio": "2003"
+  }
+ ],
+ "lineas": ["software y comunicaciones"],
+ "reconocimientos": ["Segundo mejor ponente EFISE 2019,Servicio Nacional de Aprendizaje-SENA - Noviembre de 2019"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Modelo de seguridad tecnológica según lineamientos de gobierno TI, basado en el concepto de Smart city, para el municipio de Ocaña",
+   "anio": "2023",
+   "medio": "Maestría En Gobierno de Tecnología de la Información · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "TRL 7 Plataforma donaciones y servicio de voluntariado para la construcción de una Data que permita de manera inteligente realizar invitaciones de acuerdo a las capacidades de los involucrados",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Implementación contenido multimedia y plataforma de comercialización para la oferta de confecciones de pijamas TRL7",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "TRL7 implementación Aplicativo web para la comercialización de servicios de jardinería rehabilitación y venta de plantas ornamentales",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "TRL7-Control de ingreso RFID para la lectura de datos y etiquetas inteligentes con monitor contador LCD de personas",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOFTWARE DE INCLUSIÓN DE SORDO MUDOS IMPLEMENTANDO ALGORITMOS DE INTELIGENCIA ARTIFICIAL PARA EL RECONOCIMIENTO DE VOZ Y TEXTO",
+   "anio": "2023",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INNOVACIÓN, COMPETITIVIDAD Y DESARROLLO SOSTENIBLE"
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "TRL 7 Implementación de un chat box automatico",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "TRL 7 Implementación Aplicativo Web alojamiento rural tipo Glamping TAVOLANDIA",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIA PARA EL FORTALECIMIENTO DE LA ENSEÑANZA – APRENDIZAJE EN EL PROGRAMA DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA A TRAVÉS DE LA IMPLEMENTACIÓN DE REDES SOCIALES",
+   "anio": "2022",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Educación en Ingeniería ACOFI 2022"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Bibliometric analysis on the smart university concept",
+   "anio": "2022",
+   "medio": "Londres · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "World Conference on Smart Trends in Systems, Security and Sustainability (WorldS4 2022)"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "APLICACION WEB PARA LA ADMINISTRACION DE PUBLICIDAD UTILIZANDO EL ALGORITMO DE INTELIGENCIA ARTIFICIAL K-MEANS, COMO APOYO A LA IMPLEMENTACIÓN DE UNA CANECA DE RECICLAJE INTELIGENTE",
+   "anio": "2022",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Edwin Barrientos Avendano, Miguel Alberto Rincon Pinzon, Fabian Ranulfo Cuesta Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Desarrollo de un aplicativo para la gestión de una base de datos logrando Georreferenciar y analizar datos de interés",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modos propagación en fibras ópticas a través del software de simulación OPTMODES-UD: identificación y representación",
+   "anio": "2021",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII International Meeting on Technological Innovation"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISPOSITIVO DE SEGURIDAD IOT SOPORTADO POR SENSORES PARA EL MONITOREO DE BICILETAS",
+   "anio": "2021",
+   "medio": "Itagüí · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congreso Internacional Tendencias en la Investigación Universitaria"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Universidad inteligente: Factores claves para la adopción de internet de las cosas y big data",
+   "anio": "2021",
+   "medio": "RISTI - Revista Iberica de Sistemas e Tecnologias de Informacao",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "10.17013/risti.41.63¿79",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Dispositivo de seguridad IoT soportado por sensores para el monitoreo de bicicletas.",
+   "anio": "2021",
+   "medio": "Mundo Fesc",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MODELO DE CIBERSEGURIDAD DIRIGIDO A ENTIDADES FINANCIERAS, ALINEADO A MARCOS DE REFERENCIA DE GESTIÓN Y GOBIERNO DE TI",
+   "anio": "2020",
+   "medio": "Maestría En Gobierno de Tecnologías de la Información · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "P2020-134121-5786 - Implementación App de fidelización de clientes para el sector gastronómico siempre caliente",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Universidad Inteligente: Modelo de adopción de Big Data",
+   "anio": "2020",
+   "medio": "Sinaloa · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CIMPS Congreso internacional mejora de procesos de software"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Encuentro internacional de innovación tecnológica",
+   "anio": "2020",
+   "medio": "Ocaña · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PLATAFORMA DIGITAL: DEFINICIÓN DE UNA INFRAESTRUCTURA DE SOPORTE AL SEGUIMIENTO Y CONTROL DEL COVID-19 DE LOS ORGANISMOS GUBERNAMENTALES, SALUD, EDUCACIÓN Y DE SOCORRO EN EL MUNICIPIO DE OCAÑA",
+   "anio": "2020",
+   "medio": "Cúcuta · Asistente , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "7th International Week of Science, Technology and Innovation"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design of a hybrid transmission system using wavelength division multiplexing and subcarrier under the frequency frame for 5G",
+   "anio": "2020",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Fabian Ranulfo Cuesta Quintero, Edwin Barrientos Avendano, Gustavo Adolfo Puerto Leguizamon, Dewar Willmer Rico Bautista, Byron Cuesta Quintero, Luis Anderson Coronel Rojas",
+   "doi": "10.1088/1742-6596/1513/1/012008",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design of a metropolitan network based on fiber optic and wireless links to support COVID-19 monitoring",
+   "anio": "2020",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Fabian Ranulfo Cuesta Quintero, Yesenia Areniz Arevalo, Edwin Barrientos Avendano, Luis Anderson Coronel Rojas, Byron Cuesta Quintero, Dewar Willmer Rico Bautista",
+   "doi": "10.1088/1742-6596/1708/1/012038",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Universidad inteligente: Mapa estratégico desde la adopción de tecnología",
+   "anio": "2020",
+   "medio": "RISTI - Revista Iberica de Sistemas e Tecnologias de Informacao",
+   "autores": "Dewar Willmer Rico Bautista, Yurley Constanza Medina Cardenas, Luis Anderson Coronel Rojas, Fabian Ranulfo Cuesta Quintero, Edwin Barrientos Avendano, Ricardo Andres Garcia Leon, Gina Paola Maestre Gongora",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelado 3D aplicado a las plantas del vivero de la Universidad Francisco de Paula Santander Ocaña. 3D modeling applied to plants in the nursery of the University Francisco de Paula Santander Ocaña",
+   "anio": "2020",
+   "medio": "AIBI REVISTA DE INVESTIGACION ADMINISTRACION E INGENIERIAS",
+   "autores": "Yesenia Areniz Arevalo, Dewar Willmer Rico Bautista, Fabian Ranulfo Cuesta Quintero, Luis Anderson Coronel Rojas, Edwin Barrientos Avendano",
+   "doi": "10.15649/2346030X.724",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelo de incursión en la industria 4.0 aplicado a la compañía alimenticia tu pan gourmet SAS: Estrategia para el renacer en la pandemia ocasionada por COVID-19 (SARS-CoV-2)",
+   "anio": "2020",
+   "medio": "RISTI - Revista Iberica de Sistemas e Tecnologias de Informacao",
+   "autores": "Edwin Barrientos Avendano, Yesenia Areniz Arevalo, Luis Anderson Coronel Rojas, Fabian Ranulfo Cuesta Quintero, Dewar Willmer Rico Bautista",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Sistema de administración de ventas tienda a tienda: Aplicando técnicas de inteligencia artificial",
+   "anio": "2020",
+   "medio": "RISTI - Revista Iberica de Sistemas e Tecnologias de Informacao",
+   "autores": "Edwin Barrientos Avendano, Luis Anderson Coronel Rojas, Fabian Ranulfo Cuesta Quintero, Dewar Willmer Rico Bautista",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño de una plataforma de E-commerce para el sector de alimentos",
+   "anio": "2020",
+   "medio": "cccccccccccccc",
+   "autores": "Edwin Barrientos Avendano, Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Guía de implementación de un modelo de defensa en profundidad en el laboratorio de redes y telecomunicaciones de la universidad francisco de paula santander ocaña",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnóstico de la infraestructura de red para ubicar cámaras de seguridad e implementación de un sistema de control de acceso a las instalaciones de la empresa",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Montaje de la plataforma de ventas online atucasaweb",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnóstico de la tecnología a utilizar para la implementación de un sistema para la administración de enfermedades crónicas",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "convocatoria linea de fomento a la innovación y desarrollo tecnológico en las empresas 851-2019",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Edwin Barrientos Avendano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo De Gestor De Contenidos Para La Cámara De Comercio De Ocaña- Caso De Estudio Cine Leonelda",
+   "anio": "2019",
+   "medio": "Cúcuta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro fronterizo de Investigación y soluciones empresariales EFISE 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de un sistemapara la gestión de unidades productivas CEMPRENDO",
+   "anio": "2019",
+   "medio": "Cúcuta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro fronterizo de Investigación y soluciones empresariales – EFISE 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis y control de humedad del suelo a través de un sistema soportado por sensores en el jardín botánico “Jorge Quintero Arenas” de la. Ocaña",
+   "anio": "2019",
+   "medio": "Cúcuta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI SEMANA INTERNACIONAL DE CIENCIA, TECNOLOGÍA E INNOVACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPLEMENTACIÓN DE LA METODOLOGÍA MÓVIL-D PARA EL DESARROLLO DE UN APLICATIVO MÓVIL INTELIGENTE, UTILIZANDO LA API GRAPH - FACEBOOK FOR DEVELOPERS, PARA LA DIVULGACIÓN DE INFORMACIÓN DE INTERÉS DEL FÚTBOL COLOMBIANO DE ACUERDO AL PERFIL DEL USUARIO",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional en Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones, CIINATIC 2019"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Universidad inteligente: Oportunidades y desafíos desde la Industria 4.0",
+   "anio": "2019",
+   "medio": "Revista Ingenio Ufpso",
+   "autores": "Edwin Barrientos Avendano, Yesenia Areniz Arevalo",
+   "doi": "10.22463/2011642X.2343",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Proyecto caprino de la Universidad Francisco de Paula Santander Ocaña: Caso de aplicación de tecnología",
+   "anio": "2019",
+   "medio": "RISTI - Revista Iberica de Sistemas e Tecnologias de Informacao",
+   "autores": "Jesus Emiro Trillos Arenas, Daniel Antonio Hernandez Villamizar, Edwin Barrientos Avendano, Dewar Willmer Rico Bautista, Luis Anderson Coronel Rojas, Fabian Ranulfo Cuesta Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Mobile application for the optimization of milk production and goat feeding processes: Experimental farm of Universidad Francisco de Paula Santander, Ocaña, Colombia",
+   "anio": "2019",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Dewar Willmer Rico Bautista, Edwin Barrientos Avendano, Fabian Ranulfo Cuesta Quintero, Luis Anderson Coronel Rojas, Jesus Emiro Trillos Arenas, Daniel Antonio Hernandez Villamizar",
+   "doi": "10.1088/1742-6596/1388/1/012028",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Digital album with augmented reality: Francisco de Paula Santander Ocaña University botanic garden \"Jorge Enrique Quintero Arenas\"",
+   "anio": "2019",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Dewar Willmer Rico Bautista, Edwin Barrientos Avendano, Fabian Ranulfo Cuesta Quintero, Yesenia Areniz Arevalo, Luis Anderson Coronel Rojas",
+   "doi": "10.1088/1742-6596/1257/1/012009",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Energetic analysis in traditional panelers burners",
+   "anio": "2019",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Gustavo Guerrero Gomez, Edwin Barrientos Avendano",
+   "doi": "10.1088/1742-6596/1257/1/012017",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "SOFTWARE MOVIL PARA RECONOCIMIENTO, SEGUIMIENTO Y CONTROL DE LAS PLANTAS DEL VIVERO INTELIGENTE DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2019",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Luis Anderson Coronel Rojas, Dewar Willmer Rico Bautista, Fabian Ranulfo Cuesta Quintero, Edwin Barrientos Avendano",
+   "doi": "10.24054/16927257.v33.n33.2019.3329",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "SISTEMA DE DETECCIÓN DE INTRUSOS A TRAVÉS DE UNA RED HONEYNET PARA ENTORNOS DE RED CABLEADA SOBRE IPV6",
+   "anio": "2019",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Fabian Ranulfo Cuesta Quintero, Luis Anderson Coronel Rojas, Dewar Willmer Rico Bautista, Edwin Barrientos Avendano",
+   "doi": "10.24054/16927257.v33.n33.2019.3328",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Granja inteligente: Definición de infraestructura basada en internet de las cosas, IpV6 y redes definidas por software",
+   "anio": "2019",
+   "medio": "RISTI - Revista Iberica de Sistemas e Tecnologias de Informacao",
+   "autores": "Edwin Barrientos Avendano, Dewar Willmer Rico Bautista, Luis Anderson Coronel Rojas, Fabian Ranulfo Cuesta Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Jardín botánico: Prototipo desoftware para la gestión y divulgación de plantas nativas basado en código QR y realidad aumentada",
+   "anio": "2019",
+   "medio": "RISTI - Revista Iberica de Sistemas e Tecnologias de Informacao",
+   "autores": "Edwin Barrientos Avendano, Dewar Willmer Rico Bautista, Luis Anderson Coronel Rojas, Fabian Ranulfo Cuesta Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de una aplicación para la gestión de las historias clínicas de atención mi renacer en ocaña norte de santander",
+   "anio": "2018",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de la red de la alcaldía de arenal sur del bolivar, bajo un entorno IPV6 y filtrado de trafico mediante router cisco y el proxi squid",
+   "anio": "2018",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "propuesta del diseño de comunicación de las cámaras de seguridad de las sedes el algodonal, bellas artes y la primavera de la universidad francisco de paula santander ocaña por medio del protocolo de enrutamiento eigrp para IPV6 utilizando redes virtuales privadas VPN sobre dispositivos cisco",
+   "anio": "2018",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de la red telefónica VOIP para la empresa de transporte cootransunidos y sus sedes en el municipio de Ocaña norte de santander a través del protocolo RIP con énfasis en IPV6 y emulación GNS3",
+   "anio": "2018",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de una guia didáctica sobre la importancia del buen trato y la convicencia como escenarios para la paz para los estudiantes de 5° en el centro rural educativo el guamal, sede escuela nueva san antonio, del municipio de convención, norte de santander",
+   "anio": "2018",
+   "medio": "Informática Educativa · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propuesta de una red de vigilancia para la institucion educativa rodrigo vives de andreis en el municipio de orihueca, magdalena.",
+   "anio": "2018",
+   "medio": "Técnico Profesional En Telecomunicaciones · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propuesta para la interconexión de las franquicias de la panaderia tu pan gourmet sas mediante enlances seguros.",
+   "anio": "2018",
+   "medio": "Técnico Profesional En Telecomunicaciones · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOFTWARE PARA PUNTOS DE VENTA VICPOS",
+   "anio": "2018",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro internacional de innovación tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sistema web para la administración y Gestión de puntos de venta",
+   "anio": "2018",
+   "medio": "Cúcuta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMER ENCUENTRO FRONTERIZO DE INVESTIGACIÓN Y SOLUCIONES EMPRESARIALES - EFISE 2018"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA COMERCIALIZACIÓN AGROPECUARIO BAJO GEORREFERENCIACIÓN – AGROPESYSTEM",
+   "anio": "2018",
+   "medio": "Cúcuta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMER ENCUENTRO FRONTERIZO DE INVESTIGACIÓN Y SOLUCIONES EMPRESARIALES - EFISE 2018"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA DE ADMINISTRACION DE RESTAURANTES “RESTAURANTE TIC”",
+   "anio": "2018",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro internacional de innovación tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ALBÚM DIGITAL CON REALIDAD AUMENTADA: JARDÍN BOTÁNICO JORGE ENRIQUE QUINTERO ARENAS DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2018",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro internacional de innovación tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Encuentro de Ciencia, Tecnología e Innovación “Apoyando la construcción de conocimiento y el desarrollo de la región”",
+   "anio": "2018",
+   "medio": "San Andrés · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AGROAQUI PLATAFORMA DE COMERCIALIZACIÓN AGROPECUARIO UTILIZANDO GEORREFERENCIACIÓN",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "the expo"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA DE COMERCIALIZACIÓN AGROPECUARIA AGROPESYSTEM",
+   "anio": "2018",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro internacional de innovación tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA DE INVENTARIO INMOBILIARIO",
+   "anio": "2018",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro internacional de innovación tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOFTWARE MOVIL PARA RECONOCIMIENTO, SEGUIMIENTO Y CONTROL DE LAS PLANTAS DEL VIVERO INTELIGENTE DE LA UNIVERSIDAD FRANCISCO DE PAULA SANTANDER OCAÑA",
+   "anio": "2018",
+   "medio": "Ocaña · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro internacional de innovación tecnológica"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un aplicativo móvil nativo que permita gestionar los domicilios de la empresa tu pan gourmet\" en el municipio de Ocaña Norte de Santander",
+   "anio": "2017",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN MODELO DE CONTINUIDAD DEL NEGOCIO AJUSTADO A LA PEQUEÑA Y MEDIANA EMPRESA, DEDICADA AL PRESTAMO DE SERVICIOS DE INTERNET EN LA CIUDAD DE CÚCUTA",
+   "anio": "2017",
+   "medio": "Maestría En Gobierno de Tecnologías de la Información · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cryptography: Information Security In The Environment Of The Internet Of Things",
+   "anio": "2017",
+   "medio": "Cúcuta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "El Congreso Internacional en Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones – CIINATIC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Granja Y Jardín Botánico Inteligentes: Optimización De Los Recursos Naturales Mediante Entornos Inteligentes En La UFPSO",
+   "anio": "2017",
+   "medio": "Ocaña · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Innovación Tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Construcción de una granja Inteligente(SMARTFARM) en la Universidad Francisco de Paula Santander Ocaña",
+   "anio": "2017",
+   "medio": "Ocaña · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Innovación Tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño De Un Mapa Interactivo Del Jardin Botanico Jorge Enrique Quintero Arenas De La Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2017",
+   "medio": "Ocaña · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Innovación Tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Safety Models and Standards: Information which Flowing Safely in Organizations",
+   "anio": "2017",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional de computación CICOM"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "GUÍA DE IMPLANTACIÓN DE POLÍTICAS DE SEGURIDAD, EN EL CICLO DE DESARROLLO DE SOFTWARE BASADO EN LA METODOLOGIA INGENIERIA WEB (IWEB) PARA LA UNIVERSIDAD FRANCISCO DE PAULA SANTADER OCAÑA",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · Desde 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DOCUMENTACIÓN BAJO LA METODOLOGIA DE DESARROLLO DEL SOFTWARE RUP PARA LA PLATAFORMA POS DE VENTAS DE LA EMPRESA INGENIEANDO WEB SAS",
+   "anio": "2016",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Reestructuracion de la red de datos inalambrica, alambrica e instalacion de camaras ip en el colegio agustina ferro sede fatima, ocaña norte de santander.",
+   "anio": "2016",
+   "medio": "Técnico Profesional En Telecomunicaciones · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Pasantia: implementación de un software que facilite la configuración de los parámetros de operación del sistema asterisk, para la empresa tmtek de colombia.",
+   "anio": "2016",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Pasantias: \"documentacion bajo la metodologia de desarrollo del software rup para la plataforma pos de ventas de la empresa ingeniando web sas.",
+   "anio": "2016",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPLEMENTAR UN APLICATIVO PARA DISPOSITIVOS ANDROID QUE GESTIONE INFORMACIÓN RELACIONADA CON LOS EVENTOS CULTURALES Y DEPORTIVOS, NOTICIAS DE INTERÉS GENERAL, INFORMACIÓN ACADÉMICA DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL-AGUACHICA",
+   "anio": "2016",
+   "medio": "Riohacha · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION Y EXTENSIÓN"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE UN SISTEMA DE INFORMACION ESTADISTICOS WEB PARA LA GESTIÓN DE LOS PROCESOS DE REGISTRO Y COMERICIALIZACION DE PRODUCTOS AGROPECUARIOS DEL SECTOR CAMPESINO DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REALIZAR UN DIAGNÓSTICO QUE PERMITA ESTABLECER LAS VULNERABILIDADES PRESENTES EN EL SERVIDOR DE PRÁCTICAS DE LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA QUE PUEDAN CONDUCIR A UN ATAQUE INFORMÁTICO",
+   "anio": "2015",
+   "medio": "Ingenieria de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis y diseño de la red inalámbrica y alámbrica del colegio nacional alfonso lópez pumarejo y la sede escuela san miguel del municipio de rio de oro cesar",
+   "anio": "2015",
+   "medio": "Técnico Profesional En Telecomunicaciones · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un prototipo de firewall, que permita detectar ataques de injection (sql, javascript, css) dentro de una red ipv6 controlado dentro de un servidor proxy multiplataforma",
+   "anio": "2015",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB PARA EL CONTROL DE LOS PROCESOS DE LA DIVISIÓN DE BIENESTAR INSTITUCIONAL DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2015",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB PARA FACILITAR Y FORTALECER EL APRENDIZAJE DE LAS ENTIDADES TRIGONOMÉTRICAS CON BASE AL DOMINO TRIGONOMÉTRICO",
+   "anio": "2015",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de una plataforma que permita la integración de active directory y google app contacts soportado por la plataforma anywhere para la empresa tmtek de colombia",
+   "anio": "2015",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis y diseño del cableado estructurado en don bosco school ocaña",
+   "anio": "2015",
+   "medio": "Técnico Profesional En Telecomunicaciones · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio sobre el arte de la evolución histórica de las telecomunicaciones en colombia",
+   "anio": "2015",
+   "medio": "Técnico Profesional En Telecomunicaciones · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño para la reestructuración de la infraestructura de red de la sala de cómputo del colegio agustina ferro sede barrio el carmen",
+   "anio": "2015",
+   "medio": "Técnico Profesional En Telecomunicaciones · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Student Dropout Predictive Model Using Data Mining Techniques",
+   "anio": "2015",
+   "medio": "IEEE LATIN AMERICA TRANSACTIONS",
+   "autores": "Diana Heredia Vizcaino, Yegny Karina Amaya Torrado, Edwin Barrientos Avendano",
+   "doi": "10.1109/TLA.2015.7350068",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DEL MÓDULO DE CONTABILIDAD, CARTERA EN EL SISTEMA DE ADMINISTRACIÓN ELECTRÓNICA (SAEL) BASADO EN EL FRAMEWORK JBOSS SEAM PARA LA EMPRESA PROVAR COLOMBIA S.A",
+   "anio": "2014",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB QUE PERMITA A LA INSTITUCIÓN TÉCNICA EDUCATIVA NUESTRA SEÑORA DEL CARMEN LLEVAR UN HISTORIAL DE VIDA ACADÉMICO DE CADA UNO DE LOS ESTUDIANTES , GENERAR INFORMES ACADÉMICOS Y REALIZAR SUGERENCIA VOCACIONAL",
+   "anio": "2014",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DEL SISTEMA DE GESTIÓN DE SEGURIDAD DE LA INFORMACIÓN BASADO EN EL ESTÁNDAR ISO 27001, EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA, REALIZANDO UNA PRUEBA PILOTO EN LA COORDINACIÓN DEL PROGRAMA DE INGENIERÍA DE SISTEMAS.",
+   "anio": "2014",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementacion de un sistema de informacion para la gestion de los procesos presentes en la empresa asucap, san jorge",
+   "anio": "2014",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo e implementación de un software que permita la distribución automática de llamadas, integrado con tecnoloogía voip, soportado por la plataforma asterisk, para la empresa tmtek de colombia",
+   "anio": "2014",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO PREDICTIVO DE DESERCIÓN ESTUDIANTIL UTILIZANDO TÉCNICAS DE MINERÍA DE DATOS",
+   "anio": "2014",
+   "medio": "Cancún · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "cuarta Conferencia de Directores de Tecnologías de Información y Comunicación de Instituciones de Educación Superior Latinoamericanas (TICAL2014)"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CONSTRUCCIÓN E IMPLEMENTACIÓN DE UN OBJETO VIRTUAL DE APRENDIZAJE EN LA PLATAFORMA MOODLE PARA FACILITAR EL PROCESO DE ENSEÑANZA Y APRENDIZAJE DE LA SIGNATURA DE CIENCIAS BÁSICAS 1 UNIDAD FORMATIVA DERIVADA PARA EL PRIMER SEMESTRE DE LOS ESTUDIANTES DE INGENIERÍA DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2013",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación de un sistema de información de administración vial y un portal web para el instituto nacional de vías en ocaña norte de santander",
+   "anio": "2013",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de la red inalámbrica wifi algodonal (ieee 802.11),de la universidad francisco de paula santander-ocaña",
+   "anio": "2013",
+   "medio": "Técnico Profesional En Telecomunicaciones · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de una guia con políticas para garantizar la seguridad de la información que se maneja en la unidad de presupuesto de la universidad francisco de paula santander ocaña",
+   "anio": "2013",
+   "medio": "Especialización de Auditoria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un plan estratégico implementando las practicas contenidas en el marco conceptual de gobernabilidad de tecnologías de información (ti) en el área de sistemas de la unidad de cuidados intensivos (uci) vital medical care localizada en la ciudad de ocaña norte de santander",
+   "anio": "2013",
+   "medio": "Especialización de Auditoria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA GUIA CON POLITICAS PARA GARANTIZAR LA SEGURIDAD DE LA INFORMACION QUE SE MANEJA EN LA UNIDAD DE PRESUPUESTO DE LA UFPSO",
+   "anio": "2012",
+   "medio": "Auditoria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un sistema para el monitoreo de cámaras ip en ocaña digital",
+   "anio": "2011",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Analisis de un sistema de control de acceso a trabajadores y visitantes empleando tecnologias existentes para centrales eléctricas del norte de santander s.a. e.s.p sede sevilla cúcuta, actualización de procesos de administración de sistemas de información e implementación de servicios",
+   "anio": "2009",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

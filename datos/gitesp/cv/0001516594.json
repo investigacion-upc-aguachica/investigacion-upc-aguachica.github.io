@@ -1,0 +1,43 @@
+{
+ "nombre": ["Leydy Katerine Martinez Ojeda"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0002-1418-4632",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": {},
+ "lineas": ["Tecnología de la Información y la Comunicación "],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Participación estudiantil y ciudadanía escolar: voces juveniles para transformar la convivencia",
+   "anio": "2026",
+   "medio": "Hacer escuela en tiempos diversos: Convivir, cuidar y transformar",
+   "autores": "Lizeth Daniela Buitrago Trujillo, Leydy Katerine Martinez Ojeda",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación de un Curso de Fundamentos de Programación Apoyado con la Plataforma Moodle Para los Estudiantes de Primer Semestre de Ingeniería de Sistemas de la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN APLICATIVO WEB PARA EL PROCESO DE AUTOEVALUACIÓN DE LOS PROGRAMAS DE LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

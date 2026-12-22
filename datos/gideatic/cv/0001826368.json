@@ -1,0 +1,132 @@
+{
+ "nombre": ["Leidy Ximena Cortes Velasquez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN MATEMÁTICA",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+   "anio": "2013"
+  }
+ ],
+ "lineas": ["Gestión TIC", "Inteligencia Artificial"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Desarrollo de un aplicativo web para la publicación y gestión de habitaciones en el sector hotelero",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Leidy Ximena Cortes Velasquez, Luis Manuel Palmera Quintero, Yessika Johanna Meza Navarro",
+   "doi": "10.69821/REMUVAC.v3i2.375",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Predicción de tendencias térmicas en edificios inteligentes mediante aprendizaje automático: estudio de caso",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Leidy Ximena Cortes Velasquez",
+   "doi": "10.69821/REMUVAC.v3i1.299",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Resolución de problemas geométricos de vectores en el espacio tridimensional mediante Python",
+   "anio": "2026",
+   "medio": "Investigación educativa en América Latina. Estudios sobre formación docente, prácticas innovadoras y gobernanza institucional (Volumen I)",
+   "autores": "Luis Manuel Palmera Quintero, Leidy Ximena Cortes Velasquez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III COLOQUIO INFANTIL DE INVESTIGACIÓN “Pequeñas manos, grandes mentes en el mundo de la investigación”",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Encuentro Internacional de Investigación en Ingeniería II Jornada de Investigación de Ingeniería Agropecuaria \"Innovación Tecnológica y Sostenibilidad: el rol de las Ingenierías en la construcción de una sociedad integral\"",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR – LA PROYECCIÓN SOCIAL Y LA INVESTIGACIÓN FORMATIVA COMO PUENTE ENTRE LA ACADEMIA Y LA INDUSTRIA EN EL ÁREA DE LA TRANSFORMACIÓN DIGITAL\"",
+   "anio": "2025",
+   "medio": "Aguachica · Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Diseño de un MOOC en Moodle para apoyar el aprendizaje de la estadística descriptiva en la educación superior",
+   "anio": "2025",
+   "medio": "Memorias Del Museo Paleontologico De La Universidad De Zaragoza",
+   "autores": "Leidy Ximena Cortes Velasquez, Lina Marcela Arevalo Vergel, Carlos Alberto Mejia Rodriguez",
+   "doi": "10.26754/uz.978-84-10169-60-9",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Encuentro Internacional de Investigación en Ingenierías",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Congreso Internacional Tendencias en la Investigación Universitaria, Una Visión desde Latinoámerica",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Didáctica Para El Desarrollo Del Pensamiento Geométrico – Métrico En La Educación Media",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Leidy Ximena Cortes Velasquez, Jesus Eduardo Espinel Blanco, Lizeth Badillo Duran",
+   "doi": "10.61799/2216-0388.1724",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Educational software supported by Artificial Intelligence techniques to strengthen teaching and learning in the subject of programming I",
+   "anio": "2024",
+   "medio": "METAVERSE BASIC AND APPLIED RESEARCH",
+   "autores": "Leidy Ximena Cortes Velasquez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XIX Encuentro Internacional de Matemática Aplicada y XIV Encuentro de Estadística",
+   "anio": "2023",
+   "medio": "Cúcuta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

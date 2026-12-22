@@ -1,0 +1,687 @@
+{
+ "nombre": ["Ricardo Jesus Guerrero Diaz"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.es/citations?hl=es&user=bQzn97UAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-1270-6989",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN TRIBUTACIÓN Y POLÍTICA FISCAL",
+   "institucion": "UNIVERSIDAD DE MEDELLIN",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN FINANZAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2002"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2000"
+  }
+ ],
+ "lineas": ["LEGISLACION TRIBUTARIA Y POLITICA FISCAL"],
+ "reconocimientos": ["DESEMPEÑO DEL EJERICIO DE LA CONTADURIA PUBLICA,UNIVERSIDAD POPULAR DEL CESAR - Mayo de 2016", "MEJOR PONENCIA - IMPUESTO PREDIAL: MARCO LEGAL Y SU IMPORTANCIA EN LAS FINANZAS MUNICIPALES EN III JORNADA DE INVESTIGACION, II ENCUENTRO UNIVERSIDAD EMPRESA, I JORNADA FACE Y IV ENCUENTRO EGRESADOS \" AVANZAMOS: POR LA INNOVACION & INVESTIGACION\",UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2012", "ENTREGA, DEDICACIÓN Y FORTALECIMIENTO EN INVESTIGACION,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2017", "DIRECCION DE TRABAJO DE GRADO CON EVALUACION MERITORIA,UNIVERSIDAD POPULAR DEL CESAR - Octubre de 2020"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Adopción inicial de la NIIF 16 en Colombia mediante estudio de caso",
+   "anio": "2026",
+   "medio": "Tendencias",
+   "autores": "Ricardo Jesus Guerrero Diaz, Mario Andres Pena Duarte, Hugo Fernando Noriega Quintana",
+   "doi": "10.22267/rtend.26272.295",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Impuesto Predial Unificado: actividades de administración del tributo en Colombia",
+   "anio": "2026",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Jesus Manuel Bayona Diaz, Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Impuesto de Industria y Comercio: sujetos pasivos, estructura tarifaria y territorialidad según las actividades económicas desarrolladas en Colombia",
+   "anio": "2026",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Ricardo Jesus Guerrero Diaz, Jose Gregorio Jorge Garcia, Ana Maria Chinome Suarez, Ledy Sumalave Lobo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN-CACE",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO DE LAS REFORMAS TRIBUTARIAS EN LAS DEDUCCIONES Y EXENCIONES PARA RENTAS DE TRABAJO: ESTUDIO DE CASO",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS-CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PERFIL DEL CONTADOR PÚBLICO DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA Y SU INSERCIÓN EN EL MERCADO LABORAL",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS-CACE"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "SEMILLERO ESCOI",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Perfil del Contador Público de la Universidad Popular del Cesar Seccional Aguachica - Cesar - Colombia y su inserción en el mercado laboral",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Ricardo Jesus Guerrero Diaz, Henry Ali Montes Montealegre, Miguel Antonio Pinerez Florez, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DE LOS FACTORES QUE INCIDEN EN EL RECAUDO DEL IMPUESTO PREDIAL UNIFICADO EN EL MUNICIPIO DE AGUACHICA, CESAR.",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DEL IMPACTO ECONÓMICO PARA LOS CONTRIBUYENTES DEL IMPUESTO DE INDUSTRIA Y COMERCIO EN AGUACHICA, CESAR, DE ACUERDO A LA ESTRUCTURA TARIFARIA VIGENTE",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL RECAUDO DEL IMPUESTO DE DELINEACION URBANA, EN EL MUNICIPIO DE CURUMANÍ, CESAR, PERIODO 2018 A 2022",
+   "anio": "2023",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR",
+   "anio": "2023",
+   "medio": "Aguachica · Compilador de memorias",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL RECAUDO DE LOS INGRESOS TRIBUTARIOS DEL MUNICIPIO DE AGUACHICA, CESAR Y LA INCIDENCIA EN SU DESEMPEÑO FISCAL. PERIODO 2019 2023",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS-CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTOS DE APLICACIÓN POR PRIMERA VEZ DE LA NIIF 16, EN COLOMBIA MEDIANTE CASO DE ESTUDIO",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS-CACE"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DE LOS COMPONENTES SUSTANTIVO Y PROCEDIMENTAL DEL IMPUESTO DE INDUSTRIA Y COMERCIO (ACUERDO 011 DE 2022) DE AGUACHICA CESAR",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL CUMPLIMIENTO Y RESPONSABILIDAD DE ADMINISTRADORES Y CONTADORES PÚBLICOS DE LAS SOCIEDADES EN AGUACHICA, CESAR, EN LA PRESENTACIÓN Y PAGO DE LOS IMPUESTOS TERRITORIALES",
+   "anio": "2022",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LOS EFECTOS ECONÓMICOS SOBRE LOS SUJETOS PASIVOS POR EL COBRO DEL IMPUESTO DE ALUMBRADO PÚBLICO, DE ACUERDO A LA ESTRUCTURA TARIFARIA VIGENTE EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL RECAUDO DEL IMPUESTO DE DEGÜELLO DE GANADO MENOR, EN EL MUNICIPIO DE AGUACHICA, CESAR, PERIODO 2017-2021, COMO ESTRATEGIA PARA MEJORAR SU CAPTACIÓN Y CONTRIBUIR AL FORTALECIMIENTO DE LOS INGRESOS TRIBUTARIOS",
+   "anio": "2022",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRUCTURA TARIFARIA DEL IMPUESTO DE ALUMBRADO PÚBLICO Y SUS EFECTOS ECONÓMICOS SOBRE LOS SUJETOS PASIVOS",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PANORAMA GENERAL DE LA ACTIVIDAD INVESTIGATIVA EN DOCENTES DE PROGRAMAS DE PREGRADO Y POSTGRADOS EN AGUACHICA -CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE-INV"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Panorama general de la actividad investigativa en docentes de programas de pregrado y posgrados en Aguachica-Cesar",
+   "anio": "2022",
+   "medio": "Revista Aglala",
+   "autores": "Ricardo Jesus Guerrero Diaz, Jacqueline Chavez Galvis, Jose Gregorio Jorge Garcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis del recaudo del impuesto de delineación urbana en el municipio de Aguachica Cesar, periodo 2018-2021",
+   "anio": "2021",
+   "medio": "Especialización En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL IMPACTO GENERADO POR EL COBRO DE ESTAMPILLAS Y CONTRIBUCIONES EN LA CONTRATACIÓN PÚBLICA, DEL MUNICIPIO DE AGUACHICA, CESAR, PERIODO 2017-2021",
+   "anio": "2021",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TRIBUTOS A CARGO DE LAS EMPRESAS DE AGUACHICA, CESAR, SEGÚN CLASIFICACIÓN DE ACTIVIDADES ECONÓMICAS- CIIU",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CLASIFICACIÓN Y COSTOS DE RESIDUOS GENERADOS EN LA PLAZA DE MERCADO PÚBLICO DE AGUACHICA-CESAR",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS-ECO Sistemas, Tecnológicos, Agroindustriales y Ambientales “La ingeniería en la educación 4.0”"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Sobretasa a la gasolina: condiciones y variables determinantes en su recaudo",
+   "anio": "2021",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "IMPACTO SOCIOECONÓMICO DEL NO PAGO DEL IMPUESTO DE INDUSTRIA Y COMERCIO GENERADO POR TENDEROS EN AGUACHICA, CESAR",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Ricardo Jesus Guerrero Diaz, Liliana Maria Casteblanco Martinez, Jose Gregorio Jorge Garcia, Jhon Jairo Mena Rios",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SOFTWARE ACADEMICO PARA GESTIONAR LA LIQUIDACIÓN, CARGA ACADÉMICA Y CERTIFICACIÓN DE DOCENTE EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Ricardo Jesus Guerrero Diaz, Miguel Alberto Rincon Pinzon, Andres Camilo Quintero Uribe, Dairo Jose Portillo Trillos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia en el recaudo de los impuestos establecidos en el estatuto de rentas en el municipio de Aguachica Cesar",
+   "anio": "2020",
+   "medio": "Maestría En Ciencias Contables · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS COSTO-BENEFICIO DE LA GENERACION DE RESIDUOS EN EL MERCADO PUBLICO DE AGUACHICA - CESAR.",
+   "anio": "2020",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO FISCAL POR LA APLICACION O NO DEL INCENTIVO DE LA ECONOMIA NARANJA EN LAS EMPRESAS EN EL SUR DEL CESAR",
+   "anio": "2020",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ECONOMÍA NARANJA: DIAGNÓSTICO FISCAL DE SU APLICACIÓN POR PARTE DE LAS EMPRESAS DEL SUR DEL CESAR",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Software para gestionar la liquidación, carga académica y certificación de docente en la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPACTO SOCIECONÓMICO DEL NO PAGO DEL IMPUESTO DE INDUSTRIA Y COMERCIO GENERADO POR LOS COMERCIANTES MINORISTAS TIPO TENDEROS EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LA CARGA TRIBUTARIA DE LAS EMPRESAS DE AGUACHICA, CESAR",
+   "anio": "2019",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sobretasa a la Gasolina: Condiciones y variables determinantes en su recaudo",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DE LA CARGA TRIBUTARIA DE LAS EMPRESAS DE AGUACHICA, CESAR, DE ACUERDO A LAS CLASIFICACIÓN DE ACTIVIDADES ECONÓMICAS SEÑALADAS EN LA RESOLUCIÓN 0139 DE 2012- DIAN",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "CONTABILIDAD, IMPUESTOS, FINANZAS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Impuesto Predial: Análisis de los elementos esenciales para su cobro",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "IMPUESTO PREDIAL: ANÁLISIS DE LOS ELEMENTOS ESENCIALES PARA SU COBRO",
+   "anio": "2018",
+   "medio": "Temas transversales de las ciencias administrativas, contables y económicas",
+   "autores": "Ricardo Jesus Guerrero Diaz, Hugo Fernando Noriega Quintana",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EFECTOS EN LA DETERMINACION DEL IMPUESTO SOBRE LAS RENTAS DE TRABAJO POR EL AÑO GRAVABLE 2017 PARA LAS PERSONAS NATURALES",
+   "anio": "2018",
+   "medio": "CONTABILIDAD IMPUESTO FINANZAS",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "OBLIGADO A DECLARAR RENTA POR EL AÑO GRAVABLE 2017?",
+   "anio": "2018",
+   "medio": "Nexo Universitario",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LA APLICABILIDAD NORMATIVA EN RETENCION EN LA FUENTE SOBRE RENTAS DE TRABAJO PARA PERSONAS NATURALES EN ENTIDADES ADSCRITAS EN EL MUNICIPIO DE AGUACHICA, CESAR.",
+   "anio": "2017",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "CONTABILIDAD, IMPUESTOS, FINANZAS",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DE LA APLICABILIDAD NORMATIVA EN RETENCION EN LA FUENTE SOBRE RENTAS DE TRABAJO PARA PERSONAS NATURALES EN ENTIDADES ADSCRITAS EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2017",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "JORNADA DE INVESTIGACION: LA INVESTIGACION COMO INCLUSION PARA LA PAZ Y DESARROLLO SOSTENIBLE- ISBN 978-958-8409-99-3"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "BENEFICIOS Y OBLIGACIONES PARA ASALARIADOS Y TRABAJADORES INDEPENDIENTES EN MATERIA DE RETENCION EN LA FUENTE",
+   "anio": "2017",
+   "medio": "CONTABILIDAD IMPUESTO FINANZAS",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "SOBRETASA A LA GASOLINA: COMPORTAMIENTO E IMPORTANCIA DE SU RECAUDO",
+   "anio": "2017",
+   "medio": "Upciencia",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "IMPUESTO TERRITORIALES: CAMBIOS CON LA REFORMA TRIBUTARIA",
+   "anio": "2017",
+   "medio": "Nexo Universitario",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO PARA LA ADOPCION DE TARIFA DIFERENCIAL EN EL COBRO DE LA SOBRETASA A LA GASOLINA, EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION Y EXTENSIÓN Denominado: POLÍTICA DE EXTENSIÓN Y EL SECTOR PRODUCTIVO PARA EL DESARROLLO DE LA PAZ EN COLOMBIA. ISBN 978-958-46-9262-7"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTUDIO PARA LA ADOPCION DE TARIFA DIFERENCIAL EN EL COBRO DE LA SOBRETASA A LA GASOLINA, EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2016",
+   "medio": "CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO PARA LA ADOPCION DE TARIFA DIFERENCIAL EN EL COBRO DE LA SOBRETASA A LA GASOLINA, EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "CONTABILIDAD, IMPUESTOS, FINANZAS",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Impuesto predial: Factores que afectan su recaudo / Property tax: factors affecting its collection",
+   "anio": "2015",
+   "medio": "Economicas Cuc",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "10.17981/econcuc.36.1.2015.25",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "GUIA ILUSTRATIVA DEL IMPUESTO SOBRE LA RENTA PARA LA EQUIDAD-CREE",
+   "anio": "2015",
+   "medio": "CONTABILIDAD IMPUESTO FINANZAS",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "CALCULO DE INTERESES MORATORIOS: CRITERIO DIAN FRENTE A CONCEPTOS FINANCIEROS",
+   "anio": "2015",
+   "medio": "CONTABILIDAD IMPUESTO FINANZAS",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "GUIA DIDACTICA SOBRE LA CATEGORIZACION DEL RIESGO DE LAS EMPRESAS SOCIALES DEL ESTADO",
+   "anio": "2015",
+   "medio": "CONTABILIDAD IMPUESTO FINANZAS",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DE LOS FACTORES QUE CONDUCEN A QUE LOS HOSPITALES DE PRIMER NIVEL EN EL SUR DEL CESAR SEAN CATEGORIZADOS EN RIESGO ALTO POR EL MINISTERIO DE SALUD Y PROTECCION SOCIAL",
+   "anio": "2014",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO FISCAL Y LABORAL POR LA APLICACIÓN DEL IMPUESTO SOBRE LA RENTA PARA LA EQUIDAD-CREE, EN LAS EMPRESAS DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2014",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS CONTABLE Y FISCAL DEL SECTOR EXPENDEDOR DE CARNE BOVINA DE LA PLAZA DE MERCADO PÚBLICO DE AGUACHICA, CESAR.",
+   "anio": "2014",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACION DE ESTRATEGIAS PARA LA PROMOCION DE LA CULTURA TRIBUTARIA Y CONTABLE PARA EL SECTOR COMERCIAL EN EL MUNICIPIO DE LA GLORIA CESAR",
+   "anio": "2014",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ACTUALIZACION CATASTRAL, BENEFICIO O PERJUCIO",
+   "anio": "2014",
+   "medio": "Nexo Universitario",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA DE MEJORAMIENTO PARA LA RECAUDACION DEL IMPUESTO PREDIAL UNIFICADO EN EL MUNICIPIO DE MORALES BOLIVAR.",
+   "anio": "2013",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL DESEMPEÑO PROFESIONAL DEL CONTADOR PUBLICO EGRESADO DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2013",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIAGNOSTICO DE FACTORES QUE CONLLEVAN AL INCUMPLIMIENTO EN EL PAGO DEL IMPUESTO PREDIAL EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2013",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IV JORNADA DE INVESTIGACION III ENCUENTRO UNIVERSIDAD EMPRESA,JORNADA FACE CIENCIA EMPRENDIMIENTO Y TECNOLOGIA ISSN 2346-318X"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "DIAGNOSTICO DE FACTORES QUE CONLLEVAN AL INCUMPLIMIENTO EN EL PAGO DEL IMPUESTO PREDIAL EN AGUACHICA, CESAR",
+   "anio": "2013",
+   "medio": "CIENCIA,EMPRENDIMIENTO Y TECNOLOGIA",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "BENEFICIOS Y OBLIGACIONES PARA ASALARIADOS Y TRABAJADORES INDEPENDIENTES EN MATERIA DE RETENCION EN LA FUENTE",
+   "anio": "2013",
+   "medio": "Nexo Universitario",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III JORNADA DE INVESTIGACION, II ENCUENTRO UNIVERSIDAD EMPRESA, I JORNADA FACE Y IV ENCUENTRO EGRESADOS \" AVANZAMOS: POR LA INNOVACION & INVESTIGACION\" ISBN 978-958-8409-24-5",
+   "anio": "2012",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "LA UNIVERSIDAD EN CIFRAS",
+   "anio": "2012",
+   "medio": "Nexo Universitario",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL IMPACTO SOCIECONÓMICO POR LA EVASIÓN DEL IMPUESTO PREDIAL UNIFICADO EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2011",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I SIMPOSIO DE TRIBUTACION Y POLITICA FISCAL",
+   "anio": "2011",
+   "medio": "Medellín · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "INCIDENCIA SOBRE EL RECAUDO DEL IMPUESTO PREDIAL UNIFICADO POR LA NO FORMACIÓN Y ACTUALIZACIÓN CATASTRAL OPORTUNA",
+   "anio": "2011",
+   "medio": "Upciencia",
+   "autores": "Ricardo Jesus Guerrero Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "UPCIENCIA EDICION 1",
+   "anio": "2011",
+   "medio": "UNIVERSIDAD POPULAR DELCESAR",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

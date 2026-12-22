@@ -1,0 +1,53 @@
+{
+ "nombre": ["Luis Fernando López Uribe"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=sVaCbNwAAAAJ&hl=es&authuser=2",
+   "red": "Google Scholar"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN GERENCIA DE PROYECTOS",
+   "institucion": "CORPORACIÓN UNIVERSITARIA MINUTO DE DIOS - UNIMINUTO",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingeniería mecánica",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER - OCAÑA",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Técnico - nivel medio",
+   "titulo": "Operaciones comerciales y financieras",
+   "institucion": "COLEGIO GUILLERMO LEON VALENCIA DE AGUACHICA",
+   "anio": "2014"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Uso de drones y aplicaciones móviles como modelo estratégico para la productividad, sostenibilidad y equidad agrícola",
+   "anio": "2025",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Luis Fernando Lopez Uribe",
+   "doi": "10.69821/REMUVAC.v2i2.279",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design of a mechanical pedal valve to improve the use of water in plumbing systems",
+   "anio": "2021",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Luis Fernando Lopez Uribe",
+   "doi": "10.1088/1742-6596/2118",
+   "evento": ""
+  }
+ ]
+}

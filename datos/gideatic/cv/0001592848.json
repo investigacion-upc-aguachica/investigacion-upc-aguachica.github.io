@@ -1,0 +1,398 @@
+{
+ "nombre": ["Calletana Lopez Baleta"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=7Ps16EEAAAAJ&hl=es&oi=ao",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Lopez-Calletana?ev=hdr_xprf",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/calletana-l%C3%B3pez-baleta-b77222188/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-2220-1199",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN INGENIERÍA DE SOFTWARE",
+   "institucion": "UNIVERSIDAD DE LOS ANDES",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN GESTIÓN DE LA TECNOLOGÍA EDUCATIVA",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "GESTIÓN Y SEGURIDAD DE BASES DE DATOS",
+   "institucion": "SENA",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN INGENIERÍA DE SOFTWARE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN TIC PARA EL DISEÑO DE ESTRATEGIAS DIDÁCTICAS EN EDUCACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2010"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "ANÁLISIS Y PROGRAMACIÓN DE COMPUTADORES",
+   "institucion": "INTITUTO NACIONAL CENTRO DE SISTEMAS",
+   "anio": "2004"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "ENSAMBLE Y MANTENIMIENTO DE COMPUTADORES",
+   "institucion": "INTITUTO NACIONAL CENTRO DE SISTEMAS",
+   "anio": "2004"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "COLEGIO DEPARTAMENTAL MIXTO DE SEGUNDA ENSEÑANZA AGROPECUARIO Y MINERO",
+   "anio": "2001"
+  }
+ ],
+ "lineas": ["Ingeniería de Software", "Automatización y Control", "Telemática"],
+ "reconocimientos": ["CERTIFICADO DE EXCELENCIA DOCENTE,Ministerio De Educación Nacional - Mineducación - Junio de 2015", "Mejor Ponencia Internacional,CORPORACIÓN UNIVERSITARIA MINUTO DE DIOS - UNIMINUTO - Octubre de 2024", "Participación a Conferencia Semana Estatal de Ciencia y Tecnología, Veracruz 2023,Instituto Tecnológico Superior de Perote - Octubre de 2023"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aplicación móvil con inteligencia artificial para el reporte directo de incidentes urbanos entre ciudadano-autoridad en Aguachica-Cesar",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Ilder Alberto Gutierrez Beleno, Calletana Lopez Baleta, Karla Andrea Martinez Rios, Xiomara Daniela Gonzalez Mendoza",
+   "doi": "10.69821/REMUVAC.v3i1.302",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aplicación web con inteligencia artificial (ia) para el programa de orientación vocacional y adaptación universitaria (povau) en la universidad popular del cesar seccional aguachica",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Calletana Lopez Baleta, Ivan Antonio Suarez Villalba, Dairon Rueda Claro, Jesus Ramon Toscano Navia",
+   "doi": "10.61799/2216-0388.2019",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Semillero Ape-TIC “Aprendizaje mediado por TIC”",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "AUGMENTED REALITY: A TOOL THAT ENCOURAGES TEACHING-LEARNING",
+   "anio": "2024",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Calletana Lopez Baleta",
+   "doi": "10.24857/rgsa.v18n11-153",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Aplicación web con inteligencia artificial (IA) para el Programa de Orientación Vocacional y Adaptación Universitaria (POVAU) en la Universidad Popular del Cesar seccional Aguachica.",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Argüil: Relación móvil en realidad aumentada (AR), un cambio inherente de la tecnología para el comercio ecológico (eco-commerce) en el bosque del Agüil de Aguachica Cesar",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Nacional de Semilleros y joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicación móvil con reconocimiento de imágenes mediante inteligencia artificial (IA) y realidad aumentada (AR) para el control del phishing",
+   "anio": "2023",
+   "medio": "Perote · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Semana Estatal de Ciencia y Tecnología Veracruz 2023 \"Dialogando por la paz, la ciencia nos une\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ChamiloCiences como estrategia didáctica para facilitar el desarrollo de habilidades científicas y el pensamiento creativo en los estudiantes del grado noveno",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congreso internacionl \"Tendencias en la investigación Universitaria, una visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ChamiloCiences una herramienta didáctica para facilitar el desarrollo de las habilidades científicas y el pensamiento creativo en los estudiantes de grado noveno",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Calletana Lopez Baleta",
+   "doi": "10.61799/2216-0388.1350",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo e implementación de un repositorio para los proyectos de grado de los programas de la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2021",
+   "medio": "Ingenieria de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SISTEMA DE GESTIÓN DE CONTENIDOS DE APRENDIZAJE PARA LA ADMINISTRACIÓN, CONTROL Y PUBLICACIÓN DE RECURSOS EDUCATIVOS DIGITALES DEL PROGRAMA INGENIERÍA DE SISTEMAS EN LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2021",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aplicación web como herramienta didáctica para la orientación vocacional y el manejo de la deserción temprana en la Universidad Popular del Cesar seccional Aguachica",
+   "anio": "2021",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Semillero Ape-TIC “Aprendizaje mediado por TIC”",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN OBJETO VIRTUAL DE APRENDIZAJE (OVA) COMO ESTRATEGIA PARA LA ENSEÑANZA DE INTEGRALES EN LA ASIGNATURA CÁLCULO II PARA LOS ESTUDIANTES DE SEGUNDO SEMESTRE DEL PROGRAMA DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2020",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APLICACIÓN WEB CON REPORTES ESTADÍSTICOS DE LOS PROCESOS DE LA DIVISIÓN DE BIENESTAR INSTITUCIONAL DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2020",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicación web como herramienta para la gestión de procesos estadísticos en la división de Bienestar Institucional. caso de estudio: Universidad Popular del Cesar, seccional Aguachica",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Congreso Internacional virtual de investigadores LASIRC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La realidad aumentada: una herramienta que incentiva la enseñanza-aprendizaje",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Congreso Internacional virtual de investigadores LASIRC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sistema de gestión de contenidos de aprendizaje: una herramienta para la administración de recursos educativos digitales",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Congreso Internacional virtual de investigadores LASIRC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El objeto virtual de aprendizaje: una estrategia para la enseñanza del cálculo integral",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "2do Congreso Internacional virtual de investigadores LASIRC"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Learning mediated by technologies of information and communication at the basic, secondary and high-level education institutes",
+   "anio": "2020",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Calletana Lopez Baleta, Jaime Manuel Perez Gutierrez, Miguel Alberto Rincon Pinzon",
+   "doi": "10.1088/1742-6596/1513/1/012015",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "APLICACIÓN WEB COMO HERRAMIENTA PARA LA GESTIÓN DE PROCESOS ESTADÍSTICOS EN LA DIVISIÓN DE BIENESTAR INSTITUCIONAL. CASO DE ESTUDIO: UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Calletana Lopez Baleta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "LA REALIDAD AUMENTADA: UNA HERRAMIENTA QUE INCENTIVA LA ENSEÑANZA-APRENDIZAJE",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Calletana Lopez Baleta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "SISTEMA DE GESTIÓN DE CONTENIDOS DE APRENDIZAJE: UNA HERRAMIENTA PARA LA ADMINISTRACIÓN DE RECURSOS EDUCATIVOS DIGITALES",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Calletana Lopez Baleta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "El objeto virtual de aprendizaje: una estrategia para la enseñanza del cálculo integral",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Calletana Lopez Baleta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "\"OVES\" aplicación web para la orientación vocacional en la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La realidad aumentada como herramienta educativa",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OVAS como estrategias de aprendizaje",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE OVAS EN ÁREAS CON BAJO RENDIMIENTO ACADÉMICO EN LOS PROGRAMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CIINATIC 2019-Congreso Internacional en Innovación y apropiación de las tecnologías de la información y las comunicaciones"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DEL APRENDIZAJE MEDIADO POR TIC A NIVEL DE LA EDUCACIÓN BÁSICA, SECUNDARIA Y MEDIA EN LAS INSTITUCIONES EDUCATIVAS DE AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CIINATIC 2019-Congreso Internacional en Innovación y apropiación de las tecnologías de la información y las comunicaciones"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "La realidad aumentada como herramienta educativa",
+   "anio": "2019",
+   "medio": "la investigación aplicada al desarrollo agroindustrial, al medio ambiente y la apropiación de las tecnologías de la información y la comunicación",
+   "autores": "Calletana Lopez Baleta, Laura Fernanda Garcia Molina, Jaime Manuel Perez Gutierrez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "OVAs como herramientas de aprendizaje",
+   "anio": "2019",
+   "medio": "la investigación aplicada al desarrollo agroindustrial, al medio ambiente y la apropiación de las tecnologías de la información y la comunicación",
+   "autores": "Calletana Lopez Baleta, Mayerly Vaca Sanguino, Daniel Camilo Bernal Macea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL APRENDIZAJE MEDIADO POR TIC, UNA TRANSVERSALIDAD EDUCATIVA",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Semillero Ape-TIC “Aprendizaje mediado por TIC”",
+   "anio": "2018",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "El aprendizaje mediado por TIC, una transversalidad educativa",
+   "anio": "2018",
+   "medio": "Memorias I Encuentro Internacional de Investigación en Ingenierías",
+   "autores": "Calletana Lopez Baleta, Laura Fernanda Garcia Molina, Jaime Manuel Perez Gutierrez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "LLUDIC: HERRAMIENTA TECNOLÓGICA PARA EL FORTALECIMIENTO DE LAS CAPACIDADES COGNITIVAS DIRIGIDA A ESTUDIANTES DE INSTITUCIONES EDUCATIVAS PÚBLICAS EN AGUACHICA, CESAR",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

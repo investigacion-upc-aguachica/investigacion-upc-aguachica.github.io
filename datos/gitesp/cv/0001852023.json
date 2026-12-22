@@ -1,0 +1,248 @@
+{
+ "nombre": ["Yerly Cristancho Portillo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?view_op=new_articles&hl=es&imq=YERLY+CRISTANCHO+PORTILLO#",
+   "red": "Google Scholar"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN TECNOLOGIAS DIGITALES APLICADAS A LA EDUCACION",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN APLICACION DE TIC PARA LA ENSEÑANZA",
+   "institucion": "Universidad De Santander - Campus Bucaramanga",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "COMUNICACION SOCIAL",
+   "institucion": "UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2009"
+  }
+ ],
+ "lineas": ["Gestión TIC", "Industria 4.0"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGÍA DIDÁCTICA MEDIADA POR LAS TIC PARA EL DESARROLLO DEL PENSAMIENTO COMPUTACIONAL EN ESTUDIANTES DE EDUCACIÓN MEDIA DE AGUACHICA, CESAR",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PENSAMIENTO COMPUTACIONAL: FUNDAMENTOS PARA UNA MEDIACIÓN DOCENTE ORIENTADA AL APRENDIZAJE SIGNIFICATIVO EN LOS ESTUDIANTES DE PRIMARIA",
+   "anio": "2026",
+   "medio": "Junín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO BINACIONAL DE METODOLOGÍA E INVESTIGACIÓN EDUCATIVA: DESARROLLO DE PROYECTOS DE INVESTIGACIÓN A NIVEL DE MAESTRÍA, DOCTORADO Y POSTDOCTORADO EN EDUCACIÓN"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE LA IMPLEMENTACIÓN DE UN OBJETO VIRTUAL DE APRENDIZAJE EN MOODLE PARA INGLÉS",
+   "anio": "2026",
+   "medio": "Revista Temario Científico",
+   "autores": "Yerly Cristancho Portillo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración del aprendizaje basado en problemas desde la perspectiva de los docentes en la Media Técnica",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII CONGRESO INTERNACIONAL:Tendencias en la Investigación Universitaria, una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III CONGRESO BINACIONAL DE INVESTIGACIÓN EDUCATIVA : EDUCACIÓN Y DESARROLLO SOCIAL",
+   "anio": "2025",
+   "medio": "Bucaramanga · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INNOVACIÓN EN LA EDUCACIÓN COLOMBIANA: TRANSFORMANDO LA PRÁCTICA PEDAGÓGICA PARA EL CAMBIO SOCIAL",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías II Jornada de Investigación de Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valoración del aprendizaje basado en problemas desde la perspectiva de los docentes en la media técnica",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Yerly Cristancho Portillo",
+   "doi": "10.61799/2216-0388.2008",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Modelo de responsabilidad social para instituciones de educación superior",
+   "anio": "2025",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Yerly Cristancho Portillo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Principio de Autonomía Universitaria a la Luz del Registro Calificado",
+   "anio": "2025",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Yerly Cristancho Portillo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROPUESTA PARA EL DISEÑO DE UN OBJETO VIRTUAL DE APRENDIZAJE EN MOODLE PARA INGLÉS EN LA UNIVERSIDAD POPULAR DEL CESAR, AGUACHICA",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional: Tendencias en la Investigación Universitaria una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CONGRESO INTERNACIONAL DE POSGRADO",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EDUCACIÓN VIRTUAL EN ROBÓTICA: IMPLEMENTACIÓN DE STEAM, SCRATCH Y ARDUINO PARA EL PENSAMIENTO COMPUTACIONAL EN BACHILLERATO – ,",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional: Tendencias en la Investigación Universitaria una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA: UNA VISIÓN DESDE LATINOAMÉRICA",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CONGRESO INTERNACIONAL DE POSGRADO-TENDENCIAS EMERGENTES EN LA GESTIÓN ACADÉMICA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Educación virtual en robótica: implementación de steam, scratch y arduino para el pensamiento computacional en bachillerato",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Yerly Cristancho Portillo",
+   "doi": "10.61799/2216-0388.1718",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis demográfico del egresado de ingeniería de sistemas y su impacto en el desarrollo empresarial",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA, UNA VISIÓN DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DE LAS CONDICIONES DEMOGRÁFICAS DEL EGRESADO DE INGENIERIA DE SISTEMAS Y SU IMPACTO EN EL DESARROLLOEMPRESARIAL",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMERICA \""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis demográfico del egresado de ingeniería de sistemas y su impacto en el desarrollo empresarial",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Yerly Cristancho Portillo",
+   "doi": "10.61799/2216-0388.1354",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACION DEL NIVEL DE PERCEPCIÓN DE LOS CONSUMIDORES EN EL MUNICIPIO DE AGUACHICA, CESAR, FRENTE A SUS ADQUISICIONES MEDIADAS POR LAS TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIÓN (TIC)",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "VALIDACIÓN DE LA PARADOJA DE EASTERLIN EN COLOMBIA PARA EL PERIODO",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yerly Cristancho Portillo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Herramientas TIC en el campo pedagógico para el desarrollo de competencias ingenieriles desde la educación media",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yerly Cristancho Portillo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA ROBÓTICA EDUCATIVA INTEGRANDO EL MODELO STEAM CON SCRATCH Y ARDUINO PARA DESARROLLAR EL PENSAMIENTO COMPUTACIONAL EN NOVENO GRADO",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERIAS"
+  }
+ ]
+}

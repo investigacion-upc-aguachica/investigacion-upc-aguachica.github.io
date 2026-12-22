@@ -1,0 +1,735 @@
+{
+ "nombre": ["Darwin Navarro Pino"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Educación,",
+   "institucion": "Universidad Pedagógica Experimental Libertador - Instituto Pedagógico Gervasio Rubio",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN GESTION DE PROYECTOS INFORMATICOS",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialista en Practica Docente Universitaria",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN TELECOMUNICACIONES",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2005"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA ELECTRONICA",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2001"
+  }
+ ],
+ "lineas": ["Desarrollo y Aplicacion de Tecnologias de la Informacion y la Comunicacion", "Telecomunicacion e Informatica", "Telemática"],
+ "reconocimientos": ["Instructor Years of Service,Cisco Networking Academy - Diciembre de 2018", "instructor de nivel avanzado,Cisco Networking Academy - Diciembre de 2018", "Por su labor en la categorización del grupo de investigación GIDEATIC, ante Colciencias,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2010"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PLATAFORMA WEB PARA CUMPLIR NORMATIVAS DEL SISTEMA EDUCATIVO COLOMBIANO EN LA ADMINISTRACIÓN ACADÉMICA DE ESTABLECIMIENTOS OFICIALES EN AGUACHICA - CESAR",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional de Tendencias en la Investigación Universitaria, Una Visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Tecnologías y herramientas del internet de las cosas (IoT) para el desarrollo de prototipos de entornos cotidianos",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Juan Sebastian Badillo Rincon, Sebastyan Enrique Pineda Aguilera, Miguel David Portillo Padilla, Darwin Navarro Pino",
+   "doi": "10.24054/rcta.v2i44.3020",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis Curricular para el Diseño de un Proyecto Formativo Orientado al Aprendizaje de Circuitos Eléctricos",
+   "anio": "2024",
+   "medio": "Revista Docentes 2.0",
+   "autores": "Darwin Navarro Pino, Jhon Elier Arango Trillos, Esther Aguilar Carrillo, Yovanni Alexander Ruiz Morales",
+   "doi": "10.37843/rted.v17i1.474",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Analysis of Ipv6 Adoption in the Last Seven Year: A Systematic Mapping",
+   "anio": "2024",
+   "medio": "Communications in Computer and Information Science",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseños para la reestructuración de la red telemática de la Universidad Popular del Cesar seccional Aguachica.",
+   "anio": "2023",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“Modelo de gestión de ti para el apoyo en los procesos de tecnología de la información en PYMES de Aguachica ” Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TECNOLOGÍAS Y HERRAMIENTAS DEL INTERNET DE LAS COSAS (IoT) PARA EL DESARROLLO DE PROTOTIPOS DE ENTORNOS COTIDIANOS",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones CIINATIC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis demográfico del egresado de ingeniería de sistemas y su impacto en el desarrollo empresarial",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA, UNA VISIÓN DESDE LATINOAMERICA\"."
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis demográfico del egresado de ingeniería de sistemas y su impacto en el desarrollo empresarial",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Katerine Beleno Caselles, Yerly Cristancho Portillo, Darwin Navarro Pino, Cesar Augusto Ramos Pineda",
+   "doi": "10.61799/2216-0388.1354",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo de gestión de TIC para el apoyo en los procesos de tecnología de la información en PYMES de Aguachica, Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Darwin Navarro Pino, Luis Octavio Ramirez Orellano, Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de la estructura de la red telemática para la institución educativa promoción social del municipio de gamarra, Cesar",
+   "anio": "2022",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "PROTOTIPO IOT PARA MONITOREAR VARIABLES AGROAMBIENTALESDETERMINANTESENLA PRODUCTIVIDAD DE FINCAS AGROPECUARIAS",
+   "anio": "2022",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Darwin Navarro Pino, Luis Octavio Ramirez Orellano, Jhon Elier Arango Trillos, Miguel Alberto Rincon Pinzon",
+   "doi": "10.24054/rcta.v1i39.1415",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROTOTIPO DE SIRENA AUTOMATIZADA UTILIZANDO TECNOLOGÍAS INTERNET DE LAS COSAS (IOT)",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Darwin Navarro Pino, Sebastyan Enrique Pineda Aguilera, Juan Sebastian Badillo Rincon, Miguel David Portillo Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Prototipo de sirena automatizada utilizando tecnologías Internet de las Cosas (IoT) como estrategia para optimizar el cumplimiento de la jornada escolar en instituciones educativas.",
+   "anio": "2022",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de una plataforma web para la gestión de los trabajos de grado del programa de ingeniería de sistemas para la Universidad Popular del Cesar seccional Aguachica",
+   "anio": "2021",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de la estructura de la red telemática para la Institución educativa Santa Teresa de Puerto Patiño.",
+   "anio": "2021",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "SISTEMA IOT PARA EL MONITOREO DE VARIABLES FÍSICAS AGROAMBIENTALES DETERMINANTES EN LA PRODUCCIÓN AGROPECUARIA",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Darwin Navarro Pino, Miguel Alberto Rincon Pinzon, Luis Octavio Ramirez Orellano, Didier Fernando Guerrero Sumalave, Jhon Elier Arango Trillos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Reestructuración de la red inalámbrica wi-fi en la Institución Educativa Técnica Agropecuario San Antonio del municipio de Regidor Sur de Bolívar, para aumentar la cobertura y acceso al servicio de internet",
+   "anio": "2020",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Guía para la implementación de redes telemáticas en instituciones educativas públicas de Colombia.",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional de Innovación y Apropiación de las Tecnología de la Información y las comunicaciones - CIINATIC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Utilización de una herramienta de software libre (PFSENSE), para integrar la administración del tráfico de redes Telemáticas.",
+   "anio": "2020",
+   "medio": "Perote · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Congreso Internacional en Informática y Ciencias de la Computación"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Modelo para la implementación de la infraestructura de red LAN en instituciones educativas públicas de Colombia, que le permitan el uso eficiente de todos los equipos informáticos.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Guía para implementar la infraestructura de red de área local en instituciones educativas públicas de Colombia.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Darwin Navarro Pino, Andres Felipe Gamboa Torres, Daiber Pedraza Umana",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Prototipo De Finca Inteligente Utilizando Tecnologías Iot Como Estrategia Para Mejorar La Productividad Agropecuaria",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · Desde 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "CCNA modulos 1,2,3 y4",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plataforma Web para ayudar al cumplimiento de la normativa y los lineamientos del sistema educativo colombiano en los procesos de administración académica de los establecimientos educativos colombiano de nivel básica primaria, secundaria y media técnica de Aguachica Cesar.",
+   "anio": "2019",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Desarrollo de una plataforma web que ayude al cumplimiento de la normativa y los lineamientos del sistema de educación colombiano en los procesos de administración académica de los establecimientos de formación de caracter oficial en los niveles preescolar, básica primaria, secundaria y media...",
+   "anio": "2019",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Darwin Navarro Pino, Jose Daniel Perez Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Modelo para la implementación de la infraestructura de red LAN en instituciones educativas públicas de Colombia, que le permitan el uso eficiente de todos los equipos informáticos.",
+   "anio": "2019",
+   "medio": "Investigación, desarrollo e Innovación · 2019–2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "CCNA modulos 1,2,3 y4",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Investigación, la Ciencia y la Tecnología Como Ejes Fundamentales para la Transformación Social y el Desarrollo de las Competencias del Siglo XXI",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1ER ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Creación de cursos virtuales: Una experiencia para apoyar el desarrollo curricular de la asignatura Especialidad Electronica",
+   "anio": "2018",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación del Cableado Estructurado, Configuración de Equipos Activos y Servidores de Gestión de Red para el Colegio Bilingüe Los Ángeles en el Municipio de Aguachica-Cesar",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "CCNA modulos 1,2,3 y4",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un Aplicativo Web Help Desk para apoyar la gestión de soporte técnico en el área de informática y de telecomunicaciones de la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2017",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelo para la implementación de la infraestructura de red LAN en instituciones educativas públicas de Colombia, que le permitan el uso eficiente de todos los equipos informáticos.",
+   "anio": "2017",
+   "medio": "Valledupar · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Encuentro Departamental de Semilleros de Investigación"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación de los cursos virtuales para apoyar el desarrollo curricular de la asignatura de la especialidad de electrónica de los grados décimo y undécimo de la Institución Educativa Técnico Industrial Laureano Gómez Castro de Aguachica Cesar.",
+   "anio": "2017",
+   "medio": "Extensión y responsabilidad social CTI · 2017–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación de la infraestructura de la red LAN para la Institución Educativa Técnico Industrial Laureano Gómez Castro.",
+   "anio": "2016",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Actualización Y Migración Del Aula Virtual De La Universidad Popular Del Cesar Seccional Aguachica.",
+   "anio": "2016",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implicaciones y transformaciones que surgen durante el desarrollo de un curso nivel 1 para la enseñanza del Inglés bajo los parámetros del enfoque comunicativo en la enseñanza de los idiomas con la inclusión de la plataforma Moodle",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación de un laboratorio portátil de electrónica análoga como herramienta pedagógica para la enseñanza de la electrodinámica en los estudiantes del grado undécimo de la Institución Educativa San Miguel del municipio de Aguachica en el Departamento del Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Marco de referencia para la planificación, seguimiento y evaluación del impacto de los proyectos de incorporación de TIC en los procesos educativos de instituciones de educación superior. Caso de estudio: Universidad Popular del Cesar Sede Aguachica",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Uso de las TIC en las aulas de la UPC Seccional Aguachica",
+   "anio": "2013",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "plataforma web para gestionar los procesos administrativos y académicos del Institución Técnica Industrial Laureano Castro Gómez",
+   "anio": "2013",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Curso Virtual; Diseño y desarrollo curricular en ambientes virtuales de aprendizaje",
+   "anio": "2013",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación de la plataforma web para gestionar los procesos administrativos y académicos del Institución Técnica Industrial Laureano Castro Gómez en el municipio de Aguachica cesar.",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño e implementación de un curso elearning para apoyar a los docentes en los procesos de producción de ovas y cursos para el aula virtual de la universidad popular del Cesar seccional Aguachica.",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación de un curso e-learning para apoyar a los docentes en los procesos de producción de OVAs y cursos para el aula virtual de la Universidad Popular del Cesar Seccional Aguachica.",
+   "anio": "2012",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Impacto de la utilizacion de las plataforma de administracion de aprendizaje y gestion administrativa academica para el cumplimiento de las disposiciones normativas curriculares en las instituciones educativas de basica secundaria y media tecnica",
+   "anio": "2012",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Jornada de investigacion"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IX JORNADA INGENIERIAS UPC SECCIONAL AGUACHICA",
+   "anio": "2012",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Plataforma de gestion academica y administrativa para colegios de nivel basica primaria, secundaria y media tecnica",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de la plataforma web para organizar los procesos administrativos y académicos en la Institución Educativa Técnica industrial “Laureano Gómez Castro” en el Municipio de Aguachica Cesar",
+   "anio": "2011",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII JORNADA DE INGENIERIAS UPC SECCIONAL AGUACHICA",
+   "anio": "2011",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Curso e-learning Catedra Upecista",
+   "anio": "2011",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Impacto de la utilización de las plataformas de administración de aprendizaje, y de gestión administrativa académica para el cumplimiento de las disposiciones normativas curriculares en las instituciones educativas de básica secundaria y media técnica.",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · Desde 2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación de la asignatura cátedra upecista i de la universidad popular del cesar, seccional aguachica, en el ambiente virtual de aprendizaje moodle.",
+   "anio": "2010",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio Técnico Y Presupuestal Para La Implementación De La Red Inalámbrica Wi-Fi Que Apoyará La Estrategia De Territorios Digitales Para El Proyecto Aguachica Digital",
+   "anio": "2010",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diplomado En Incorporacion De Las Tic En Las Practicas Docentes",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII JORNADA DE INGENIERIAS UPC SECCIONAL AGUACHICA",
+   "anio": "2010",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Curso e-learning En Incorporacion De Las Tic En Las Practicas Docentes",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Implementacion de la plataforma de administracion de aprendizaje en la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Darwin Navarro Pino, Jean Carlos Gomez Alvernia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Estrategia para la incorporación de las TIC´s en las prácticas docentes de la Universidad Popular del Cesar Seccional Aguachica.",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI JORNADA DE INGENIERIAS UPC SECCIONAL AGUACHICA",
+   "anio": "2009",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estrategia para la incorporación de las TIC´s en las practicas docentes de la Universidad Popular del Cesar Seccional Aguachica.",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V JORNADA DE INGENIERIAS UPC SECCIONAL AGUACHICA",
+   "anio": "2008",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Universidad Popular del Cesar a la vanguardia de las nuevas tecnologias de la comunicacion",
+   "anio": "2008",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "IMPLEMENTACIÓN DE UN ESQUEMA DE SEGURIDAD EN LA ACTUAL RED CORPORATIVA DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2008",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño e implemtacion de curso virtual para apuyar la asignatura de redes y telecomunicaciones en la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2008",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X ENCUENTRO NACIONAL Y IV INTERNACIONAL DE SEMILLEROS DE INVESTIGACION",
+   "anio": "2007",
+   "medio": "Barranquilla · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV JORNADA DE INGENIERIAS UPC SECCIONAL AGUACHICA",
+   "anio": "2007",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III JORNADA DE INGENIERIAS UPC SECCIONAL AGUACHICA",
+   "anio": "2006",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Interconectividad Regional",
+   "anio": "2006",
+   "medio": "Investigación, desarrollo e Innovación · 2006–2007",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "“Diseño e implementación de la red de system center”",
+   "anio": "2005",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II JORNADA DE INGENIERIAS UPC SECCIONAL AGUACHICA",
+   "anio": "2005",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROTOTIPO DE SISTEMA CIBERNETICO DE MECANIZADO TRIDIMENCIONAL DE IMAGENES BIDIMENCIONALES ASISTIDO POR COMPUTADORAS",
+   "anio": "2005",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I JORNADA DE INGENIERIAS UPC SECCIONAL AGUACHICA",
+   "anio": "2004",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Segmentacion Logica de la Red de Computadores mediante la utilizacion de VLAN en la Universidad de Pamplona",
+   "anio": "2001",
+   "medio": "",
+   "autores": "Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Semana Tecnica \"Redes Globales de Comunicaciones\"",
+   "anio": "2000",
+   "medio": "Bucaramanga · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Congreso Internacional De Ingenierias Electricas y Electronica",
+   "anio": "2000",
+   "medio": "Bucaramanga · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

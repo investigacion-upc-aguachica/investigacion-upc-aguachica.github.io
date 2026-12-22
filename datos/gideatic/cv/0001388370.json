@@ -1,0 +1,147 @@
+{
+ "nombre": ["Erney Alberto Ramirez Camargo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN GOBIERNO DE TECNOLOGIAS DE LA INFORMACION",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en Auditoria de Sistemas",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER - OCAÑA",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2014"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Tesis Meritoria,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Diciembre de 2024", "Reconocimiento por tesis de Grado Meritoria,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2014"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA SEGURIDAD DE LA INFORMACION COMO PILAR EN EL DESAROLLO EDUCATIVO",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "FESTIVAL LATINOAMERICANO DE INSTALACION DE SOFTWARE LIBRE FLISOL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONGRESO MULTIDISCIPLINARIO DE INNOVACIÓN TECNOLÓGICA Y SUSTENTABILIDAD PARA EL DESARROLLO REGIONAL 2025",
+   "anio": "2025",
+   "medio": "Perote · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CURSO TALLER CIBERSEGURIDAD",
+   "anio": "2025",
+   "medio": "Perote · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CONSTRUCCION DEL PLAN ESTRATEGICO DE TECNOLOGIAS DE LA INFORMACION ALCALDIA MUNICIPAL DE ARENAL SUR DE BOLIVAR ALINEADO A LA POLITICA DE GOBIERNO EN LINEA.",
+   "anio": "2024",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plataforma Web para el apoyo de los procesos de prestación de servicios domiciliarios en el Autoservicio Éxito de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE UN SISTEMA INTEGRAL DE CONTROL DE ASISTENCIA, HORARIOS Y DOCUMENTACIÓN, APOYAR EN LA CONFIGURACIÓN DE LAS POLÍTICAS DE SEGURIDAD Y PROTECCIÓN DE DATOS, MANTENIMIENTOS CORRECTIVOS Y PREVENTIVOS EN REDES Y EQUIPOS DE OFICINA EN LA ALCALDÍA MUNICIPAL DE PAILITAS.",
+   "anio": "2024",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V ENCUENTRO INTERNACIONAL DE INVESTIGACION",
+   "anio": "2024",
+   "medio": "Benito Juárez · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis e implementación de clustering en casos de dengue mediante algoritmo de aprendizaje no supervisado",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Erney Alberto Ramirez Camargo, Lina Marcela Arevalo Vergel, Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez",
+   "doi": "10.24054/rcta.v2i44.3021",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X CONGRESO INERNACIONAL DE INNOVACION Y APROPIACION DE LAS TECNOLOGIAS DE LA INFOMRACION Y COMUNICACION - CINATIC",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN DE SEGURIDAD DE LA INFORMACIÓN (SGSI) BASADO EN LA NORMA ISO 27001 PARA LOS PROCESOS SOPORTADOS EN LA DIRECCIÓN ACADÉMICA, DE LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA, ALINEADO A LA POLÍTICA DE GOBIERNO DIGITAL DEL MINISTERIO DE TECNOLOGÍAS DE LA INFORMACIÓ",
+   "anio": "2022",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SOFTWARE EDUCATIVO, COMO ESTRATEGIA PARA EL PROCESO DE ENSEÑANZA - APRENDIZAJE EN EL ÁREA DE MATEMÁTICAS DEL GRADO QUINTO, UTILIZANDO TÉCNICAS DE GAMIFICACIÓN PARA EL CENTRO EDUCATIVO RETOÑITOS DEL MUNICIPIO AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La importancia de la seguridad de la información en el sector público en Colombia.",
+   "anio": "2022",
+   "medio": "RISTI - Revista Iberica de Sistemas e Tecnologias de Informacao",
+   "autores": "Erney Alberto Ramirez Camargo, Miguel Alberto Rincon Pinzon",
+   "doi": "10.17013/risti.46.87¿99",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso en redes y seguridad",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Erney Alberto Ramirez Camargo",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

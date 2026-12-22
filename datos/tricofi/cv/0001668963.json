@@ -1,0 +1,54 @@
+{
+ "nombre": ["Lener Delgado Polanco"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Facultad de Ciencias Naturales e Ingeniería",
+   "institucion": "Fundacion de Bogota Jorge Tadeo Lozano",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "Universidad Santo Tomás Bucaramanga",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2010"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIAS CONTABLES PARA GENERAR INFORMES DE SOSTENIBILIDAD AMBIENTAL EN EMPRESAS DE TRANSPORTE DE SERVICIO ESPECIAL Y SU APLICACIÓN DE LA NIIF S1 Y S2",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación – Gestión del cambio y del riesgo en las organizaciones: perspectivas regionales"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Factores de Competitividad de la Industria Láctea",
+   "anio": "2025",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Brayan Andres Sanchez Coronel, Lener Delgado Polanco, Dagoberto Lozano Rivera, Carlos Adrian Trigos Cervera, Daniel Humberto Narvaez Gallardo, Johon Mario Gonzalez Diaz, Jonathan Jesus Sepulveda Sanchez",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

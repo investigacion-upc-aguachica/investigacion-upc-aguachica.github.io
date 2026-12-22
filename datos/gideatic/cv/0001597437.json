@@ -1,0 +1,213 @@
+{
+ "nombre": ["Lauren Yinett Gomez Quintero"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN GERENCIA DE PROYECTOS",
+   "institucion": "INSTITUCIÓN UNIVERSITARIA POLITÉCNICO GRANCOLOMBIANO",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Diseño, Gestión y Dirección de Proyectos",
+   "institucion": "UNINI DE PUERTO RICO",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Pedagogía Ambiental",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN TECNOLÓGICA EN DISEÑO Y DESARROLLO DE INVESTIGACIONES DE MERCADO",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA INDUSTRIAL",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2007"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Sistemas de gestión de calidad y seguridad y salud en el trabajo en empresas agroindustriales - Aguachica",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Lauren Yinett Gomez Quintero, Jacqueline Chavez Galvis",
+   "doi": "10.61799/2216-0388.1324",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "IMPACTO DEL PROGRAMA INGENIERÍA AGROINDUSTRIAL DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA EN LA ACADEMIA Y EL DESEMPEÑO PROFESIONAL",
+   "anio": "2023",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Lauren Yinett Gomez Quintero, Jacqueline Chavez Galvis, Catherine Rodriguez Mogollon, Jonathan Jose Guerrero Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "SEMINARIO VIRTUAL NUTRICIÓN Y REPRODUCCIÓN EN EL GANADO BOVINO: La virtualidad un encuentro de todos",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Lauren Yinett Gomez Quintero, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACION DE UN PLAN DE GESTION PARA LA MEJORA CONTINUA DEL PROGRAMA DE EGRESADOS DE LA UNIVERSIDAD POPULAR DEL CESAR- SECCIONAL AGUACHICA BAJO EL SISTEMA INTEGRADO DE GESTIÓN INSTITUCIONAL- SIGI",
+   "anio": "2020",
+   "medio": "Especialización En Sistemas Integrados de Gestión · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comportamiento de los sistemas de información para la optimización de procesos en Instituciones de Educación Superior: Una revisión sistemática",
+   "anio": "2020",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Conferencia Internacional de Ingeniería INNGENIO 2020"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Comportamiento de los sistemas de información para la optimización de procesos en Instituciones de Educación Superior: Una revisión sistemática",
+   "anio": "2020",
+   "medio": "cccccccccccccc",
+   "autores": "Lauren Yinett Gomez Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CARACTERIZACIÓN DE LA IMPLEMENTACIÓN DE LOS SISTEMAS INTEGRADOS DE GESTIÓN EN LAS EMPRESAS DEL SECTOR AGROINDUSTRIAL Y AFINES DEL MUNICIPIO DE AGUACHICA, CESAR, COLOMBIA",
+   "anio": "2019",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LOS SISTEMAS INTEGRADOS DE GESTIÓN DE CALIDAD Y SEGURIDAD Y SALUD EN EL TRABAJO EN LAS EMPRESAS DEL SECTOR AGROINDUSTRIAL Y AFINES DEL MUNICIPIO DE AGUACHICA.",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÒN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la calidad de vida de los habitantes de Aguachica, Cesar por la escasez de Agua desde un enfoque social-ambiental",
+   "anio": "2019",
+   "medio": "Manizales · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "8º Congreso Internacional por el Desarrollo Sostenible y Medio Ambiente"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Plan estrategico de Educación Rural para el Departamento del Cesar",
+   "anio": "2019",
+   "medio": "UNIVERSIDAD POPULAR DELCESAR",
+   "autores": "Lauren Yinett Gomez Quintero, Ingris Yohana Hernandez Martinez, Erimar Carolina Bracho Colina, Betty Ramona Solano Espinosa, Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN DE MEJORAMIENTO A LA CALIDAD DEL SERVICIO AL CLIENTE A LA EMPRESA DE SERVICIOS PÚBLICOS DE AGUACHICA E.S.P.A",
+   "anio": "2018",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo del pensamiento computacional en mentes jóvenes",
+   "anio": "2018",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONFERENCIA INTERNACIONAL DE INGENIERIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA UPC SECCIONAL AGUACHICA COMO SISTEMA SOCIO-ECOLÓGICO",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Desarrollo del pensamiento computacional en mentes jovenes",
+   "anio": "2018",
+   "medio": "libro prueba ingenio",
+   "autores": "Lauren Yinett Gomez Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "DISEÑO Y DESARROLLO DE UNA APLICACIÓN MÓVIL PARA DISPOSITIVOS ANDROID, PARA UN SISTEMA DE NOTIFICACIÓN DEL SERVICIO DE AGUA EN LA CIUDAD DE AGUACHICA CESAR",
+   "anio": "2018",
+   "medio": "The Expo 2015",
+   "autores": "Lauren Yinett Gomez Quintero, Diego Alexander Palacio Camargo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Documento Maestro y Condiciones de Calidad para la Obtención del Registro calificado del Programa Ingeniería de Sistemas de la UPC Seccional Aguachica",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Lauren Yinett Gomez Quintero, Katerine Beleno Caselles, Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO SECTORIAL 2015 PROGRAMA INGENIERÍA DE SISTEMAS",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Lauren Yinett Gomez Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "APRENDIZAJE TEMPRANO DE PROGRAMACION SCRATCH PARA EL DESARROLLO DE COMPETENCIAS GENERICAS DE RAZONAMIENTO Y SOLUCION DE PROBLEMAS.",
+   "anio": "2016",
+   "medio": "CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Lauren Yinett Gomez Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "\"ELABORACION DE LA PROPUESTA DEL PLAN ESTRATEGICO PARA LA AUTOEVALUACION CON FINES DE ACREDITACION INSTITUCIONAL DE LA UNIVERSIDAD DE SANTANDER- UDES\"",
+   "anio": "2014",
+   "medio": "Ingenieria Industrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

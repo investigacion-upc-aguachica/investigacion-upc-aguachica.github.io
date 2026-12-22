@@ -1,0 +1,581 @@
+{
+ "nombre": ["Maria Alejandra Mora Muñoz"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.linkedin.com/in/mar%C3%ADa-alejandra-mora-mu%C3%B1oz-64492323/",
+   "red": "LinkedIn"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN CONTABILIDAD Y FINANZAS",
+   "institucion": "Universidad de La Salle",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN ADMINISTRACIÓN DE INSTITUCIONES EDUCATIVAS",
+   "institucion": "INSTITUTO TECNOLÓGICO Y DE ESTUDIOS SUPERIORES DE MONTERREY (ITESM)",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN CONTABILIDAD INTERNACIONAL Y AUDITORÍA",
+   "institucion": "Universidad Mariana - Unimar",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN FINANZAS",
+   "institucion": "UNIVERSIDAD DE NARIÑO",
+   "anio": "2001"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN CIENCIAS FISCALES Y TRIBUTARIAS",
+   "institucion": "Universidad Mariana - Unimar",
+   "anio": "2005"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD DEL VALLE",
+   "anio": "1997"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "ANALISIS Y DISEÑO DE SISTEMAS",
+   "institucion": "cinar sistemas",
+   "anio": "1993"
+  }
+ ],
+ "lineas": ["GERENCIA Y DESARROLLO EMPRESARIAL, ECONÓMICO Y FINANCIERO"],
+ "reconocimientos": ["RECONOCIMIENTO DE BENEFACTORA HOSPITAL INFANTIL LOS ÁNGELES,Hospital Infantil Los Angeles - Diciembre de 2015", "PRIMER PUESTO COMO PONENTE EN EL VI ENCUENTRO NACIONAL Y PRIMERO INTERNACIONAL DE PROFESORES DE CONTADURÍA PUBLICA,Universidad Mariana - Unimar - Marzo de 2019", "Participación en el logro de la Acreditación en Salud del Hospital Infantil los Ángeles,Hospital Infantil Los Angeles - Mayo de 2014", "Exaltación graduado distinguido Especialización en Contabilidad Internacional y Auditoría,Universidad Mariana - Unimar - Noviembre de 2017", "Valioso compromiso con la implementación del programa \"paciente seguro\" Hospital Infantil los Ángeles,ORGANIZACION LATINOAMERICANA PARA LA SEGURIDAD DEL PACIENTE - Marzo de 2011"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Opiniones Fiscales: Contribuyentes del Impuesto de Renta Personas Naturales",
+   "anio": "2022",
+   "medio": "Sotavento Mba",
+   "autores": "Maria Alejandra Mora Munoz, Andrea Lorena Arteaga Florez",
+   "doi": "10.18601/01233734.n34.03",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Modelo de estudio de egresados universitarios",
+   "anio": "2022",
+   "medio": "Unimar",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMER CONGRESO VIRTUAL HOSPITALARIOS",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Tendencias de investigación en los posgrados en administración en Colombia 2018-2021",
+   "anio": "2021",
+   "medio": "Conocimiento Global",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El emprendimiento en los establecimientos educativos de la zona rural del municipio de Pasto - Nariño",
+   "anio": "2020",
+   "medio": "Pasto · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Cuarto Encuentro Internacional de Innovación Aplicada a la Empresa"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Percepciones fiscales de los contribuyentes a la luz de las Teorías de las Relaciones Tributarias",
+   "anio": "2020",
+   "medio": "Academia & Derecho. Revista Semestral",
+   "autores": "Maria Alejandra Mora Munoz, Jose Luis Villarreal -",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Estilo de liderazgo y su influencia en las transformaciones escolares: Caso Colegio Gerardo Arango",
+   "anio": "2020",
+   "medio": "Heurística en el proceso de aprendizaje en estudiantes de nivel superior en México y Latinoamérica",
+   "autores": "Maria Alejandra Mora Munoz, Juan Eduardo Rosero Palacios",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Una breve mirada hacia la calidad y pertinencia de los programas de posgrados en administración de la Universidad Mariana en Colombia",
+   "anio": "2020",
+   "medio": "Heurística en el proceso de aprendizaje en estudiantes de nivel superior en México y Latinoamérica",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Caracterización de los egresados y análisis de su impacto en el medio",
+   "anio": "2020",
+   "medio": "editorial unimar",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "EDUCACION CONTABLE DE CALIDAD PARA LA TRANSFORMACION SOCIAL",
+   "anio": "2020",
+   "medio": "editorial unimar",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estructuración de un modelo para la medición del impacto de los programas de postgrados en la Universidad Mariana",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · Desde 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PERFIL DE LIDERAZGO INNOVADOR: UN CASO EXCEPCIONAL",
+   "anio": "2019",
+   "medio": "Manta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE INNOVACION TECNOLOGÍA Y EMPRENDIMIENTO SOCIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estilo de liderazgo y su influencia en las trasformaciones escolares: Caso Colegio Gerardo Arango",
+   "anio": "2019",
+   "medio": "Manzanillo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV FORO DE INVESTIGACION NACIONAL E INTERNACIONAL - MODELOS DE INVESTIGACIÓN CONTEMPORÁNEOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Una breve mirada hacia la Calidad y Pertinencia de los programas de posgrados en Administración de la Universidad Mariana en Colombia",
+   "anio": "2019",
+   "medio": "Manzanillo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV FORO DE INVESTIGACION NACIONAL E INTERNACIONAL - MODELOS DE INVESTIGACIÓN CONTEMPORÁNEOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE SEGUIMIENTO A EGRESADOS ESPECIALIZACIÓN EN GERENCIA TRIBUTARIA DE LA UNIVERSIDAD MARIANA",
+   "anio": "2019",
+   "medio": "Pasto · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO NACIONAL Y PRIMERO INTERNACIONAL DE PROFESORES DE CONTADURÍA PÚBLICA - CONVENIO DE COOPERACIÓN ACADÉMICA DE PROGRAMAS DE CONTADURÍA PÚBLICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PERFIL DE LIDERAZGO INNOVADOR: UN CASO EXCEPCIONAL",
+   "anio": "2019",
+   "medio": "Manta · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL INNOVACIÓN TECNOLOGÍA Y EMPRENDIMIENTO SOCIAL ECUADOR"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Opiniones fiscales: una mirada desde los administrados y administradores tributarios",
+   "anio": "2019",
+   "medio": "editorial unimar",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "PERFIL DE LIDERAZGO INNOVADOR: UN CASO EXCEPCIONAL",
+   "anio": "2019",
+   "medio": "III Congreso Internacional de Innovación, Tecnología y Emprendimiento Social",
+   "autores": "Maria Alejandra Mora Munoz, Juan Eduardo Rosero Palacios",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Caracterización de los egresados de la Universidad Mariana y Análisis de su impacto en el Medio",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO DE SEGUIMIENTO A GRADUADOS DE LA ESPECIALIZACION EN GERENCIA TRIBUTARIA 2014 - 2017",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "POTENCIAL EXPORTADOR DE LAS PEQUEÑAS Y MEDIANAS EMPRESAS PYMES DE LA CIUDAD DE IPIALES DEPARTAMENTO DE NARIÑO",
+   "anio": "2018",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ENCUENTRO INTERNACIONAL DE INVESTIGADORES EN ADMINISTRACIÓN 2018"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OPINIONES FISCALES: CONTRIBUYENTES DEL IMPUESTO DE RENTA PERSONAS NATURALES",
+   "anio": "2018",
+   "medio": "Bogotá, D.c. · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ENCUENTRO INTERNACIONAL DE INVESTIGADORES EN ADMINISTRACIÓN 2018"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XIII CONGRESO INTRNACIONAL DE HOSPITALES Y CLINICAS ACHC",
+   "anio": "2018",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Iniciativas de recaudo basadas en cumplimiento voluntario que utiliza la DIAN de Pasto para el recaudo de los tributos a los contribuyentes del Municipio de Pasto",
+   "anio": "2018",
+   "medio": "Sistemas Financieros y fiscales y su impacto en las organizaciones",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "TALLER ACADÉMICO EN FRONTERA: EL APRENDIZAJE EN LA PRÁCTICA",
+   "anio": "2018",
+   "medio": "Boletín Cei",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EXPERIENCIA DE USO DEL MÉTODO DE ESTUDIO DE CASOS COMO ESTRATEGIA DIDÁCTICA EN LA ESPECIALIZACIÓN EN GERENCIA TRIBUTARIA",
+   "anio": "2018",
+   "medio": "Boletín Cei",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "POSGRADOS EN ADMINISTRACIÓN: MOVILIDAD ACADÉMICA PARTICIPACIÓN EN EL ENCUENTRO INTERNACIONAL DE INVESTIGADORES EN ADMINISTRACIÓN 2018",
+   "anio": "2018",
+   "medio": "Boletín Cei",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "POSGRADOS EN ADMINISTRACION: AÑO 2018 PRODUCTIVO EN EVENTOS ACADÉMICOS",
+   "anio": "2018",
+   "medio": "Boletín Cei",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "PERSPECTIVAS DE INVESTIGACIÓN E INNOVACIÓN INTERDISCIPLINAR",
+   "anio": "2018",
+   "medio": "editorial unimar",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Iniciativas de recaudo basadas en cumplimiento voluntario que utiliza la DIAN de Pasto para el recaudo de los tributos a los contribuyentes del Municipio de Pasto",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "VII Festival Coral Javier Fajardo Chávez",
+   "anio": "2018",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO DE SEGUIMIENTO A GRADUADOS DE LA MAESTRÍA EN ADMINISTRACIÓN 2014 - 2016",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X ENCUENTRO NACIONAL E INTERNACIONAL DE LA FACULTAD DE POSGRADOS Y RELACIONES INTERNACIONALES",
+   "anio": "2017",
+   "medio": "Pasto · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMER ENCUENTRO DE INNOVACIÓN APLICADA A LA EMPRESA",
+   "anio": "2017",
+   "medio": "Pasto · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Criterios para determinar la calidad de programas de Educación Virtual a nivel de Posgrado",
+   "anio": "2017",
+   "medio": "Pasto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X ENCUENTRO NACIONAL E INTERNACIONAL DE LA FACULTAD DE POSGRADOS Y RELACIONES INTERNACIONALES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio de Seguimiento a Graduados de la Maestría en Administración y Competitividad de la Universidad Mariana",
+   "anio": "2017",
+   "medio": "Pasto · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X ENCUENTRO NACIONAL E INTERNACIONAL DE LA FACULTAD DE POSGRADOS Y RELACIONES INTERNACIONALES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XII FORO DE INVESTIGACIÓN NACIONAL E INTERNACIONAL 2017 - MÉXICO",
+   "anio": "2017",
+   "medio": "Manzanillo · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El sistema general de regalías en Colombia: análisis desde las políticas públicas",
+   "anio": "2017",
+   "medio": "Pasto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X ENCUENTRO NACIONAL E INTERNACIONAL DE LA FACULTAD DE POSGRADOS Y RELACIONES INTERNACIONALES"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Cumplimiento voluntario de las obligaciones tributarias",
+   "anio": "2017",
+   "medio": "Revista Unimar",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "TALLER ACADÉMICO EN FRONTERA EL APRENDIZAJE EN LA PRÁCTICA",
+   "anio": "2017",
+   "medio": "Boletín Cei",
+   "autores": "Maria Alejandra Mora Munoz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "VI Festival Coral Javier Fajardo Chávez",
+   "anio": "2017",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO TRIBUTARIO DE LA APLICACIÓN DE LA RETENCIÓN EN LA FUENTE A TÍTULO DE RENTA DE LA EMPRESA CINEMAS O T S.A.S DURANTE LOS AÑOS 2014 A 2015.",
+   "anio": "2016",
+   "medio": "Especializacion En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO TRIBUTARIO DEL IMPUESTO DE RENTA DE LA EMPRESA JD E.U. DE LOS AÑOS 2013 AL 2014.",
+   "anio": "2016",
+   "medio": "Especializacion En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANUAL DE PROCEDIMIENTO PARA EL RECAUDO, LIQUIDACION, ELABORACION, PRESENTACION Y PAGO DE LA DECLARACION DEL IMPUESTO SOBRE LAS VENTAS EN LA EMPRESA CENTRO AGROPECUARIO DE NARIÑO",
+   "anio": "2016",
+   "medio": "Especializacion En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO TRIBUTARIO EN RETENCION EN LA FUENTE PARA LA ASOCIACIÓN DE ORGANIZACIONES PRODUCTORAS DE CACAO DE TUMANO “CHOCOLATE TUMACO” EN SEPTIEMBRE DE 2015.",
+   "anio": "2016",
+   "medio": "Especializacion En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO TRIBUTARIO DE LA EMPRESA “BATERICARS” ERNESTO BRAVO MENESES DURANTE LOS AÑOS 2014 A 2015.",
+   "anio": "2016",
+   "medio": "Especializacion En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO TRIBUTARIO DEL IMPUESTO DE RENTA, PARA LA EMPRESA JOSÉ PLUTARCO CUELLAR Z.S. EN C.S. – HOTEL CUELLAR – S – UBICADA EN LA CIUDAD DE SAN JUAN DE PASTO, VIGENCIA FISCAL 2014 y 2015",
+   "anio": "2016",
+   "medio": "Especializacion En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LAS ESTRATEGIAS DE RECAUDO IMPLEMENTADAS POR LA DIRECCIÓN SECCIONAL DE IMPUESTOS Y ADUANAS DE PASTO DURANTE LOS AÑOS 2014 - 2015.",
+   "anio": "2016",
+   "medio": "Especializacion En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APLICACIÓN DE LA RETENCIÓN EN LA FUENTE DE LA EMPRESA SOCIAL DEL ESTADO E.S.E HOSPITAL EDUARDO SANTOS DEL MUNICIPIO DE LA UNIÓN – NARIÑO.",
+   "anio": "2016",
+   "medio": "Especializacion En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO TRIBUTARIO DE LA EMPRESA SOLUPERSIANAS DEL MUNICIPIO DE SAN JUAN DE PASTO, AÑO 2016",
+   "anio": "2016",
+   "medio": "Especializacion En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XII CONGRESO INTERNACIONAL DE HOSPITALES Y CLINICAS",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "El SISTEMA TRIBUTARIO COLOMBIANO DESARROLLO Y PRINCIPIOS BÁSICOS",
+   "anio": "2016",
+   "medio": "Revista Unimar",
+   "autores": "Maria Alejandra Mora Munoz, Omar Andres Bernal Ortiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LAS PRACTICAS FINANCIERAS DE LOS PROCESOS GERENCIALES DEL SECTOR G DIVISION 45 DE LA CIUDAD DE PASTO 2015",
+   "anio": "2015",
+   "medio": "Maestría En Gerencia y Asesoría Financiera · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Iniciativas de recuado basadas en cumplimiento voluntario que utiliza la DIAN de Pasto para el recaudo de los tributos a los contribuyentes del Municipio de Pasto",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · Desde 2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XI CONGRESO INTERNACIONAL DE HOSPITALES Y CLINICAS",
+   "anio": "2014",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "10 CONGRESO COLOMBIANO DE HOSPITALES Y CLÍNICAS Y II ENCUENTRO IBEROAMERICANO DE LIDERES HOSPITALARIOS",
+   "anio": "2012",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE NEGOCIO PARA LA CREACIÓN DE UNA EMPRESA PRODUCTORA Y COMERCIALIZADORA DE MALTAS Y CERVEZAS ARTESANALES EN LA CIUDAD DE PASTO",
+   "anio": "2008",
+   "medio": "Finanzas y Relaciones Internacionales",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DEL CONSULTORIO FINANCIERO SAN MARTÍN DE LA FACULTAD DE FINANZAS Y RELACIONES INTERNACIONALES",
+   "anio": "2007",
+   "medio": "Finanzas y Relaciones Internacionales",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

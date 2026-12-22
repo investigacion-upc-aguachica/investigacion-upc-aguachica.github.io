@@ -1,0 +1,366 @@
+{
+ "nombre": ["Uberty Escalante Manosalva"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.linkedin.com/in/uberty-escalante-manosalva-390406178",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-8070-6630",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAGISTER EN CIENCIAS CONTABLES",
+   "institucion": "UNIVERSIDAD SANTO TOMÁS, SECCIONAL BUCARAMANGA",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "finanzas",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADOR PUBLICO",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2003"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "TECNOLOGIA EN ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "1996"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Institución Educativa José María Campo Serrano",
+   "anio": "1986"
+  }
+ ],
+ "lineas": ["FINANZAS ", "FINANZAS", "SOCIAL", "Internacionalización de la información financiera"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "La revolución digital en la gestión contable Un paradigma tecno-económico para la sostenibilidad de las MiPymes en la era de la información",
+   "anio": "2026",
+   "medio": "Fondo Editorial PLAGCIS",
+   "autores": "Uberty Escalante Manosalva, Yulieth Lopez Ortiz, Luis Manuel Palmera Quintero, Leonel Enrique Sanchez Thomas, Yessika Johanna Meza Navarro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL ALCANCE DE LA JUNTA CENTRAL DE CONTADORES EN LA SUPERVISION DEL CUMPLIMIENTO NORMATIVO DEL PROFESIONAL CONTABLE EN COLOMBIA",
+   "anio": "2025",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE UNA HERRAMIENTA WEB PARA EL CÁLCULO DE COSTOS DE PRODUCCIÓN EN VENDEDORES INFORMALES DE AGUACHICA - CESAR",
+   "anio": "2025",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL IMPACTO DE LA INNOVACIÓN EN LA CREACIÓN DE EMPRESAS EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS ECONÓMICO A LOS TALLERES TÉCNICO MECÁNICOS DE MOTOCICLETAS DE ACUERDO AL SERVICIO QUE PRESTAN EN LA CIUDAD DE AGUACHICA, CESAR",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACION DE VIABILIDAD FINANCIERA PARA LA PRESTACIÓN DEL SERVICIO DE CREMACIÓN EN EL MUNICIPIO DE AGUACHICA",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS ECONOMICO A LOS TALLERES MECANICOS DE MOTOCICLETAS DE ACUERDO AL SERVICIO QUE PRESTAN EN LA CIUDAD DE AGUACHICA CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO SOCIOECONOMICO PARA LA VIABILIDAD DE UNA PLAZA DE MERCADO SATELITE EN AGUACHICA CESAR.",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO SOCIOECONOMICO PARA LA VIABILIDAD DE UNA PLAZA DE MERCADO SATELITE EN AGUACHICA CESAR.",
+   "anio": "2024",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS DE LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estudio socioeconómico para la viabilidad de una plaza de mercado satélite en Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Hugo Fernando Noriega Quintana, Juvenal Florez Vergara, Oswaldo Alexander Numa Castro",
+   "doi": "10.61799/2216-0388.1720",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS ECONÓMICO DE LA INFORMALIDAD PARA LOS PROPIETARIOS DE LOS TALLERES TECNICO-MECANICOS DE BICICLETAS EN LA CIUDAD DE AGUACHICA",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA NOCION DE LA INFORMALIDAD UN ENFOQUE PARA LA MEJORA SOCIOECONOMICA Y LA FORMALIZACION EMPRESARIAL COLOMBIANA",
+   "anio": "2023",
+   "medio": "Sabaneta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL TENDENCIAS DE LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La noción de la informalidad: Un enfoque para la mejora socioeconómica y la formalización empresarial colombiana",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Uberty Escalante Manosalva, Sandra del Pilar Otalvarez Martinez, Balmiro Padilla Cerpa, Sindy Paola Yaruro Barbosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Consecuencias del COVID-19, en la rentabilidad de los restaurantes: una mirada desde Colombia.",
+   "anio": "2023",
+   "medio": "Ciencia latina",
+   "autores": "Uberty Escalante Manosalva",
+   "doi": "10.37811/cl_rcm.v4i1",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Organizaciones del futuro: una visión mundial para la competitividad económica, laboral y social",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Uberty Escalante Manosalva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V ENCUENTRO INTERNACIONAL DE INVESTIGACION DE LA CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONOMICAS - CACE",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Encuentro Nacional de Semilleros y Joven Investigador",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Eficiencia en el recaudo de los impuestos establecidos en el estatuto de rentas en el municipio de Aguachica Cesar",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro internacional de investigación en ciencias administrativas contables y económicas CACE"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Contribución de las empresas al mejoramiento social, económico y ambiental, como desarrollo en Colombia",
+   "anio": "2021",
+   "medio": "UDA AKADEM",
+   "autores": "Uberty Escalante Manosalva, Yulieth Lopez Ortiz, Luis Hernando Serna Cardona",
+   "doi": "10.33324/udaakadem.vi8.443",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFICIENCIA EN EL RECAUDO DE LOS IMPUESTOS ESTABLECIDOS EN EL ESTATUTO DE RENTAS EN EL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONOMICAS",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPACTO SOCIOECONOMICO GENERADO EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA, POR EL CIERRE TEMPORAL DEL PROGRAMA ACADEMICO",
+   "anio": "2017",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACION DE UNA EMPRESA DE CONFECCION Y DISTRIBUCION DE PRENDAS DE VESTIR PARA CABALLEROS EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2017",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACION DE UNA EMPRESA DE DOTACION TEXTIL EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2016",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACION DE UNA PLAZA DE MERCADO SATELITE EN EL SECTOR SUR DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2015",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA IMPLEMENTACION DE UN GIMNASIO EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2013",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO DE LOS ESTUDIOS DE COSTOS Y DE MERCADO PARA PROYECTOS DE INVESTIGACION",
+   "anio": "2013",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV JORNADA DE INVESTIGACION, III ENCUENTRO UNIVERSIDAD EMPRESA, II JORNADA FACE \"CIENCIA,EMPRENDIMIENTO Y TECNOLOGIA\""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN Y FORTALECIMIENTO DE LA INFORMACIÓN CONTABLE DE LA COOPERATIVA MULTIACTIVA DE VOLQUETEROS DEL CENTRO DEL CÉSAR “COOVOLCUR”.",
+   "anio": "2012",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACION DE UN PARQUE INDUSTRIAL COMO PROPUESTA AL MEDIO AMBIENTE Y AL MEJORAMIENTO DE LA CALIDAD DE VIDA DE LOS HABITANTES DEL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2012",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACION DE UN CENTRO DE DIAGNOSTICO AUTOMOTOR EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2012",
+   "medio": "Contaduria Publica",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACION DE UN LABORATORIO DIDACTICO QUE PERMITA ADQUIRIR EXPERIENCIA CONTABLE PARA ESTUDIANTES DEL PROGRAMA DE CONTADURIA PUBLICA DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2012",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMINARIO TALLER EVALUACION DE LOS PROYECTOS DE INVERSION",
+   "anio": "2012",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III JORNADA DE INVESTIGACION, II ENCUENTRO UNIVERSIDAD EMPRESA, I JORNADA FACE"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLAR UN METODO EFICAZ QUE PERMITA ACTUALIZAR, MEJORAR Y CONTROLAR EL SISTEMA DE INVENTARIO DE LA PROPIEDAD PLANTA Y EQUIPO EN EL HOSPITAL SAN JOSE E.S.E DE LA GLORIA CESAR.",
+   "anio": "2011",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE RECOLECCION DE BASURAS Y RELLENO SANITARIO EN EL MUNICIPIO DE GAMARRA CESAR",
+   "anio": "2011",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DEL MODULO DE INVENTARIO EN EL DEPARTAMENTO DE TESORERIA EN LA COOPERATIVA DE TRANSPORTADORES EN GAMARRA CESAR “COOTRAGAM LIDA”",
+   "anio": "2010",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "nombre": ["Jose Coronel Casadiegos"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA",
+   "institucion": "UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2008"
+  }
+ ],
+ "lineas": ["Ingeniería de Software", "Automatización y Control", "Telemática"],
+ "reconocimientos": ["DOCENTE INVESTIGADOR DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017", "ACTA DE RECONOCIMIENTO, - Noviembre de 2009", "DOCENTE INVESTIGADOR, - Noviembre de 2017"],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "INTEGRACIÓN NUMÉRICA CON APRENDIZAJE BASADO EN PROBLEMAS: teoría, ejercicios y aplicaciones en ingeniería",
+   "anio": "2025",
+   "medio": "Fondo Editorial PLAGCIS",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Las matemáticas: una ciencia construida por personas de carne y hueso",
+   "anio": "2022",
+   "medio": "Matemática, Educación E Internet",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Las matemáticas: una ciencia construida por hombres y mujeres de carne y hueso",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMER COLOQUIO REGIONAL DE MATEMÁTICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "METODOLOGIA CONVERGENTE, UNA PROPUESTA PARA EL APRENDIZAJE SIGNIFICATIVO EN TIEMPOS DE PANDEMIA",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Segundo congreso internacional virtual de investigadores LASIRC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "METODOLOGIA CONVERGENTE, UNA PROPUESTA PARA EL APRENDIZAJE SIGNIFICATIVO EN TIEMPOS DE PANDEMIA",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "2do CONGRESO INTERNACIONAL VIRTUAL DE INVESTIGADORES LASIRC"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "METODOLOGÍA CONVERGENTE, UNA PROPUESTA PARA EL APRENDIZAJE SIGNIFICATIVO EN TIEMPOS DE PANDEMIA",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Jose Coronel Casadiegos, Edwin Abello Ordonez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN SOFTWARE COMO ESTRATEGIA DIDÁCTICA PARA LA ENSEÑANZA Y EL APRENDIZAJE EN LA RESOLUCIÓN DE ECUACIONES NO-LINEALES",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "DESARROLLO DE UN SOFTWARE COMO ESTRATEGIA DIDÁCTICA PARA LA ENSEÑANZA Y EL APRENDIZAJE EN LA RESOLUCIÓN DE ECUACIONES NO-LINEALES",
+   "anio": "2019",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "MITOS Y DESAFÍOS DE LA ENSEÑANZA Y EL APRENDIZAJE. Algunas reflexiones Pedagógicas desde las Matemáticas y la Literatura",
+   "anio": "2019",
+   "medio": "Upciencia",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACIÓN WEB PARA LA SIMULACIÓN DE FENÓMENOS CINEMÁTICOS",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMER ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN E INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB PARA LA SIMULACIÓN DE FENÓMENOS CINEMÁTICOS",
+   "anio": "2017",
+   "medio": "Pasto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "TERCER CONGRESO ANDINO EN COMPUTACIÓN, INFORMÁTICA Y EDUCACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB PARA LA SIMULACIÓN DE FENÓMENOS CINEMÁTICOS",
+   "anio": "2017",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "JORNADA DE INVESTIGACIÓN UNIVERSIDAD POPULAR DEL CESAR 2017"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACIÓN WEB PARA LA SIMULACIÓN DE FENÓMENOS CINEMÁTICOS",
+   "anio": "2017",
+   "medio": "Pasto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "TERCER CONGRESO ANDINO EN COMPUTACIÓN, INFORMÁTICA Y EDUCACIÓN"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB PARA LA SIMULACIÓN DE FENÓMENOS CINEMÁTICOS",
+   "anio": "2017",
+   "medio": "NVESTIGACIONES EN COMPUTACIÓN, INFORMÁTICA Y EDUCACIÓN EN INGENIERÍA. LIBRO DE RESÚMENES",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB PARA LA SIMULACIÓN DE FENÓMENOS CINEMÁTICOS",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Jose Coronel Casadiegos, Jose Daniel Perez Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "ASESORIAS VISAU",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB PARA LA SIMULACIÓN DE FENÓMENOS CINEMÁTICOS",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN Y EXTENSIÓN: POLÍTICA DE EXTENSIÓN Y EL SECTOR PRODUCTIVO PARA EL DESARROLLO DE LA PAZ EN COLOMBIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTILOS DE APRENDIZAJE Y RENDIMIENTO ACADÉMICO: UN ESTUDIO CON ESTUDIANTES DE INGENIERIA DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2016",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ENCUENTRO INTERNACIONAL DE EDUCACIÓN EN INGENIERÍA ACOFI"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "POLÌTIQUERÌA O DEMAGOGIA",
+   "anio": "2016",
+   "medio": "Nexo Universitario",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "GANEI: Con enfoque científico y pedagógico (Tercera Edición)",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN WEB PARA LA SIMULACIÓN DE FENÓMENOS CINEMÁTICOS",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESAROLLO DE UNA APLICACIÓN WEB PARA LA SIMULACIÓN DE FENÓMENOS CINEMÁTICOS",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "CURSO DE REFUERZO EN PRECALCULO",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIA METODOLÓGICA PARA LA ELABORACIÓN E INTERPRETACIÓN DE GRÁFICAS EN CINEMÁTICA",
+   "anio": "2014",
+   "medio": "Buenos Aires · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ESTRATEGIA METODOLÓGICA PARA LA ELABORACIÓN E INTERPRETACIÓN DE GRÁFICAS EN CINEMÁTICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ENCUENTRO REGIONAL SISTEMAS INTERNOS DE ASEGURAMIENTO DE LA CALIDAD DE LAS IES Y SOCIALIZACIÓN DE LA NUEVA VERSIÓN DE LOS LINEAMIENTOS PARA LA ACREDITACIÓN INSTITUCIONAL",
+   "anio": "2014",
+   "medio": "Bucaramanga · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIAS METODOLOGICAS PARA LA ELABORACION E INTERPRETACION DE GRAFICA EN CINEMATICA",
+   "anio": "2014",
+   "medio": "Buenos Aires · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO IBEROAMERICANO DE CIENCIA, TECNOLOGÍA, INNOVACIÓN Y EDUCACION"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACIÓN DE UN PROTOTIPO DE DOMINÓ PARA LA ENSEÑANZA Y APRENDIZAJE DE LAS IDENTIDADES TRIGONOMÉTRICAS EN LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2013",
+   "medio": "Palmira · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "FORO MUNDIAL DE EDUCACIÓN EN INGENIERÍA WEEFTM 2013"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACION DE UN PROTOTIPO DE DOMINO PARA LA ENSEÑANZA Y APRENDIZAJE DE LAS INDENTIDADES TRIGONOMETRICAS EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2013",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "WEEF 2013 CARTAGENA COLOMBIA 2013"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "PROTOTIPO DE DOMINO EN LA ENSEÑANZA Y APRENDIZAJE DE LAS IDENTIDADES TRIGRONOMETRICOS.",
+   "anio": "2013",
+   "medio": "Nexo Universitario",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "APLICACIÓN DE UN PROTOTIPO DE DOMINÓ PARA LA ENSEÑANZA Y APRENDIZAJE DE LAS IDENTIDADES TRIGONOMÉTRICAS EN LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2013",
+   "medio": "World Engineering Education Forum: Innovation In Research And Engineering Education: Key Factors For Global Competitiveness.",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO Y DESARROLLO DE UNA HERRAMIENTA LUDICA PARA LA ENSEÑANZA DE LAS IDENTIDADES TRIGONOMETRICAS (DOMINO TRIGONOMETRICO)",
+   "anio": "2013",
+   "medio": "",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Noveno encuentro departamental de semilleros de investigacion nodo cesar",
+   "anio": "2012",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Congreso Internacional de Educación. TERRITORIOS Y CARTOGRAFÍAS EDUCATIVAS: CONSTRUYENDO SENTIDOS DE LA(S) EDUCACÓN(ES) DEL SIGLO XXI",
+   "anio": "2012",
+   "medio": "Medellín · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Congreso Internacional de Educación. TERRITORIOS Y CARTOGRAFÍAS EDUCATIVAS: CONSTRUYENDO SENTIDOS DE LA(S) EDUCACION(ES) DEL SIGLO XXI",
+   "anio": "2012",
+   "medio": "Medellín · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "DE LA EDUCACION... ¿Y SU CALIDAD?",
+   "anio": "2012",
+   "medio": "Nexo Universitario",
+   "autores": "Jose Coronel Casadiegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIAS LUDICAS PARA LA ENSEÑANZA DE LAS MATEMATICAS",
+   "anio": "2011",
+   "medio": "- Productos Asociados Nombre del Producto: Estrategias Ludicas Para la Enseñanza de las Matematicas Tipo de Producto: Producción Bibliográfica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "FORO EDUCATIVO LA GLORIA CESAR 2011"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "LIBRO FUNDAMENTOS DE ANALISIS NUMERICO",
+   "anio": "2011",
+   "medio": "Extensión y responsabilidad social CTI · Desde 2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEGUNDO CONGRESO REGIONAL DE FISICA",
+   "anio": "2004",
+   "medio": "Valledupar · Asistente , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONFERENCIA \"EINSTEIN: EL COPERNICO DEL SIGLO XX\"",
+   "anio": "2003",
+   "medio": "Cartagena de Indias · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "SEGUNDA FERIA DE LA CIENCIA Y LA TECNOLOGIA"
+  }
+ ]
+}

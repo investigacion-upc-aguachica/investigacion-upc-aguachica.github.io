@@ -1,0 +1,99 @@
+{
+ "nombre": ["Jesus Emrio Perez Becerra"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestria en Aseguramiento y Auditoria de Informacion",
+   "institucion": "UNIVERSIDAD CENTRAL",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Planeación tributaria",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Colegio Nacional Alfonso López Pumarejo",
+   "anio": "2009"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["MEDALLA EN PLATA UFPSO,Universidad Francisco De Paula Santander Ocaña - Marzo de 2015"],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "La fe pública contable como fundamento de la seguridad jurídica en Colombia",
+   "anio": "2026",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria (Libro 89)",
+   "autores": "Jesus Emrio Perez Becerra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Contribución del Impuesto Predial Unificado en las finanzas municipales: Caso Río Viejo – Bolívar - Colombia, periodos 2015-2024",
+   "anio": "2025",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LA APLICACIÓN DE LOS MARCOS CONCEPTUALES ÉTICOS EN EL EJERCICIO DE LA PROFESIÓN DEL CONTADOR PÚBLICO EN COLOMBIA",
+   "anio": "2025",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL IMPUESTO DE INDUSTRIA Y COMERCIO EN EL MUNICIPIO DE PELAYA, CESAR, VIGENCIA 2020-2023",
+   "anio": "2025",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de los determinantes en la implementación o no de la Norma Internacional de Control de Calidad (NICC) 1, en el encargo de auditoria por parte de los Revisores Fiscales de Aguachica y los efectos de la transición hacia la NIGC 1 y 2.",
+   "anio": "2025",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALIZAR EL CUMPLIMIENTO DEL SISTEMA SICE-TAC EN LA EMPRESA CARTRAGUA S.A.S. DURANTE LOS PERIODOS 2023-2025",
+   "anio": "2025",
+   "medio": "Contaduria Publica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diagnostico contable y fiscal de los comercializadores de verdura del mercado público de Aguachica",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

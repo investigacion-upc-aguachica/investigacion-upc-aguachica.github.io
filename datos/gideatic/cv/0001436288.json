@@ -1,0 +1,98 @@
+{
+ "nombre": ["Danny Jhoan Rios Barona"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&user=UBHq_uAAAAAJ&view_op=list_works&gmla=AOAOcb1lRrQbQg1q57TYAoLYjildokguivge852a-mXCjzoa2xIQSezdEbsYQgNQHHPnz76v5HVtcQeBcq1EonsagnVlCDz6_NIILFPT",
+   "red": "Google Scholar"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "INGENIERIA Y TECNOLOGIAS",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialista en Auditoria de Sistemas",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER - OCAÑA",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2014"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Desarrollo de un software para la detección temprana de alzheimer aplicando técnicas de inteligencia artificial",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Miguel Alberto Rincon Pinzon, Luis Alfonso Munoz Morales",
+   "doi": "10.61799/2216-0388.2011",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Modelo de Getión de un cuadro de mando integral de servicios de TI para empresas del Sector Transporte",
+   "anio": "2025",
+   "medio": "Revista Temario Científico",
+   "autores": "Danny Jhoan Rios Barona, Luis Manuel Palmera Quintero, Torcoroma Velasquez Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelo de gestión de un cuadro de mando integral de servicios de TI para empresas del sector de transporte",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA . UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Prototipo de control de acceso remoto utilizando técnicas de inteligencias artificial a instalaciones en canteras ladrilleras en Colombia.",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA . UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Prototipo De Control De Acceso Remoto Utilizando Técnicas De Inteligencia Artificial A Instalaciones En Canteras Ladrilleras De Colombia",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Danny Jhoan Rios Barona, Luis Manuel Palmera Quintero, Miguel Alberto Rincon Pinzon, Yasser Holguin Uribe",
+   "doi": "10.61799/22160388.1719",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Uso del software educativo para el fortalecimiento del pensamiento numérico en matemáticas",
+   "anio": "2023",
+   "medio": "FONDO EDITORIAL DE LA Universidad Nacional Experimental Sur del Lago Jesús María Semprúm",
+   "autores": "Danny Jhoan Rios Barona, Carlos Alberto Mejia Rodriguez, Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PLAN DE CONTINUIDAD DEL NEGOCIO PARA EL ÁREA DE TECNOLOGÍA DE LA INFORMACIÓN DEL PROYECTO RUTA DEL SOL SECTOR 2",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

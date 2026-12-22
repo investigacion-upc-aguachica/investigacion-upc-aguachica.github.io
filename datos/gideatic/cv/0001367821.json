@@ -1,0 +1,408 @@
+{
+ "nombre": ["John Timi Lopez Gomez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "GESTION DE PROYECTOS INFORMATICOS",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Pedagogía para Desarrollo del Aprendizaje Autónomo",
+   "institucion": "UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2007"
+  }
+ ],
+ "lineas": ["Automatización y Control", "Telemática", "Ingeniería de Software"],
+ "reconocimientos": ["PRIMER PUESTO EN EL TERCER TORNEO DE MICROBOTICA SENA - ARMENIA, APLICACION ESPECIFICA,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2007"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV Congreso Internacional de Semilleros de Investigación e Innovación UPAO 2025",
+   "anio": "2025",
+   "medio": "Trujillo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII CONGRESO INTERNACIONAL \"Tendencias en la Investigación Universitaria, una visión desde Latinoamérica\"",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III STEAM Education Congress",
+   "anio": "2025",
+   "medio": "Cúcuta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Proyecto formativo STEAM para la enseñanza y aprendizaje del análisis de circuitos eléctricos en Tecnoacademias SENA",
+   "anio": "2025",
+   "medio": "Perspectiva",
+   "autores": "John Timi Lopez Gomez",
+   "doi": "10.22463/25909215.5578",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Modelo de Indicadores para el Diseño de Aplicaciones Web",
+   "anio": "2023",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental “Jesús María Semprúm”,",
+   "autores": "John Timi Lopez Gomez, Katerine Beleno Caselles, Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un objeto virtual de aprendizaje como apoyo a la asignatura arquitectura de computadores del programa de ingeniería de sistemas de la Universidad Popular del Cesar - seccional Aguachica",
+   "anio": "2021",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LOS PRINCIPIOS DE LA RELATIVIDAD VISTOS EN REALIDAD MIXTA",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE LA INFORMÁTICA Y CIENCIAS DE LA COMPUTACIÓN"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de una aplicación móvil para la gestión del proceso de reversa y renovación de libros en la biblIOTeca de la Universidad Popular del Cesar seccional Aguachica",
+   "anio": "2020",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INGENIO 2020 CONGRESO CONFERENCIA INTERNACIONAL DE INGENIERÍA",
+   "anio": "2020",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EVALUACIÓN DE CALIDAD PARA LA FASE DE DISEÑO DE APLICACIONES WEB A PARTIR DE UN MODELO BASADO EN LA NORMA ISO/IEC 9126",
+   "anio": "2020",
+   "medio": "cccccccccccccc",
+   "autores": "John Timi Lopez Gomez, Miguel Alberto Rincon Pinzon, Katerine Beleno Caselles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA SOLUCIÓN SOFTWARE PARA LA GESTIÓN DE LOS SERVICIOS DE MANTENIMIENTOS DE MOTOCICLETAS EN EL ALMACÉN Y TALLER JEROMOTOS 24 DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2019",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Creación de un FRAMEWORK de desarrollo de aplicaciones web, basado en JAVASCRIPT, HTML y CSS",
+   "anio": "2019",
+   "medio": "Ocaña · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional en Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones CIINATIC 2019"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APLICACIÓN DE LA TECNOLOGÍA ASP.NET MVC4 Y METODOLOGÍA FDD EN EL DESARROLLO DE PROYECTOS DE PORTALES WEB. CASO ESTUDIO: PORTAL WPARA LA INSTITUCIÓN EDUCATIVA GUILLERMO LEÓN VALENCIA, DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2018",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "GESTIÓN ASISTIDA POR TECNOLOGÍA DE LOS LABORATORIOS DE INFORMÁTICA COMO APOYO A DOCENTES",
+   "anio": "2018",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "John Timi Lopez Gomez, Erick Adonys Ropero Clavijo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN SOFTWARE EDUCATIVO PARA EL APOYO DE LA ENSEÑANZA Y APRENDIZAJE EN TECNOLOGÍA E INFORMÁTICA EN EL PRIMER GRADO DE BÁSICA PRIMARIA DEL INSTITUTO PEDAGÓGICO CARITAS FELICES DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2017",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN APLICATIVO PARA EL MANEJO DE LOS PROCESOS DE INVENTARIO, FACTURACION, PROVEEDORES Y CLIENTES DE LA CONFITERÍA “DULCELOCURA.COM” DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2017",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Creación de una Solución Software para el control de inventarios, pedidos y ventas en la empresa Distribuciones Olivar Sur S.A.S de Aguachica Cesar",
+   "anio": "2017",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA SOLUCIÓN SOFTWARE PARA LOS PROCESOS ADMINISTRATIVOS DEL CENTRO MÉDICO Y DE AYUDAS DIAGNOSTICAS CEMAD LTDA EN AGUACHICA - CESAR.",
+   "anio": "2017",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "LearningControl",
+   "anio": "2017",
+   "medio": "",
+   "autores": "John Timi Lopez Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Apropiación de la tecnología ASP.NET MVC5 y metodología FDD a través del desarrollo de un portal web para la IE Guillermo León Valencia del municipio de Aguachica Cesar",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · Desde 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UNA APLICACIÓN PARA LA GESTIÓN DE LAS AULAS DEL ÁREA DE TECNOLOGÍA E INFORMÁTICA, COMO APOYO A LOS DOCENTES, EN LA INSTITUCIÓN EDUCATIVA TÉCNICA GUILLERMO LEÓN VALENCIA, EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2016",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN PORTAL WEB QUE MEJORE LA COMUNICACIÓN DE LA UNIDAD EDUCATIVA MUNICIPAL CON LA COMUNIDAD DE AGUACHICA CESAR",
+   "anio": "2016",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IMPLEMENTACIÓN DE UNA APLICACIÓN PARA LA GESTIÓN DE LAS AULAS DEL ÁREA DE TECNOLOGÍA E INFORMÁTICA, COMO APOYO A LOS DOCENTES, EN LA INSTITUCIÓN EDUCATIVA TÉCNICA GUILLERMO LEÓN VALENCIA, EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2016",
+   "medio": "Investigación, desarrollo e Innovación · 2016–2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTRUCTURAR UNA PROPUESTA METODOLÓGICA PARA GUIAR EL PROCESO DE DESARROLLO DE SOFTWARE EN LOS PROYECTOS DE LOS ESTUDIANTES DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2012",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UNA APLICACIÓN QUE AUTOMATICE Y GESTIONE LOS PROCESOS DEL BANCO DE SANGRE DEL HOSPITAL REGIONAL “JOSÉ DAVID PADILLA VILLAFAÑE” EN AGUACHICA CESAR",
+   "anio": "2012",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE INFORMACION PARA LA GESTION DE LA INFORMACION EN LAS IGLESIAS",
+   "anio": "2012",
+   "medio": "",
+   "autores": "John Timi Lopez Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "COMPSOFT",
+   "anio": "2012",
+   "medio": "",
+   "autores": "John Timi Lopez Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UNA APLICACIÓN QUE AUTOMATICE Y GESTIONE LOS PROCESOS QUE MANEJA EL BANCO DE SANGRE DEL HOSPITAL REGIONAL “JOSE DAVID PADILLA VILLAFAÑE” EN AGUACHICA CESAR",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTRUCTURAR UNA PROPUESTA METODOLÓGICA PARA GUIAR EL PROCESO DE DESARROLLO DE SOFTWARE EN LOS PROYECTOS DE LOS ESTUDIANTES DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REFACTORIZACIÓN Y MANTENIMIENTO PERFECTIVO DEL APLICATIVO FACTOR TUTOR EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2011",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CONSTRUCCIÓN DE UNA APLICACIÓN DE ESCRITORIO WINDOWS CON ACCESO A BASES DE DATOS EN SERVIDORES WEB EN PLATAFORMA LINUX A TRAVÉS DE SERVICIOS WEB QUE SIRVA PARA PROMOVER Y APROPIAR ESTA TECNOLOGÍA EN LOS PROYECTOS DE DESARROLLO DE SOFTWARE DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2011",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN SOFTWARE DE SIMULACIÓN COMO HERRAMIENTA DE APOYO AL ESTUDIO DE LA CINEMÁTICA EN EL MOVIMIENTO DE CUERPOS EN DOS DIMENSIONES PARA LA FACULTAD DE INGENIERÍAS Y TECNOLÓGICAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2011",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Factor Tutor V2",
+   "anio": "2011",
+   "medio": "",
+   "autores": "John Timi Lopez Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "FISSIN CINEMATICA - SIMULADOR DE FISICA",
+   "anio": "2011",
+   "medio": "",
+   "autores": "John Timi Lopez Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CONSTRUCCIÓN DE UNA APLICACIÓN DE ESCRITORIO WINDOWS CON ACCESO A BASES DE DATOS EN SERVIDORES WEB EN PLATAFORMA LINUX A TRAVÉS DE SERVICIOS WEB QUE SIRVA PARA PROMOVER Y APROPIAR ESTA TECNOLOGÍA EN LOS PROYECTOS DE DESARROLLO DE SOFTWARE DE LA UNIVERSIDA",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "REFACTORIZACIÓN Y MANTENIMIENTO PERFECTIVO DEL APLICATIVO FACTOR TUTOR EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN SOFTWARE DE SIMULACIÓN COMO HERRAMIENTA DE APOYO AL ESTUDIO DE LA CINEMÁTICA EN EL MOVIMIENTO DE CUERPOS EN DOS DIMENSIONES PARA LA FACULTAD DE INGENIERÍAS Y TECNOLÓGICAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHIC",
+   "anio": "2010",
+   "medio": "Investigación, desarrollo e Innovación · 2010–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SCC SISTEMA DE CONTRATACION DE CENTRO",
+   "anio": "2009",
+   "medio": "",
+   "autores": "John Timi Lopez Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII ENCUENTRO NACIONAL Y II INTERNACIONAL DE SEMILLEROS DE INVESTIGACION NARIÑO 2005",
+   "anio": "2005",
+   "medio": "Pasto · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "FACTORTUTOR",
+   "anio": "2005",
+   "medio": "",
+   "autores": "John Timi Lopez Gomez",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

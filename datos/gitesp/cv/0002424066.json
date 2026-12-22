@@ -1,0 +1,20 @@
+{
+ "nombre": ["Gilmar Gomez Barboza"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "Análisis de Datos aplicado a la Educación Física: Fundamentos, estadística y Python para el análisis de datos",
+   "anio": "2026",
+   "medio": "Plataforma de Acción, Gestión e Investigación Social S.A.S. (PLAGCIS)",
+   "autores": "Gilmar Gomez Barboza, Joao Angel Saldana Ospina, Armando Jose Uribe Garcia.",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

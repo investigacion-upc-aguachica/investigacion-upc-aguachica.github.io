@@ -1,0 +1,132 @@
+{
+ "nombre": ["Maria Fernanda Toscano Galvis"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN TIC PARA EL DISEÑO DE ESTRATEGIAS DIDÁCTICAS EN EDUCACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2014"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONTENEDOR INTELIGENTE CON AVATAR PEDAGÓCICO BASADO EN INTELIGENCIA ARTIFICIAL PARA LA CLASIFICACIÓN AUTOMATIZADA DE RESIDUOS SÓLIDOS EN LA UNIVERSIDAD POPULAR DEL CESAR, SEDE AGUACHICA",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Innovación educativa en matemáticas básicas mediante el uso de tecnologías digitales: una propuesta pedagógica para motivar a estudiantes",
+   "anio": "2025",
+   "medio": "DISCE REVISTA CIENTÍFICA EDUCATIVA Y SOCIAL",
+   "autores": "Maria Fernanda Toscano Galvis, Lizeth Badillo Duran, Yuly Katterine Mendez Delgado, Katerine Beleno Caselles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA EDUCACION POPULAR EN LA FORMACIÓN DOCENTE: IMPACTO HISTORICO EN AMERICA LATINA",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE LA INVESTIGACION. \"GESTION DEL CAMBIO PARA LA SOSTENIBILIDAD SOCIOECONOMICA DE LAS NACIONES\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA WEB DE RECOMENDACIÓN DE ESTRATEGIAS TICA PARTIR DE LOS ESTILOS DE APRENDIZAJE Y SU DIDÁCTICA",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "AUGMENTED REALITY: A TOOL THAT ENCOURAGES TEACHING-LEARNING",
+   "anio": "2024",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Maria Fernanda Toscano Galvis, Karen Lorena Leon Perez, Miguel Alberto Rincon Pinzon, Erimar Carolina Bracho Colina, Calletana Lopez Baleta",
+   "doi": "10.24857/rgsa.vl8n11-153",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Estrategia didáctica para el fortalecimiento del pensamiento computacional como eje de innovación en la gestión educativa",
+   "anio": "2024",
+   "medio": "Advances in Engineering and Innovation",
+   "autores": "Maria Fernanda Toscano Galvis, Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la Efectividad del Plan de Continuidad del Negocio en Tecnologías de la Información en Pymes",
+   "anio": "2023",
+   "medio": "Santa Bárbara · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Math Time: plataforma de gamificación como herramienta didáctica en el área de matemáticas para estudiantes del grado quinto",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL \"TENDENCIAS DE LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE FACTIBILIDAD DEL USO DE CONTENEDORES INTELIGENTES EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS \"LA INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN SUPERIOR\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Investing in resilient human capital: productivity and competitiveness outcomes in intermediate manufacturing",
+   "anio": "2023",
+   "medio": "medcraveonline.com/JACCOA/",
+   "autores": "Maria Fernanda Toscano Galvis",
+   "doi": "10.15406/frcij.2023.11.00385",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Math Time: plataforma de gamificación como herramienta didáctica en el área de matemáticas para estudiantes del grado quinto",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Maria Fernanda Toscano Galvis",
+   "doi": "10.61799/2216-0388.1348",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación de la Efectividad del Plan de Continuidad del Negocio en Tecnologías de la Información en Pymes",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Vol. 61",
+   "autores": "Maria Fernanda Toscano Galvis, Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

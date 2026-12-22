@@ -1,0 +1,92 @@
+{
+ "nombre": ["Carlos Andres Tamayo Benjumea"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESCANEAR PARA CUIDAR: lA HUELLA DE CARBONO COMO DECISION DE COMPRA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenieria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIA DE GAMIFICACION EN STEM EN TERRITORIOS RURALES",
+   "anio": "2025",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso de Intereses y Perspectivas de Estudio en el Ámbito de la Formación Matemática"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelo de planificación de la calidad en la incorporación de plataformas tecnológicas en la educación básica y media",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Carlos Andres Tamayo Benjumea, Darwin Navarro Pino, Cesar Augusto Ramos Pineda, Katerine Beleno Caselles",
+   "doi": "10.61799/2216-0388.1999",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "INTEGRACIÓN NUMÉRICA CON APRENDIZAJE BASADO EN PROBLEMAS: teoría, ejercicios y aplicaciones en ingeniería",
+   "anio": "2025",
+   "medio": "Fondo Editorial PLAGCIS",
+   "autores": "Carlos Andres Tamayo Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Método de Romberg",
+   "anio": "2025",
+   "medio": "INTEGRACIÓN NUMÉRICA CON APRENDIZAJE BASADO EN PROBLEMAS: TEORÍA, EJERCICIOS Y APLICACIONES EN INGENIERÍA",
+   "autores": "Carlos Andres Tamayo Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Método de Simpson 1/3",
+   "anio": "2025",
+   "medio": "INTEGRACIÓN NUMÉRICA CON APRENDIZAJE BASADO EN PROBLEMAS: TEORÍA, EJERCICIOS Y APLICACIONES EN INGENIERÍA",
+   "autores": "Carlos Andres Tamayo Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Método de Simpson 3/8",
+   "anio": "2025",
+   "medio": "INTEGRACIÓN NUMÉRICA CON APRENDIZAJE BASADO EN PROBLEMAS: TEORÍA, EJERCICIOS Y APLICACIONES EN INGENIERÍA",
+   "autores": "Carlos Andres Tamayo Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Fundamentos Teóricos y Conceptuales",
+   "anio": "2025",
+   "medio": "INTEGRACIÓN NUMÉRICA CON APRENDIZAJE BASADO EN PROBLEMAS: TEORÍA, EJERCICIOS Y APLICACIONES EN INGENIERÍA",
+   "autores": "Carlos Andres Tamayo Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Regla del Trapecio",
+   "anio": "2025",
+   "medio": "INTEGRACIÓN NUMÉRICA CON APRENDIZAJE BASADO EN PROBLEMAS: TEORÍA, EJERCICIOS Y APLICACIONES EN INGENIERÍA",
+   "autores": "Carlos Andres Tamayo Benjumea",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

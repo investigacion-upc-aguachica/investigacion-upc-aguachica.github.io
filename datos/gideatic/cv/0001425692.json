@@ -1,0 +1,285 @@
+{
+ "nombre": ["Karen Lorena Leon Perez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION AUDITORIA DE SISTEMAS",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2014"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLATAFORMA DIGITAL PARA LA CREACIÓN Y FORTALECIMIENTO DE EMPRENDIMIENTOS ESTUDIANTILES EN LA UNIVERSIDAD POPULAR DEL CESAR – SECCIONAL AGUACHICA",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA WEB DE SUGERENCIAS DE ESTRATEGIAS TIC ADAPTADAS A ESTILOS DE APRENDIZAJE Y SU PEDAGOGIA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Encuentro Internacional de Educación en Ingeniería ACOFI y Quinto congreso Latinoamericano de Ingenieria EIEI ACOFI-CLADI 2025",
+   "anio": "2025",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Plataforma E-learning como herramienta de apoyo interactiva para los estudiantes y docentes en instituciones rurales en Colombia",
+   "anio": "2025",
+   "medio": "ACOFI",
+   "autores": "Luis Manuel Palmera Quintero, Karen Lorena Leon Perez, Luis Alfonso Munoz Morales, Lisbeth Alejandra Ortiz Canares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "PROTOTIPO DE INCUBADORA AUTOMATIZADA PARA OPTIMIZAR LA ECLOSIÓN Y REDUCIR RIESGOS EN HUEVOS DE BABILLA (Crocodilus)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SOFTWARE DE GESTIÓN, INVENTARIO Y FACTURACIÓN, PARA EL MICROMERCADO PROVISIONES DYLAN DE LA CIUDAD DE VALLEDUPAR,CESAR.",
+   "anio": "2024",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA WEB DE RECOMENDACIÓN DE ESTRATEGIAS TIC A PARTIR DE LOS ESTILOS DE APRENDIZAJE Y SU DIDÁCTICA.",
+   "anio": "2024",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA, UNA VISIÓN DESDE LATINOAMÉRICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo d eun aplicativo movil con Node.js para la venta de productos agrícolas en mipymes",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACION"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Sistema Web De Recomendación De Estrategias Tic A Partir De Los Estilos De Aprendizaje Y Su Didáctica",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Karen Lorena Leon Perez, Francisco Chinchilla Torres, Maria Fernanda Toscano Galvis, William Andres Silva Salcedo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Desarrollo de un aplicativo móvil con Node.js para la venta de productos agrícolas en MiPymes",
+   "anio": "2024",
+   "medio": "Revista Temario Científico",
+   "autores": "Karen Lorena Leon Perez, Danny Jhoan Rios Barona, Francisco Chinchilla Torres, Luis Manuel Palmera Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Augmented Reality: a Tool That Encourages Teaching-Learning",
+   "anio": "2024",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Karen Lorena Leon Perez, Calletana Lopez Baleta, Miguel Alberto Rincon Pinzon, Maria Fernanda Toscano Galvis, Erimar Carolina Bracho Colina, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SISTEMA WEB DE RECOMENDACIÓN PARA EL USO DE ESTRATEGIAS TIC A PARTIR DE LOS ESTILOS DE APRENDIZAJE Y SU DIDÁCTICA, EN LOS ESTUDIANTES DEL PRIMER SEMESTRE DE INGENIERÍA DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CÉSAR SECCIONAL AGUACHICA",
+   "anio": "2023",
+   "medio": "Ingenieria de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la Efectividad del Plan de Continuidad del Negocio en Tecnologías de la Información en Pymes",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EVALUACION DE LA EFECTIVIDAD DEL PLAN DE CONTINUIDAD DEL NEOGICO EN TECNOLOGIAS DE LA INFORMACION EN PYMES",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Vol. 61",
+   "autores": "Karen Lorena Leon Perez, Danny Jhoan Rios Barona, Luis Manuel Palmera Quintero, Maria Fernanda Toscano Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "SEGURIDAD PARA PYMES",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "AUDITORÍA INFORMATICA: CONCEPTUALIZACIÓN",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MICROSOFT POWER POINT",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PLAN DE CONTINUIDAD DEL NEGOCIO PARA EL ÁREA DE TECNOLOGÍAS DE LA INFORMACIÓN DEL PROYECTO RUTA DEL SOL - SECTOR 2.",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MICROSOFT EXCEL 2010 – AVANZADO",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "LEGISLACIÓN LABORAL",
+   "anio": "2013",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "FUNDAMENTOS DE RED",
+   "anio": "2011",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "DISEÑO WEB CON ADOBE DREAMWEAVER CS3",
+   "anio": "2011",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño e implementacion de un aplicativo web para administrar una comunidad virtual académica que apoye los procesos de interacción de conocimiento en la universidad popular del cesar, seccional-aguachica",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "DISEÑO DE SITIO WEB, ESTRATEGIAS Y USOS DE HERRAMIENTAS DE DISEÑO-HERRAMIENTAS DE DISEÑO FRONTPAGE",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "INFORMÁTICA: MANTENIMIENTO DE COMPUTADORES",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "CRIPTOGRAFIA",
+   "anio": "2009",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "PRINCIPIOS DE ROBOTICA",
+   "anio": "2008",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "INTRODUCCION AL DISEÑO DE ANIMACIONES CON FLAS MX",
+   "anio": "2007",
+   "medio": "",
+   "autores": "Karen Lorena Leon Perez",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

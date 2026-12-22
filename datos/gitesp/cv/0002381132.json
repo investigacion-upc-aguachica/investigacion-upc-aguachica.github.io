@@ -1,0 +1,71 @@
+{
+ "nombre": ["Xiomara Daniela González Mendoza"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0008-9945-0285",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN TECNOLOGIAS DIGITALES APLICADAS A LA EDUCACION",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en Aplicación de TIC para la enseñanza",
+   "institucion": "Universidad De Santander - Campus Bucaramanga",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Licenciatura en matemática",
+   "institucion": "Universidad Nacional Abierta y a Distancia - UNAD",
+   "anio": "2023"
+  }
+ ],
+ "lineas": ["Educación matemática"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Diplomado en aplicación de técnicas TIC para la enseñanza",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Xiomara Daniela Gonzalez Mendoza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementación de la realidad aumentada mediante geogebra 3d para el fortalecimiento del rendimiento académico y la motivación en matemáticas de estudiantes de educación básica secundaria",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Simposio Internacional de Sostenibilidad Global: Evidencias, Retos y Perspectivas en ESG"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aplicación móvil con inteligencia artificial para el reporte directo de incidentes urbanos entre ciudadano-autoridad en Aguachica-Cesar",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Xiomara Daniela Gonzalez Mendoza, Ilder Alberto Gutierrez Beleno, Karla Andrea Martinez Rios, Calletana Lopez Baleta",
+   "doi": "10.69821/REMUVAC.v3i1.302",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "E-learning como herramienta de apoyo para estudiantes y docentes",
+   "anio": "2025",
+   "medio": "Edidorial Plagcis",
+   "autores": "Xiomara Daniela Gonzalez Mendoza, Luis Manuel Palmera Quintero, Lisbeth Alejandra Ortiz Canares, Fernando Gonzalez Mora",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

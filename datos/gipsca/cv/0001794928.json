@@ -1,0 +1,185 @@
+{
+ "nombre": ["Ramon Yesid Reyes Cañizares"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.linkedin.com/in/ramon-yesid-reyes-ca%C3%B1izares-3b577127a/",
+   "red": "LinkedIn"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "ZOOTECNIA",
+   "institucion": "UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA ZONA CENTRO BOGOTA-CUNDINA",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ZOOTECNIA",
+   "institucion": "Universidad Nacional Abierta y a Distancia - UNAD",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ZOOTECNIA",
+   "institucion": "Universidad Nacional Abierta y a Distancia - UNAD",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "TECNOLOGIA AGROPECUARIA",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER - OCAÑA",
+   "anio": "2001"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I SIMPOSIO INTERNACIONAL TRAS LAS HUELLAS AGROPECUARIA",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTO DE LEVADURA DE CERVEZA (Saccharomyces cerevisiae) EN LA GANANCIA DE PESO EN TERNEROS",
+   "anio": "2025",
+   "medio": "Montería · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III SIMPOSIO DE LA RED IBEROAMERICANA SOBRE LOS RECURSOS ZOOGENÓMICOS Y SU RESILIENCIA XXVI SIMPOSIO IBEROAMERICANO SOBRE CONSERVACIÓN Y UTILIZACIÓN DE RECURSOS ZOOGENÉTICOS"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "BioNutre - biotecnología y nutrición",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación Nutricional Y Productiva De La Batata (Ipomoea Batatas) En Alimentación Porcina: Revisión Sistemática",
+   "anio": "2025",
+   "medio": "@Limentech Ciencia y Tecnología Alimentaria",
+   "autores": "Ramon Yesid Reyes Canizares",
+   "doi": "10.24054/limentech.v23i2.4415",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de un suplemento alimenticio para animales a partir de cáscara de piña, tallos de plátano",
+   "anio": "2025",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACION DE LA ETOLOGIA BOVINA EN SISTEMAS DE PASTOREO EN RASTROJO COMO MITIGACION DE GASES DE EFECTO INVERNADERO (G.E.I)",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingeniería"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL EMPACADO AL VACÍO Y TIEMPO DE ALMACENAMIENTO SOBRE LAS PREFERENCIAS DEL CONSUMIDOR Y PROPIEDADES NUTRICIONALES DE LA TILAPIA ROJA (OREOCHROMIS SP.)",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Aplicación de la etología bovina en sistemas de pastoreo en rastrojos como mitigación de gases de efecto invernadero",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Ramon Yesid Reyes Canizares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACIÓN DE LOS FACTORES QUE AFECTAN INDICADORES DE PREÑEZ POR TRANSFERENCIA DE EMBRIONE",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Silos salinos una alternativa de conservación de alimentos para animales de granja.",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS .ECO SISTEMAS,TECNOLOGICOS INDUSTRIALES Y AMBIENTALE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AFORO DE POTREROS UNA ALTERNATIVA CONFIABLE PARA DETERMINAR PRODUCCION DE FORRAJE VERDE",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS .ECO SISTEMAS,TECNOLOGICOS INDUSTRIALES Y AMBIENTALE"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACION DE UNA DIETA NUTRICIONAL A BASE DE HARINAS DE MATARRATON, GUACIMO Y COROZO MOLIDO CON TUZA DE MAIZ PARA SUPLEMENTACION DE BOVINOS EN FASE DE CEBA",
+   "anio": "2019",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÂLISIS TÉCNICO, FINANCIERO Y PROCESOS DE LA VETERINARIA – QUIERO MI MASCOTA\" DE AGUACHICA CESAR",
+   "anio": "2018",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFECTO NUTRICIONAL DEL ENSILADO QUIMICO DE SUBPRODUCTOS PISCÎCOLAS EN LA ALIMENTACIÓN DE POLLOS DE ENGORDE (GALLUS DOMESTICUS)",
+   "anio": "2017",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL EFECTO DE LA INCLUSION DE ENSILAJE DE VISCERAS DE TILAPIA (OREOCHROMIS SPP), EN LA ALIMENTACION DE POLLOS DE ENGORDE EN ETAPA DE FINALIZACION EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2016",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE FACTIBILIDAD PARA LA CREACIÓN DE UNA PLANTA PRODUCTORA Y COMERCIALIZADORA DE CONSERVAS DE FRUTAS Y HORTALIZAS",
+   "anio": "2016",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

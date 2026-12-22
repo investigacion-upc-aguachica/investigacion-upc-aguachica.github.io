@@ -1,0 +1,66 @@
+{
+ "nombre": ["Deider Alfonso Diaz Vergel"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "GESTIÓN DE LA INFORMÁTICA EDUCATIVA",
+   "institucion": "Universidad De Santander - Campus Bucaramanga",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ADMINISTRACIÓN DE LA INFORMÁTICA EDUCATIVA",
+   "institucion": "Universidad De Santander - Campus Bucaramanga",
+   "anio": ""
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2003"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Contenedor inteligente con avatar pdagógico basado en inteligencia artificial para la clasificación automatizada de residuos sólidos en la Universidad Popular del Cesar, sede Aguachica",
+   "anio": "2026",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Redes Neuronales Recurrentes Y Crisp-Dm En Análisis Y Predicción De Accidentes De Tránsito En Bucaramanga, Colombia.",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Deider Alfonso Diaz Vergel",
+   "doi": "10.61799/2216-0388.1716",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE REGRESION EN R PARA PREDICCION DE PESO AL NACER Y TIPO DE PARTO.",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional Tendencias en la Investigación Universitaria, una visión desde Latinoamérica."
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "MODELO DE REGRESION EN R PARA PREDICCION DE PESO AL NACER Y TIPO DE PARTO",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Deider Alfonso Diaz Vergel",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

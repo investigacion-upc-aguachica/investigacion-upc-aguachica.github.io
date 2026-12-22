@@ -1,0 +1,833 @@
+{
+ "nombre": ["Luis Manuel Palmera Quintero"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.es/citations?user=yPyZhy8AAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Luis-Palmera-Quintero",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.scopus.com/search/form.uri?display=basic#basic",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-3242-2115",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Ciencias de la Educación",
+   "institucion": "Universidad Cuauhtémoc Aguascalientes",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN GOBIERNO DE TECNOLOGÍA DE LA INFORMACIÓN",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN AUDITORIA DE SISTEMAS",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en Seguridad Informática",
+   "institucion": "UNIR RIOJA COLOMBIA S.A.S",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2017"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Reconocimiento Segundo Puesto Mejor Ponencia en el I Encuentro Nacional de Semilleros y Joven Investigador,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2022", "Reconocimiento a la mejor Ponencia en el VIII Congreso Internacional \"Tendencias en la Investigación Universitaria, una visión desde Latinoamérica\",Alianza de Investigadores Internacionales (ALININ) - Octubre de 2025", "Reconocimiento en la Categoría Investigación ,Universidad Francisco De Paula Santander Ocaña - Diciembre de 2023", "Reconocimiento Tercer Puesto Mejor Ponencia en el I Encuentro Nacional de Semilleros y Joven Investigador,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2022", "Mejor Ponencia en el V Congreso Internacional \"Tendencias en la Investigación Universitaria una Visión desde Latinoamerica\",Alianza de Investigadores Internacionales SAS - Octubre de 2022"],
+ "productos": [
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnóstico tecnológico inicial y sistematización de las áreas de producción y cultivos activos de la Asociación de Productores Agropecuarios de la Parte Alta de los Municipios de Aguachica, La Gloria y Río de Oro (Cesar)",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Laura Talia Picon Gonzalez, Luis Manuel Palmera Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de una Plataforma E-learning que cumpla con los niveles de Accesibilidad WCAG 2.2 para personas con discapacidad visual en el Departamento del Cesar",
+   "anio": "2026",
+   "medio": "Sincelejo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional Ciencia, Educación e Innovación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Videojuego educativo con técnica de gamificación de matemática básica dirigido a estudiantes de primero de primaria",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Simposio Internacional de Sostenibilidad Global. Evidencias, Retos y Perspectivas en ESG"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Desarrollo de un aplicativo web para la publicación y gestión de habitaciones en el sector hotelero",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Leidy Ximena Cortes Velasquez, Luis Manuel Palmera Quintero, Yessika Johanna Meza Navarro",
+   "doi": "10.69821/REMUVAC.v3i2.375",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "La Revolución Digital en la Gestión Contable: Un paradigma Tecno-Económico para la Sostenibilidad de la MiPymes en la Era de la Información",
+   "anio": "2026",
+   "medio": "Fondo Editorial PLAGCIS - Plataforma de Acción, Gestión e investigación Social S.A.S (PLAGCIS)",
+   "autores": "Luis Manuel Palmera Quintero, Leonel Enrique Sanchez Thomas, Yulieth Lopez Ortiz, Yessika Johanna Meza Navarro, Uberty Escalante Manosalva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Sistema de análisis de datos abiertos para evaluar la calidad del aire y el clima en Sectores rurales del Cesar",
+   "anio": "2026",
+   "medio": "El espectro de las ingenierías. Investigaciones situadas en contextos regionales",
+   "autores": "Luis Manuel Palmera Quintero, Karen Cristina Coronel Robles, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Resolución de problemas geométricos de vectores en el espacio tridimensional mediante Python",
+   "anio": "2026",
+   "medio": "Investigación Educativa en América Latina. Estudios sobre formación docente prácticas innovadoras y gobernanza institucional Volumen I",
+   "autores": "Luis Manuel Palmera Quintero, Leidy Ximena Cortes Velasquez, Miguel Jose Solano Cabarcas, Carlos Andres Jalabe Saldana",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Impacto de las estrategias didácticas para el desarrollo del pensamiento computacional en estudiantes de secundaria",
+   "anio": "2026",
+   "medio": "Pedagogical Constellations",
+   "autores": "Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales, Luis Octavio Ramirez Orellano, Jose Javier Castilla Cordoba",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un software para el apoyo en la detección temprana de Alzheimer aplicando técnicas de Inteligencia Artificial para el Hospital Local de Aguachica E.S.E, Cesar",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aplicativo Web para la búsqueda y contratación de servicios profesionales en diversas áreas en Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN SISTEMA DE GESTIÓN DE INVENTARIOS Y PEDIDOS APOYADO EN INTELIGENCIA ARTIFICIAL PARA LA PREDICCIÓN DE DEMANDA EN LA PASTELERÍA “QUE TORTAS”",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA PLATAFORMA WEB CON INTEGRACIÓN DE CÓDIGOS QR PARA LA GESTIÓN, MONITOREO Y REUTILIZACIÓN DE MOBILIARIOS Y EQUIPOS ELECTRONICOS EN EL CENTRO EDUCATIVO NOREAN",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE APLICACIÓN WEB PARA EL ACOMPAÑAMIENTO FONOAUDIOLÓGICO INDEPENDIENTE Y AGILIZACIÓN DEL PROCESO DE VALORACIÓN AUDITIVA Y DEL LENGUAJE PARA NIÑOS DE 0 A 6 AÑOS",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de una plataforma Web Gamificada como apoyo para fortalecer la lógica computacional en estudiantes de Grado 11 de la Institución Educativa Colcarmen de Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROTOTIPO DE SISTEMA DE CONTROL DE ASISTENCIA MEDIANTE CÓDIGO QR PARA DOCENTES Y ESTUDIANTES DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL DE AGUACHICA.",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA APLICACIÓN MÓVIL PARA LA GESTIÓN DE SALONES EN LA UNIVERSIDAD POPULAR DEL CÉSAR SECCIONAL AGUACHICA",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SISTEMA DE INFORMACION WEB DE CONTROL DE TURNOS, ASISTENCIA Y SOLICITUDES PARA LA ASOCIACIÓN DE TRANSPORTE DE SERVICIO ESPECIAL DE SAN MARTIN CESAR",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN APLICATIVO WEB PARA LA PUBLICACIÓN Y GESTIÓN DE HABITACIONES DEL HOTEL LIGHT PLAZA DE AGUACHICA, CESAR",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un sistema de alerta utilizando visión artificial para la detección de fatiga y somnolencia en conductores: caso de estudio buses UPC - Aguachica",
+   "anio": "2025",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Innovación en la educación Colombiana: Transformando la práctica pedagógica para el cambio social",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de un software para la detección temprana de Alzheimer aplicando técnicas de inteligencia artificial",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional \"Tendencias en la Investigación Universitaria, una visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelo de gestión de controles para la privacidad de la información en Instituciones de Educación Superior",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "3er Coloquio Infantil de Investigación \"Pequeñas manos, grandes mentes en el mundo de la investigación\"",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelo de gestión del conocimiento para procesos organizacionales en Instituciones de Educación Superior",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Impacto de las estrategias didácticas para el desarrollo del pensamiento computacional en estudiantes de secundaria",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "4to Encuentro Nacional de Semilleros y Joven Investigador \"La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital\"",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Desarrollo de un software para la detección temprana de alzheimer aplicando técnicas de inteligencia artificial",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Miguel Alberto Rincon Pinzon, Luis Alfonso Munoz Morales",
+   "doi": "10.61799/2216-0388.2011",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "E-learning como herramienta de apoyo para estudiantes y docentes",
+   "anio": "2025",
+   "medio": "Fondo Editorial PLAGCIS - Plataforma de Acción, Gestión e investigación Social S.A.S (PLAGCIS)",
+   "autores": "Luis Manuel Palmera Quintero, Xiomara Daniela Gonzalez Mendoza, Lisbeth Alejandra Ortiz Canares, Fernando Gonzalez Mora",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo de gestión Tecnológica para la Seguridad de la Información en entidades territoriales locales",
+   "anio": "2025",
+   "medio": "Gestión del cambio para la Sostenibilidad Socioeconómica de las Naciones",
+   "autores": "Luis Manuel Palmera Quintero, Libardo Florez Villamizar, Edgar Andres Munoz Villero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Modelo de gestión de controles para la privacidad de la información en Instituciones de Educación Superior",
+   "anio": "2025",
+   "medio": "Revista Científica Educativa y Social",
+   "autores": "Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Lisbeth Alejandra Ortiz Canares, Leonel Enrique Sanchez Thomas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Plataforma E-learning como herramienta de apoyo interactiva para los estudiantes y docentes en instituciones rurales en Colombia",
+   "anio": "2025",
+   "medio": "Encuentro Internacional de Educación en Ingeniería.",
+   "autores": "Luis Manuel Palmera Quintero, Karen Lorena Leon Perez, Luis Alfonso Munoz Morales, Lisbeth Alejandra Ortiz Canares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Modelo de Getión de un cuadro de mando integral de servicios de TI para empresas del Sector Transporte",
+   "anio": "2025",
+   "medio": "Revista Temario Científico",
+   "autores": "Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Torcoroma Velasquez Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de una estrategia bajo la norma ISO 27033 que permita fortalecer la seguridad de la red Telemática del E.S.E Hospital Francisco Canossa, de Pelaya, Cesar",
+   "anio": "2024",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Monitoreo y Gestión de los Centro de Datos para verificar el rendimiento mediante el uso de AWR en la empresa Colombiana de Comercio (Corbeta)",
+   "anio": "2024",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aplicativo Web como apoyo para el manejo y control de atención al usuario en el Hospital Olaya Herrera de Gamarra Cesar",
+   "anio": "2024",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plataforma e-learning como herramienta de apoyo interactiva para los estudiantes y docentes de la institución educativa del Peñón Bolívar (INELPE)",
+   "anio": "2024",
+   "medio": "Ingeniería de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Modelo de Gestión de conocimiento orientado a proyectos de pruebas de software en el área de QA en empresas financieras",
+   "anio": "2024",
+   "medio": "Maestría En Gobierno de Tecnología de la Información · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aplicación del estándar PMBOK para dirigir proyectos, que permitan la gestión de procesos en áreas de conocimiento de desarrollo de software para la empresa WPOSS",
+   "anio": "2024",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de un aplicativo móvil con Node.js para la venta de productos agrícolas en mipymes",
+   "anio": "2024",
+   "medio": "Villahermosa · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aplicación de machine learning y metodología CRISP-DM para la clasificación precisa de severidad en casos de dengue",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Luis Manuel Palmera Quintero, Lina Marcela Arevalo Vergel, Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez",
+   "doi": "10.24054/43.2822",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Educational software supported by Artificial Intelligence techniques to strengthen teaching and learning in the subject of programming I",
+   "anio": "2024",
+   "medio": "METAVERSE BASIC AND APPLIED RESEARCH",
+   "autores": "Luis Manuel Palmera Quintero, Leidy Ximena Cortes Velasquez, Daniel David Roman Acosta",
+   "doi": "10.56294/mr2024133",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Prototipo De Control De Acceso Remoto Utilizando Técnicas De Inteligencia Artificial A Instalaciones En Canteras Ladrilleras De Colombia",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Yasser Holguin Uribe, Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Miguel Alberto Rincon Pinzon",
+   "doi": "10.61799/22160388.1719",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Control de acceso vehicular mediante machine learning",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Luis Manuel Palmera Quintero, Miguel Alberto Rincon Pinzon, Luis Octavio Ramirez Orellano",
+   "doi": "10.24054/rcta.v2i44.3023",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Implementación de estrategias STEAM para fortalecer el pensamiento computacional en la gestión educativa disruptiva",
+   "anio": "2024",
+   "medio": "Actualidades Pedago´gicas",
+   "autores": "Luis Manuel Palmera Quintero, Miguel Jose Solano Cabarcas, Carlos Andres Jalabe Saldana, Jesus Gutierrez de Pineres Orozco",
+   "doi": "10.19052/ap.vol1.iss83.5202",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Presencia de recursos tecnológicos para reducir el impacto del cambio climático en la producitividad agrícola",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Luis Manuel Palmera Quintero, Carlos Andres Jalabe Saldana, Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Desarrollo de un aplicativo móvil con Node.js para la venta de productos agrícolas en MiPymes",
+   "anio": "2024",
+   "medio": "Revista Temario Científico",
+   "autores": "Luis Manuel Palmera Quintero, Karen Lorena Leon Perez, Francisco Chinchilla Torres, Danny Jhoan Rios Barona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Estrategia didáctica para el fortalecimiento del pensamiento computacional como eje de innovación en la gestión educativa",
+   "anio": "2024",
+   "medio": "Advances in Engineering and Innovation",
+   "autores": "Luis Manuel Palmera Quintero, Maria Fernanda Toscano Galvis, Danny Jhoan Rios Barona, Francisco Chinchilla Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE UN SOFTWARE PARA LA DETECCIÓN TEMPRANA DE ALZHEIMER APLICANDO TÉCNICAS DE INTELIGENCIA ARTIFICIAL PARA EL HOSPITAL REGIONAL DE AGUACHICA, CESAR",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024–2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un Prototipo de Internet de las Cosas (IOT) para medir variables ambientales que afectan el bienestar de la comunidad educativa, en la Universidad Popular del Cesar, Seccional Aguachica",
+   "anio": "2023",
+   "medio": "Ingeniería de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un aplicativo Web para el control de los servicios de la Empresa distribuidora Cristalería Popular de la Ciudad de Aguachica",
+   "anio": "2023",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Modelo de Gestión de controles para la privacidad de la información en Instituciones de Educación Superior",
+   "anio": "2023",
+   "medio": "Maestría En Gobierno de Tecnología de la Información · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IX Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria",
+   "anio": "2023",
+   "medio": "Jesús María Semprún · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sistema de reconocimiento de placas vehiculares mediante técnicas de Machine Learning para el control de acceso de vehículos a la Universidad Popular del Cesar - Seccional Aguachica",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Rectores"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Innovación Educativa mediante un MOOC para estadística descriptiva en la Universidad Popular del Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Jesús María Semprún · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Objeto Virtual de aprendizaje para la enseñanza: Caso instrumento de apoyo para la inclusión de la informática en niños con discapacidad",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional \"Tendencias en la Investigación Universitaria una Visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transformación del Futuro Empresarial: La gestión del cambio como factor de innovación para impulsar las Pymes en Colombia",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional \"Tendencias en la Investigación Universitaria una Visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un curso virtual de alfabetización digital utilizando moodle para adultos mayores",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional \"Tendencias en la Investigación Universitaria una Visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la Efectividad del Plan de Continuidad del Negocio en Tecnologías de la Información en Pymes",
+   "anio": "2023",
+   "medio": "Jesús María Semprún · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Objeto virtual de aprendizaje para la enseñanza: instrumento de apoyo para la inclusión de la informática en niños con discapacidad",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales, Didier Fernando Guerrero Sumalave, Yasser Holguin Uribe",
+   "doi": "10.61799/2216-0388.1354",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Plataforma educativa \"Inglés Kids",
+   "anio": "2023",
+   "medio": "FONDO EDITORIAL DE LA Universidad Nacional Experimental Sur del Lago Jesús María Semprúm",
+   "autores": "Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales, Miguel Alberto Rincon Pinzon, Danny Jhoan Rios Barona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo de gestión de ti para el apoyo en los procesos de tecnología de la información en PYMES de Aguachica Cesar",
+   "anio": "2023",
+   "medio": "Libro 49 de Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales, Luis Octavio Ramirez Orellano, Darwin Navarro Pino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Innovación Educativa mediante un MOOC para estadística descriptiva en la Universidad Popular del Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Vol. 61",
+   "autores": "Luis Manuel Palmera Quintero, Carlos Alberto Mejia Rodriguez, Luis Alfonso Munoz Morales, Luis Octavio Ramirez Orellano, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación de la Efectividad del Plan de Continuidad del Negocio en Tecnologías de la Información en Pymes",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Vol. 61",
+   "autores": "Luis Manuel Palmera Quintero, Danny Jhoan Rios Barona, Maria Fernanda Toscano Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño de un curso virtual de Alfabetización digital utilizando Moodle para adultos Mayores",
+   "anio": "2023",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Luis Manuel Palmera Quintero, Luis Octavio Ramirez Orellano, Luis Alfonso Munoz Morales, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "TRANSFORMACIÓN DEL FUTURO EMPRESARIAL: LA GESTIÓN DEL CAMBIO COMO FACTOR DE INNOVACIÓN PARA IMPULSAR LAS PYMES EN COLOMBIA",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Luis Manuel Palmera Quintero, Luis Octavio Ramirez Orellano, Luis Alfonso Munoz Morales, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Sistema De Reconocimiento De Placas Vehiculares Mediante Técnicas De Machine Learning Para El Control De Acceso De Vehículos A La Universidad Popular Del Cesar Seccional Aguachica",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Luis Manuel Palmera Quintero, Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN SOFTWARE PARA LA GESTIÓN Y RESERVAS EN UNA CANCHA SINTÉTICA USANDO DJANGO COMO FRAMEWORK DE DESARROLLO, CASO ESTUDIO CANCHA LA MONUMENTAL DE LA CIUDAD DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Ingeniería de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Sistema De Reconocimiento De Placas Vehiculares Mediante Técnicas De Machine Learning Para El Control De Acceso De Vehículos A La Universidad Popular Del Cesar Seccional Aguachica",
+   "anio": "2022",
+   "medio": "Ingeniería de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un software para la gestión y reservas en una cancha sintetíca usando Django como framework de desarrollo, caso estudio cancha la monumental de la ciudad de Aguachica",
+   "anio": "2022",
+   "medio": "Ingeniería de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un aplicativo móvil con Node.js para la venta de productos agrícolas en la empresa Uuzaji (Winkell)",
+   "anio": "2022",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Modelo de gestión de TI para el apoyo en los procesos de Tecnología de la Información en PYMES de Aguachica",
+   "anio": "2022",
+   "medio": "Maestría En Gobierno de Tecnología de la Información · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación de un MOOC que apoye la enseñanza de la estadística descriptiva en la Universidad Popular del Cesar, seccional Aguachica",
+   "anio": "2022",
+   "medio": "Maestria En E-Learning · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tercerización de servicios de TI en empresas públicas del sector eléctrico",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional Gestión del conocimiento 2022 Perspectiva Multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Moodle como Herramienta E-Learning en la Educación Superior: Caso preguntas calculadas para estadística\"",
+   "anio": "2022",
+   "medio": "Guanajuato · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso Internacional \"Tendencias en la investigación Universitaria una Visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Moodle como Herramienta E-Learning en la Educación Media: Caso enseñanza de la robótica",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional Gestión del conocimiento 2022 Perspectiva Multidisciplinaria"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Moodle como herramienta e-learning en la educación superior: caso preguntas calculadas para estadística",
+   "anio": "2022",
+   "medio": "Mundo Fesc",
+   "autores": "Luis Manuel Palmera Quintero, Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Software educativo para apoyar la enseñanza en estudiantes de la Universidad Popular del Cesar",
+   "anio": "2022",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Luis Manuel Palmera Quintero, Luis Octavio Ramirez Orellano, Luis Alfonso Munoz Morales, Carlos Alberto Mejia Rodriguez, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Outsourcing of IT services in public companies in the electricity sector",
+   "anio": "2022",
+   "medio": "Libro 49 de Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Luis Manuel Palmera Quintero, Miguel Alberto Rincon Pinzon, Carlos Alberto Mejia Rodriguez, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Moodle como Herramienta E-Learning en la Educación Media: caso enseñanza de la robótica",
+   "anio": "2022",
+   "medio": "Libro 49 de Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales, Luis Octavio Ramirez Orellano, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Sistema de reconocimiento de placas vehiculares mediante técnicas de machine learning para el control de acceso de vehículos a la universidad popular del cesar Seccional Aguachica",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO DEL SISTEMA DE GESTIÓN DE LA INFORMACIÓN PARA LA EMPRESA CYGNUS TECNOLOGY.",
+   "anio": "2021",
+   "medio": "Especializacion En Auditoria de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "anio": "2021",
+   "medio": "Falcon Publishing, Inc.",
+   "autores": "Luis Manuel Palmera Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "SISTEMA DE CONTROL BASADO EN IOT PARA EL ACCESO A LOS LABORATORIOS DE SISTEMAS DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Luis Manuel Palmera Quintero, Luis Octavio Ramirez Orellano, Didier Fernando Guerrero Sumalave, Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Modelo de Gestión de Ciberseguridad para resolver incidentes en Instituciones de Educación Superior",
+   "anio": "2020",
+   "medio": "Maestría En Gobierno de Tecnología de la Información · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Modelo de gestión de TI para las Instituciones de Educación superior del Cesar como generador de valor",
+   "anio": "2020",
+   "medio": "Maestría En Gobierno de Tecnología de la Información · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

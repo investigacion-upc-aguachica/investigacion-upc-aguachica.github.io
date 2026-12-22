@@ -1,0 +1,240 @@
+{
+ "nombre": ["Lina Marcela Arevalo Vergel"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN TECNOLOGIAS DIGITALES APLICADAS A LA EDUCACION",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN DE GERENCIA DE PROYECTOS EN INTELIGENCIA DE NEGOCIOS",
+   "institucion": "INSTITUCIÓN UNIVERSITARIA POLITÉCNICO GRANCOLOMBIANO",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Tecnologías Digitales Aplicadas a la Educación",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GERENCIA DE LA SALUD OCUPACIONAL",
+   "institucion": "Fundación Universitaria Maria Cano",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA INDUSTRIAL",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2007"
+  }
+ ],
+ "lineas": ["estadistica"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELADO Y SIMULACION EN MATLAB/SIMULINK DEL TRAFICO VEHICULAR EN UNA INTERSECCION DE AGUACHICA",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comparación de modelos predictivos: regresión lineal y Gradient Boosting para la estimación de la temperatura de rocío en condiciones variables",
+   "anio": "2026",
+   "medio": "Paris · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX CONGRESO INTERNACIONAL Tendencias en la Investigación Universitaria. Una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Gestión web de tutorías académicas en Ingeniería de Sistemas: diseño e implementación en la Universidad Popular del Cesar",
+   "anio": "2026",
+   "medio": "Paris · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX CONGRESO INTERNACIONAL Tendencias en la Investigación Universitaria. Una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Predicción de tendencias térmicas en edificios inteligentes mediante aprendizaje automático: estudio de caso",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Lina Marcela Arevalo Vergel",
+   "doi": "10.69821/REMUVAC.v3i1.299",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un MOOC en Moodle para apoyar el aprendizaje de la estadística descriptiva en la educación superior",
+   "anio": "2025",
+   "medio": "Madrid · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional sobre Aprendizaje, Innovación y Cooperación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONOCIMIENTOS Y PRACTICAS DOCENTES SOBRE LA INNOVACION Y APLICACION DE LAS TIC EN EL AULA",
+   "anio": "2025",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACION"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Desarrollo de una aplicación web para la administración de inventario de hardware y licencias en empresas de productos de cuidado personal y belleza",
+   "anio": "2025",
+   "medio": "Revista Temario Científico",
+   "autores": "Lina Marcela Arevalo Vergel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN API REST CON MACHINE LEARNING PARA AUTOMATIZAR Y ANTICIPAR RESPUESTAS A CONDICIONES CLIMÁTICAS IMPLEMENTACIÓN EN HOGAR INTELIGENTE 3D",
+   "anio": "2024",
+   "medio": "Ingenieria de Sistemas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN APLICATIVO WEB PARA LA GESTIÓN DE TUTORÍAS DE ESTUDIANTES DEL PROGRAMA DE INGENIERÍA DE SISTEMAS EN LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA.",
+   "anio": "2024",
+   "medio": "Ingenieria de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACIÓN WEB PARA LA PREPARACIÓN Y LIMPIEZA DE DATOS DE ENCUESTAS A EGRESADOS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS I JORNADA DE INVESTIGACION INGENIERIA AGROPECUARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REDES NEURONALES RECURRENTES CRISP-DM EN ANALISIS Y PREDICION DE ACCIDENTES DE TRANSITO EN BUCARAMANGA COLOMBIA",
+   "anio": "2024",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "UNA INNOVADORA ESTRATEGICA PARA MAESTROS DE QUINTO GRADO EN LA ENSEÑANZA DE LAS MATEMATICAS",
+   "anio": "2024",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ENCUENTRO DE INVESTIGADORES ENIN 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UNA APLICACION WEB PARA LA ADMINISTRACION DE INVESTARIO DE HARDWARE Y LICENCIAS EN EL LABORATORIO MARIA SALOME S.A.S",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACION"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "APLICACION DE MACHINE LEARNING Y METODOLOGIA CRISP- PARA CLASIFICACION PRECISA DE SEVERIDAD EN CASOS DE DENGUE",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Lina Marcela Arevalo Vergel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Redes neuronales recurrentes y crisp-dm en análisis y predicción de accidentes de tránsito en bucaramanga, colombia",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Lina Marcela Arevalo Vergel",
+   "doi": "10.61799/2216-0388.1716",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis e implementación de clustering en casos de dengue mediante algoritmo de aprendizaje no supervisado",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Lina Marcela Arevalo Vergel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Aplicación Web para la preparación y limpieza de datos de encuestas a egresados de la Universidad Popular del Cesar - Seccional Aguachica – Cesar - Colombia?",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Lina Marcela Arevalo Vergel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ChamiloCiences: una herramienta didáctica para facilitar el desarrollo de las habilidades científicas y el pensamiento creativo en los estudiantes de grado noveno",
+   "anio": "2023",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL TENDENCIAS DE LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Application of machine learning and CRISP-DM methodology for accurate severity classification of dengue",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "X CONGRESO INTERNACIONAL DE INNOVACION Y APROPACION DE LAS TECNOLOGIAS DE LA INFORMACION Y LAS COMUNICACIONES CIINATIC"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ChamiloCiences: una herramienta didáctica para facilitar el desarrollo de las habilidades científicas y el pensamiento creativo en los estudiantes de grado noveno",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Lina Marcela Arevalo Vergel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MOODLE COMO HERRAMIENTA E-LEARNING EN LA EDUCACIÓN SUPERIOR CASO PREGUNTAS CALCULADAS PARA ESTADISTICA",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Moodle como herramienta e-learning en la educación superior: caso preguntas calculadas para estadística",
+   "anio": "2022",
+   "medio": "Mundo Fesc",
+   "autores": "Carlos Alberto Mejia Rodriguez, Luis Manuel Palmera Quintero, Miguel Alberto Rincon Pinzon, Lina Marcela Arevalo Vergel",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

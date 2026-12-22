@@ -1,0 +1,446 @@
+{
+ "nombre": ["Carlos Alberto Mejia Rodriguez"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=2ASd6ugAAAAJ&hl=es&oi=ao",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Carlos-Rodriguez-307",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "http://www.linkedin.com/in/carlos-alberto-mejia-rodriguez-sistemas",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0001-5084-6010",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN E-LEARNING",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Big Data y Ciencia de Datos",
+   "institucion": "Universidad Internacional de Valencia España",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN INFORMATICA EDUCATIVA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN INGENIERÍA DE SOFTWARE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2015"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Mejor Ponencia,ALININ - Octubre de 2022"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelado y simulación en MATLAB/Simulink del tráfico vehicular en una intersección de Aguachica",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Festival Latinoamericano de Instalación de Software Libre (FLISoL) 2026",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Influencia del uso diario de redes sociales en la adicción de estudiantes de educación superior: un análisis cuantitativo",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Gestión web de tutorías académicas en Ingeniería de Sistemas: diseño e implementación en la Universidad Popular del Cesar",
+   "anio": "2026",
+   "medio": "Paris · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Congreso Internacional “Tendencias en la Investigación Universitaria. Una visión desde Latinoamérica”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Influencia del uso diario de redes sociales en la adicción de estudiantes de educación superior: un análisis cuantitativo",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Encuentro Internacional de Investigación en Ingenierías: \"Ingeniería inteligente para la transformación sostenible de los territorios\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comparación de modelos predictivos: regresión lineal y Gradient Boosting para la estimación de la temperatura de rocío en condiciones variables",
+   "anio": "2026",
+   "medio": "Paris · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Congreso Internacional “Tendencias en la Investigación Universitaria. Una visión desde Latinoamérica”"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Predicción de tendencias térmicas en edificios inteligentes mediante aprendizaje automático: estudio de caso en la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "10.69821/REMUVAC.v3i1.299",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de históricos de fallas como instrumento para establecer fechas de mantenimiento preventivo",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional: Tendencias en la Investigación Universitaria, una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONOCIMIENTOS Y PRÁCTICAS DOCENTES SOBRE LA INNOVACIÓN Y APLICACIÓN DE LAS TIC EN EL AULA",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comparación de modelos predictivos: regresión lineal y gradient boosting para la estimación de la temperatura de rocío en condiciones ambientales variables",
+   "anio": "2025",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVIII Congreso Internacional en Electrónica y Tecnologías de Avanzada (CIETA)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Predicción de tendencias térmicas en edificios inteligentes mediante aprendizaje automático: estudio de caso en la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías y II Jornada de Investigación de Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Conocimientos y prácticas docentes sobre la innovación y aplicación de las TIC en el aula",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis de históricos de fallas como instrumento para establecer fechas de mantenimiento preventivo",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "10.61799/2216-0388.1997",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Desarrollo de una aplicación web para la administración de inventario de hardware y licencias en empresas de productos de cuidado personal y belleza",
+   "anio": "2025",
+   "medio": "Revista Temario Científico",
+   "autores": "Carlos Alberto Mejia Rodriguez, Jesus David Montano Zapata, Lina Marcela Arevalo Vergel, Erney Alberto Ramirez Camargo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACIÓN WEB PARA LA PREPARACIÓN Y LIMPIEZA DE DATOS DE ENCUESTAS A EGRESADOS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REDES NEURONALES RECURRENTES Y CRISP-DM EN ANÁLISIS Y PREDICCIÓN DE ACCIDENTES DE TRÁNSITO EN BUCARAMANGA, COLOMBIA",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional de Tendencias en la Investigación Universitaria, Una Visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de una aplicación web para la administración de inventario de hardware y licencias en el laboratorio María Salomé S.A.S",
+   "anio": "2024",
+   "medio": "No Informado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigadores \"Globalización e Interconexión procesos Claves de las naciones para el logro de los Objetivos de Desarrollo Sostenible (ODS)\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis e implementación de clustering en casos de dengue mediante algoritmo de aprendizaje no supervisado",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "10.24054/rcta.v2i44.3021",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aplicación de machine learning y metodología CRISP-DM para la clasificación precisa de severidad en casos de dengue",
+   "anio": "2024",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "10.24054/rcta.v1i43.2822",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Redes Neuronales Recurrentes Y Crisp-Dm En Análisis Y Predicción De Accidentes De Tránsito En Bucaramanga, Colombia.",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "10.61799/2216-0388.1716",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Aplicativo web y móvil para el control de variables esenciales en la aplicación de recubrimientos como apoyo al control de calidad en empresas petroleras",
+   "anio": "2024",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental “Jesús María Semprúm”,",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Innovación Educativa mediante un MOOC para estadística descriptiva en la Universidad Popular del Cesar - Colombia",
+   "anio": "2024",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Vol. 61",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Aplicación Web para la preparación y limpieza de datos de encuestas a egresados de la Universidad Popular del Cesar - Seccional Aguachica Cesar - Colombia",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de un API REST con machine learning para automatizar y anticipar respuestas a condiciones climáticas implementación en hogar inteligente 3D.",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Conocimientos y prácticas docentes sobre la innovación y aplicación de las TIC en el aula",
+   "anio": "2024",
+   "medio": "Investigación, desarrollo e Innovación · 2024–2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo De Una Aplicación Web Para La Administración De Inventario De Hardware Y Licencias En El Laboratorio María Salomé S.A.S",
+   "anio": "2023",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de una aplicación web para la automatización del proceso KDD de los datos de encuestas de egresados en la Universidad Popular del César Seccional Aguachica",
+   "anio": "2023",
+   "medio": "Ingeniería de Sistemas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicación de machine learning y metodología CRISP-DM para la clasificación precisa de severidad en casos de dengue",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Congreso Internacional de Electrónica y Tecnologías de Avanzada (CIETA)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis e implementación de clustering en casos de dengue mediante algoritmo de aprendizaje no supervisado",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones-CIINATIC 2023"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelos de regresión en R para predicción de peso al nacer y tipo de parto: caso de estudio nacidos vivos en Guadalajara de Buga, Colombia",
+   "anio": "2023",
+   "medio": "Itagüí · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional Tendencias en la investigación universitaria Una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Innovación Educativa mediante un MOOC para estadística descriptiva en la Universidad Popular del Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Maracaibo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelos de regresión en R para predicción de peso al nacer y tipo de parto",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Plataforma educativa \"inglés Kids\"",
+   "anio": "2023",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental “Jesús María Semprúm”,",
+   "autores": "Carlos Alberto Mejia Rodriguez, Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero, Luis Alfonso Munoz Morales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Uso del software educativo para el fortalecimiento del pensamiento numérico en matemáticas",
+   "anio": "2023",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental “Jesús María Semprúm”,",
+   "autores": "Carlos Alberto Mejia Rodriguez, Danny Jhoan Rios Barona, Miguel Alberto Rincon Pinzon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Moodle como Herramienta E-Learning en la Educación Superior: Caso preguntas calculadas para estadística",
+   "anio": "2022",
+   "medio": "Itagüí · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso Internacional Tendencias en la Investigación Universitaria Una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tercerización de servicios de TI en empresas públicas del sector eléctrico",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional Virtual de Gestión del Conocimiento 2022: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Moodle como herramienta e-learning en la educación superior: caso preguntas calculadas para estadística",
+   "anio": "2022",
+   "medio": "Mundo Fesc",
+   "autores": "Carlos Alberto Mejia Rodriguez, Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Software educativo para apoyar la enseñanza en estudiantes de la Universidad Popular del Cesar",
+   "anio": "2022",
+   "medio": "Tendencias en la investigación universitaria: Una visión desde latinoamérica",
+   "autores": "Carlos Alberto Mejia Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Outsourcing of IT services in public companies in the electricity sector",
+   "anio": "2022",
+   "medio": "Libro 49 de Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Carlos Alberto Mejia Rodriguez, Miguel Alberto Rincon Pinzon, Luis Manuel Palmera Quintero, Didier Fernando Guerrero Sumalave",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Innovación educativa con uso de TIC",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación Universidad Popular del Cesar"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APLICACIÓN WEB PARA LA ENSEÑANZA EN EL USO BÁSICO DE LAS TIC: UNA MIRADA A LA POBLACIÓN ADULTA",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congreso Internacional Tendencias en La Investigación Universitaria Una Visión Desde Latinoamérica"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aplicación web para la enseñanza en el uso básico de las TIC: caso la población adulta.",
+   "anio": "2021",
+   "medio": "Mundo Fesc",
+   "autores": "Carlos Alberto Mejia Rodriguez, Miguel Alberto Rincon Pinzon, Monica Urbina Vargas Ramos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOFTWARE EDUCATIVO QUE APOYE LA ENSEÑANZA EN EL USO BÁSICO DEL COMPUTADOR A ADULTOS",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional de Innovación y Apropiación de las Tecnologías de la Información y las Comunicaciones-CIINATIC 2020"
+  }
+ ]
+}

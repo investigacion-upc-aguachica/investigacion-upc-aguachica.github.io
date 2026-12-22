@@ -1,0 +1,116 @@
+{
+ "nombre": ["Roque Mauricio Rincón Galvis"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.es/citations?view_op=new_articles&hl=es&imq=ROQUE+MAURICIO+RINC%C3%93N+GALVIS#",
+   "red": "Google Scholar"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN",
+   "institucion": "CORPORACIÓN UNIVERSITARIA IBEROAMERICANA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ZOOTECNIA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2008"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Evaluador en el 3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\",UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2024", "Organizador en el II Coloquio Infantil de Investigación ¿Semillas de Investigación Generadores de Futuro¿,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2024", "Organizador en el 3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\",UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2024"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I simposio internacional \"Tras la huella del conocimiento\"",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "4to Encuentro nacional de semillero y joven investigador \"la proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital\"",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Identificación del ganado bovino tipo Brahman mediante la evaluación morfométrica en la ganadería rancho El Ajedrez del Sur del C esar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro internacional de investigación en ingenierías y II jornada de investigación de ingeniería agropecuaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Manejo psicobiológico en el ganado Interracial: experiencia en la finca El gran Kayros (Cesar, Colombia)",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro internacional de investigación en ingenierías y II jornada de investigación de ingeniería agropecuaria"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CARACTERIZACIÓN DE PRADERAS MEJORADAS CON TRES FERTILIZANTES ORGÁNICOS EN EL SUELO PARA EL AUMENTO DE MATERIA ORGÁNICA DISPONIBLE EN EL SUR DEL CESAR",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicación de la etología bovina en sistemas de pastoreo en rastrojo como mitigación de gases de efecto invernadero (G.E.I)",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro internacional de investigación en ingenierías y I jornada de investigación Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\"",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II coloquio infantil de investigación \"semillas de investigación generadores de futuro\"",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Aplicación de la etología bovina en sistemas de pastoreo en rastrojo como mitigación de Gases de Efecto Invernadero",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Roque Mauricio Rincon Galvis, Cesar Augusto Uron Castro, Ingris Yohana Hernandez Martinez, Ramon Yesid Reyes Canizares",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
