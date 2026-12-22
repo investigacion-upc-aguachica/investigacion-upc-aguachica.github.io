@@ -3,7 +3,7 @@ project:
   output-dir: _site
   pre-render: R/fichas.R
   render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd"]
-  resources: ["estilos/sitio.js"]
+  resources: ["estilos/sitio.js", "imagenes/logos/*", "imagenes/fotos/**"]
 
 lang: es
 execute:

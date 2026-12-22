@@ -20,6 +20,8 @@ Si ScienTI falla, el sitio sigue publicado con los últimos datos buenos y la co
 | `contenido/econfi/repetidos.csv` | Productos registrados dos veces con títulos distintos. Solo se unen las filas con `unir = si` |
 | `contenido/econfi/eventos.csv` | Eventos registrados con varios nombres. Cada fila trae el nombre que se muestra, el año y el patrón que reconoce sus variantes. Solo se unen las filas con `unir = si` |
 | `contenido/econfi/fichas.csv` | Excepciones de las fichas. Cada integrante actual con CvLAC público tiene ficha; aquí se escribe bien un nombre o se quita una con `publicar = no` |
+| `imagenes/logos/<id>.png` | Logo del grupo, con el mismo `id` de `grupos.csv`. Sale en la portada y en la página del grupo |
+| `imagenes/fotos/<id>/<nombre>.jpg` | Foto de un integrante, cuadrada. El nombre del archivo es el final de la dirección de su ficha, por ejemplo `juan-andres-guerrero-duran.jpg` |
 
 Lo que está en `datos/` lo escribe el script; no se edita a mano. Para corregir un dato, se corrige en el CvLAC o el GrupLAC.
 

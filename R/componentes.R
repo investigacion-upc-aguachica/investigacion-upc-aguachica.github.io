@@ -75,6 +75,16 @@ cubos <- function() {                          # trama isométrica, a partir del
   }
   paste0('<svg class="cubos" viewBox="0 0 624 560" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">', s, "</svg>")
 }
+# Imágenes de las portadas. Si falta el archivo, la página sale igual, sin la imagen.
+logo_upc <- function(base) paste0('<div class="sede"><div class="hexagono"><img src="', base, 'imagenes/logo-upc.png" alt=""></div><p>Universidad Popular del Cesar<strong>Seccional Aguachica</strong></p></div>')
+logo_grupo <- function(id, sigla, base) {
+  f <- file.path("imagenes", "logos", paste0(id, ".png"))
+  if (file.exists(file.path(RAIZ, f))) paste0('<img src="', base, f, '" alt="Logo de ', esc(sigla), '">') else ""
+}
+foto <- function(id, slug, nombre, base) {
+  f <- file.path("imagenes", "fotos", id, paste0(slug, c(".jpg", ".jpeg", ".png", ".webp"))); f <- f[file.exists(file.path(RAIZ, f))]
+  if (length(f)) paste0('<img class="foto" src="', base, f[1], '" alt="Foto de ', esc(nombre), '">') else ""
+}
 nav_grupo <- function(id, actual, base = "") {
   p <- c("index" = "El grupo", "integrantes" = "Integrantes", "produccion" = "Producción", "proyectos" = "Proyectos y semilleros")
   paste0('<nav class="nav-grupo" aria-label="Secciones del grupo">',
@@ -83,8 +93,10 @@ nav_grupo <- function(id, actual, base = "") {
 encabezado <- function(id, actual, titulo = NULL, texto = NULL) {
   g <- grupo_datos(id)
   if (actual == "index") {
-    html('<header class="portada">', cubos(), '<div class="ancho"><p class="titulo" role="heading" aria-level="1">', esc(g$sigla), '</p><p class="lema">', esc(g$nombre),
-         '</p><p class="ficha">Categoría <strong>', esc(g$categoria), '</strong> en Minciencias. Líder: ', esc(g$lider), '.</p></div></header>', nav_grupo(id, actual))
+    l <- logo_grupo(id, g$sigla, "../")
+    html('<header class="portada amplia">', cubos(), '<div class="marco">', logo_upc("../"), '<div class="texto"><p class="titulo" role="heading" aria-level="1">', esc(g$sigla), '</p><p class="lema">', esc(g$nombre),
+         '</p><p class="ficha">Categoría <strong>', esc(g$categoria), '</strong> en Minciencias. Líder: ', esc(g$lider), '.</p></div>',
+         if (nzchar(l)) paste0('<div class="logo-grupo">', l, "</div>"), "</div></header>", nav_grupo(id, actual))
   } else html('<header class="portada corta">', cubos(), '<div class="ancho"><p class="sigla">', esc(g$sigla), '</p><p class="titulo" role="heading" aria-level="1">', esc(titulo), '</p>',
               if (!is.null(texto)) paste0('<p class="lema">', esc(texto), "</p>"), '</div></header>', nav_grupo(id, actual))
 }
@@ -172,7 +184,9 @@ redes <- function(id) {
 }
 portada_general <- function() {
   g <- leer("grupos.csv"); on <- g[g$activo == "si", ]; off <- g[g$activo != "si", ]
-  html('<header class="portada">', cubos(), '<div class="ancho"><p class="titulo" role="heading" aria-level="1">Investigación en la UPC Aguachica</p><p class="lema">Los grupos de investigación de la Universidad Popular del Cesar, Seccional Aguachica: quiénes son, qué investigan y qué han publicado.</p></div></header>')
+  l <- mapply(logo_grupo, g$id, g$sigla, ""); k <- nzchar(l)
+  l <- ifelse(g$activo == "si", paste0('<a href="', g$id, '/index.html">', l, "</a>"), paste0("<span>", l, "</span>"))[k]
+  html('<header class="portada amplia">', cubos(), '<div class="marco">', logo_upc(""), '<div class="texto"><p class="titulo" role="heading" aria-level="1">Investigación en la UPC Aguachica</p><p class="lema">Los grupos de investigación de la Universidad Popular del Cesar, Seccional Aguachica: quiénes son, qué investigan y qué han publicado.</p></div><div class="logos">', paste0(l, collapse = ""), "</div></div></header>")
   html('<div class="grupos">', paste0(vapply(seq_len(nrow(on)), function(i) {
     d <- grupo_datos(on$id[i]); p <- productos(on$id[i])
     paste0('<a class="grupo" href="', on$id[i], '/index.html"><h2>', esc(on$sigla[i]), "</h2><p>", esc(on$nombre[i]), '</p><p class="ficha">Categoría ', d$categoria, " · ",
@@ -224,7 +238,8 @@ ficha <- function(id, cod) {
     p$autores <- vapply(a, function(x) if (length(x) < 2) "" else paste(ifelse(clave_t(x) == yo, f$nombre, x), collapse = ", "), "")
   }
   en <- tab(d$enlaces); en <- rbind(if (NROW(en)) en[c("url", "red")], data.frame(url = i$cvlac, red = "CvLAC"))
-  html('<header class="portada corta">', cubos(), '<div class="ancho"><p class="sigla"><a href="../integrantes.html">', esc(g$sigla), '</a></p><p class="titulo" role="heading" aria-level="1">',
+  im <- foto(id, f$slug, f$nombre, "../../")
+  html('<header class="portada corta', if (nzchar(im)) " con-foto", '">', cubos(), '<div class="ancho">', im, '<p class="sigla"><a href="../integrantes.html">', esc(g$sigla), '</a></p><p class="titulo" role="heading" aria-level="1">',
        esc(f$nombre), '</p><p class="lema">', if (nzchar(d$categoria)) paste0(esc(d$categoria), " de Minciencias. "),
        if (i$lider == "si") "Líder del grupo" else "Integrante del grupo", " desde ", i$desde, '.</p><p class="enlaces">',
        paste0('<a href="', esc(en$url), '">', esc(en$red), "</a>", collapse = ""), "</p></div></header>", nav_grupo(id, "integrantes", "../"))
