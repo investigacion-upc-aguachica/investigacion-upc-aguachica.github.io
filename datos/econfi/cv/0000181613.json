@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Juan Andres Guerrero Duran"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Juan Andres Guerrero Duran"],
+ "categoria": [""],
+ "actualizado": ["2026-12-21"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?hl=es&user=bUGuF7wAAAAJ",
@@ -42,14 +36,8 @@
    "anio": "2009"
   }
  ],
- "lineas": [
-  "ESTADISTICA",
-  "ECONOMETRIA"
- ],
- "reconocimientos": [
-  "Proyecto Ganador de la Convocatoria de Semilleros,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Diciembre de 2021",
-  "Proyecto de Grado Meritorio,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Diciembre de 2022"
- ],
+ "lineas": ["ESTADISTICA", "ECONOMETRIA"],
+ "reconocimientos": ["Proyecto Ganador de la Convocatoria de Semilleros,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Diciembre de 2021", "Proyecto de Grado Meritorio,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Diciembre de 2022"],
  "productos": [
   {
    "tipo": "Artículos científicos",
@@ -440,4 +428,3 @@
   }
  ]
 }
-
