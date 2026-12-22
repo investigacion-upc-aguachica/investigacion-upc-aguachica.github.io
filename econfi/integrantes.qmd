@@ -6,7 +6,7 @@ pagetitle: "ECONFI: integrantes"
 #| output: asis
 source("../R/componentes.R")
 G <- "econfi"
-encabezado(G, "integrantes", "Integrantes", "Cada nombre lleva a su ficha, con su formación y su producción.")
+encabezado(G, "integrantes", "Integrantes", "Formación y producción")
 integrantes(G)
 fuente(G)
 ```

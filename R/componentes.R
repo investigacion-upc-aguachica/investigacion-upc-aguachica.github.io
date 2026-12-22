@@ -146,12 +146,14 @@ integrantes <- function(id) {
        ifelse(i$lider == "si", "Líder del grupo, desde ", "Desde "), i$desde, "</span></li>", collapse = ""), "</ul>")
 }
 # Una gráfica pequeña de barras por tipo, todas con los mismos años
+# Color de cada barra según su cantidad: del amarillo al verde oscuro de la paleta de la UPC
+tono <- function(t) rgb(colorRamp(c("#FAF800", "#8CCE6B", "#42A542", "#107B42"))(t), maxColorValue = 255)
 graficas <- function(id, anios = 10) {
   p <- productos(id); fin <- as.integer(format(as.Date(grupo_datos(id)$actualizado), "%Y")); a <- (fin - anios + 1):fin
   una <- function(t) {
     n <- vapply(a, function(y) sum(p$tipo == t & p$anio == y), 0L); M <- max(n, 1); W <- 300; H <- 96; paso <- W / anios; b <- paso - 6
     h <- n / M * (H - 18); x <- (seq_along(a) - 1) * paso + 3; r <- pmin(3, h)
-    barra <- ifelse(n == 0, "", sprintf('<path class="b" d="M%.1f %dV%.1fq0 -%.1f %.1f -%.1fh%.1fq%.1f 0 %.1f %.1fV%dz"/>', x, H, H - h + r, r, r, r, b - 2 * r, r, r, r, H))
+    barra <- ifelse(n == 0, "", sprintf('<path class="b" fill="%s" d="M%.1f %dV%.1fq0 -%.1f %.1f -%.1fh%.1fq%.1f 0 %.1f %.1fV%dz"/>', tono(n / M), x, H, H - h + r, r, r, r, b - 2 * r, r, r, r, H))
     k <- which.max(n)
     eti <- ifelse(seq_along(a) == k & n > 0, sprintf('<text class="v" x="%.1f" y="%.1f">%d</text>', x + b / 2, H - h - 5, n), "")
     zona <- sprintf('<g class="col" tabindex="0" role="img" aria-label="%d: %d" data-t="%d: %s"><rect x="%.1f" y="0" width="%.1f" height="%d"/>%s</g>', a, n, a, num(n), x - 3, paso, H, barra)
@@ -159,7 +161,7 @@ graficas <- function(id, anios = 10) {
            '<line x1="0" x2="', W, '" y1="', H, '" y2="', H, '"/>', paste0(zona, collapse = ""), paste0(eti, collapse = ""),
            '<text class="e" x="3" y="', H + 14, '">', a[1], '</text><text class="e fin" x="', W - 3, '" y="', H + 14, '">', fin, "</text></svg></figure>")
   }
-  html('<div class="graficas">', paste0(vapply(intersect(TIPOS_ORDEN, p$tipo), una, ""), collapse = ""), '</div><p class="nota">Cada gráfica tiene su propia escala y rotula el año más alto. El último año aún puede crecer. Un evento cuenta una vez, aunque hayan participado varios integrantes.</p>')
+  html('<div class="graficas">', paste0(vapply(intersect(TIPOS_ORDEN, p$tipo), una, ""), collapse = ""), '</div><p class="nota">Cada gráfica tiene su propia escala: entre más verde la barra, mayor la producción de ese año, y el número marca el año más alto. El último año aún puede crecer. Un evento cuenta una vez, aunque hayan participado varios integrantes.</p>')
 }
 buscador <- function(id) {
   p <- productos(id); an <- sort(unique(p$anio[p$anio != ""]), decreasing = TRUE); t <- intersect(TIPOS_ORDEN, p$tipo)

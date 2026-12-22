@@ -46,7 +46,7 @@ ul.cifras, ul.lineas, ul.productos, ul.integrantes, ul.proximos, .semilleros ul 
   li { padding: .8rem 0; border-bottom: 1px solid $raya; } a { font-weight: 600; display: block; text-decoration: none; } a:hover { text-decoration: underline; } span { color: $gris; font-size: .95rem; } }
 .graficas { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 2rem 2.5rem;
   figure { margin: 0; } figcaption { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; margin: 0 0 .5rem; font-size: 1rem; color: $tinta; a { font-weight: 600; } span { color: $gris; font-size: .92rem; white-space: nowrap; } }
-  svg { width: 100%; height: auto; display: block; overflow: visible; } line { stroke: #B9C8BC; } rect { fill: transparent; } .b { fill: $oscuro; } .col:hover .b, .col:focus .b { fill: $verde; } .col { outline-offset: 0; }
+  svg { width: 100%; height: auto; display: block; overflow: visible; } line { stroke: #B9C8BC; } rect { fill: transparent; } .b { stroke: rgba(16, 123, 66, .45); stroke-width: .6; } .col:hover .b, .col:focus .b { fill: $hondo; } .col { outline-offset: 0; }
   text { font: 600 12px "Source Sans 3", sans-serif; fill: $tinta; } .v { text-anchor: middle; } .e { font-weight: 400; fill: $gris; } .fin { text-anchor: end; } }
 .globo { position: absolute; transform: translate(-50%, -100%); background: $tinta; color: #fff; padding: .2rem .55rem; border-radius: 4px; font-size: .9rem; pointer-events: none; z-index: 5; }
 .filtros { display: grid; grid-template-columns: 1fr 15rem 8rem; gap: 1rem; scroll-margin-top: 5rem; label { font-weight: 600; font-size: .95rem; }
