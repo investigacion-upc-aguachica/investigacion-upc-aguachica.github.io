@@ -1,6 +1,6 @@
 # =====================================================================
 # Actualiza los datos de los grupos desde su página pública GrupLAC (ScienTI, Minciencias)
-#   Entrada : grupos.csv (solo los grupos con activo = si)
+#   Entrada : grupos.csv (activo = si, o activo = datos: se descarga pero aún no se muestra)
 #   Salida  : datos/<id>/grupo.csv, lineas.csv, integrantes.csv, productos.csv,
 #             proyectos.csv, redes.csv
 #             datos/<id>/cv/<cod_rh>.json   hoja de vida de cada integrante actual, salvo
@@ -254,7 +254,7 @@ if (sys.nframe() == 0) {
   source("R/cvlac.R", encoding = "UTF-8")
   arg <- commandArgs(trailingOnly = TRUE)
   traer <- function(url, archivo, ...) if (length(arg)) file.path(arg[1], archivo) else { Sys.sleep(2); descargar(url, ...) }
-  g <- leer("grupos.csv"); g <- g[g$activo == "si" & g$nro != "", ]
+  g <- leer("grupos.csv"); g <- g[g$activo %in% c("si", "datos") & g$nro != "", ]
   fallos <- character()
   for (i in seq_len(nrow(g))) {
     message(g$sigla[i]); dir <- file.path("datos", g$id[i])

@@ -14,7 +14,7 @@ Si ScienTI falla, el sitio sigue publicado con los últimos datos buenos y la co
 
 | Archivo | Contenido |
 |---|---|
-| `grupos.csv` | Lista de grupos. `activo = si` descarga sus datos y lo muestra en la portada |
+| `grupos.csv` | Lista de grupos. `activo = si` descarga sus datos y lo muestra en la portada; `activo = datos` solo los descarga, mientras se arma su página |
 | `contenido/econfi/mision.md` | Texto de "Qué hacemos" |
 | `contenido/econfi/semilleros.csv` | Semilleros del grupo |
 | `contenido/econfi/repetidos.csv` | Productos registrados dos veces con títulos distintos. Solo se unen las filas con `unir = si` |
