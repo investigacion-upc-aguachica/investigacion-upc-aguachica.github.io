@@ -1,0 +1,41 @@
+---
+pagetitle: "GIPSCA"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "gipsca"
+encabezado(G, "index")
+cifras(G)
+```
+
+## Qué hacemos
+
+::: {.mision}
+{{< include ../contenido/gipsca/mision.md >}}
+:::
+
+## Líneas de investigación
+
+```{r}
+#| output: asis
+lineas(G)
+```
+
+## Publicaciones recientes
+
+```{r}
+#| output: asis
+recientes(G)
+```
+
+[Ver toda la producción](produccion.qmd){.ver}
+
+## Contacto
+
+```{r}
+#| output: asis
+contacto(G)
+fuente(G)
+```

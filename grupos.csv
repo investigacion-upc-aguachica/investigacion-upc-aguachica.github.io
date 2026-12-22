@@ -1,12 +1,12 @@
 id,sigla,nombre,nro,activo
 econfi,ECONFI,"Grupo de Investigación en Ciencias de la Economía, Contaduría e Innovación Financiera",00000000020415,si
 buterama,BUTERAMA,Grupo de Investigación Buterama,00000000020417,si
-tricofi,TRICOFI,"Grupo de Investigación en Tributación, Ciencias Contables e Información Financiera",00000000023299,datos
+tricofi,TRICOFI,"Grupo de Investigación en Tributación, Ciencias Contables e Información Financiera",00000000023299,si
 gipta,GIPTA,"Gestión en Investigación, Producción y Transformación Agroindustrial",00000000016636,si
 getes,GE&TES,Gestión Ambiental y Territorios Sostenibles,00000000018949,si
 esa,ESA,Estudios Sanitarios y Ambientales,00000000005564,si
-gideatic,GIDEATIC,Grupo de Investigación en Desarrollo y Aplicación de Tecnologías de Información y la Comunicación,00000000020413,datos
-gitesp,GITESP,Grupo de Investigación de Aplicación de las TIC en la Educación y Sector Productivo,00000000024231,datos
-gipsca,GIPSCA,Grupo de Investigación en Producción Sostenible de las Ciencias Agropecuarias,00000000024259,datos
+gideatic,GIDEATIC,Grupo de Investigación en Desarrollo y Aplicación de Tecnologías de Información y la Comunicación,00000000020413,si
+gitesp,GITESP,Grupo de Investigación de Aplicación de las TIC en la Educación y Sector Productivo,00000000024231,si
+gipsca,GIPSCA,Grupo de Investigación en Producción Sostenible de las Ciencias Agropecuarias,00000000024259,si
 eidga,EIDGA,Equipo de Investigación en Desarrollo y Gestión Avanzada,00000000024277,si
-psiko,PSIKO,PSIKO,00000000024283,datos
+psiko,PSIKO,PSIKO,00000000024283,si

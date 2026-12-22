@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: _site
   pre-render: R/fichas.R
-  render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd", "buterama/*.qmd", "buterama/integrante/*.qmd", "gipta/*.qmd", "gipta/integrante/*.qmd", "getes/*.qmd", "getes/integrante/*.qmd", "esa/*.qmd", "esa/integrante/*.qmd", "eidga/*.qmd", "eidga/integrante/*.qmd"]
+  render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd", "buterama/*.qmd", "buterama/integrante/*.qmd", "gipta/*.qmd", "gipta/integrante/*.qmd", "getes/*.qmd", "getes/integrante/*.qmd", "esa/*.qmd", "esa/integrante/*.qmd", "eidga/*.qmd", "eidga/integrante/*.qmd", "tricofi/*.qmd", "tricofi/integrante/*.qmd", "gideatic/*.qmd", "gideatic/integrante/*.qmd", "gitesp/*.qmd", "gitesp/integrante/*.qmd", "gipsca/*.qmd", "gipsca/integrante/*.qmd", "psiko/*.qmd", "psiko/integrante/*.qmd"]
   resources: ["estilos/sitio.js", "imagenes/logos/*", "imagenes/fotos/**"]
 
 lang: es
@@ -30,7 +30,7 @@ website:
       - text: "BUTERAMA"
         href: buterama/index.qmd
       - text: "TRICOFI"
-        href: index.qmd#proximamente
+        href: tricofi/index.qmd
       - text: "GIPTA"
         href: gipta/index.qmd
       - text: "GE&TES"
@@ -38,15 +38,15 @@ website:
       - text: "ESA"
         href: esa/index.qmd
       - text: "GIDEATIC"
-        href: index.qmd#proximamente
+        href: gideatic/index.qmd
       - text: "GITESP"
-        href: index.qmd#proximamente
+        href: gitesp/index.qmd
       - text: "GIPSCA"
-        href: index.qmd#proximamente
+        href: gipsca/index.qmd
       - text: "EIDGA"
         href: eidga/index.qmd
       - text: "PSIKO"
-        href: index.qmd#proximamente
+        href: psiko/index.qmd
   page-footer:
     background: "#0B4A29"
     foreground: "#ffffff"

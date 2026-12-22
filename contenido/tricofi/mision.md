@@ -1,0 +1,1 @@
+TRICOFI investiga en temas tributarios, contables y de información financiera para aportar soluciones a las empresas, la academia y la administración pública del sur del Cesar, el sur de Bolívar y Norte de Santander.

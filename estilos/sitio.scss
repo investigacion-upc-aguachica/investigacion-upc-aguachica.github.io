@@ -57,9 +57,9 @@ ul.cifras, ul.lineas, ul.productos, ul.integrantes, ul.proximos, .semilleros ul 
 .mas { margin-top: 1.5rem; padding: .65rem 1.4rem; border: 0; border-radius: 4px; background: $oscuro; color: #fff; font-weight: 600; &:hover { background: $hondo; } &[hidden] { display: none; } }
 .resto summary { cursor: pointer; font-weight: 600; color: $oscuro; padding: 1rem 0; }
 .semilleros { columns: 3 280px; column-gap: 3rem; margin-top: 1.5rem; section { break-inside: avoid; padding-bottom: 1.75rem; } h3 { font-size: 1.05rem; margin: 0 0 .5rem; color: $oscuro; } li { padding: .3rem 0; } }
-.grupos { display: grid; gap: 1.5rem; margin-top: 2.5rem; }
+.grupos { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; margin-top: 2.5rem; }
 main .grupo h2 { margin: 0 0 .4rem !important; }
-.grupo { display: block; color: $tinta; text-decoration: none; background: $fondo; border: 1px solid $raya; border-radius: 6px; padding: 1.75rem 2rem; &:hover { border-color: $oscuro; } h2 { font-size: 1.9rem; font-weight: 800; color: $oscuro; } p { margin: 0; font-size: 1.15rem; max-width: 60ch; } .ficha { margin-top: .75rem; font-size: 1rem; color: $gris; } }
+.grupo { display: block; color: $tinta; text-decoration: none; background: $fondo; border: 1px solid $raya; border-radius: 6px; padding: 1.25rem 1.4rem; &:hover { border-color: $oscuro; } h2 { font-size: 1.4rem; font-weight: 800; color: $oscuro; } p { margin: 0; font-size: 1rem; line-height: 1.45; max-width: 60ch; } .ficha { margin-top: .75rem; font-size: 1rem; color: $gris; } }
 .proximos { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); column-gap: 2.5rem; li { padding: .85rem 0; border-bottom: 1px solid $raya; } strong, span { display: block; } span { color: $gris; font-size: .97rem; line-height: 1.4; } }
 .nav-footer { font-size: .97rem; }
 .portada .sigla a { color: inherit; text-decoration: none; &:hover { text-decoration: underline; } }
@@ -80,11 +80,11 @@ main h2[id] { scroll-margin-top: 5rem; }
   .hexagono { width: 112px; padding: 7px; } .sede p { margin-top: .6rem; font-size: .85rem; } .sede strong { font-size: .98rem; } .logo-grupo { width: 180px; height: 180px; } }
 .sede { justify-self: center; text-align: center; p { margin: 1rem 0 0; font-size: 1rem; line-height: 1.35; } strong { display: block; font-family: $headings-font-family; font-size: 1.15rem; } }
 .hexagono { width: 210px; margin: 0 auto; padding: 13px; background: #fff; clip-path: polygon(50% 0, 100% 25%, 100% 75.5%, 50% 100%, 0 75.5%, 0 25%); img { display: block; width: 100%; } }
-.logos { justify-self: center; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; max-width: 620px; padding: 0 1.25rem;
-  a, span { width: 168px; height: 132px; padding: .7rem; display: flex; align-items: center; justify-content: center; background: #fff; border-radius: 6px; } a:hover { outline: 4px solid $claro; } a:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
+.logos { justify-self: center; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; max-width: 690px; padding: 0 1.25rem;
+  a, span { width: 144px; height: 114px; padding: .6rem; display: flex; align-items: center; justify-content: center; background: #fff; border-radius: 6px; } a:hover { outline: 4px solid $claro; } a:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
   img { max-width: 100%; max-height: 100%; } }
 .logo-grupo { overflow: hidden; justify-self: center; width: 350px; height: 350px; max-width: 92%; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; img { width: 80%; } }
-.logos a, .logo-grupo { text-decoration: none; b { font-family: $headings-font-family; font-weight: 800; color: $oscuro; } } .logos b { font-size: 1.15rem; } .logo-grupo b { font-size: 2.6rem; } .corta .logo-grupo b { font-size: 1.45rem; }
+.logos a, .logo-grupo { text-decoration: none; b { font-family: $headings-font-family; font-weight: 800; color: $oscuro; } } .logos b { font-size: 1.05rem; } .logo-grupo b { font-size: 2.6rem; } .corta .logo-grupo b { font-size: 1.45rem; }
 a.logo-grupo:hover { outline: 4px solid $claro; } a.logo-grupo:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
 .foto { justify-self: center; width: 210px; height: 210px; object-fit: cover; border-radius: 50%; border: 5px solid #fff; background: #fff; }
 // Menú con todos los grupos; los que aún no tienen página van en gris y llevan a la lista "Próximamente"
@@ -92,10 +92,11 @@ a.logo-grupo:hover { outline: 4px solid $claro; } a.logo-grupo:focus-visible { o
 @media (min-width: 1200px) { .navbar .navbar-nav .nav-link { padding-left: .5rem; padding-right: .5rem; white-space: nowrap; } }
 @media (min-width: 1200px) and (max-width: 1500px) { .navbar { .navbar-title { font-size: .9rem; } .navbar-nav .nav-link { font-size: .84rem; padding-left: .32rem; padding-right: .32rem; } } }
 @media (max-width: 1500px) {
-  .portada.amplia .marco { grid-template-columns: 230px minmax(0, 1fr) minmax(0, 390px); column-gap: 1.5rem; max-width: 1320px; margin: 0 auto; padding: 3rem 1rem; }
+  .portada.amplia .marco { grid-template-columns: 230px minmax(0, 1fr) minmax(0, 432px); column-gap: 1.5rem; max-width: 1320px; margin: 0 auto; padding: 3rem 1rem; }
   .portada.amplia.corta .marco { padding: 1.75rem 1rem; grid-template-columns: 230px minmax(0, 1fr) 260px; }
-  .hexagono { width: 165px; } .logos { gap: .75rem; padding: 0; a, span { width: 118px; height: 96px; padding: .5rem; } } .logo-grupo { width: 300px; height: 300px; } .logos b { font-size: 1rem; } .logo-grupo b { font-size: 2.2rem; }
+  .hexagono { width: 165px; } .logos { gap: .75rem; padding: 0; a, span { width: 98px; height: 80px; padding: .4rem; } } .logo-grupo { width: 300px; height: 300px; } .logos b { font-size: .82rem; } .logo-grupo b { font-size: 2.2rem; }
 }
+@media (max-width: 1240px) and (min-width: 1021px) { .portada.amplia:not(.corta) .marco { grid-template-columns: 210px minmax(0, 1fr) minmax(0, 330px); } .hexagono { width: 145px; } .logo-grupo { width: 260px; height: 260px; } }
 @media (max-width: 1020px) {
   .portada.amplia .marco { grid-template-columns: 1fr; justify-items: start; gap: 1.75rem; min-height: 0; padding: 2.25rem 1.25rem; }
   .portada.amplia .texto { grid-column: auto; padding: 0; } .sede { justify-self: start; display: flex; align-items: center; gap: 1rem; text-align: left; p { margin: 0; } } .hexagono { width: 84px; padding: 6px; margin: 0; }

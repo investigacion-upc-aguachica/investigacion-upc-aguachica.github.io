@@ -1,0 +1,25 @@
+---
+pagetitle: "GIPSCA: producción"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "gipsca"
+encabezado(G, "produccion", "Producción", "Publicaciones, tecnología, consultoría, eventos y formación registrados por el grupo.")
+```
+
+## Productos por año
+
+```{r}
+#| output: asis
+graficas(G)
+```
+
+## Buscar un producto
+
+```{r}
+#| output: asis
+buscador(G)
+fuente(G)
+```

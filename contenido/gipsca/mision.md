@@ -1,0 +1,1 @@
+GIPSCA desarrolla soluciones científicas y tecnológicas para una producción agrícola y pecuaria sostenible, que mejore la eficiencia, cuide los recursos naturales y contribuya al bienestar de las comunidades rurales.

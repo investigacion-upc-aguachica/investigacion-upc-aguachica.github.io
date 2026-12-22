@@ -1,0 +1,12 @@
+---
+pagetitle: "TRICOFI: integrantes"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "tricofi"
+encabezado(G, "integrantes", "Integrantes", "Formación y producción")
+integrantes(G)
+fuente(G)
+```

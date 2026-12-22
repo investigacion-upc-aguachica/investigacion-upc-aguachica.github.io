@@ -1,0 +1,1 @@
+PSIKO investiga en salud mental comunitaria y diseña estrategias que integran la resolución de conflictos y el análisis del territorio, para mejorar el bienestar psicológico y la convivencia en las comunidades.

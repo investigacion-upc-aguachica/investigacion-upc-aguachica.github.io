@@ -66,8 +66,10 @@ grupo_datos <- function(id) {
   g <- leer("grupos.csv"); d <- leer("datos", id, "grupo.csv")
   i <- leer("datos", id, "integrantes.csv")            # el nombre del líder, escrito como en la lista de integrantes
   if (any(i$lider == "si")) d$lider <- i$nombre[i$lider == "si"][1]
+  d$correo[d$correo == "null"] <- ""                     # así lo muestra ScienTI cuando no hay correo
   c(as.list(g[g$id == id, ]), as.list(d))
 }
+categoria <- function(x, negrilla = TRUE) if (x == "") "Grupo registrado en Minciencias" else paste0("Categoría ", if (negrilla) "<strong>", esc(x), if (negrilla) "</strong> en Minciencias")
 cubos <- function() {                          # trama isométrica, a partir del cubo del logo de la UPC
   w <- 52; h <- 30; s <- ""
   for (f in 0:6) for (k in 0:6) {
@@ -100,8 +102,8 @@ circulo <- function(id, sigla, base, enlace = NULL) {   # logo del grupo dentro 
 encabezado <- function(id, actual, titulo = NULL, texto = NULL) {
   g <- grupo_datos(id); t1 <- '<p class="titulo" role="heading" aria-level="1">'
   if (actual == "index") {
-    portada("", logo_upc("../"), paste0(t1, esc(g$sigla), '</p><p class="lema">', esc(g$nombre), '</p><p class="ficha">Categoría <strong>', esc(g$categoria),
-            '</strong> en Minciencias<span>Líder: ', esc(g$lider), "</span></p>"), circulo(id, g$sigla, "../"))
+    portada("", logo_upc("../"), paste0(t1, esc(g$sigla), '</p>', if (g$nombre != g$sigla) paste0('<p class="lema">', esc(g$nombre), '</p>'), '<p class="ficha">', categoria(g$categoria),
+            '<span>Líder: ', esc(g$lider), "</span></p>"), circulo(id, g$sigla, "../"))
   } else portada("corta", logo_upc("../"), paste0('<p class="sigla">', esc(g$sigla), "</p>", t1, esc(titulo), "</p>", if (!is.null(texto)) paste0('<p class="lema">', esc(texto), "</p>")),
                  circulo(id, g$sigla, "../", "index.html"))
   html(nav_grupo(id, actual))
@@ -131,7 +133,7 @@ recientes <- function(id, n = 5) {
 contacto <- function(id) {
   g <- grupo_datos(id)
   m <- as.integer(sub(".*- *", "", g$formacion)); a <- sub(" .*", "", g$formacion)
-  html('<dl class="contacto"><div><dt>Correo</dt><dd><a href="mailto:', esc(g$correo), '">', esc(g$correo), '</a></dd></div><div><dt>Líder</dt><dd>', esc(g$lider),
+  html('<dl class="contacto">', if (g$correo != "") paste0('<div><dt>Correo</dt><dd><a href="mailto:', esc(g$correo), '">', esc(g$correo), '</a></dd></div>'), '<div><dt>Líder</dt><dd>', esc(g$lider),
        '</dd></div><div><dt>Sede</dt><dd>Aguachica, Cesar</dd></div><div><dt>Creado en</dt><dd>', MESES[m], " de ", a,
        '</dd></div><div><dt>Página oficial</dt><dd><a href="https://scienti.minciencias.gov.co/gruplac/jsp/visualiza/visualizagr.jsp?nro=', g$nro, '">GrupLAC en Minciencias</a></dd></div></dl>')
 }
@@ -184,12 +186,13 @@ proyectos <- function(id) {
 }
 semilleros <- function(id) {
   s <- leer("contenido", id, "semilleros.csv")
+  if (!nrow(s)) return(html('<p class="nota">El grupo no aparece con semilleros en el aval institucional de 2025.</p>'))
   html('<div class="semilleros">', paste0(vapply(split(s, s$programa), function(d)
     paste0("<section><h3>", esc(d$programa[1]), "</h3><ul>", paste0("<li>", esc(d$semillero), "</li>", collapse = ""), "</ul></section>"), ""), collapse = ""), "</div>")
 }
 redes <- function(id) {
   r <- leer("datos", id, "redes.csv")
-  if (nrow(r)) html('<ul class="lineas">', paste0("<li>", esc(r$red), "</li>", collapse = ""), "</ul>")
+  if (nrow(r)) html('<ul class="lineas">', paste0("<li>", esc(r$red), "</li>", collapse = ""), "</ul>") else html('<p class="nota">El grupo no registra redes en su GrupLAC.</p>')
 }
 portada_general <- function() {
   g <- leer("grupos.csv"); on <- g[g$activo == "si", ]; off <- g[g$activo != "si", ]
@@ -198,7 +201,7 @@ portada_general <- function() {
   portada("", logo_upc(""), '<p class="titulo" role="heading" aria-level="1">Investigación <br>UPC&nbsp;Aguachica</p>', paste0('<div class="logos">', paste0(l, collapse = ""), "</div>"))
   html('<div class="grupos">', paste0(vapply(seq_len(nrow(on)), function(i) {
     d <- grupo_datos(on$id[i]); p <- productos(on$id[i])
-    paste0('<a class="grupo" href="', on$id[i], '/index.html"><h2>', esc(on$sigla[i]), "</h2><p>", esc(on$nombre[i]), '</p><p class="ficha">Categoría ', d$categoria, " · ",
+    paste0('<a class="grupo" href="', on$id[i], '/index.html"><h2>', esc(on$sigla[i]), "</h2>", if (on$nombre[i] != on$sigla[i]) paste0("<p>", esc(on$nombre[i]), "</p>"), '<p class="ficha">', categoria(d$categoria, FALSE), " · ",
            nrow(leer("datos", on$id[i], "integrantes.csv")), " integrantes · ", num(sum(p$tipo == "Artículos científicos")), " artículos científicos</p></a>") }, ""), collapse = ""), "</div>")
   if (nrow(off)) html('<h2 id="proximamente">Próximamente</h2><ul class="proximos">', paste0("<li><strong>", esc(off$sigla), "</strong>", ifelse(off$nombre == off$sigla, "", paste0("<span>", esc(off$nombre), "</span>")), "</li>", collapse = ""), "</ul>")
 }

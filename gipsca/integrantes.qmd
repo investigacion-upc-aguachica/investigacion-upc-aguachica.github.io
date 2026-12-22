@@ -1,0 +1,12 @@
+---
+pagetitle: "GIPSCA: integrantes"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "gipsca"
+encabezado(G, "integrantes", "Integrantes", "Formación y producción")
+integrantes(G)
+fuente(G)
+```

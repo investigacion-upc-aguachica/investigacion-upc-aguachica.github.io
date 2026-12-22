@@ -1,0 +1,1 @@
+GIDEATIC investiga y transfiere tecnologías de la información y la comunicación al sector educativo y productivo del Cesar, en áreas como ingeniería de software, inteligencia artificial, telemática y automatización.

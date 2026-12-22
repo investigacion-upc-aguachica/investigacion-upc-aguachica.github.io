@@ -1,0 +1,41 @@
+---
+pagetitle: "GIDEATIC"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "gideatic"
+encabezado(G, "index")
+cifras(G)
+```
+
+## Qué hacemos
+
+::: {.mision}
+{{< include ../contenido/gideatic/mision.md >}}
+:::
+
+## Líneas de investigación
+
+```{r}
+#| output: asis
+lineas(G)
+```
+
+## Publicaciones recientes
+
+```{r}
+#| output: asis
+recientes(G)
+```
+
+[Ver toda la producción](produccion.qmd){.ver}
+
+## Contacto
+
+```{r}
+#| output: asis
+contacto(G)
+fuente(G)
+```

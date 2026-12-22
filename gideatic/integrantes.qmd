@@ -1,0 +1,12 @@
+---
+pagetitle: "GIDEATIC: integrantes"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "gideatic"
+encabezado(G, "integrantes", "Integrantes", "Formación y producción")
+integrantes(G)
+fuente(G)
+```
