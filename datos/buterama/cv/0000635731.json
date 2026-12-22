@@ -1,0 +1,430 @@
+{
+ "nombre": [
+  "Sandra Lago Padilla"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://www.researchgate.net/profile/Sandra-Lago?ev=hdr_xprf",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-7747-6096",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO CIENCIA GERENCIALES",
+   "institucion": "Universidad Dr. Rafael Belloso Chacín",
+   "anio": "2026"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN GERENCIA DE INVESTIGACIÓN Y DESARROLLO",
+   "institucion": "URBE RAFAEL BELLOSO CHAZÍN",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2003"
+  }
+ ],
+ "lineas": [
+  "INNOVACION",
+  "GESTION",
+  "Desarrollo empresarial sostenible"
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "LA INNOVACION COMO EJE TRANSFORMADOR EN LA GERENCIA ORGANIZACIONAL",
+   "anio": "2026",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Sandra Lago Padilla",
+   "doi": "10.24857/rgsa.v20n2-013",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "NEGOCIOS AUTOSOSTENIBLES UNA OPORTUNIDAD DE LA CÁSCARA DE PLÁTANO VERDE",
+   "anio": "2026",
+   "medio": "Nanotechnology Perceptions",
+   "autores": "Sandra Lago Padilla",
+   "doi": "10.62441/nano-ntp.vi.5952",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DEVELOPMENT OF VEGETABLE ECO LEATHER FROM THE USE OF MANGO WASTE IN A STATE OF DECOMPOSITION",
+   "anio": "2026",
+   "medio": "GENETICS AND MOLECULAR RESEARCH",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ASPECTOS TEÓRICOS Y FORMALES DE LA GERENCIA SOCIAL EN LAS EMISORAS RADIALES: AGUACHICA CESAR COLOMBIA.",
+   "anio": "2025",
+   "medio": "EXPLORADO NUEVAS FRONTERAS EN LA INVESTIGACION ACADEMICA",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "LIDERAZGO Y EDUCACIÓN COMO EXPERIENCIAS DE FORMACIÓN JUVENIL EN LA SOCIEDA.",
+   "anio": "2025",
+   "medio": "PERSPECTIVAS CONTEPORANEAS EN EDUCACIÓN “DIALOGOS MULTIDISCIPLINARIOS”",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de una plataforma ecosistema digital “Walden MVP” para estudiantes emprendedores de la Universidad Popular del Cesar- Seccional Aguachica",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de aplicación de la RSE en los Centros Veterinarios en Aguachica - Cesar.",
+   "anio": "2024",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Creación de productos comerciales sostenibles a partir del mango en descomposición promoviendo la economía circular.",
+   "anio": "2024",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de los emprendimientos financiados por el Fondo Emprender en el Departamento del Cesarperiodo 2019- 2024",
+   "anio": "2024",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“BARGUI Y EL MERCADO DE MODA FEMENINA EN AGUACHICA, CESAR: ESTUDIO DE CASO”",
+   "anio": "2024",
+   "medio": "Bello · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Tendencias en la Investigación Universitaria, Una Visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "“Bargui Y El Mercado De Moda Femenina En Aguachica, Cesar”",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Sandra Lago Padilla",
+   "doi": "10.61799/2216-0388.1726",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MODELO DE NEGOCIOS PARA LA ELABORACIÓN Y COMERCIALIZACIÓN DE ROPA DE MUJER EN AGUACHICA CESAR, BAJO LA MARCA (BARGUI)",
+   "anio": "2023",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN DE FORTALECIMIENTO ORGANIZACIONAL PARA EL POSICIONAMIENTO DE LA CONSTRUCTORA DUARCORP S.A.S EN AGUACHICA CESAR",
+   "anio": "2023",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MEJORAMIENTO DE LA PRODUCCIÓN AGRÍCOLA A TRAVÉS DE LA IMPLEMENTACIÓN DE UN PLANTULADOR HORTOFRUTÍCOLA Y ESPECIES NATIVAS PARA LOS PEQUEÑOS PRODUCTORES DEL SUR DEL CESAR-COLOMBIA",
+   "anio": "2023",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX CONGRESO INTERNACIONAL DOSSIER 2023"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "GESTION DOCUMENTAL EN LAS EMPRESAS PUBLICAS DE AGUACHICA COLOMBIA Y SUS AVANCES EN IMPLEMENTACIÒN Y TECNOLOGIA",
+   "anio": "2023",
+   "medio": "Transformando el mundo: Reflexiones y hallazgos de la investigación juvenil",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Mejoramiento de producción de cultivos hortofrutícolas y especies nativas con la implementación de un plantulador en el Sur del Cesar",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI CONGRESOS NACIONAL DE SEMILLEROS DE INVESTIGACIÒN E INNOVACIÒN 2022",
+   "anio": "2022",
+   "medio": "Agustín Codazzi · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "APROVECHAMIENTO DE LOS DESECHOS GENERADOS EN LOS PRODUCTORESY COMERCIALIZADORES DE FRUTAS Y HORTALIZAS DEL MERCADO PUBLICO DE AGUACHICA PARA SER INCORPORADOS A LA VIDA ÚTIL (",
+   "anio": "2022",
+   "medio": "REVISTA LASIRC",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de papel artesanal a base de cascara de banano verde",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APROVECHAMIENTO DE LOS DESECHOS GENERADOS EN LOS PRODUCTORES Y COMERCIALIZADORES DE FRUTAS Y HORTALIZAS DEL MERCADO PUBLICO DE AGUACHICA PARA SER INCORPORADOS A LA VIDA ÚTIL",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO VIRTUAL INTERNACIONAL DE INVESTIGACIÒN INFANTIL Y JUEVENIL MIIC, DOCENTES EN AULA, SUPERVISORES Y DIRECTORES EDUCAIVIOS 2021"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ANALISIS SITUACIONAL DE LA IMPLEMENTACIÓN DE LA GESTIÓN DOCUMENTAL EN LAS EMPRESAS PUBLICAS DE AGUACHICA",
+   "anio": "2021",
+   "medio": "ACELERANDO EL FUTURO. IMPORTANCIA DE LA CIENCIA Y LA TECNOLOGÍA",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "GENERACIÓN DE PROCESOS AGROINDUSTRIALES INTEGRADOS A LA VIDA ÚTIL A PARTIR DE UNA RUTA DE APROVECHAMIENTO DE LOS DESECHOS GENERADOS EN LOS PRODUCTORES Y COMERCIALIZADORES DE FRUTAS Y HORTALIZAS DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis de la implementación de la gestión documental en las empresas públicas de Aguachica Cesar",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APROVECHAMIENTO DE LOS DESECHOS GENERADOS EN LOS PRODUCTORESY COMERCIALIZADORES DE FRUTAS Y HORTALIZAS DEL MERCADO PUBLICO DE AGUACHICA PARA SER INCORPORADOS A LA VIDA ÚTIL",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Dignostico situacional de los gobierno en linea de las alcaldías del sur del cesar",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "segundo congreso internacional virtual de investigadores"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Gobierno electrónico y su implementación",
+   "anio": "2020",
+   "medio": "Editorial Académica Española",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diagnostico situacional de los gobiernos electrónicos de las alcaldías del sur del Departamento del Cesar",
+   "anio": "2020",
+   "medio": "la investigación como eje de transformación del conocimiento",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Análisis del gobierno electrónico en el municipio de Agustín Codazzi, del Departamento del Cesar – Colombia",
+   "anio": "2020",
+   "medio": "INNOCAE",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "GOBIERNO ELECTRONICO EN LAS ALCALDIAS DEL SUR DEL DEPARTAMENTO DEL CESAR .",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "curso complementario de fundamentación para proyectos empresariales",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "TECNOLOGIAS DE LA INFORMACIÓN Y LA COMUNICACIÓN TICS (INTERNET)",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Gobierno electrónico en las alcaldías del sur del departamento del cesar",
+   "anio": "2019",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to encuentro latinoamericano de semilleros, jóvenes e investigadores"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Gobierno electrónico en las alcaldías del sur del Departamento del Cesar",
+   "anio": "2019",
+   "medio": "LOGIN",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUAR LA IMPLEMENTACIÓN DE LOS GOBIERNOS EN LÍNEAS DE LAS ALCALDÍAS DEL SUR DEL CESAR",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Encuentro de Investigación e Innovación Sena Regional Cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Asistente , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II CONGRESO DE BIOTECNOLOGÍA Y AGROINDUSTRIA DEL CENTRO BIOTECNOLOGICO DEL CARIBE - VALLEDUPAR - REGIONAL CESAR",
+   "anio": "2018",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CONGRESO INTERNACIONAL Y II CONGRESO NACIONAL DE CIENCIA, TECNOLOGÍA Y DESARROLLO SOCIAL, HACIA EL DESARROLLO SOSTENIBLE",
+   "anio": "2018",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II simposio de innovación e Investigación aplicada",
+   "anio": "2018",
+   "medio": "Aguachica · Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "implementación de la herramienta gobierno en linea en la alcaldía del sur del cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Simposio de Investigación, Innovacion y Desarrollo Tecnológico"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "mplementación de la herramienta gobierno en linea en la alcaldía del sur del cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Simposio de Investigación, Innovacion y Desarrollo Tecnológico"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Implementación de la Herramienta Gobierno en Linea en las Alcaldías del Sur del Departamento del Cesar.",
+   "anio": "2018",
+   "medio": "ISSN 2590-6151 - MEMORIA DEL SIMPOSIO DE INVESTIGACIÓN, INNOVACIÓN Y DESARROLLO TECNOLÓGICO COMM",
+   "autores": "Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "GOBIERNO ELECTRÓNICO EN LA ALCALDÍA DEL MUNICIPIO DE AGUSTÍN CODAZZI, DEPARTAMENTO DEL CESAR- COLOMBIA",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

@@ -1,0 +1,12 @@
+---
+pagetitle: "BUTERAMA: integrantes"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "buterama"
+encabezado(G, "integrantes", "Integrantes", "Formación y producción")
+integrantes(G)
+fuente(G)
+```

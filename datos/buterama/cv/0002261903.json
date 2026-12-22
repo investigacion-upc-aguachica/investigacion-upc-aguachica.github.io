@@ -1,0 +1,65 @@
+{
+ "nombre": [
+  "Judith Madrid de Arco"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0001-6449-7496",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": {
+
+ },
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Relación existentes entre el rendimiento académico y la autoestima en estudiantes entre 8 y 11 años diagnosticados con dislexia",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE GESTIÓN COMUNICACIONAL PARA LA TRAZABILIDAD DE LA INFORMACIÓN EN LA UNIVERSIDAD POPULAR DELCESAR, SECCIONAL AGUACHICA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISFUNCIÓN EJECUTIVA RELACIONADA CON LA ESQUIZOFRENIA,ESTUDIO DE REVISIÓN",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Optimización del registro de asistencia docente: aplicativo web para la universidad popular del cesar seccional aguachica",
+   "anio": "2024",
+   "medio": "Bello · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA, UNA VISION DESDE LATINOAMERICA"
+  }
+ ]
+}
+

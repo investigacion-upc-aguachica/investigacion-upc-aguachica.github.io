@@ -1,0 +1,1 @@
+BUTERAMA estudia las oportunidades de desarrollo y empleo de los municipios del sur del Cesar para impulsar su crecimiento sostenible, con investigación en ciencias administrativas, contables y económicas.

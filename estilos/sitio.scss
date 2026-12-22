@@ -83,6 +83,7 @@ main h2[id] { scroll-margin-top: 5rem; }
   a, span { width: 168px; height: 132px; padding: .7rem; display: flex; align-items: center; justify-content: center; background: #fff; border-radius: 6px; } a:hover { outline: 4px solid $claro; } a:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
   img { max-width: 100%; max-height: 100%; } }
 .logo-grupo { overflow: hidden; justify-self: center; width: 350px; height: 350px; max-width: 92%; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; img { width: 80%; } }
+.logos a, .logo-grupo { text-decoration: none; b { font-family: $headings-font-family; font-weight: 800; color: $oscuro; } } .logos b { font-size: 1.15rem; } .logo-grupo b { font-size: 2.6rem; } .corta .logo-grupo b { font-size: 1.45rem; }
 a.logo-grupo:hover { outline: 4px solid $claro; } a.logo-grupo:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
 .foto { justify-self: center; width: 210px; height: 210px; object-fit: cover; border-radius: 50%; border: 5px solid #fff; background: #fff; }
 // Menú con todos los grupos; los que aún no tienen página van en gris y llevan a la lista "Próximamente"
@@ -92,16 +93,16 @@ a.logo-grupo:hover { outline: 4px solid $claro; } a.logo-grupo:focus-visible { o
 @media (max-width: 1500px) {
   .portada.amplia .marco { grid-template-columns: 230px minmax(0, 1fr) minmax(0, 390px); column-gap: 1.5rem; max-width: 1320px; margin: 0 auto; padding: 3rem 1rem; }
   .portada.amplia.corta .marco { padding: 1.75rem 1rem; grid-template-columns: 230px minmax(0, 1fr) 260px; }
-  .hexagono { width: 165px; } .logos { gap: .75rem; padding: 0; a, span { width: 118px; height: 96px; padding: .5rem; } } .logo-grupo { width: 300px; height: 300px; }
+  .hexagono { width: 165px; } .logos { gap: .75rem; padding: 0; a, span { width: 118px; height: 96px; padding: .5rem; } } .logo-grupo { width: 300px; height: 300px; } .logos b { font-size: 1rem; } .logo-grupo b { font-size: 2.2rem; }
 }
 @media (max-width: 1020px) {
   .portada.amplia .marco { grid-template-columns: 1fr; justify-items: start; gap: 1.75rem; min-height: 0; padding: 2.25rem 1.25rem; }
   .portada.amplia .texto { grid-column: auto; padding: 0; } .sede { justify-self: start; display: flex; align-items: center; gap: 1rem; text-align: left; p { margin: 0; } } .hexagono { width: 84px; padding: 6px; margin: 0; }
-  .logos { justify-self: start; justify-content: flex-start; } .logo-grupo { justify-self: start; width: 210px; height: 210px; }
-  .portada.amplia.corta { .sede { display: none; } .marco { grid-template-columns: 1fr auto; gap: 1.25rem; padding: 1.75rem 1.25rem; } .logo-grupo { width: 100px; height: 100px; max-width: none; } }
+  .logos { justify-self: start; justify-content: flex-start; } .logo-grupo { justify-self: start; width: 210px; height: 210px; b { font-size: 1.7rem; } }
+  .portada.amplia.corta { .sede { display: none; } .marco { grid-template-columns: 1fr auto; gap: 1.25rem; padding: 1.75rem 1.25rem; } .logo-grupo { width: 100px; height: 100px; max-width: none; b { font-size: .8rem; } } }
   .portada.persona { .marco { grid-template-columns: auto 1fr; justify-items: start; } .texto { grid-column: 1 / -1; grid-row: 2; } .logo-grupo { grid-row: 1; grid-column: 1; } .foto { grid-row: 1; grid-column: 2; justify-self: start; width: 130px; height: 130px; } }
 }
 @media (max-width: 720px) {
-  .logos { gap: .6rem; a, span { width: 96px; height: 78px; } } .portada.amplia .ficha span { white-space: normal; }
+  .logos { gap: .6rem; a, span { width: 96px; height: 78px; } b { font-size: .82rem; } } .portada.amplia .ficha span { white-space: normal; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

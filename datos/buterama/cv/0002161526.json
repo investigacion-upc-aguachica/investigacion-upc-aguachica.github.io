@@ -1,0 +1,74 @@
+{
+ "nombre": [
+  "Nerys Amparo Martinez Mier"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0005-9757-6982",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": {
+
+ },
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "Caracterización de personas habitantes de la calle en Aguachica",
+   "anio": "2026",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Nerys Amparo Martinez Mier",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Estrategias para fortalecer el rendimiento académico y el comportamiento estudiantil en el Instituto Tecnico Laureano Gomez Castro",
+   "anio": "2026",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Nerys Amparo Martinez Mier, Dagoberto Lozano Rivera, Wilfred Smith Torres Gutierrez de Pineres, Yazmin Hernandez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIA PARA FORTALECER EL RENDIMIENTO ACADÉMICO Y EL COMPORTAMIENTO ESTUDIANTIL EN EL INSTITUTO TÉCNICO LAUREANO GÓMEZ CASTRO",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional de Tendencias en la Investigación Universitaria, Una Visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACION SOCIODEMOGRAFICA DE HABITANTES DE CALLE EN AGUACHICA CESAR: DIAGNOSTICO TERRITORIAL PARA LSA POLITICA PUBLICA DIFERENCIADA 2025",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CULTURA EDUCATIVA EN LA ADMINISTRACION DEL SABER, EN LA UNIVERSIDAD POPULAR SECCIONAL AGUACHICA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTROINTERNACIONAL DE INVESTIGACION CACE"
+  }
+ ]
+}
+

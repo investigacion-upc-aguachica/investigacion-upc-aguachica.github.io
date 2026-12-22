@@ -1,0 +1,304 @@
+{
+ "nombre": [
+  "Jaime Arturo Hernandez Espinosa"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN FINANZAS",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN FINANZAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2002"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2001"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis del uso del financiamiento por parte de los vendedores informales en el municipio de Aguachica Cesar",
+   "anio": "2026",
+   "medio": "Tendencias en la investigación universitaria una visión desde Latinoamérica",
+   "autores": "Jaime Arturo Hernandez Espinosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII encuentro internacional de Investigación CASE",
+   "anio": "2025",
+   "medio": "Aguachica · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII congreso internacional tendencias en la investigación universitaria, una visión desde latioamerica",
+   "anio": "2025",
+   "medio": "Medellín · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "4to Encuentro Nacional de Semilleros y joven Investigador \"La proyección Social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital",
+   "anio": "2025",
+   "medio": "Aguachica · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis económico para la implementación de un horno crematorio en Aguachica cesar",
+   "anio": "2023",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño una guía financiera para fortalecer los emprendimientos que elaboran y venden arepa de maíz en guachica, Cesar",
+   "anio": "2023",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Las Empresas Gastronómicas Femeninas Como Fuente De Desarrollo Del Municipio De Aguachica, Cesar",
+   "anio": "2023",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "|LA EDUCACION FINANCIERA Y SU IMPORTANCIA EN LAS FINANZAS PERSONALES DE LOS ESTUDIANTES DE ADMINISTRACIÓN DE EMPRESAS DE LA UPC SECCIONAL AGUACHICA",
+   "anio": "2023",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estrategia de salario emocional en el departamento administrativo de la universidad popular del cesar seccional Aguachica",
+   "anio": "2022",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Factores que incidieron en el cierre las microempresas de Aguachica-Cesar durante el periodo del 2015-2020",
+   "anio": "2022",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis Del Desempeño Financiero Municipal En Recursos De Libre Destinación Entre Los Años 2018–2019 En La Alcaldía De Aguachica Cesar",
+   "anio": "2021",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Creación de una empresa productora y comercializadora de embutidos cárnicos en Aguachica, Cesar",
+   "anio": "2021",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de Negocios para la Creación de una Empresa Productora y Comercializadora de Bolsas a Base de Almidón de Yuca en Aguachica, Cesar.",
+   "anio": "2021",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "La efectividad de las estrategias de marketing en el sector financiero en el municipio de San Martín cesar (2018-2020).",
+   "anio": "2021",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propuesta para la creación de una empresa procesadora de material reciclaje a base de los desechos de vidrio en Aguachica, Cesar",
+   "anio": "2021",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propuesta para la Creación de una Tienda Virtual de Productos Electrónicos en el Municipio de Aguachica Cesar.",
+   "anio": "2020",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA “CREACIÓN DE UN CENTRO DE CUIDADO Y DESARROLLO INTEGRAL INFANTIL EN LAS INSTALACIONES DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA”.",
+   "anio": "2019",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propuesta Para La Creación De Una Empresa De Elaboración y Montaje De Estructuras Tipo Armarios En Hierro En El Municipio De Aguachica Cesar.",
+   "anio": "2019",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTRATEGIAS GERENCIALES PARA EL MEJOR POSICIONAMIENTO DE FINANCIERA COMULTRASAN EN AGUACHICA",
+   "anio": "2018",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA PARA LA CREACIÓN DE UNA EMPRESA PRODUCTORA Y COMERCIALIZADORA DE UNA BEBIDA A BASE DE SOYA EN EL MUNICIPIO DE AGUACHICA",
+   "anio": "2018",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACIÓN DE UNA EMPRESA DE CONSULTORÍAS Y ASESORÍAS ADMINISTRATIVAS, CONTABLES Y FINANCIERAS EN EL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2018",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN ESTRATÉGICO ORGANIZACIONAL PARA LA FÁBRICA DE MUEBLES VILLANUEVA EN EL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2018",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA PARA LA CREACION DE UNA EMPRESA PRESTADORA DE SERVICIOS DE MENSAJERÍA ESPECIALIZADA EN TRÁMITES, DILIGENCIAS Y DOMICILIOS EN EL MUNICIPIO DE AGUACHICA CESAR Y SU ÁREA DE INFLUENCIA",
+   "anio": "2015",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE LAS HERRAMIENTAS FINANCIERAS, FUENTES Y CRITERIOS DE FINANCIACIÓN UTILIZADAS POR LOS COMERCIANTES INFORMALES EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2013",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS SOCIO-ECONOMICO DEL MOTOTAXISMO EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2011",
+   "medio": "Administracion de Empresas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACION DE UNA EMPRESA PRESTADORA DEL SERVICIO DE MUDANZA PARA PARTICULARES Y EMPRESAS A NIVEL URBANO Y NACIONAL EN EL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2011",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO PARA LA CREACIÓN DE UNA EMPRESA PRESTADORA DEL SERVICIO DE MUDANZAS A NIVEL URBANO Y NACIONAL EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO PARA LA CREACIÓN DE UNA EMPRESA PARA EL DISEÑO, CONFECCIÓN Y VENTA DE ROPA SPORT EN EL MUNICIPIO DE PAILITAS (CESAR).",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO PARA LA CONSTRUCCIÓN DE UNA FABRICA DE HIELO INDUSTRIAL EN EL MUNICIPIO DE LA GLORIA DEPARTAMENTO DEL CESAR",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

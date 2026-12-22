@@ -17,7 +17,7 @@ TIPOS_ORDEN <- c("Artículos científicos", "Otros artículos", "Libros", "Capí
 # Productos listos para mostrar: separa los artículos y une los repetidos aprobados en
 # contenido/<id>/repetidos.csv (solo las filas con unir = si). Los datos originales no se tocan.
 clave_t <- function(x) gsub("[^A-Z0-9]", "", toupper(chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", x)))
-# Eventos: un mismo encuentro registrado con varios nombres queda una vez. contenido/<id>/eventos.csv
+# Eventos: un mismo encuentro registrado con varios nombres queda una vez. contenido/eventos.csv, común a todos los grupos,
 # trae, por evento, el año y el patrón que reconoce sus nombres (sin tildes ni signos, en mayúscula).
 cual_evento <- function(titulo, anio, e) {       # fila de eventos.csv que corresponde a cada título
   n <- toupper(chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", titulo))
@@ -27,9 +27,9 @@ cual_evento <- function(titulo, anio, e) {       # fila de eventos.csv que corre
   de
 }
 unir_eventos <- function(p, id) {
-  f <- file.path(RAIZ, "contenido", id, "eventos.csv")
+  f <- file.path(RAIZ, "contenido", "eventos.csv")
   if (!file.exists(f)) return(p)
-  e <- leer("contenido", id, "eventos.csv"); e <- e[e$unir == "si", ]
+  e <- leer("contenido", "eventos.csv"); e <- e[e$unir == "si", ]
   de <- ifelse(p$tipo == "Eventos científicos", cual_evento(p$titulo, p$anio, e), NA)
   k <- !is.na(de)
   p$titulo[k] <- e$evento[de[k]]; p$medio[k] <- e$lugar[de[k]]
@@ -64,6 +64,8 @@ productos <- function(id) {
 }
 grupo_datos <- function(id) {
   g <- leer("grupos.csv"); d <- leer("datos", id, "grupo.csv")
+  i <- leer("datos", id, "integrantes.csv")            # el nombre del líder, escrito como en la lista de integrantes
+  if (any(i$lider == "si")) d$lider <- i$nombre[i$lider == "si"][1]
   c(as.list(g[g$id == id, ]), as.list(d))
 }
 cubos <- function() {                          # trama isométrica, a partir del cubo del logo de la UPC
@@ -92,7 +94,7 @@ nav_grupo <- function(id, actual, base = "") {
 }
 portada <- function(clase, izq, texto, der) html('<header class="portada amplia ', clase, '">', cubos(), '<div class="marco">', izq, '<div class="texto">', texto, "</div>", der, "</div></header>")
 circulo <- function(id, sigla, base, enlace = NULL) {   # logo del grupo dentro de un círculo blanco
-  l <- logo_grupo(id, sigla, base); if (!nzchar(l)) return("")
+  l <- logo_grupo(id, sigla, base); if (!nzchar(l)) l <- paste0("<b>", esc(sigla), "</b>")      # mientras llega el logo, la sigla
   if (is.null(enlace)) paste0('<div class="logo-grupo">', l, "</div>") else paste0('<a class="logo-grupo" href="', enlace, '">', l, "</a>")
 }
 encabezado <- function(id, actual, titulo = NULL, texto = NULL) {
@@ -190,7 +192,7 @@ redes <- function(id) {
 }
 portada_general <- function() {
   g <- leer("grupos.csv"); on <- g[g$activo == "si", ]; off <- g[g$activo != "si", ]
-  l <- mapply(logo_grupo, g$id, g$sigla, ""); k <- nzchar(l)
+  l <- mapply(logo_grupo, g$id, g$sigla, ""); l <- ifelse(!nzchar(l) & g$activo == "si", paste0("<b>", esc(g$sigla), "</b>"), l); k <- nzchar(l)
   l <- ifelse(g$activo == "si", paste0('<a href="', g$id, '/index.html">', l, "</a>"), paste0("<span>", l, "</span>"))[k]
   portada("", logo_upc(""), '<p class="titulo" role="heading" aria-level="1">Investigación <br>UPC&nbsp;Aguachica</p>', paste0('<div class="logos">', paste0(l, collapse = ""), "</div>"))
   html('<div class="grupos">', paste0(vapply(seq_len(nrow(on)), function(i) {
@@ -234,8 +236,8 @@ ficha <- function(id, cod) {
     p$titulo[k] <- rep$titulo_mostrar[m[k]]
     m <- match(paste(p$tipo, clave_t(p$titulo)), paste(q$tipo, clave_t(q$titulo)))
     k <- !is.na(m) & lengths(strsplit(q$autores[m], ", ")) > lengths(strsplit(p$autores, ", ")); p$autores[k] <- q$autores[m[k]]
-    if (file.exists(file.path(RAIZ, "contenido", id, "eventos.csv"))) {
-      e <- leer("contenido", id, "eventos.csv"); e <- e[e$unir == "si", ]
+    if (file.exists(file.path(RAIZ, "contenido", "eventos.csv"))) {
+      e <- leer("contenido", "eventos.csv"); e <- e[e$unir == "si", ]
       m <- cual_evento(p$evento, p$anio, e); p$evento[!is.na(m)] <- e$evento[m[!is.na(m)]]
       m <- ifelse(p$tipo == "Ponencias y eventos" & p$evento == "", cual_evento(p$titulo, p$anio, e), NA); p$titulo[!is.na(m)] <- e$evento[m[!is.na(m)]]
     }
@@ -246,7 +248,7 @@ ficha <- function(id, cod) {
   en <- tab(d$enlaces); en <- rbind(if (NROW(en)) en[c("url", "red")], data.frame(url = i$cvlac, red = "CvLAC"))
   im <- foto(id, f$slug, f$nombre, "../../")
   lg <- circulo(id, g$sigla, "../../", "../index.html")
-  portada("corta persona", lg, paste0(if (!nzchar(lg)) paste0('<p class="sigla"><a href="../index.html">', esc(g$sigla), "</a></p>"), '<p class="titulo" role="heading" aria-level="1">',
+  portada("corta persona", lg, paste0('<p class="titulo" role="heading" aria-level="1">',
        esc(f$nombre), '</p><p class="lema">', if (nzchar(d$categoria)) paste0(esc(d$categoria), " de Minciencias. "),
        if (i$lider == "si") "Líder del grupo" else "Integrante del grupo", " desde ", i$desde, '.</p><p class="enlaces">',
        paste0('<a href="', esc(en$url), '">', esc(en$red), "</a>", collapse = ""), "</p>"), im)

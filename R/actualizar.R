@@ -120,14 +120,18 @@ items <- function(html) {
   f <- f[a | b]
   if (!length(f)) return(NULL)
   resto <- sub("(?s)^.*?</(strong|b)>\\s*:?", "", f, perl = TRUE)
-  data.frame(clase = sub("\\s*:$", "", limpiar(sub("(?s)</(strong|b)>.*", "", f, perl = TRUE))),
+  d <- data.frame(clase = sub("\\s*:$", "", limpiar(sub("(?s)</(strong|b)>.*", "", f, perl = TRUE))),
              titulo = limpiar(sub("(?s)</?br.*", "", resto, perl = TRUE)),
              detalle = limpiar(sub("(?s)^.*?</?br\\s*/?>", "", resto, perl = TRUE)))
+  # en las estrategias pedagógicas (semilleros) el nombre va en negrilla y después solo viene la fecha
+  k <- grepl("^desde [A-Z]\\w+ \\d{4} hasta", d$titulo)
+  d$detalle[k] <- d$titulo[k]; d$titulo[k] <- d$clase[k]
+  d
 }
 anio_de <- function(d) {
   y <- rep("", length(d))
   for (p in c("Año de inicio: ((?:19|20)\\d{2})", "Año: ((?:19|20)\\d{2})", ", ((?:19|20)\\d{2}) vol", 
-              "desde ((?:19|20)\\d{2})-", "hasta \\w+ ((?:19|20)\\d{2})", "Desde \\d+ ((?:19|20)\\d{2})",
+              "desde ((?:19|20)\\d{2})-", "^desde \\w+ ((?:19|20)\\d{2})", "hasta \\w+ ((?:19|20)\\d{2})", "Desde \\d+ ((?:19|20)\\d{2})",
               "^((?:19|20)\\d{2})/", "^((?:19|20)\\d{2}),", "^[^,0-9]*, ((?:19|20)\\d{2}),",
               ", ((?:19|20)\\d{2}),", "\\b((?:19|20)\\d{2})\\b")) {
     k <- y == ""; y[k] <- extraer(d[k], paste0("(*UCP)", p))

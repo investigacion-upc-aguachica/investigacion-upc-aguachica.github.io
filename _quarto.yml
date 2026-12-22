@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: _site
   pre-render: R/fichas.R
-  render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd"]
+  render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd", "buterama/*.qmd", "buterama/integrante/*.qmd"]
   resources: ["estilos/sitio.js", "imagenes/logos/*", "imagenes/fotos/**"]
 
 lang: es
@@ -28,7 +28,7 @@ website:
       - text: "ECONFI"
         href: econfi/index.qmd
       - text: "BUTERAMA"
-        href: index.qmd#proximamente
+        href: buterama/index.qmd
       - text: "TRICOFI"
         href: index.qmd#proximamente
       - text: "GIPTA"

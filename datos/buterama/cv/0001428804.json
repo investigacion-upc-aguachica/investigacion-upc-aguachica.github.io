@@ -1,0 +1,472 @@
+{
+ "nombre": [
+  "Yazmin Hernandez Alvarez"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0003-3643-230X",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "DESARROLLO EMPRESARIAL",
+   "institucion": "UNIVERSIDAD DEL MAGDALENA",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2003"
+  }
+ ],
+ "lineas": [
+  "DESARRROLLO EMPRESARIAL COMPETITIVO"
+ ],
+ "reconocimientos": [
+  "RECONOCIMIENTO AL DESEMPEÑO EN EL PROCESO DE GESTION DOCENCIA, EVALUACION DOCENTE, COMPROMISO Y DEDICACION AL PROGRAMA DE ADMINISTRACION DE EMPRESAS EN EL PERIODO 2021-1,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2021"
+ ],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DESARROLLO DE CUERO ECOLOGICO VEGETA A PARTIR DE RESIDUOS DE MANDGO EN ESTADO DE DESCOMPOSICION.",
+   "anio": "2026",
+   "medio": "GENETICS AND MOLECULAR RESEARCH",
+   "autores": "Sandra Lago Padilla, Maria Camila Amaya Badillo, Yazmin Hernandez Alvarez, Javier Enrique Cruz Herrera, German Sanchez Vargas",
+   "doi": "10.4238/fc2r3t94",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de negocios para una empresa de comercialización y mantenimiento de paneles solares en Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE DIRECCIONAMIENTO ESTRATÉGICO PARA METALÚRGICA STEEL WIL EN AGUACHICA, CESAR",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL IMPACTO DEL ESTRÉS LABORAL EN LA PRODUCTIVIDAD DE LAS PYMES DEL SECTOR TERCIARIO DE AGUACHICA, CESAR",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE NEGOCIOS PARA LA CREACIÓN DE UNA PLANTA DE BENEFICIO BOVINO EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN MODELO DE GESTIÓN ADMINISTRATIVO PARA EL HOSPITAL SAN SEBASTIÁN DE MORALES BOLÍVAR",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONFERENCIA INTERNACIONAL ASCOLFA INDUSTRIA 5.0 Y EL FUTURO DE LAS ESCUELAS DE NEGOCIOS",
+   "anio": "2023",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicación de la inteligencia artificial en modelos de desarrollo empresarial sostenible",
+   "anio": "2023",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE EXPERIENCIAS SIGNIFICATIVAS EN INVESTIGACIÓN DE LA FACULTAD DE CIENCIAS ADMINISTRATIVAS,CONTABLES Y ECONOMICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LIDERAZGO CONSCIENTE DE LOS FUNCIONARIOS CON CARGOS DIRECTIVOS EN LA UNIVERSIDAD POPULAR DEL CESAR, AGUACHICA",
+   "anio": "2023",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL DE INVESTIGACION ,SOCIEDAD, CIENCIA Y TECNOLOGIA: UNA PERSPECTIVA AXIOLOGICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la competitividad empresarial del sector agroindustrial de Aguachica, Cesar",
+   "anio": "2023",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE ECONOMIA POPULAR Y ORGANIZACION COMUNITARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Participación de la mujer en cargos directivos de instituciones educativas universitarias en Aguachica, Cesar",
+   "anio": "2023",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX congreso internacional gestion del conocimiento"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un Sistema de Información para el Fortalecimiento de la Comunicación Interna en las Entidades Públicas “Caso de la Alcaldía de Rio Viejo Bolívar”",
+   "anio": "2023",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE ECONOMIA POPULAR Y ORGANIZACION COMUNITARIA"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DEL MODELO INTEGRADO DE PLANEACION Y GESTION MIPG EN LA ALCALDIA DE PAILITAS, CESAR, vigencia 2018-2021.",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO PARA DETERMINAR LA RESPONSABILIDAD SOCIAL EMPRESARIAL EN LAS PYMES DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI ENCUENTRO INTERNACIONAL DE INVESTIGACION Y ESPIRITU EMPRESARIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INFLUENCIA DEL MARKETING DIGITAL COMO ESTRATEGIA PARA EL POSICIONAMIENTO DE LAS PYMES EN AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI ENCUENTRO INTERNACIONAL DE INVESTIGACION Y ESPIRITU EMPRESARIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DEL MERCADO PARA LA CREACION DE UNA EMPRESA DE TURISMO ECOLOGICO DE LA RESERVA NATURAL BOSQUE DE LA AGUIL, AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Itagüí · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGTACIÓN UNIVERSITARIA UNA VISION PARA LATINOAMERICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PLAN MAESTRO PARA LA OPTIMIZACION DE LOS PROCESOS DE GESTION ADAMINISTRATIVA EN OBRAS CIVILES DEL SECTOR CONSTRUCCION EN EL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGTACIÓN UNIVERSITARIA UNA VISION PARA LATINOAMERICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO PARA LA DETERMINACION DE LA RESPONSABILIDAD SOCIAL EMPRESARIAL EN LAS PYMES DEL MUNCIPIO DE AGUACHICA",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI ENCUENTRO INTERNACIONAL DE INVESTIGACION Y ESPIRITU EMPRESARIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INFLUENCIA DEL MARKETING DIGITAL COMO ESTRATEGIA PARA EL POSICIONAMIENTO DE LAS PYMES EN AGUACHICA,",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI ENCUENTRO INTERNACIONAL DE INVESTIGACION Y ESPIRITU EMPRESARIAL"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LA APROPIACION DE LOS COMPONENTES DE RESPONSABILIDAD SOCIAL EMPRESARIAL EN EL SECTOR DE COOPERATIVAS DE AGUACHICA CESAR",
+   "anio": "2021",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación Del Modelo Integrado De Planeación Y Gestión MIPG En La Alcaldía De Pailitas, Cesar, vigencia 2018 - 2021",
+   "anio": "2021",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propuesta para la Creación de una Empresa Productora y Comercializadora de Jabón a base de Aceites Comestibles Reutilizables en el Municipio de Aguachica, Cesar",
+   "anio": "2020",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN DE MEJORAMIENTO EN LOS PROCESOS DE GESTIÓN DOCUMENTAL Y ARCHIVO EN EL SERVICIO FARMACÉUTICO DEL HOSPITAL REGIONAL JOSÉ DAVID PADILLA VILLAFAÑE DE AGUACHICA CESAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN FLUJOGRAMA DE LOS PROCESOS ADMINISTRATIVOS DE LA EMPRESA ALMACEN UNIDEPORTES EN AGUACHICA-CESAR.",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE PLAN DE CAPACITACIÓN PARA LA GESTIÓN DOCENCIA DEL PROGRAMA DE INGENIERÍA AGRO INDUSTRIAL DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE MEJORAMIENTO PARA LA GESTIÓN DOCUMENTAL EN EL ÁREA DE BIOMÉDICA DEL HOSPITAL JOSÉ DAVID PADILLA VILLAFAÑE DEL MUNICIPIO DE AGUACHICA – CESAR.",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO UN PLAN DE CAPACITACION ENFOCADO EN MEJORAR LA ATENCION DEL USUARIO AL PERSONAL ADMINISTRATIVO DEL HOSPITAL JOSE DAVID PADILLA VILLAFAÑE",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑAR UN MANUAL DE FUNCIONES PARA EL ÁREA DE RADICACIÓN Y AUDITORIA DEL HOSPITAL REGIONAL JOSÉ DAVID PADILLA VILLAFAÑE DEL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO SOBRE EL PROCESO DOCUMENTAL EN EL ÁREA DE CONSULTA EXTERNA DE FACTURACIÓN DEL HOSPITAL REGIONAL JOSE DAVID PADILLA VILLAFAÑE ESE EN EL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN DE MARKETING PARA LA EMPRESA UNIDEPORTES EN EL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DE UN ESTUDIO SECTORIAL DEL PROGRAMA TECNOLOGÍA AGROPECUARIA DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO SOCIOECONÓMICO DEL TRANSPORTE URBANO FORMAL E INFORMAL DE PASAJEROS EN EL MUNICIPIO DE AGUACHICA, DEPARTAMENTO DEL CESAR",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS,CONBTABLES , Y ECONOMICAS."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONOMICAS 2020",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Informe de practica empresarial realizada por la estudiante en la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Informe de práctica empresarial de la estudiantes realizada en el Hospital José David Padilla Villafañe",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Informe de practica empresarial realizada por la estudiante en el Hospital Regional José David Padilla Villafañe",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Informe de Práctica empresarial de la estudiante, realizada en el Hospital José David Padilla Villafañe",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Informe de práctica empresarial de la estudiantes realizada en el almacén UNIDEPORTES en Aguachica, Cesar",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Informe de practica empresarial realizada por la estudiante en el Almacén Unideportes en Aguachica, Cesar",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LA APROPIACIÓN DE LOS COMPONENTES DE RESPONSABILIDAD SOCIAL EMPRESARIAL EN EL SECTOR DE COOPERATIVO DE AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CARACTERICION DE LAS CAUSAS QUE GENERAN EL MOTOTAXISMO EN LA CIUDAD DE AGUACHICA.",
+   "anio": "2019",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA DETERMINAR LA RESPONSABILIDAD SOCIAL EMPRESARIAL EN LAS PYMES DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2019",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONOMICAS",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACION DE UNA EMPRESA PRODUCTORA DE AREPAS A BASE DE MAIZ PETO Y QUESO EN EL MUNICIPIO DE AGUACHICA - CESAR",
+   "anio": "2018",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA PARA LA CREACIÓN DE UNA EMPRESA DEDICADA A LA REALIZACIÓN DE CONCIERTOS Y ORGANIZACIÓN DE EVENTOS SOCIALES EN EL MUNICIPIO AGUACHICA- CESAR",
+   "anio": "2018",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LA PARTICIPACIÓN DE LAS MUJERES EN EL ÁMBITO SOCIAL EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2018",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS ECONOMICO DEL MOTOTAXISMO Y DEL TRANSPORTE URBANO EN AGUACHICA, CESAR (2005-2010)",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Encuentro Internacional de investigación en Ciencias Administrativas, Contable y Económicas"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ANÁLISIS ECONÓMICO DEL MOTOTAXISMO Y DEL TRANSPORTE URBANO EN AGUACHICA, CESAR (2005-2010)",
+   "anio": "2018",
+   "medio": "(DINAMO EMPRESARIAL ADMINISTRACIÓN DE EMPRESAS",
+   "autores": "Yazmin Hernandez Alvarez, Neira Yaneth Ditta Vargas",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

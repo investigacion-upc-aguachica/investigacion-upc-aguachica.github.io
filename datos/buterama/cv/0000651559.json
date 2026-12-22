@@ -1,0 +1,458 @@
+{
+ "nombre": [
+  "Adolfo Leon Diaz de la Rosa"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0003-3524-8025",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Administracion de Empresa",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "1987"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+  "POR SUS AÑOS DE SERVICIOS Y FORTALECIMIENTO AL DESARROLLO ACADEMMICO AL PROGRAMA DE ADMINISTRACION DE EMPRESAS,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2019",
+  "POR SU PARTICIPACION EN EL PROCESO DE LA OBTENCION DEL REGISTRO CALIFICADO DEL PROGRAMA ADMINISTRACION DE EMPRESAS,UNIVERSIDAD POPULAR DEL CESAR - Marzo de 2015"
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Centro de Investigación en Educación y Ciencias Sociales E.Couture",
+   "anio": "2026",
+   "medio": "No Informado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transporte fluvial sostenible: Ferry turístico rio Magdalena entre Gamarra – El Banco",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACION ESTRATEGICA DE EXPORTACION DE SOLUCIONES SOSTENIBLES EN ALUMINIO AL MERCADO CANADIENSE",
+   "anio": "2025",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFLUENCIA DE LA PRESTACION DEL SERVICIO DE TRANSPORTE FLUVIAL EN LA GESTION EMPRESARIA DE GAMARRA CESAR",
+   "anio": "2024",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN DE IMPORTACIONES DE ARTICULOS TECNOLOGICOS INFORMATICOS NORTEAMERICANOS AL MERCADO COLOMBIANO",
+   "anio": "2024",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA. UNA VISION DESDE LATINOAMERICA",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un plan de importación de artículos tecnológicos informáticos norteamericanos al mercado colombiano",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN DE IMPORTACIONES DE ARTICULOS TECNOLOGICOS INFORMATICOS NORTEAMERICANOS AL MERCADO COLOMBIANO",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI ENCUENTRO INTERNACIONAL CACE-ECONOMIA POPULAR Y ORGANIZACION COMUNITARIO",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA PROBLEMATICA SOCIAL DE LOS PESCADORES ARTESANALES DE GAMARRA POR DESPLAZAMIENTO DEL PUERTO MULTIMODAL",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO NACIONAL DE SEMILLEROS Y JÓVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOSTENIBILIDAD DE LA PESCA ANTE LA CONSTRUCCIÓN DEL PUERTO MULTIMODAL DE GAMARRA, CESAR",
+   "anio": "2022",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Encuentro Internacional de Investigación y Espíritu Empresarial"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE MERCADEO PARA PROMOCIONAR LA OFERTA EDUCATIVA DE LA ESCUELA DE ARTES, ADMINISTRACIÓN, FINANZAS Y SALUD (EAFYS) EN EL MUNICIPIO DE GAMARRA CÉSAR",
+   "anio": "2021",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO Y FORMULACIÓN DE UNA PROPUESTA DE MEJORAMIENTO DE LA GESTIÓN ADMINISTRATIVA EN LA DROGUERÍA Y PERFUMERÍA ZAIRA 2 DE AGUACHICA",
+   "anio": "2021",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LOS FACTORES QUE INFLUYEN EN LA INTENCIÓN DE COMPRA DE LOS PRODUCTOS DE LA EMPRESA TORTAS KELLY DE AGUACHICA - CESAR",
+   "anio": "2021",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA COMUNICACION COMO ESTRATEGIA ORGANIZACIONAL",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO EN EL ÁREA DE URGENCIA EN EL HOSPITAL REGIONAL ´´JOSÉ DAVID PADILLA VILLAFAÑE´´ DE AGUACHICA CESAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL IMPACTO AMBIENTAL DEL EMBARQUE DE CARBÓN POR EL PUERTO MULTIMODAL DE CAPULCO EN EL MUNICIPIO DE GAMARRA CÉSAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REINGENIERÍA DE LOS PROCESOS DEL ÁREA DE COMPRAS PARA EL HOTEL MORROCOY UBICADO EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "COMERCIALIZACIÓN DE INSTRUMENTOS MUSICALES Y TRADICIONALES PARA IMPULSAR LA MÚSICA TRADICIONAL EN LA REGIÓN SUR DEL DEPARTAMENTO DEL CÉSAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA DE UN MODELO DE LOGÍSTICA EN LA CADENA DE ABASTECIMIENTO EN LA MICROEMPRESA EL POLLO CAÑERO",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL PLAN ESTRATÉGICO PARA LA EMPRESA CENTRO DE RECREACIÓN BARILOCHE DEL MUNICIPIO AGUACHICA, CESAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN MODELO PREVENTIVO PARA LA GESTIÓN DE RIESGO EN LA EMPRESA DE SERVICIOS TÉCNICOS INDUSTRIALES DE COLOMBIA (SERVITEICOL SAS) EN AGUACHICA, CESAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIAS DE MARKETING PARA POSICIONAR A LA EMPRESA PINEAPPLE S.A.S DE AL GLORIA- CESAR EN LOS MERCADOS",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS CONTABLE Y ECONOMICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEGUNDO ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS Y ECONOMICAS",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE MEJORA DE LA GESTIÓN DE COBRO PARA LA RECUPERACIÓN DE LA CARTERA VENCIDA EN LA COOPERATIVA ESPECIALIZADA DE AHORRO Y CRÉDITO ´´CREDISERVIR´´ SUCURSAL AGUACHICA",
+   "anio": "2019",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL PLAN ESTRATÉGICO PARA LA EMPRESA CENTRO DE RECREACIÓN BARILOCHE DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEGUNDO ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS Y ECONOMICAS",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION Y ESPIRTU EMPRESARIAL",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ESTRATEGIA COMERCIAL Y CULTURAL PARA DIFUNDIR LA MUSICA VALLENATA DEL CESAR",
+   "anio": "2019",
+   "medio": "(DINAMO EMPRESARIAL ADMINISTRACIÓN DE EMPRESAS",
+   "autores": "Adolfo Leon Diaz de la Rosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ARTESANIAS DEL SUR DEL CESAR HACIA LOS MERCADOS INTERNACIONALES",
+   "anio": "2019",
+   "medio": "(DINAMO EMPRESARIAL ADMINISTRACIÓN DE EMPRESAS",
+   "autores": "Adolfo Leon Diaz de la Rosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "DIAGNOSTICO DEL SERVICIO DE URGENCIA EN EL HOSPITAL JOSE DAVID PADILLA VILLA FAÑE EN EL MUNICIPIO DE AGUACHICA",
+   "anio": "2019",
+   "medio": "(DINAMO EMPRESARIAL ADMINISTRACIÓN DE EMPRESAS",
+   "autores": "Adolfo Leon Diaz de la Rosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION Y ESPIRTU EMPRESARIAL",
+   "anio": "2018",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMER ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONOMICAS",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PLAN LOGÍSTICO DE EXPORTACIÓN DE CARBÓN PARA LA SOCIEDAD COAL CORP DEL PUERTO MULTIMODAL DE CAPULCO GAMARRA, CESAR",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1ª Jornada internacional de Investigación de la facultad Ciencias administrativas contables y económicas"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ANALISIS AL PLAN LOGÍSTICO DE EXPORTACIÓN DE CARBÓN POR EL PUERTO MULTIMODAL DEL CAPULCO, GAMARRA, CESAR",
+   "anio": "2018",
+   "medio": "(DINAMO EMPRESARIAL ADMINISTRACIÓN DE EMPRESAS",
+   "autores": "Adolfo Leon Diaz de la Rosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "LOGÍSTICA EMPRESARIAL: NUEVA ASIGNATURA EN EL PLAN DE ESTUDIOS DEL PROGRAMA DE ADMINISTRACIÓN DE EMPRESAS",
+   "anio": "2018",
+   "medio": "Nexo Universitario",
+   "autores": "Adolfo Leon Diaz de la Rosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANÁLISIS DE LA INICIATIVA EMPRENDEDORA DEL RECURSO HUMANO INACTIVO EN EL ESTABLECIMIENTO PENITENCIARIO DE MEDIANA SEGURIDAD Y CARCELARIO DE AGUACHICA",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO PLAN LOGISTICO DE EXPORTACION POR EL PUERTO MULTIMODAL DE ACAPULCO",
+   "anio": "2017",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMERA JORNADA INTERNACIONAL DE INVESTIGACION DE LA FACULTAD CIENCIAS ADMINSTRATIVAS CONTABLES Y ECONOMICAS",
+   "anio": "2017",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TERCERA JORNADA DE INVESTIGACION, SEGUNDO ENCUENTRO UNIVERSIDAD EMPRESA, PRIMERA JORNADA FACE Y CUARTO ENCUENTRO EGRESADOS",
+   "anio": "2012",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "plan de mejoramiento para el proceso precontractual y contractual del centro Multisectorial SENA Aguachica.",
+   "anio": "2010",
+   "medio": "Administracion de Empresas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "analisis socioeconomico del municipio de gamarra cesar",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Adolfo Leon Diaz de la Rosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "estudio socioeconomico para la creacion de una cooperativa de transporte inermunicipal en el municipio del carmen Norte de Santander",
+   "anio": "2009",
+   "medio": "Administracion de Empresas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PRELIMINAR PARA LA IMPLEMENTACION DEL MECI EN EL AREA ADMINISTRATIVA Y FINANCIERA DE LA UPC",
+   "anio": "2009",
+   "medio": "Administracion de Empresas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO SOCIO ECONOMICO DEL MUNICIPIO DE GAMARRA CESAR",
+   "anio": "2009",
+   "medio": "Investigación, desarrollo e Innovación · 2009–2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PROPUESTA DE UN MODELO DE DIRECCIONAMIENTO ESTRATEGICO APLICADA A LA EMPRESA COOTRAGAM LIDA DE GAMARRA CESAR",
+   "anio": "2009",
+   "medio": "Extensión y responsabilidad social CTI · Desde 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

@@ -1,0 +1,323 @@
+{
+ "nombre": [
+  "German Sanchez Vargas"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Administración de Empresas",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ingenieria",
+   "institucion": "UNIVERSIDAD LIBRE DE COLOMBIA",
+   "anio": "1999"
+  }
+ ],
+ "lineas": [
+  "desarrollo empresarial competitivo",
+  "desarrollo empresarial competitivo"
+ ],
+ "reconocimientos": [
+  "certificación,UNIVERSIDAD POPULAR DEL CESAR - Enero de 2023"
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un modelo operacional sostenible para un ferry turístico en el rio Magdalena: Evaluación logística, ambiental y socioeconómica del trayecto Gamarra, el Banco y Mompox",
+   "anio": "2026",
+   "medio": "No Informado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4° Encuentro Internacional de Difusión Científica E.Couture,"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DEVELOPMENT OF VEGETABLE ECO LEATHER FROM THE USE OF MANGO WASTE IN A STATE OF DECOMPOSITION",
+   "anio": "2026",
+   "medio": "GENETICS AND MOLECULAR RESEARCH",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Guia de Trabajo Aplicativo Investigación de Operaciones I y II",
+   "anio": "2026",
+   "medio": "Eliva Press",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Diseño de un modelo operacional sostenible para un ferry turístico en el rio Magdalena: Evaluación logística, ambiental y socioeconómica del trayecto Gamarra, el Banco y Mompox",
+   "anio": "2026",
+   "medio": "",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transporte fluvial sostenible: ferry turístico rio Magdalena entre Gamarra - El Banco.",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Encuentro Internacional de Investigación y Espíritu Empresarial"
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Nuevos Retos Políticos y Sociales para las Comunidades Educativas en América Latina y el Caribe",
+   "anio": "2024",
+   "medio": "",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE NEGOCIO PARA LA ELABORACION Y COMERCIALIZACION DE ALIMENTACIÓN ALTERNATIVA A BASE DE COROZO PARA GANADO BOVINO EN EL SUR DEL DEPARTAMENTO DEL CÉSAR.",
+   "anio": "2024",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "\"Nuevos Retos Políticos y Sociales para las Comunidades Educativas en América Latina y el Caribe\"",
+   "anio": "2024",
+   "medio": "No Informado · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso Internacional Virtual de Educación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio De Mercado Con Énfasis En Desarrollo Sostenible Para La Creación De Una Empresa De Harina De Maíz En Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL. “TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio De Mercado Con Énfasis En Desarrollo Sostenible Para La Creación De Una Empresa De Harina De Maíz En Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS DE LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estudio de mercado con énfasis en desarrollo sostenible para la creación de una empresa de harina de maíz en Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "German Sanchez Vargas, Johon Mario Gonzalez Diaz, Adolfo Leon Diaz de la Rosa, Luis Alfonso Vargas Castro",
+   "doi": "10.61799/2216-0388.1728",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Estudio De Mercado Con Énfasis En Desarrollo Sostenible Para La Creación De Una Empresa De Harina De Maíz En Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Nuevos Retos Políticos y Sociales para las Comunidades Educativas en América Latina y el Caribe",
+   "anio": "2024",
+   "medio": "",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Estudio De Mercado Con Énfasis En Desarrollo Sostenible Para La Creación De Una Empresa De Harina De Maíz En Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "diplomado en procesos de acreditación y calidad en educación superior",
+   "anio": "2023",
+   "medio": "",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Diplomado en investigación como eje trasversal de la educación superior",
+   "anio": "2023",
+   "medio": "",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GUIA PARA ELABORAR UN MODELO PEDAGÓGICO DE GESTIÓN ADMINISTRATIVO Y FINANCIERO PARA LAS UNIDADES PRODUCTIVAS DE CACAO DEL MUNICIPIO DE PAILITAS - CESAR",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE FORTALECIMIENTO ORGANIZACIONAL PARA LA EMPRESA ZOOM CINEMA EN SABANA DE TORRES, SANTANDER",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA EMPRESA PRODUCTORA Y COMERCIALIZADORA DE EMBUTIDOS CÁRNICOS EN AGUACHICA, CESAR",
+   "anio": "2023",
+   "medio": "Administracion · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Impacto de la participación de las MIPYMES del sector servicios en el desarrollo económico en Colombia",
+   "anio": "2023",
+   "medio": "Ciencia Latina",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ESTRATEGIA DIDACTICAS PARA LA EDUCACION AMBIENTAL",
+   "anio": "2023",
+   "medio": "Revista Cientifica Ciencias Naturales y Ambientales",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ESTRATEGIA DIDACTICAS PARA LA EDUCACION AMBIENTAL",
+   "anio": "2023",
+   "medio": "6. Revista Ciencias Naturales una Mirada a Nuevos Conocimientos",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "propuesta para la creacion de un centro de la vados automatizado ecologico de vehiculos automotor en aguachica cesar",
+   "anio": "2022",
+   "medio": "Administracion · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "influencia del sector agrícola en el crecimiento económico del municipio de aguachica en el periodo 2018 a 2022",
+   "anio": "2021",
+   "medio": "Administracion · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "propuesta para la creación de una empresa para la produccion de muebles elaborados con llantas recicladas",
+   "anio": "2021",
+   "medio": "Administracion de Empresa · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APLICACIÓN DE LA TEORÍA DE COLAS EN TIEMPOS DE ESPERA PARA LA ATENCIÓN DEL USUARIO EN EL ÁREA DE CITAS MÉDICAS DEL HOSPITAL REGIONAL JOSÉ DAVID PADILLA VILLAFAÑE DEL MUNICIPIO DE AGUACHICA, CESAR.",
+   "anio": "2021",
+   "medio": "Administracion de Empresa · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA EMPRESA PRESTADORA DE SERVICIO DE MANTENIMIENTO Y REPARACIÓN DE VEHÍCULOS DIÉSEL EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2018",
+   "medio": "Administracion de Empresa · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑAR UN PLAN DE MANTENIMIENTO PREVENTIVO PARA EL PARQUE AUTOMOTOR DE LA EMPRESA GASEOSAS HIPINTO S.A.A EN LA SUCURSAL AGUACHICA – CESAR",
+   "anio": "2018",
+   "medio": "Administracion de Empresa · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO PARA LA CREACIÓN DE UNA EMPRESA DE SERVICIOS DE REPARACIÓN INTEGRAL DE AUTOMÓVILES EN AGUACHICA CESAR",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de Ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ESTUDIO PARA LA CREACIÓN DE UNA EMPRESA DE SERVICIOS DE REPARACIÓN INTEGRAL DE AUTOMÓVILES EN AGUACHICA CESAR",
+   "anio": "2018",
+   "medio": "(DINAMO EMPRESARIAL ADMINISTRACIÓN DE EMPRESAS",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "TEORÍA DE COLAS",
+   "anio": "2018",
+   "medio": "Nexo Universitario",
+   "autores": "German Sanchez Vargas",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

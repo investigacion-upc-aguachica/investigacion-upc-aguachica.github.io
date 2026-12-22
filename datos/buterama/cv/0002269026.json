@@ -1,0 +1,79 @@
+{
+ "nombre": [
+  "Liceth Lorayne Sanchez Carreño"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN GESTION AMBIENTAL Y ENERGETICA",
+   "institucion": "Universidad Internacional de La Rioja",
+   "anio": "2026"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN PEDAGOGIA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL",
+   "institucion": "Unidades Tecnológicas de Santander-UTS, Nodo Santander",
+   "anio": "2015"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "estrategias didacticas para el fortalecimiento de practicas sanitarias ambientales en comunidades de Aguachica cesar colombia",
+   "anio": "2026",
+   "medio": "coleccion academica y ciencia",
+   "autores": "Liceth Lorayne Sanchez Carreno, Yisseth Mariotte Sanchez Ojeda, Luis Carlos Rodriguez Barbosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA, UNA VISION DESDE LATINOAMERICA\"",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Simposio y VII Seminario Internacional de Educación Ambiental y Desarrollo Sustentable (SIEA2024)",
+   "anio": "2024",
+   "medio": "Texcoco · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficiencia del aceite esencial del mastranto (Hyptis suaveolens) y tabaco (Nicotiana tabacum) como isecticida para el servicio del control de plagas en GEOASEO S.A.S\"",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

@@ -1,0 +1,76 @@
+{
+ "nombre": [
+  "Angel Humberto Jurado Uribe"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Implementación de un Software ERP para la Estandarización de Procesos y Mejora de la Gestión Administrativa",
+   "anio": "2026",
+   "medio": "Gerencia Avanzada en Iberoamérica: innovación, sostenibilidad y transformación organizacional",
+   "autores": "Angel Humberto Jurado Uribe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estrategias sostenibles implementadas en Colombia para la adaptación al cambio climático desde el sector agrícola",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Congreso Internacional Virtual de Gestión del Conocimiento 2024: perspectiva multidisciplinaria,"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicación de la inteligencia artificial en modelos de desarrollo empresarial sostenible",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "analisis del nivel de cumplimiento de la responsabilidad social empresarial Aguachica",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Presentada en el IX Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "analisis del nivel de cumplimiento de la Reponsabilidad Social Empresarial de la Camara de comercio de Aguachica cesar - Colombia",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria",
+   "autores": "Angel Humberto Jurado Uribe",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

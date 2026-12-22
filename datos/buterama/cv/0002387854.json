@@ -1,0 +1,68 @@
+{
+ "nombre": [
+  "Brandon Abdul Barrero Holguin"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0004-9548-9431",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en Gestión de la Seguridad y Salud en el Trabajo",
+   "institucion": "UNIVERSIDAD COOPERATIVA DE COLOMBIA - BUCARAMANGA",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingeniería Agroindustrial",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2015"
+  }
+ ],
+ "lineas": [
+  "INDUSTRIAL 4.0",
+  "DESARROLLO Y SOSTENIBILIDAD"
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESAFÍOS ADMINISTRATIVOS Y FINANCIEROS QUE AFECTAN LA CADENA PRODUCTIVA DE CACAO EN PAILITAS, CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación CAC \"Gestión del Cambio y del Riesgo en las Organizaciones: perspectivas regionales\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIABILIDAD TÉCNICO-ECONÓMICA PARA LA FABRICACIÓN DE BLOQUES DE CONSTRUCCIÓN A BASE DE CASCARILLA DE ARROZ (Oryza sativa)",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional \"Tendencias en la Investigación Universitaria, Una Visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Viabilidad técnico-económica para la fabricación de bloques de construcción a base de cascarilla de arroz.",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Lisbeth Katerine Escalante Rincon, Laura Talia Picon Gonzalez, Luisa Fernanda Villalobos Perez, Brandon Abdul Barrero Holguin",
+   "doi": "10.61799/2216-0388.2002",
+   "evento": ""
+  }
+ ]
+}
+

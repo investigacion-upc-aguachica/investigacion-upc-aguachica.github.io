@@ -1,0 +1,118 @@
+{
+ "nombre": [
+  "Yeraldin Smir Vides Guerrero"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0009-5113-2947",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Gerencia y evaluación de proyectos",
+   "institucion": "UNIVERSIDAD MANUELA BELTRAN",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "Técnico en servicio farmacéutico",
+   "institucion": "Colegio Nuestra Señora del Carmen",
+   "anio": "2016"
+  }
+ ],
+ "lineas": [
+  "Gerencia digital, toma de decisiones, gestión "
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“Influencia del marketing digital y la confianza del consumidor en la intención de compra en el sector comercial”",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e innovación, Pilar del Desarrollo Sostenible\"",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Encuentro Internacional De Investigación CACE",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PONENCIA XIII CONGREO INTERNACIONAL VIRTUAL DE GESTIÓN DEL CONOCIMIENTO 2024: PERSPECTIVAS MULTIDISCIPLINARIA",
+   "anio": "2024",
+   "medio": "Santa Bárbara · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Congreso Internacional Virtual de Gestión Del Conocimiento 2024: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Simposio y VII Seminario Internacional de Educación Ambiental y Desarrollo Sustentable (SIEA2024)",
+   "anio": "2024",
+   "medio": "Texcoco · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "?Desempeño de las empresas agropecuarias en la productividad del sector: Caso Aguachica – Cesar - Colombia?",
+   "anio": "2024",
+   "medio": "“Una mirada a las ciencias desde la investigación”, de la Colección Unión Global",
+   "autores": "Yeraldin Smir Vides Guerrero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI ENCUENTRO INTERNACIONAL CACE ECONOMÍA POPULAR Y ORGANIZACIÓN COMUNITARIA",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Modelo de automatización para la modernización de una granja avícola mediante la metodología de SCRUM",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

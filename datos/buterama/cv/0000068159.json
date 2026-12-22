@@ -1,0 +1,689 @@
+{
+ "nombre": [
+  "Jose Luis Olarte Merchan"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://www.linkedin.com/in/jose-luis-olarte-96972986/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-3773-836X",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "humanidades",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "PSICOLOGIA",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "POSGRADO Y EXTENSION",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "ESCUELA CIENCIAS DE LA EDUCACION",
+   "institucion": "UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Técnico - nivel medio",
+   "titulo": "Técnico Laboral en Investigación Judicial y Criminalística.",
+   "institucion": "Inst Politecnico",
+   "anio": "2005"
+  },
+  {
+   "nivel": "No informado",
+   "titulo": "",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2021"
+  },
+  {
+   "nivel": "No informado",
+   "titulo": "",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2021"
+  }
+ ],
+ "lineas": [
+  "Epistemologia de la Admnistracion",
+  "Psicologia del comportamiento humano",
+  "Diversidad e Inclusion Social"
+ ],
+ "reconocimientos": [
+  "EXALTA LA LABOR COMO DOCENTE Y SU COMPROMISO CON EL PROGRAMA DE ADMINISTRACION DE EMPRESAS,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017",
+  "Reconocimiento por la dedicación y aportes al desarrollo académico,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2019"
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Coloquio Internacional Interuniversitario de Investigacion en Administracion",
+   "anio": "2026",
+   "medio": "Aguachica · Asistente , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "METODOLOGÍA DE INVESTIGACIÓN Y REDACCIÓN DE TESIS DE GRADO.",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "CURSO IMPACTO MAKER",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de las Oportunidades Turísticas y su Impacto en el Bienestar Social y Económico de Aguachica",
+   "anio": "2025",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFICACIA DEL NEUROMARKETING EN LAS ESTRATEGIAS COMERCIALES Y SU IMPACTO EN LA TOMA DE DECISIONES DEL CONSUMIDOR COLOMBIANO: UNA REVISIÓN DOCUMENTAL",
+   "anio": "2025",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "uso de las TIC EN LA EDUCACION SUPERIOR EN LA UPC",
+   "anio": "2025",
+   "medio": "Aguachica · Asistente , Organizador , Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO DE UN PLAN DE FORTALECIMIENTO ORGANIZACIONAL PARA RESTAURANTES FAMILIARES",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Congreso Internacional Dossier 2025"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "uso de las TIC EN LA EDUCACION SUPERIOR EN LA UPC",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOFT SKILLS QUE ACTÚAN EN LA EMPLEABILIDAD LABORAL DE PROFESIONALES EGRESADOS DE ADMINISTRACIÓN DE EMPRESAS",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento empresarial desde el perfil del emprendedor y la productividad",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de una plataforma ecosistema digital “Walden MVP” para estudiantes emprendedores de la Universidad Popular del Cesar- Seccional Aguachica",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFICACIA DEL NEUROMARKETING EN LAS ESTRATEGIAS COMERCIALES Y SU IMPACTO EN LA TOMA DE DECISIONES DEL CONSUMIDOR COLOMBIANO: UNA REVISIÓN DOCUMENTAL (2018- 2024)",
+   "anio": "2024",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "USO DE LAS TIC EN LA EDUCACIÓN SUPERIOR Y SU IMPACTO EN LA UPC, SECCIONAL AGUACHICA",
+   "anio": "2024",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Coloquio Infantil de Investigación “Semillas de Investigación Generadores de Futuro”",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III Encuentro Nacional de Semilleros de Investigación y Joven investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\"\"",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROGRAMA DE INNOVACIÓN EMPRESARIAL Y EMPRENDIMIENTO EN ESTUDIANTES MUJERES VÍCTIMAS DEL CONFLICTO DE LA UNIVERSIDAD POPULAR DEL CESAR- SECCIONAL AGUACHICA",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PERFIL EMPRENDEDOR DE ESTUDIANTES UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA SECCIONAL AGUACHICA VÍCTIMAS DEL CONFLICTO ARMADO",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Nacional de Semilleros de Investigación y Joven investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\"\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS BCG, COMERCIO ELECTRÓNICO, COVID-19, ESTRATEGIAS DE CRECIMIENTO, MATRIZ EFE",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Nacional de Semilleros de Investigación y Joven investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\"\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "semillero de investigacion internacional",
+   "anio": "2024",
+   "medio": "Tlaxcala · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Una mirada a las ciencias desde la investigación",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN DE MARKETING DIGITAL PARA LA MARCA LA QUINTA BARBERÍA EN EL MUNICIPIO DE AGUACHICA",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LOS ESTILOS DE LIDERAZGO FRENTE AL DESARROLLO ECONÓMICO EN LOS ESTUDIANTES DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2023",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO DE LA ECONOMIA SOLIDARIA EN LA CONSTRUCCION DE PAZ",
+   "anio": "2023",
+   "medio": "Xalapa · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "5to. Coloquio Nacional y 3ero. Internacional Generación del Conocimiento Colectivo Interuniversitario"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DE LAS HABILIDADES BLANDAS EN PYMES A TRAVES DE HERRAMIENTAS TECNOLOGICAS",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un plan de marketing para la marca la quinta barbería en el Municipio de Aguachica, Cesar",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ciencias Administrativas, Contables y Económicas-CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR",
+   "anio": "2023",
+   "medio": "Aguachica · Asistente , Compilador de memorias , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MODELO DEL NETWORK MARKETING COMO ALTERNATIVA AL DESEMPLEO DE LOS JÓVENES EN AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE NEGOCIO PARA LA CREACIÓN DE UNA PLATAFORMA VIRTUAL DE EXHIBICIÓN CINEMATOGRÁFICA Y VIDEOS A TRAVÉS DE LA ECONOMÍA NARANJA EN AGUACHICA-CESAR",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Efectos producidos por la intolerancia social en los estudiantes del programa de administración de empresa de la Universidad Popular del Cesar, Seccional Aguachica",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIA PEDAGÓGICA CENTRADA EN LA CULTURA DE LA RECONCILIACIÓN, EL DIÁLOGO Y LA INCLUSIÓN PARA LA IMPLEMENTACIÓN DE LA CÁTEDRA DE PAZ EN EL COLEGIO TERESIANO REINA DEL CARMELO DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2022",
+   "medio": "Valledupar · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ENCUENTRO REGIONAL DE EXPERIENCIAS SIGNIFICATIVAS EN EDUCACIÓN PARA EL DESARROLLO SOCIOCULTURA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOSTENIBILIDAD DE LA PESCA ANTE LA CONSTRUCCIÓN DEL PUERTO MULTIMODAL DE GAMARRA, CESAR",
+   "anio": "2022",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Encuentro Internacional de Investigación y Espíritu Empresarial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Gestion de la informacion con Mendeley",
+   "anio": "2022",
+   "medio": "Iztacalco · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERISTICAS EMPRENDEDORAS DE LOS ESTUDIANTES DE ADMINISTRACIÓN DE EMPRESAS DE LA UPC SECCIONAL AGUACHICA",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DE LA PROBLEMÁTICA SOCIAL DE LOS PESCADORES ARTESANALES DE GAMARRA POR DESPLAZAMIENTO DEL PUERTO MULTIMODAL",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACION DEL PERFIL EMPRENDEDOR DE ESTUDIANTES DE ADMINISTRACION DE EMPRESAS VICTIMAS DEL CONFLCITO ARMADO",
+   "anio": "2022",
+   "medio": "Espinal · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO NACIONAL Y VI INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ECONÓMICAS, ADMINISTRATIVAS Y CONTABLES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO PARA DETERMINAR LA RESPONSABILIDAD SOCIAL EMPRESARIAL EN LAS PYMES DEL MUNICIPIO DE AGUACHICA,CESAR",
+   "anio": "2022",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Encuentro Internacional de Investigación y Espíritu Empresarial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIA PEDAGÓGICA CENTRADA EN LA CULTURA DE LA RECONCILIACIÓN, EL DIÁLOGO Y LA INCLUSIÓN PARA LA IMPLEMENTACIÓN DE LA CÁTEDRA DE PAZ EN EL COLEGIO TERESIANO REINA DEL CARMELO DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2022",
+   "medio": "Valledupar · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "“ENCUENTRO REGIONAL DE EXPERIENCIAS SIGNIFICATIVAS EN EDUCACIÓN PARA EL DESARROLLO SOCIOCULTURAL”,"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Organizaciones del futuro: una visión mundial para la competitividad económica, laboral y social",
+   "anio": "2022",
+   "medio": "Universidad Popular del Cesar (978-958-5493)",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACIÓN DE UNA AGENCIA DE EMPLEO EN EL MUNICIPIO DEARENAL-BOLIVAR.",
+   "anio": "2021",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL IMPACTO DE LAS TIC EN LA EMPRESA OPTOVISIÓN DEL MUNICIPIO DE AGUACHICA, CESAR.",
+   "anio": "2021",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño estrategico para la fijacion de precios una herramienta para evitar la crisis financiera en pandemia",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Primer encuentro de la red colombiana de información científica",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Ser sostenible – Como \"hackear \" tu cerebro",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RUTA DE LA SOSTENIBILIDAD PARA EMPRENDIMIENTOS EN ETAPA TEMPRANA DE LA FASE DESCUBRE EL PROGRAMA EAN IMPACTA",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "¿Qué métricas de artículos están disponibles en ScienceDirect?",
+   "anio": "2021",
+   "medio": "No Informado · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X JORNADA DE EMPRENDIMIENTO IV RUEDA DE NEGOCIOS EL EMPRENDIMIENTO Y LA INNOVACION",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminario Web ecommerce en tiempo de cambio",
+   "anio": "2020",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROGRAMA DE PREVENCIÓN Y PROMOCIÓN EN SEGURIDAD VIAL EN EL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente , Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": ":FACTORES POSITIVOS QUE INCIDEN EN LA PRODUCTIVIDAD DE TRABAJADORES EN EL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "HABILIDADES PARA LA ENSEÑANZA EN LINEA",
+   "anio": "2020",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XII Congreso de Investigación para la Paz",
+   "anio": "2020",
+   "medio": "Tegucigalpa · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Webinar educacion intercultural y practicas pedagogicas en america latina: retos y desafios",
+   "anio": "2020",
+   "medio": "Chorrillos · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PROGRAMA DE PROMOCIÓN Y PREVENCIÓN EN SEGURIDAD VIAL EN AGUACHICA A PARTIR DE UNA REVISIÓN DOCUMENTAL EN 5 AÑOS",
+   "anio": "2019",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio para la creación de una Fundación para niños de escasos recursos económicos en el Barrio Villa Victoria ubicado en Aguachica Cesar",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "semillero de investigacion",
+   "anio": "2019",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Factores positivos de la organizacion y su relacion con la productividad del empleado del municipio de Aguachica, Cesar",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "ORIENTACION VOCACIONAL",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Creación De Una Fundación Para Niños De Escasos Recursos Económicos En ECreación De Una Fundación Para Niños De Escasos Recursos Económicos En El Barrio Villa Victoria Ubicados En Aguachica, Cesarl Barrio Villa Victoria Ubicados En Aguachica, Cesar",
+   "anio": "2018",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CREACIÓN DE UN CENTRO DE CUIDADO INTEGRAL A LA PRIMERA INFANCIA COMO ESTRATEGIA DE RESPONSABILIDAD SOCIAL EN LAS MEDIANAS EMPRESAS DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Semilleros & Jóvenes Investigadores"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DERECHOS HUMANOS Y LIDERAZGO EN LA CONSTRUCCION DE PAZ",
+   "anio": "2018",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APORTE DE LA TEORÍA DEL “CEREBRO TRIUNO” A LA NEUROPUBLICIDAD PARA AUMENTAR EL COMPORTAMIENTO DE COMPRA",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONOMICAS"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "CREACIÓN DE UN CENTRO DE CUIDADO INTEGRAL A LA PRIMERA INFANCIA COMO ESTRATEGIA DE RESPONSABILIDAD SOCIAL EN LAS MEDIANAS EMPRESAS DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2018",
+   "medio": "The Expo 2015",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "UN BUEN SALARIO",
+   "anio": "2018",
+   "medio": "Nexo Universitario",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "APORTE DE LA TEORÍA DEL “CEREBRO TRIUNO” A LA NEUROPUBLICIDAD PARA AUMENTAR EL COMPORTAMIENTO DE COMPRA",
+   "anio": "2018",
+   "medio": "(DINAMO EMPRESARIAL ADMINISTRACIÓN DE EMPRESAS",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RIESGOS PSICOSOCIALES: LA PSICOLOGÍA ORGANIZACIONAL POSITIVA COMO PROPUESTA DE PROMOCIÓN",
+   "anio": "2017",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Jornada De Investigación FACE y Feria Empresarial"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "¡La ultima y nos vamos!",
+   "anio": "2017",
+   "medio": "Nexo Universitario",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Psicología Positiva en las Organizaciones",
+   "anio": "2016",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Jornada de Investigación al Primer Conservatorio Empresarial"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Y¿ ¿POR QUÉ SE SUICIDÓ?",
+   "anio": "2016",
+   "medio": "Nexo Universitario",
+   "autores": "Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

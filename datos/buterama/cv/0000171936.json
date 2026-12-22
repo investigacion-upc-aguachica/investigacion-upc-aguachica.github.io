@@ -1,0 +1,412 @@
+{
+ "nombre": [
+  "Liliana Maria Casteblanco Martinez"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&user=AYP6RN4AAAAJ&view_op=list_works&gmla=AJsN-F7TutFRapdRaQfvZ8GzjD2aijh87yq7MD2v5kBrZ2qwBPT52q_H5RACufc_werXKlcZpTbSywEYZy057v0FHaThUKusykJAu4soS51ZQ9HO2xwkvDJ0-RiZK03FJoeS2zhxK511agRtiAnk_8MJYcoKCgXS6aZZWYkKE5ARP6M0q1L_FiTZ8hAmURUwJ-ePRWMX4zW2GRV-_3Nm5soqgHYvAdO9Wg",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://independent.academia.edu/LilianaMariaCasteblancoMartinez",
+   "red": "Academia.edu"
+  },
+  {
+   "url": "https://www.linkedin.com/in/lili-casteblanco-6792b2175/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-2951-1600",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "DIRECCIÓN DE PROYECTOS DE INNOVACIÓN",
+   "institucion": "S4L COLOMBIA S.A.S.",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "GERENCIA DE PROYECTOS",
+   "institucion": "CORPORACIÓN UNIVERSITARIA MINUTO DE DIOS - UNIMINUTO",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2005"
+  }
+ ],
+ "lineas": [
+  "Gestión Organizacional",
+  "Desarrollo Económico y Social",
+  "Gestión Funcional"
+ ],
+ "reconocimientos": [
+  "Participación del Seminario Metodología de la Investigación,S4L COLOMBIA S.A.S. - Diciembre de 2022",
+  "Participación en Seminario de Epistemología,S4L COLOMBIA S.A.S. - Diciembre de 2022"
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RESPONSABILIDAD SOCIAL CORPORATIVA EN UNIVERSIDADES: UN ESTUDIO DE CASO DESDE LA PERCEPCIÓN DEL ÁREA ADMINISTRATIVA",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Coloquio Internacional Interuniversitario de Investigación en Administración"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE GESTIÓN ADMINISTRATIVA PARA EL FORTALECIMIENTO DEL ECOSISTEMA TURÍSTICO SOSTENIBLE Y COMPETITIVO EN REGIDOR, BOLÍVAR",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX ENCUENTRO INGTERNACIONAL DE INVESTIGACIÓN CACE"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelo de negocio como herramienta estratégica que impacta en la gestión comercial: caso de estudio Aguachica ESPA",
+   "anio": "2025",
+   "medio": "Revista CEA",
+   "autores": "Liliana Maria Casteblanco Martinez",
+   "doi": "10.22430/24223182.3315",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Situación laboral de la juventud en colombia frente a los lineamientos de la política pública",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Liliana Maria Casteblanco Martinez, Ivan Antonio Omeara Casteblanco, Yiceth Alejandra Gonzalez Duarte",
+   "doi": "10.61799/2216-0388.2018",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación del protocolo de atención a víctimas de violencia sexual en servicios de primer nivel",
+   "anio": "2025",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Liliana Maria Casteblanco Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Bargui Y El Mercado De Moda Femenina En Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Liliana Maria Casteblanco Martinez",
+   "doi": "10.61799/2216-0388.1726",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INTELIGENCIA ARTIFICIAL EN MARKETING: RETOS Y OPORTUNIDADES PARA LAS EMPRESAS DEL CESAR",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Experiencias Significativas en investigación FACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“Diseño de un Modelo de Gestión Administrativa para Optimizar la Productividad de las Microempresas en Puerto Wilches Santander”",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“Participación de la mujer en cargos directivos de instituciones educativas universitarias en Aguachica - Cesar - Colombia”",
+   "anio": "2023",
+   "medio": "Santa Bárbara del Zulia · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Congreso Internacional Virtual de Gestión del Conocimiento 2023: perspectiva multidisciplinaria,"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INFLUENCIA DEL PLAN CURRICULAR EN EL FACTOR INVESTIGACIÓN DE LOS PROGRAMAS ADMINISTRATIVOS, CONTABLES Y ECONÓMICOS DE LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2023",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX CONGRESO INTERNACIONAL DOSSIER 2023"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Plan de eficiencia para la evaluación de la responsabilidad social empresarial en el hospital José David Padilla Villafañe",
+   "anio": "2023",
+   "medio": "Revista Aglala",
+   "autores": "Liliana Maria Casteblanco Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Participación de la mujer en cargos directivos de Instituciones Educativas Universitarias en Aguachica - Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Gestión del conocimiento: perspectiva multidisciplinaria",
+   "autores": "Liliana Maria Casteblanco Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "CONTRATACIÓN PÚBLICA COMO APORTE AL DESARROLLO ECONÓMICO PARA LAS ALCALDÍAS DE CUARTA CATEGORÍA DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2023",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Liliana Maria Casteblanco Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL MERCADO PARA LA CREACIÓN DE UNA FÁBRICA DE CAJAS CON CARTÓN RECICLADO",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO PARA LA CREACIÓN DE UNA EMPRESA PRODUCTORA Y DISTRIBUIDORA DE CAJAS CON CARTÓN RECICLADO EN AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA GESTIÓN DEL TALENTO HUMANO EN EL DESARROLLO ECONÓMICO DE LAS MIPYMES EN AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIAGNOSTICO SOCIOECONÓMICO SOCIO ECONÓMICO DEL MUNICIPIO DE TAMALAMEQUE, CESAR PARA POTENCIALIZAR LAS ACTIVIDADES ECONÓMICAS.",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Plan de Eficiencia para la Evaluación del modelo de Gestión RSE del Hospital José David Padilla Villafañe",
+   "anio": "2022",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Encuentro Internacional de Investigación y Espíritu Empresarial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA GESTIÓN EN CONTRATACIÓN PÚBLICA COMO APORTE AL DESARROLLO ECONÓMICO Y SOCIAL PARA LAS ALCALDÍAS DE CUARTA CATEGORÍA DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2022",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Encuentro Internacional de Investigación y Espíritu Empresarial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XI Encuentro Internacional de Investigación y Espíritu Empresarial",
+   "anio": "2022",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "IMPACTO SOCIOECONÓMICO DEL NO PAGO DEL IMPUESTO DE INDUSTRIA Y COMERCIO GENERADO POR TENDEROS EN AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Liliana Maria Casteblanco Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DEL CONTEXTO FINANCIERO DE LAS MIPYMES DEL SECTOR TERCIARIO ENTRE 2017 2018 EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Encuentro Internacional de Investigadores en Administración 2021",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV Encuentro Internacional de Investigación en Ciencias Administrativas",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Los juegos multi sensoriales como mediación para la enseñanza del inglés en estudiantes de transición del Centro Educativo Rural Norean del municipio de Aguachica, Cesar",
+   "anio": "2021",
+   "medio": "Conocimiento Global",
+   "autores": "Liliana Maria Casteblanco Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTUDIO DEL CONTEXTO FINANCIERO DE LAS MI PYMES DEL SECTOR TERCIARIO ENTRE 2017–2018 EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2021",
+   "medio": "Gestión del conocimiento: perspectiva multidisciplinaria",
+   "autores": "Liliana Maria Casteblanco Martinez, Javier Enrique Cruz Herrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE INFORMACIÓN GERENCIAL PARA EL ÁREA DE MANTENIMIENTO DE LA EMPRESA AGROINCE LTDA Y CIA S.C.A EN AGUACHICA CESAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Participación de la mujer en cargos directivos de instituciones educativas universitarias en Aguachica - Cesar - Colombia",
+   "anio": "2020",
+   "medio": "Santa Bárbara del Zulia · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX ENCUENTRO INTERNACIONAL GESTION DEL CONOCIMIENTO PERSPECTIVA MULTIDISCIPLINARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FACTORES QUE INCIDEN A LA NO FORMALIZACIÓN DE LOS VENDEDORES INFORMALES UBICADOS EN LA ZONA CÉNTRICA DEL MUNICIPIO DE AGUACHICA, CESAR, COLOMBIA",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "LOS JUEGOS MULTI SENSORIALES COMO MEDIACIÓN PARA LA ENSEÑANZA DEL INGLÉS EN ESTUDIANTES DE TRANSICIÓN DEL CENTRO EDUCATIVO RURAL NOREAN DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un Plan de Mejoramiento Organizacional de la Dependencia de Cobro Coactivo del Instituto Municipal de Tránsito y Transporte del Municipio de Aguachica, Cesar",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño del Manual de Funciones, Responsabilidades y Competencias Laborales de la Planta Global del Centro Médico de Ayudas Diagnósticas CEMAD LTDA",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un Plan Operativo de Mejora en la Atención al Usuario de la Comisaría Primera de Familia del Municipio de Aguachica, Cesar",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño del manual de procedimientos de la empresa Distribuciones Cristalería Popular, en el Municipio de Aguachica, Cesar",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la Calidad en el Servicio de Mantenimiento e Instalaciones de Aires y Reparación de Equipos de la Empresa FRIOGEP del Municipio de Aguachica, Cesar",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Actualización de los Procesos de Gestión de Calidad del Área de Desarrollo Social Empresarial de la Empresa FUNDESMAG",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un Modelo de Responsabilidad Social Empresarial RSE de la Empresa OPERATING S.A.S",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un Manual de Funciones y Manual de Contratación de la Panificadora Patiño Pan en el Municipio de Aguachica, Cesar",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "IMPLEMENTACIÓN DE SIEMBRA DE TILAPIA EN TANQUES DE GEOMEMBRANA CON TECNOLOGÍA BIOFLOC, CORREGIMIENTO DE PUERTO PATIÑO, MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2019",
+   "medio": "(DINAMO EMPRESARIAL ADMINISTRACIÓN DE EMPRESAS",
+   "autores": "Liliana Maria Casteblanco Martinez, Javier Enrique Cruz Herrera",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+
