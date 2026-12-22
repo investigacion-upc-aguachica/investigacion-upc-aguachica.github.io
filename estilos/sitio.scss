@@ -1,0 +1,70 @@
+/*-- scss:defaults --*/
+$verde: #42A542; $oscuro: #107B42; $hondo: #0B4A29; $claro: #8CCE6B; $amarillo: #FAF800; $tinta: #1F2A24; $gris: #55645B; $raya: #D5E0D6; $fondo: #F3F8F1;
+$primary: $oscuro; $link-color: $oscuro; $body-color: $tinta;
+$font-family-sans-serif: "Source Sans 3", "Segoe UI", Roboto, sans-serif;
+$headings-font-family: "Montserrat", "Segoe UI", sans-serif;
+$headings-font-weight: 700; $font-size-base: 1.0625rem; $line-height-base: 1.6;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap');
+$ancho: 1080px;
+.navbar { border-bottom: 1px solid $raya; .navbar-logo { max-height: 38px; } .navbar-title { font-family: $headings-font-family; font-weight: 700; font-size: 1rem; } .nav-link { font-weight: 600; } }
+#quarto-content.page-layout-full, #quarto-content { display: block; padding: 0; margin: 0; max-width: none; }
+main.content { max-width: $ancho; margin: 0 auto !important; padding: 0 1.25rem 4rem !important; width: 100%; }
+
+main > .cell:first-of-type, main > .cell:first-of-type > .cell-output-display { margin-top: 0; }
+#title-block-header { display: none; }
+main h2 { border: 0; font-size: 1.5rem; margin: 3.25rem 0 1rem !important; padding: 0; color: $hondo; text-wrap: balance; }
+a:focus-visible, button:focus-visible, summary:focus-visible, .col:focus-visible { outline: 3px solid $oscuro; outline-offset: 2px; }
+ul.cifras, ul.lineas, ul.productos, ul.integrantes, ul.proximos, .semilleros ul { list-style: none; padding: 0; margin: 0; }
+
+.portada { position: relative; background: $hondo; color: #fff; margin: 0 calc(50% - 50vw); overflow: hidden;
+  .ancho { position: relative; max-width: $ancho; margin: 0 auto; padding: 5rem 1.25rem 4.5rem; }
+  .titulo { color: #fff; font-family: $headings-font-family; font-weight: 800; font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1.02; letter-spacing: -.02em; margin: 0 0 1rem; max-width: 12ch; text-wrap: balance; }
+  .lema { font-size: 1.3rem; line-height: 1.4; max-width: 34ch; margin: 0; }
+  .ficha { margin: 1.5rem 0 0; color: #D6EBD0; max-width: 40ch; }
+  .sigla { font-family: $headings-font-family; font-weight: 700; color: $claro; margin: 0 0 .25rem; }
+  &.corta { .ancho { padding: 2.75rem 1.25rem 2.5rem; } .titulo { font-size: clamp(2rem, 5vw, 2.9rem); margin-bottom: .5rem; max-width: 20ch; } .lema { font-size: 1.1rem; max-width: 48ch; } }
+}
+.cubos { position: absolute; right: 0; top: 0; height: 100%; width: 46%; -webkit-mask-image: linear-gradient(to right, transparent, #000 55%); mask-image: linear-gradient(to right, transparent, #000 55%);
+  .c1 { fill: $verde; } .c2 { fill: $claro; } .c3 { fill: $oscuro; } }
+.nav-grupo { margin: 0 calc(50% - 50vw); padding: 0 max(1.25rem, calc(50vw - #{$ancho / 2} + 1.25rem)); display: flex; gap: 1.75rem; overflow-x: auto; background: $fondo; border-bottom: 1px solid $raya;
+  a { color: $tinta; text-decoration: none; font-weight: 600; padding: .85rem 0 .7rem; white-space: nowrap; border-bottom: 3px solid transparent; }
+  a:hover { color: $oscuro; } a[aria-current] { color: $oscuro; border-color: $oscuro; } a:focus-visible { outline-offset: -3px; } }
+
+.cifras { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 2.5rem !important; border-bottom: 1px solid $raya;
+  a { display: block; color: $tinta; text-decoration: none; padding-bottom: 1.5rem; } strong { display: block; font: 800 2.6rem/1.1 $headings-font-family; color: $oscuro; } a:hover span { text-decoration: underline; } }
+.mision p { font-size: 1.3rem; line-height: 1.55; max-width: 62ch; }
+.lineas { columns: 2; column-gap: 3rem; li { break-inside: avoid; padding: .7rem 0; border-bottom: 1px solid $raya; } }
+.productos li { display: grid; grid-template-columns: 4.5rem 1fr; padding: 1rem 0; border-bottom: 1px solid $raya;
+  p { margin: 0; } .anio { font-weight: 700; color: $oscuro; } .tit { font-weight: 600; line-height: 1.4; max-width: 78ch; overflow-wrap: anywhere; } .meta, .aut { color: $gris; font-size: .97rem; max-width: 85ch; } .doi { font-size: .97rem; } }
+.ver { display: inline-block; margin-top: 1.25rem; font-weight: 600; }
+.contacto { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.25rem 2.5rem; dt { font-weight: 400; color: $gris; } dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; } }
+.fuente { margin-top: 3rem; font-size: .95rem; color: $gris; max-width: 80ch; }
+.nota { color: $gris; font-size: .95rem; margin-top: 1rem; }
+.integrantes { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); column-gap: 2.5rem; margin-top: 2rem !important;
+  li { padding: .8rem 0; border-bottom: 1px solid $raya; } a { font-weight: 600; display: block; text-decoration: none; } a:hover { text-decoration: underline; } span { color: $gris; font-size: .95rem; } }
+.graficas { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 2rem 2.5rem;
+  figure { margin: 0; } figcaption { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; margin: 0 0 .5rem; font-size: 1rem; color: $tinta; a { font-weight: 600; } span { color: $gris; font-size: .92rem; white-space: nowrap; } }
+  svg { width: 100%; height: auto; display: block; overflow: visible; } line { stroke: #B9C8BC; } rect { fill: transparent; } .b { fill: $oscuro; } .col:hover .b, .col:focus .b { fill: $verde; } .col { outline-offset: 0; }
+  text { font: 600 12px "Source Sans 3", sans-serif; fill: $tinta; } .v { text-anchor: middle; } .e { font-weight: 400; fill: $gris; } .fin { text-anchor: end; } }
+.globo { position: absolute; transform: translate(-50%, -100%); background: $tinta; color: #fff; padding: .2rem .55rem; border-radius: 4px; font-size: .9rem; pointer-events: none; z-index: 5; }
+.filtros { display: grid; grid-template-columns: 1fr 15rem 8rem; gap: 1rem; scroll-margin-top: 5rem; label { font-weight: 600; font-size: .95rem; }
+  input, select { display: block; width: 100%; height: 2.9rem; margin-top: .3rem; padding: 0 .75rem; border: 1px solid #7F9385; border-radius: 4px; background: #fff; color: $tinta; font: 400 1.0625rem $font-family-sans-serif; }
+  input:focus-visible, select:focus-visible { outline: 3px solid $claro; border-color: $oscuro; } }
+.conteo { margin: 1.25rem 0 0; color: $gris; }
+.mas { margin-top: 1.5rem; padding: .65rem 1.4rem; border: 0; border-radius: 4px; background: $oscuro; color: #fff; font-weight: 600; &:hover { background: $hondo; } &[hidden] { display: none; } }
+.resto summary { cursor: pointer; font-weight: 600; color: $oscuro; padding: 1rem 0; }
+.semilleros { columns: 3 280px; column-gap: 3rem; margin-top: 1.5rem; section { break-inside: avoid; padding-bottom: 1.75rem; } h3 { font-size: 1.05rem; margin: 0 0 .5rem; color: $oscuro; } li { padding: .3rem 0; } }
+.grupos { display: grid; gap: 1.5rem; margin-top: 2.5rem; }
+main .grupo h2 { margin: 0 0 .4rem !important; }
+.grupo { display: block; color: $tinta; text-decoration: none; background: $fondo; border: 1px solid $raya; border-radius: 6px; padding: 1.75rem 2rem; &:hover { border-color: $oscuro; } h2 { font-size: 1.9rem; font-weight: 800; color: $oscuro; } p { margin: 0; font-size: 1.15rem; max-width: 60ch; } .ficha { margin-top: .75rem; font-size: 1rem; color: $gris; } }
+.proximos { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); column-gap: 2.5rem; li { padding: .85rem 0; border-bottom: 1px solid $raya; } strong, span { display: block; } span { color: $gris; font-size: .97rem; line-height: 1.4; } }
+.nav-footer { font-size: .97rem; }
+@media (max-width: 720px) {
+  .navbar .navbar-title { font-size: .84rem; } .navbar .navbar-brand-container, .navbar .navbar-brand { max-width: none; overflow: visible; } .navbar .navbar-logo { max-height: 30px; }
+  .portada .ancho { padding: 3.5rem 1.25rem 3rem; } .cubos { width: 60%; opacity: .28; }
+  .cifras { grid-template-columns: 1fr 1fr; gap: 1.25rem 1rem; a { padding-bottom: .75rem; } strong { font-size: 2.1rem; } }
+  .lineas { columns: 1; } .filtros { grid-template-columns: 1fr 1fr; label:first-child { grid-column: 1 / -1; } } .productos li { grid-template-columns: 3.4rem 1fr; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

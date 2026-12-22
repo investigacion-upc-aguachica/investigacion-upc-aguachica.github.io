@@ -1,0 +1,34 @@
+# Investigación UPC Aguachica
+
+Sitio de los grupos de investigación de la Universidad Popular del Cesar, Seccional Aguachica. Hecho con Quarto y R, publicado con GitHub Pages. Los datos salen de las páginas públicas GrupLAC (ScienTI, Minciencias).
+
+## Actualización
+
+- **Automática:** el día 3 de cada mes, con `.github/workflows/publicar.yml`.
+- **A mano en GitHub:** Actions > Actualizar y publicar > Run workflow.
+- **Desde el PC, si ScienTI no le responde a GitHub:** `Rscript R/actualizar.R`, luego Commit y Push.
+
+Si ScienTI falla, el sitio sigue publicado con los últimos datos buenos y la corrida sale en rojo.
+
+## Qué se edita a mano
+
+| Archivo | Contenido |
+|---|---|
+| `grupos.csv` | Lista de grupos. `activo = si` descarga sus datos y lo muestra en la portada |
+| `contenido/econfi/mision.md` | Texto de "Qué hacemos" |
+| `contenido/econfi/semilleros.csv` | Semilleros del grupo |
+
+Lo que está en `datos/` lo escribe el script; no se edita a mano. Para corregir un dato, se corrige en el CvLAC o el GrupLAC.
+
+## Agregar un grupo
+
+1. En `grupos.csv`, poner su número de GrupLAC en `nro` y `activo` en `si`.
+2. Copiar la carpeta `econfi/` con el `id` del grupo y cambiar `G <- "econfi"` y los títulos en sus cuatro páginas.
+3. Crear `contenido/<id>/` con `mision.md` y `semilleros.csv`.
+4. En `_quarto.yml`, agregar `"<id>/*.qmd"` en `render` y su enlace en el menú.
+5. Correr `Rscript R/actualizar.R`.
+
+## Reglas de los datos
+
+- Solo información pública. No se publican nombres de estudiantes de trabajos dirigidos ni actividades de jurado.
+- Un producto registrado por varios integrantes, con el mismo tipo, título y año, cuenta una vez.

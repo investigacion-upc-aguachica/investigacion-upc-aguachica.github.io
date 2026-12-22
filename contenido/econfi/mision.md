@@ -1,0 +1,1 @@
+ECONFI desarrolla estudios de investigación y proyección social encaminados a fortalecer el desarrollo y el crecimiento económico sostenible en el departamento del Cesar y en el Magdalena Medio, en las áreas económica, contable y financiera.

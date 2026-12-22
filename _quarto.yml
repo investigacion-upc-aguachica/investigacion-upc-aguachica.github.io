@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+  render: ["*.qmd", "econfi/*.qmd"]
+  resources: ["estilos/sitio.js"]
+
+lang: es
+execute:
+  echo: false
+  warning: false
+  cache: false
+
+website:
+  title: "Investigación UPC Aguachica"
+  description: "Grupos de investigación de la Universidad Popular del Cesar, Seccional Aguachica"
+  favicon: imagenes/logo-upc.png
+  search: false
+  navbar:
+    logo: imagenes/logo-upc.png
+    logo-alt: "Universidad Popular del Cesar"
+    background: "#ffffff"
+    foreground: "#1F2A24"
+    right:
+      - text: "Grupos"
+        href: index.qmd
+      - text: "ECONFI"
+        href: econfi/index.qmd
+  page-footer:
+    background: "#0B4A29"
+    foreground: "#ffffff"
+    left: "Universidad Popular del Cesar, Seccional Aguachica"
+    right: "Datos públicos de ScienTI, Minciencias"
+
+format:
+  html:
+    theme: [cosmo, estilos/sitio.scss]
+    toc: false
+    page-layout: full
+    title-block-style: none
+    anchor-sections: false

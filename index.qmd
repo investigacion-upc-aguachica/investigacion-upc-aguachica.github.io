@@ -1,0 +1,9 @@
+---
+pagetitle: "Grupos de investigación"
+---
+
+```{r}
+#| output: asis
+source("R/componentes.R")
+portada_general()
+```
