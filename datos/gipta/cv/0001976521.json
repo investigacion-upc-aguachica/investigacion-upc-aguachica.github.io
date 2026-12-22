@@ -1,0 +1,67 @@
+{
+ "nombre": [
+  "Oliva Yineth Páez Madariaga"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0002-4477-0704",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN INGENIERIA QUIMICA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA QUIMICA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2021"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Bioplásticos a base de almidón de yuca para aplicaciones en el embolsado del cultivo de plátano",
+   "anio": "2026",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional de Investigación e Innovación en Ingeniería, Ciencia y Tecnología de los Alimentos - IICTA 2026"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Effect of blanching and potato skin on the physicochemical and functional properties of potato flours",
+   "anio": "2024",
+   "medio": "Quito · Ponente , Traductor simultaneo",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Iberoamericano de Ingenieria de Alimentos - CIBIA XIV"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACIÓN FUNCIONAL Y FISICOQUÍMICA DE UNA HARINA A BASE DE PAPA.",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Latinoamericano de Alimentos: Una Mirada Integral a los Sistemas Alimentarios- CLAMISA 2022"
+  }
+ ]
+}
+

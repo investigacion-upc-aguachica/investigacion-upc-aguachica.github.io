@@ -1,0 +1,959 @@
+{
+ "nombre": [
+  "Dagoberto Lozano Rivera"
+ ],
+ "categoria": [
+  "Investigador Junior (IJ)"
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=hRbYVLIAAAAJ&hl=es",
+   "red": "Google Scholar"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN EDUCACIÓN",
+   "institucion": "Universidad Pedagógica Experimental Libertador(UPEL). IPRGR",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN RECURSOS DIGITALES APLICADOS A LA EDUCACIÓN",
+   "institucion": "UNIVERSIDAD DE CARTAGENA",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN GERENCIA ADMINISTRATIVA",
+   "institucion": "URBE UNIVERSIDAD RAFAEL BELLSO CHAZIN",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN GERENCIA DE PROYECTO",
+   "institucion": "Corporación Universitaria Minuto de Dios",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "GERENCIA EN RIESGO LABORALES, SEGURIDAD Y SALUD EN EL TRABAJO",
+   "institucion": "Corporación Universitaria Minuto de Dios",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN DIDÁCTICA Y TIC",
+   "institucion": "UNIVERSIDAD DE CARTAGENA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2014"
+  },
+  {
+   "nivel": "No informado",
+   "titulo": "",
+   "institucion": "ICONTEC INTERNACIONAL",
+   "anio": "2025"
+  }
+ ],
+ "lineas": [
+  "sistemas integrados de gestión "
+ ],
+ "reconocimientos": [
+  "Primer lugar en el 4 encuentro nacional de semilleros y joven investigador ,UNIVERSIDAD POPULAR DEL CESAR - Mayo de 2025",
+  "Tesis meritoria ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2022"
+ ],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "La Innovación desde la Prevención: Análisis de la Influencia del Sistema de Gestión de Seguridad y Salud en el Trabajo en la Productividad y Reputación de Microempresas de Aguachica – Cesar - Colombia",
+   "anio": "2026",
+   "medio": "Especialización En Sistemas Integrados de Gestión · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnóstico del Diseño e Implementación del SIG-HSEQ en COMERCIALIZADORA DE LACTEOS LA PLAZA",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Dagoberto Lozano Rivera, Astrid Carolina Castro Sanchez, Ladys Marischel Amaya Rios",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de Estrategias de Marketing para Optimizar el Mercado Público en Aguachica, Cesar",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN \"La sostenibilidad como modelo convergente de las dimensiones social, económica y ambiental\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“APROXIMACIÓN TEÓRICA ORIENTADA A LA INTEGRACIÓN DE LA FAMILIA EN LOS PROCESOS EDUCATIVOS DE LOS ESTUDIANTES DE BACHILLERATO.”",
+   "anio": "2026",
+   "medio": "Caracas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO BINACIONAL DE METODOLOGÍA E INVESTIGACIÓN EDUCATIVA: DESARROLLO DE PROYECTOS DE INVESTIGACIÓN A NIVEL DE MAESTRÍA, DOCTORADO Y POSTDOCTORADO EN EDUCACIÓN"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Factores que impiden la formalización de empresas en el sector de comida rápida en Aguachica-Cesar, Colombia",
+   "anio": "2026",
+   "medio": "REVISTA DE CIENCIAS SOCIALES",
+   "autores": "Carlos Adrian Trigos Cervera, Dagoberto Lozano Rivera",
+   "doi": "10.31876/rcs.v32i2.45562",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Fortalecimiento de las competencias en ciencias sociales implementando el aprendizaje cooperativo como estrategia didáctica a través de una página web interactiva",
+   "anio": "2026",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental “Jesus Maria Semprum”",
+   "autores": "Dagoberto Lozano Rivera, Irina Suarez Chacon, Emir Geancarlos Quintero Solano, Carlos Adrian Trigos Cervera, Ricardo Jesus Lobo Canizares, Jose Gregorio Jorge Garcia, Johon Mario Gonzalez Diaz, Angelica Gomez Lozano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Estrategias didácticas para el fortalecimiento de prácticas sanitarias ambientales en comunidades de Aguachica – Cesar - Colombia",
+   "anio": "2026",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental “Jesus Maria Semprum”",
+   "autores": "Dagoberto Lozano Rivera, Maria del Mar Prieto Manosalva, Jose Luis Ramos Angarita, Luis Carlos Rodriguez Barbosa, Yisseth Mariotte Sanchez Ojeda, Liceth Lorayne Sanchez Carreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación de las prácticas de fermentación poscosecha del cacao en Cesar y Norte de Santander",
+   "anio": "2026",
+   "medio": "Revista Científica Horizontes Multidisciplinarios",
+   "autores": "Dagoberto Lozano Rivera, Jacqueline Chavez Galvis, Maria del Mar Prieto Manosalva, Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ENLACE NORMATIVO ENTRE EL SISTEMA INTEGRADO DE GESTIÓN CON EL PROGRAMA INTERNO DE CERTIFICACIÓN ITALCOL EN PLANTAS GIRÓN",
+   "anio": "2025",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis del cumplimiento normativo en seguridad y salud laboral como propuesta de mejora en organizaciones de salud",
+   "anio": "2025",
+   "medio": "Especialización En Sistemas Integrados de Gestión · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de la viabilidad tecnológica y funcional para el desarrollo de una incubadora automatizada destinada a mejorar la eclosión de huevos de reptiles en cautiverio",
+   "anio": "2025",
+   "medio": "Especialización En Sistemas Integrados de Gestión · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Enlace normativo entre el Sistema Integrado de Gestión con el programa interno de Certificación Italcol en plantas Girón de la empresa Italcol S.A.",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Estructuración, Implementación y Fortalecimiento del Sistema Integrado de Gestión HSEQ de la empresa TRANSPORTE LOGÍSTICA Y MOVILIDAD S.A.S.",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Dagoberto Lozano Rivera, Juan Sebastian Contreras Quiroz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“Análisis de la efectividad de iniciativas contra el acoso escolar en el instituto Laureano Gómez Castro de Aguachica Cesar”",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN “Gestión del cambio para la sostenibilidad socioeconómica de las Naciones”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de riesgos y medidas preventivas para garantizar la inocuidad en el expendio cárnico del Mercado Público de Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII CONGRESO INTERNACIONAL \"Tendencias en la Investigación Universitaria, una visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Educación Popular en la Formación Docente: Impacto Histórico en América Latina",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de los Factores que Dificultan la Formalización de Establecimientos de Comidas Rápidas en Aguachica",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE PROGRAMACIÓN LINEAL PARA LA OPTIMIZACIÓN DE LA RENTABILIDAD APLICADA A MICROEMPRESAS FINANCIERAS MEDIANTE EL MÉTODO SIMPLEX",
+   "anio": "2025",
+   "medio": "Medellín · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación “Gestión del cambio para la sostenibilidad socioeconómica de las Naciones”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desafíos en la gestión documental de las organizaciones del sector de la construcción en Colombia: Estrategias para mejorar la productividad y la eficiencia.",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación “Gestión del cambio para la sostenibilidad socioeconómica de las Naciones”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISTRIBUCIÓN DEL INGRESO ECONÓMICOS Y CONDICIONES LABORALES EN EL SECTOR INFORMAL DE COMIDAS RÁPIDAS DE AGUACHICA, CESAR",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación “Gestión del cambio para la sostenibilidad socioeconómica de las Naciones”"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis Microbiológico Del Agua En Instituciones Educativas De Aguachica",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Dagoberto Lozano Rivera, Monica Ximena Hernandez Espinosa, Luz Dary Serrano Serrano, Luis Carlos Rodriguez Barbosa",
+   "doi": "10.61799/2216-0388.1998",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Principio de Autonomía Universitaria a la Luz del Registro Calificado",
+   "anio": "2025",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental Jesus María Semprum",
+   "autores": "Dagoberto Lozano Rivera, Yerly Cristancho Portillo, Fabian Armando Barbosa Paez, Yina Paola Ortega Santiago, Jesus Alonso Arevalo Moncada",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "CONSECUENCIAS DEL MANEJO INADECUADO DE RESIDUOS EN LA COMERCIALIZACIÓN DE ESPECIES PISCÍCOLAS EN GAMARRA, CESAR",
+   "anio": "2025",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Dagoberto Lozano Rivera, Jairo Florez Paez, Carlos Adrian Trigos Cervera, Deime Fernando Martinez Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Alcance del Principio de Autonomía Universitaria en América Latina y el Caribe",
+   "anio": "2025",
+   "medio": "Principio de Autonomía Universitaria a la Luz del Registro Calificado",
+   "autores": "Dagoberto Lozano Rivera, Jesus Alonso Arevalo Moncada, Yina Paola Ortega Santiago, Fabian Armando Barbosa Paez, Yerly Cristancho Portillo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "INOCUIDAD ALIMENTARIA DEL SECTOR CÁRNICO EN EL MERCADO PÚBLICO DE AGUACHICA-CESAR",
+   "anio": "2025",
+   "medio": "Tendencias en la Investigación Universitaria. Una visión desde Latinoamérica",
+   "autores": "Dagoberto Lozano Rivera, Marly Dodino Pedraza, Carlos Andres Romero Camelo, Viviana Julieth Martinez Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Manejo del estrés laboral como mecanismo de resiliencia en organizaciones educativas",
+   "anio": "2025",
+   "medio": "Revista Temario Científico",
+   "autores": "Dagoberto Lozano Rivera, Silvia Nathalia Camacho Jacome, Sixta Esperanza Lizeth Acosta Garay, Angui Paola Jimenez Clavijo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de la eficiencia de protocolos de emergencia en instituciones educativas de San Alberto-Cesar-Colombia",
+   "anio": "2024",
+   "medio": "Especialización En Sistemas Integrados de Gestión · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Influencia del estrés laboral en el cuerpo docente de ingenierías en la Universidad Popular del Cesar – Aguachica – Cesar – Colombia",
+   "anio": "2024",
+   "medio": "Especialización En Sistemas Integrados de Gestión · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LOS RIESGOS EN LA COMERCIALIZACIÓN DEL QUESO FRESCO EN PLAZAS DE MERCADO PÚBLICO DE AGUACHICA, CESAR",
+   "anio": "2024",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de los riesgos y peligros en comercialización la del queso fresco en la plaza de mercado público de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Fortalecimiento del Sistema Integrado de Gestión HSEQ de la empresa CALZACENTRO",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Gustavo Adolfo Bueno Sanchez, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1er Congreso Internacional de Posgrado “Tendencias emergentes en la gestión académica y la investigación científica”",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LAS ORIENTACIONES PARA LA IMPLEMENTACIÓN DE LA RESPONSABILIDAD SOCIAL EMPRESARIAL BAJO LA APLICACIÓN DE LA NORMA ISO 26.000 EN EMPRESAS AGROINDUSTRIALES",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "El 10º Congreso Internacional de Ingeniería Agroindustrial – CIIA Brasil 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Políticas comparadas para el fomento y participación de las fuentes no convencionales de energías renovables: Colombia, California, España y Alemania",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓNEDUCACIÓN-TECNOLOGÍA (CISIET 2024)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LOS PELIGROS Y RIESGOS ALIMENTARIOS EN LA ZONA DE LÁCTEOS DEL MERCADO PÚBLICO DE AGUACHICA, CESAR.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE IMPACTO AMBIENTAL PARA LA CONSTRUCCIÒN DE PROYECTOS SOLARES FOTOVOLTAICA EN ZONAS RURALES",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10º Congreso Internacional de Ingeniería Agroindustrial – CIIA Brasil 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FACTORES CLAVE PARA IMPLEMENTAR EL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO EN EMPRESAS PÚBLICAS DE AGUACHICA.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "NIVEL DE OPORTUNIDAD DE IMPLEMENTACIÓN DE LOS PLANES DE EMERGENCIA Y CONTINGENCIA EN LA INSTITUCIONES EDUCATIVAS EN EL DISTRITO DE RIOHACHA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Congreso Internacional de Posgrado “Tendencias emergentes en la gestión académica y la investigación científica”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO DE BRIQUETAS DE CARBÓN VEGETAL A PARTIR DE RESIDUOS DE BIOMASA PARA MITIGAR EL IMPACTO POR LA DEFORESTACIÓN EN EL MUNICIPIO DE LA PAZ",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Congreso Internacional de Posgrado “Tendencias emergentes en la gestión académica y la investigación científica”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "USO DE CURSOS VIRTUALES PARA EL DESARROLLO CURRICULAR EN ELECTRÓNICA EN EL INSTITUTO TÉCNICO LAUREANO GÓMEZ CASTRO DE AGUACHICA CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Congreso Internacional de Posgrado “Tendencias emergentes en la gestión académica y la investigación científica”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONSECUENCIAS DEL MANEJO INADECUADO DE RESIDUOS EN LA COMERCIALIZACIÓN DE ESPECIES PISCÍCOLAS EN GAMARRA, CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Congreso Internacional de Posgrado “Tendencias emergentes en la gestión académica y la investigación científica”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del ciclo de vida de los equipos usados en panadería: un estudio de caso centrado en el uso de sistemas alternos para la cocción de muffis",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓNEDUCACIÓN-TECNOLOGÍA (CISIET 2024)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INCIDENCIA DE LA FALTA DE LIMPIEZA DE TANQUES EN LA CALIDAD DEL AGUA POTABLE EN AGUACHICA, CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE PELIGROS Y RIESGOS POTENCIALES PARA LA INOCUIDAD ALIMENTARIA EN EL ÁREA DE CÁRNICOS DEL MERCADO PÚBLICO DE AGUACHICA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Agroindustria sostenible: un análisis comparativo del ciclo de vida en el envasado de combustibles líquidos bajo diferentes materiales",
+   "anio": "2024",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Iberoamericano de Educación Ambiental: Culturas y Territorios en Paz con la Naturaleza"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Manejo del estrés laboral como mecanismo de resiliencia de organizaciones educativas",
+   "anio": "2024",
+   "medio": "Medellín · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGADORES: Globalización e Interconexión procesos Claves de las naciones para el logro de los Objetivos de Desarrollo Sostenible (ODS)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Importancia de promocionar una cultura de seguridad y salud en el trabajo para prevenir accidentes laborales",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN: Globalización e Interconexión procesos Claves de las naciones para el logro de los Objetivos de Desarrollo Sostenible (ODS)"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Educación Virtual En Robótica: Implementación De Steam, Scratch Y Arduino Para El Pensamiento Computacional En Bachillerato",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Dagoberto Lozano Rivera, Yerly Cristancho Portillo, Hector Camilo Alvernia Verjel, Cesar Augusto Ramos Pineda",
+   "doi": "10.61799/2216-0388.1718",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Riesgo psicosocial en la salud mental del personal penitenciario",
+   "anio": "2024",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental “Jesús María Semprúm”,",
+   "autores": "Ramon Rincon Quintero, Dagoberto Lozano Rivera, Hernando Olmedo Delgado Guevara, Luis Eduardo Galezo Guerra, Jairo Florez Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis bibliométrico promoción de la cultura de seguridad y salud en el trabajo para prevenir accidentes laborales",
+   "anio": "2024",
+   "medio": "Globalización e interconexión procesos claves entre naciones para el logro de los objetivos de desarrollo sostenible (ODS)",
+   "autores": "Dagoberto Lozano Rivera, Karen Liceth Munoz Quinones, Andres Felipe Hernandez Caceres, Lorena Espana Nino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis del estilo de vida de estudiantes del Programa de Ingeniería Agroindustrial de la Universidad Popular del Cesar - Seccional Aguachica - Cesar - Colombia",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Dagoberto Lozano Rivera, Fabian Armando Barbosa Paez, Maria del Mar Prieto Manosalva, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "OPTIMIZACIÓN ADMINISTRATIVA Y SOSTENIBLE EN LA GESTIÓN DE RESIDUOS ORGÁNICOS EN LA PLAZA DE MERCADO DE PÚBLICO DE AGUACHICA CESAR",
+   "anio": "2024",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Dagoberto Lozano Rivera, Jairo Florez Paez, Carlos Adrian Trigos Cervera, Deime Fernando Martinez Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE LA EMPLEABILIDAD DE EGRESADOS DEL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL",
+   "anio": "2024",
+   "medio": "Revista Temario Científico",
+   "autores": "Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Maria del Mar Prieto Manosalva, Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de riesgos y medidas de control para asegurar la inocuidad de expendio cárnico en el mercado público de Aguachica – Cesar",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024–2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONDITIONS OF THE COCOA FERMENTATION PROCESS IN FARMS AT CESAR AND NORTE DE SANTANDER DEPARTMENTS OF COLOMBIA.",
+   "anio": "2023",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO DE POLIMEROS Y ALIMENTOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de las competencia del perfil de egreso del ingen iero Agroindustrial: Una evaluación basada en conocimiento y habilidades",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "El Ecodiseño: un llamado a la conciencia en el uso de polímeros biodegradables y no biodegradables.",
+   "anio": "2023",
+   "medio": "Gestión Y Ambiente",
+   "autores": "Dagoberto Lozano Rivera",
+   "doi": "10.15446/ga.v26n1.110077",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis de las competencias del perfil de egreso del ingeniero agroindustrial",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Dagoberto Lozano Rivera",
+   "doi": "10.61799/2216-0388.1351",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis de la deshidratación de alimentos a velocidad constante mediante curvas de secado",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Marly Dodino Pedraza, Jose Miguel Pinto Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EVALUACIÓN DE LA LIBERACIÓN DE METILENO EN MEDIOS ÁCIDOS Y NEUTROS BAJO LA TÉCNICA DE ENCAPSULAMIENTO",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Dagoberto Lozano Rivera, Marly Dodino Pedraza, Jose Miguel Pinto Gomez, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Estrategias para el diseño de agromantos en suelos degradados: aprovechamiento de residuos lácteos y propuesta de valor",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Jose Miguel Pinto Gomez, Sergio Andres Julio Rivas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "GESTIÓN SOSTENIBLE DE LA GALLINAZA EN OCAÑA, NORTE DE SANTANDER: FERTILIZANTE ORGÁNICO PARA POTENCIAR LA AGRICULTURA",
+   "anio": "2023",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Dagoberto Lozano Rivera, German Delreal Caceres, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis del sistema de gestión de seguridad y salud en el trabajo en las empresas del sector cárnico del sur del cesar",
+   "anio": "2022",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LOGISTICA EN EL PROCESO DE AGUA EN BOLSA EN LAS EMPRESAS DE SERVICIOS PUBLICOS DE ACUEDUCTO DEL SUR DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PLAN MAESTRO PARA LA OPTIMIZACIÓN DE PROCESOS DE GESTIÓN ADMINISTRATIVAS EN OBRAS CIVILES DEL SECTOR CONSTRUCCIÓN EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CÁPSULA DE AGAR-AGAR (Gelidium Sesquipedale) CON INCLUSIÓN DE SORBATO DE POTASIO EN LA CONSERVACIÓN DE SALSAS DE TOMATE (Solanum Lycopersicum).",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Optimización del proceso de gestión administrativa en obras civiles del sector construcción en el municipio de Aguachica Cesar",
+   "anio": "2022",
+   "medio": "Mundo Fesc",
+   "autores": "Dagoberto Lozano Rivera",
+   "doi": "10.61799/2216-0388.1157",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "La oferta y demanda de agua potable en el municipio de Aguachica Cesar: una estimación desde los postulados econométricos y un análisis desde la generación de valor compartido",
+   "anio": "2022",
+   "medio": "atena",
+   "autores": "Dagoberto Lozano Rivera, Jacqueline Chavez Galvis, Yina Paola Ortega Santiago, Alejandro Acevedo Amorocho, Hector Camilo Alvernia Verjel, Luis Hernando Restrepo Sierra, Maria Ana Martina Chia Suarez, Maria Teresa Cala Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo \"Cradle to Cradle\" para grasas saturadas: un gran paso hacia la bioeconomía circular",
+   "anio": "2022",
+   "medio": "ciencia, tecnología e innovación: Biotecnología, seguridad alimentaria y tecnología e innovación",
+   "autores": "Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Hector Camilo Alvernia Verjel, Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "TURISMO ECOLÓGICO RESERVA NATURAL BOSQUE DEL AGÜIL, EN AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Tendencias en la Investigación Universitaria una visión desde latinoamerica",
+   "autores": "Dagoberto Lozano Rivera, Yazmin Hernandez Alvarez, Ramon de Jesus Ramos Sanchez, Luis Alfonso Vargas Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "LOGÍSTICA EN EL PROCESO DE AGUA EN BOLSA EN LAS EMPRESAS DE SERVICIOS PÚBLICOS DE ACUEDUCTO DEL SUR DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2022",
+   "medio": "Tendencias en la Investigación Universitaria una visión desde latinoamerica",
+   "autores": "Dagoberto Lozano Rivera, Hector Camilo Alvernia Verjel, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "CÁPSULAS DE AGAR-AGAR (Gelidium sesquipedale) CON INCLUSIÓN DE SORBATO DE POTASIO EN LA CONSERVACIÓN DE SALSAS DE TOMATE (Solanum lycopersicum)",
+   "anio": "2022",
+   "medio": "Tendencias en la Investigación Universitaria una visión desde latinoamerica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Andres Miguel Ardila Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN MAESTRO PARA LA OPTIMIZACIÓN DE PROCESOS DE GESTIÓN ADMINISTRATIVA EN OBRAS CIVILES DEL SECTOR CONSTRUCCIÓN EN EL MUNICIPIO DE AGUACHICA – CESAR.",
+   "anio": "2021",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL NIVEL DE RIESGO DE LOS DATOS DEL PROGRAMA DE EGRESADOS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CRIANZA Y BENEFICIO DE CHIVOS (Capra aegagrus hircus) EN COLOMBIA",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ALTERNATIVAS DE SOLUCIÓN PARA EL USO DEL ALMIDÓN EN PELÍCULAS PLÁSTICAS BIODEGRADABLE",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE RESIDUOS ALIMENTARIOS Y LIGNOCELULÓSICOS COMO BIOMASA APROVECHABLE PARA LA PRODUCCIÓN DE ENMIENDAS ORGÁNICAS SÓLIDAS",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO TEÓRICO Y EXPERIMENTAL DE LA TRANSFERENCIA DE CALOR EN UN SISTEMA ACOLCHADO-SUELO",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021 \"CIENCIA + TECNOLOGIA EN RED\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RIESGO A LA SALUD POR IRRADIACIÓN IONIZANTE EN LA CONSTRUCCIÒN DEL OLEODUCTO DE LOS LLANOS, SAN FERNANDO APIAY",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021 \"CIENCIA + TECNOLOGIA EN RED\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OFERTA HÍDRICA DE LA CUENCA DE LA QUEBRADA BUTURAMA EN AGUACHICA CESAR",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021 \"CIENCIA + TECNOLOGIA EN RED\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO TÉCNICO PARA LA PRODUCCIÓN FORESTAL MEDIANTE EL APROVECHAMIENTO DE LAS AGUAS RESIDUALES URBANAS TRATADAS",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021 \"CIENCIA + TECNOLOGIA EN RED\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO, CONSTRUCCIÓN Y PUESTA EN MARCHA DE UNA TORRE DE ENFRIAMIENTO A ESCALA PILOTO",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021 \"CIENCIA + TECNOLOGIA EN RED\""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTUDIO TEÓRICO Y EXPERIMENTAL DE LA TRANSFERENCIA DE CALOR EN UN SISTEMA ACOLCHADO-SUELO",
+   "anio": "2021",
+   "medio": "“COMUNICACIÓN DE LA CIENCIA EN LA ERA DIGITAL”",
+   "autores": "Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Isaac Dodino Duarte",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "OFERTA HÍDRICA DE LA CUENCA DE LA QUEBRADA BUTURAMA EN AGUACHICA CESAR",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "RIESGO A LA SALUD POR IRRADIACIÓN IONIZANTE EN LA CONSTRUCCIÒN DEL OLEODUCTO DE LOS LLANOS, SAN FERNANDO APIAY",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DISEÑO, CONSTRUCCIÓN Y PUESTA EN MARCHA DE UNA TORRE DE ENFRIAMIENTO A ESCALA PILOTO",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTUDIO TÉCNICO PARA LA PRODUCCIÓN FORESTAL MEDIANTE EL APROVECHAMIENTO DE LAS AGUAS RESIDUALES URBANAS TRATADAS",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "HERRAMIENTAS TIC EN EL CAMPO PEDAGÓGICO PARA EL DESARROLLO DE COMPETENCIAS INGENIERILES DESDE LA EDUCACIÓN MEDIA",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Dagoberto Lozano Rivera, Yerly Cristancho Portillo, Maria Dilia Cordoba Murillo, Yina Paola Ortega Santiago, Jose Gregorio Jorge Garcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "GESTIÓN AMBIENTAL DE LAS EMPRESAS DE SERVICIOS PÚBLICOS EN EL MANEJO DE AGUAS RESIDUALES",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Jacqueline Chavez Galvis, Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "INNOVACIÓN ORGANIZACIONAL PARA EL DESARROLLO ENDÓGENO DE LOS CULTIVOS DE CAÑA FORRAJERA EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Pablo Alberto Herrera, Fabian Armando Barbosa Paez, Isaac Dodino Duarte",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CONGRESO DE INTERNACIONAL DE INNOVACIÓN Y GESTIÓN DE POLITICAS PÚBLICAS",
+   "anio": "2020",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DILEMAS ÉTICOS EN LA ADMINISTRACIÓN PÚBLICA: UN RETO DE CONCIENCIA CIUDADANA",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACINAL DE INVESTIGACIÓN EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MEDIDAS DE CONTROL EN LA GESTIÓN AMBIENTAL",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGADORES 2020 CIENCIA + TECNOLOGIA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO SOBRE LA OPTECIÓN DE BIODISEL APARTIR DE ACEITES RECICLADOS DE LOS PUESTO INFORMALES DE COMIDA RAPIDAS EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGADORES 2020 CIENCIA + TECNOLOGIA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DILEMAS ÉTICOS EN LA ADMINISTRACIÓN PÚBLICA: UN RETO DE CONCIENCIA CIUDADANA",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PLANIFICACIÓN AMBIENTAL: UNA PERSPECTIVA MODERNA DESDE SUS PRINCIPIOS ORIENTADORES.",
+   "anio": "2020",
+   "medio": "Popayán · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL DE INNOVACIÓN Y GESTIÓN DE POLITICAS PUBLICAS"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ESTUDIO SOBRE LA OBTENCIÓN DE BIODIESEL A PARTIR DE ACEITES RECICLADOS DE LOS PUESTOS INFORMALES DE COMIDAS RÁPIDAS EN EL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Isaac Dodino Duarte",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "CONTROL MEASURES IN ENVIRONMENTAL MANAGEMENT",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Isaac Dodino Duarte",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

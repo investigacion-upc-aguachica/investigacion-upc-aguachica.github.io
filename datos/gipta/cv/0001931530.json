@@ -1,0 +1,319 @@
+{
+ "nombre": [
+  "Laura Talia Picón González"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0006-8082-6946",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN DIRECCIÓN Y GESTIÓN DE PROYECTOS",
+   "institucion": "UNIVERSIDAD SANTO TOMÁS, SECCIONAL BUCARAMANGA",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Zoteccnista",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "tecnico en producción animal",
+   "institucion": "CENTRO DE LA INDUSTRIA, LA EMPRESA Y LOS SERVICIOS",
+   "anio": "2022"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+  "I Jornada Internacionalización: \"Un Universo de Oportunidades\",UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
+  "Organizador en el II Coloquio Infantil de Investigación \"Semillas de Investigación Generadores de Futuro\" ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Septiembre de 2024",
+  "Actividad de Clase Espejo en Articulación con el Programa de Ingeniería Agroindustrial, Asignatura Manejo Postcosecha,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Octubre de 2024",
+  "Organizador en el 3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\" ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Septiembre de 2024"
+ ],
+ "productos": [
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnóstico tecnológico inicial y sistematización de las áreas de producción y cultivos de la Asociación de Productores Agropecuarios de la Parte Alta de los Municipios de Aguachica, La Gloria y Río de Oro (Cesar)",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Luis Manuel Palmera Quintero, Laura Talia Picon Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Influencia del marketing digital y la confianza en la intención de compra en el sector comercial",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTENACIONAL DE SOSTENIBILIDAD GLOBAL"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Viabilidad técnico-económica para la fabricación de bloques de construcción a base de cascarilla de arroz",
+   "anio": "2026",
+   "medio": "Mundo Fesc",
+   "autores": "Laura Talia Picon Gonzalez, Luisa Fernanda Villalobos Perez, Brandon Abdul Barrero Holguin, Lisbeth Katerine Escalante Rincon",
+   "doi": "10.61799/2216-0388.2002",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de yogurt a base de harina de yuca sobre el desempeño productivo de lechones en precebo",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Laura Talia Picon Gonzalez, Eliel Villegas Corrales, Jhon Freddy Picon Campo, Jose Camilo Angarita Linero",
+   "doi": "10.69821/REMUVAC.v3i1.317",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación de yogurt a base de harina de yuca sobre el desempeño productivo de lechones en precebo",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Laura Talia Picon Gonzalez, Jose Camilo Angarita Linero, Eliel Villegas Corrales, Jhon Freddy Picon Campo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un Plan Estratégico de Marketing Digital para Potenciar la Posición Competitiva de la Distribuidora 'El Gran Papelero' en Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un Plan Estratégico de Marketing Digital para Potenciar la Posición Competitiva de la Distribuidora 'El Gran Papelero' en Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación \"CACE\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE YOGURT A BASE DE HARINA DE YUCA (Manihot esculenta) SOBRE EL DESEMPEÑO PRODUCTIVO DE LECHONES EN PRECEBO EN AGUACHICA, CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías. I Jornada de Investigación de Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Dashboard Interactivo con Inteligencia Artificial para la Gestión de Ventas en la Fábrica del Tenis",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación CACE. \"Gestión del Cambio y del Riesgo en las Organizaciones: perspectivas regionales\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un centro de comercialización élite de productores pesqueros en Gamarra Cesar, con enfoque en trazabilidad y valor agregado",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación CACE. \"Gestión del Cambio y del Riesgo en las Organizaciones: perspectivas regionales\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIABILIDAD TÉCNICO-ECONÓMICA PARA LA FABRICACIÓN DE BLOQUES DE CONSTRUCCIÓN A BASE DE CASCARILLA DE ARROZ (Oryza sativa)",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional \"Tendencias en la Investigación Universitaria, Una Visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comparativo de densidades de siembra de Prochilodus magdalenae en cultivos extensivos, semiintensivos e intensivos con tecnología Biofloc",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional \"Tendencias en la Investigación Universitaria, Una Visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESAFÍOS ADMINISTRATIVOS Y FINANCIEROS QUE AFECTAN LA CADENA PRODUCTIVA DE CACAO EN PAILITAS, CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación CACE \"Gestión del Cambio y del Riesgo en las Organizaciones: perspectivas regionales\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Intervención Ambiental en el Centro de Abastos de Aguachica: Un Caso de estudio",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Coloquio Internacional de Investigación de Pregrado y Posgrado Facultad de Ciencias Agrarias y del Ambiente"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OBTENCIÓN DE BIOETANOL A PARTIR DE ALMIDÓN DE YUCA MEDIANTE HIDRÓLISIS ENZIMÁTICA Y FERMENTACIÓN",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DE LA RESPONSABILIDAD SOCIAL CORPORATIVA Y SU IMPACTO EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Alternativa Nutricional en la Alimentación Porcina Mediante un Subproducto Lácteo",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Coloquio Internacional de Investigación de Pregrado y Posgrado Facultad de Ciencias Agrarias y del Ambiente"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Almidón de Yuca como Materia Prima Para Un Balanceado Porcicola",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Coloquio Internacional de Investigación de Pregrado y Posgrado Facultad de Ciencias Agrarias y del Ambiente"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Comparativo de densidades de siembra de prochilodus magdalenae en cultivos extensivos, semiintensivos e intensivos con tecnología biofloc",
+   "anio": "2025",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Laura Talia Picon Gonzalez, Jose Camilo Angarita Linero, Jhon Freddy Picon Campo, Luis Fernando Adarbe Trillos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GUIA PARA ELABORAR UN MODELO PEDAGÓGICO DE GESTIÓN ADMINISTRATIVO Y FINANCIERO PARA LAS UNIDADES PRODUCTIVAS DE CACAO DEL MUNICIPIO DE PAILITAS - CESAR",
+   "anio": "2024",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transición energetica en Colombia, el impacto de las energías renovables y el compromiso de Ecopetrol hacia un futuro sostenible",
+   "anio": "2024",
+   "medio": "Campeche · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "2° CONGRESO NACIONAL E INTERNACIONAL DE REDES DE INVESTIGACIÓN MULTIDISCIPLINAR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA HIDROPONIA: UNA ALTERNATIVA PARA LA SEGURIDAD ALIMENTARIA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ACTIVIDAD ANTIMICROBIANA DE (SENNA ALATA)",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Deshidratación de la Cebolla Roja Ocañera (Allium ascalonicum) Mediada Por La Radiación Solar Directa",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingenierías. I Jornada de Investigación: Ingeniería Agropecuaria. \"Tecnologías Emergentes, Energías Limpias y Entornos Sostenibles\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estrategias sostenibles implementadas en Colombia para la adaptación al cambio climático desde el sector agrícola",
+   "anio": "2024",
+   "medio": "Santa Bárbara · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Congreso Internacional Virtual de Gestión del Conocimiento 2024: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ADAPTACIÓN EMPRESARIAL AL CAMBIO CLIMÁTICO, ESTRATEGIAS INNOVADORAS PARA MITIGAR IMPACTOS Y FOMENTAR LA SOSTENIBILIDAD",
+   "anio": "2024",
+   "medio": "Texcoco · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Simposio y VII Seminario Internacional de Educación Ambiental y Desarrollo Sustentable SiEA 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO SOCIOAMBIENTAL MINERO EN EL CESAR: LUCHA DE COMUNIDADES PARA LA PROTECCIÓN DE SU TERRITORIO",
+   "anio": "2024",
+   "medio": "Texcoco · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Simposio y VII Seminario de Educación Ambiental y Desarrollo Sustentable"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Estrategias sostenibles implementadas en Colombia para la adaptación al cambio climático desde el sector agrícola",
+   "anio": "2024",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria, Libro 68",
+   "autores": "Laura Talia Picon Gonzalez, Luisa Fernanda Villalobos Perez, Yeraldin Smir Vides Guerrero, Jose Javier Cabrera Cabrera, Angel Humberto Jurado Uribe, Uber Daniel Marroquin Wilches",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI ENCUENTRO INTERNACIONAL CACE ECONOMÍA POPULAR Y ORGANIZACIÓN COMUNITARIA",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Modelo de automatización para la modernización de una granja avícola mediante la metodología de SCRUM",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

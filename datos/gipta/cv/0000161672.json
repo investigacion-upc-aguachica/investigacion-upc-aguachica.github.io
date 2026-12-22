@@ -1,0 +1,85 @@
+{
+ "nombre": [
+  "Janner Alberto Vargas Suarez"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0001-9013-1244",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2010"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "BUENAS PRÁCTICAS DE MANUFACTURA (BPM)- En el diplomado en calidad e inocuidad alimentaria.",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Janner Alberto Vargas Suarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Análisis y mejoramiento de lascondiciones sanitaria e inocuidad de la comercializadora Super Pollo el Ocañero",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Janner Alberto Vargas Suarez, Karen Angarita Guzman, Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Briquetas de cascarilla de arroz carbonizada con cera de abeja y aroma de naranja dulce",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Encuentro internacional de investigación en ingenierías - “Ingeniería inteligente para la transformación sostenible de los territorios”."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño y caracterización fisicoquímica y microbiológica de un tónico capilar a base de extractos plantas medicinales como alternativa sostenible",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Encuentro internacional de investigación en ingenierías - “Ingeniería inteligente para la transformación sostenible de los territorios”."
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "HIGIENE Y MANIPULACIÓN DE ALIMENTOS",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Janner Alberto Vargas Suarez",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

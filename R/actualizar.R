@@ -47,9 +47,10 @@ clave <- function(x) gsub("[^A-Z0-9]", "", toupper(sin_tilde(x)))
 # ScienTI cambia comillas y guiones por "¿" o "?": ¿texto¿ o ?texto? -> “texto”; palabra ¿ palabra -> palabra – palabra
 # Las preguntas de verdad (¿...?) no se tocan.
 arreglar_signos <- function(x) {
-  y <- gsub("(^|[\\s(])\\?(?=\\S)([^¿?]*[^¿?\\s])\\?", "\\1“\\2”", x, perl = TRUE)
+  y <- gsub("(^|[\\s(])\\?(?=\\S)([^¿?]*[^¿?\\s])\\?(?![\\p{L}\\d])", "\\1“\\2”", x, perl = TRUE)
   y <- gsub("(?<=\\s)\\?(?=\\s)|(?<=[\\p{L}\\d])\\?(?=[\\p{L}\\d])", "–", y, perl = TRUE)
-  y <- gsub("(^|[\\s(])¿(\\S[^¿?]*)¿", "\\1“\\2”", y, perl = TRUE)
+  y <- gsub("(^|[\\s(])\\?(?=\\S)([^¿?]*[^¿?\\s])\\?(?![\\p{L}\\d])", "\\1“\\2”", y, perl = TRUE)      # otra vez: adentro podía haber guiones dañados
+  y <- gsub("(^|[\\s(])¿(\\S[^¿?]*)¿(?![\\p{L}\\d])", "\\1“\\2”", y, perl = TRUE)
   k <- !grepl("?", y, fixed = TRUE)
   z <- gsub("(?<=[^\\s(])\\s?¿\\s?", " – ", y, perl = TRUE)
   z <- sub("\\s*–\\s*$", "", sub("^¿", "", z))

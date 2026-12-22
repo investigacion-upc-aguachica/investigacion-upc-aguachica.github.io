@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: _site
   pre-render: R/fichas.R
-  render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd", "buterama/*.qmd", "buterama/integrante/*.qmd"]
+  render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd", "buterama/*.qmd", "buterama/integrante/*.qmd", "gipta/*.qmd", "gipta/integrante/*.qmd"]
   resources: ["estilos/sitio.js", "imagenes/logos/*", "imagenes/fotos/**"]
 
 lang: es
@@ -32,7 +32,7 @@ website:
       - text: "TRICOFI"
         href: index.qmd#proximamente
       - text: "GIPTA"
-        href: index.qmd#proximamente
+        href: gipta/index.qmd
       - text: "GE&TES"
         href: index.qmd#proximamente
       - text: "ESA"

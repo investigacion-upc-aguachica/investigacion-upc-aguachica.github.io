@@ -1,0 +1,870 @@
+{
+ "nombre": [
+  "Julio Cesar Socarras Ballesta"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://udenar.academia.edu/JulioSocarras",
+   "red": "Academia.edu"
+  },
+  {
+   "url": "https://www.linkedin.com/in/julio-socarras-249b07aa/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-5835-830X",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ADMINISTRACION DE LA INFORMATICA EDUCATIVA",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2000"
+  }
+ ],
+ "lineas": [
+  "DESARROLLO AGROPECUARIA Y AGROINDUSTRIAL",
+  "PRODUCCION SOSTENIBLE Y GESTION AMBIENTAL",
+  "MANEJO AGRO-SOSTENIBLE DE CULTIVOS DE CLIMA CALIDO",
+  "FISIOLOGIA Y TECNOLOGIA POSTCOSECHA DE PRODUCTOS VEGETALES Y PERECEDEROS"
+ ],
+ "reconocimientos": [
+  "DOCENTE DESTACADO PROGRAMA INGENIERIA AGROINDUSTRIAL,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017"
+ ],
+ "productos": [
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Análisis y mejoramiento de lascondiciones sanitaria e inocuidad de la comercializadora Super Pollo el Ocañero",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Julio Cesar Socarras Ballesta, Karen Angarita Guzman, Janner Alberto Vargas Suarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X Foro de Desarrollo Económico Agroempresarial del Sur del Cesar",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BIOESTIMULACION DE MATERIAL VEGETAL DE PRODUCCION TRANSITORIA CON MORINGA OLEIFERA",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro nacional de semilleros y joven investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinación decinéticas de secado y control de parámetros críticos para la estandarización de carnes deshidratadas (res, cerdo)",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro nacional de semilleros y joven investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto de un sistema integral deBioestimulación sobre el crecimiento, rendimiento y eficiencia productiva del cultivo de maíz forrajero (Zea mays L.).",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro nacional de semilleros y joven investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV Congreso internacional de polimeros y alimentos 2026",
+   "anio": "2026",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico participativo de prácticas bioeconómicas y biotecnológicas de la cadena de valor agropecuaria del sur del Cesar con URAGROP",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Los bioestimulantes: alternativa para la productividad y sostenibilidad en el cultivo de maíz (Zea Mays)",
+   "anio": "2026",
+   "medio": "Organizaciones resilientes: innovación tecnológica, gestión de riesgos y sostenibilidad en un entorno cambiante",
+   "autores": "Jacqueline Chavez Galvis, Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación de las prácticas de fermentación poscosecha del cacao en Cesar y Norte de Santander",
+   "anio": "2026",
+   "medio": "Revista Científica Horizontes Multidisciplinarios",
+   "autores": "Julio Cesar Socarras Ballesta, Jacqueline Chavez Galvis, Dagoberto Lozano Rivera, Maria del Mar Prieto Manosalva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Bioestimulacion de material vegetal de produccion transitoria con Moringa Oleifera",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros de investigacion y joven Investigador"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE PELLETS BIODEGRADABLES PARA LA LIBERACIÓN CONTROLADA DE NITRÓGENO EN EL CULTIVO DE MAÍZ.",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la harina de plátano verde (Musa paradisiaca) como materia prima en la elaboración de producto panificado tipo galleta",
+   "anio": "2024",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN RADICULAR EN MANGUIFERA INDICA MEDIANTE ACODO AÉREO Y BIOESTIMULACIÓN CON EXTRACTO DE MORINGA OLEÍFERA",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "3ER ENCUENTRO NACIONAL DE SEMILLEROS DE INVESTIGACION Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BIOESTIMULACIÓN DE MATERIAL VEGETAL DE PRODUCCIÓN TRANSITORIA MEDIANTE INCORPORACIÓN DE UN EXTRACTO DE MORINGA OLEÍFERA",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "3ER ENCUENTRO NACIONAL DE SEMILLEROS DE INVESTIGACION Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad en el proceso de fermentacion del cacao utilizando tecnologias emergentes",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro internacional de investigación en ingenierias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Coloquio infantil de investigacion \"Semillas de investigacion generadores de futuro\"",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV Simposio de Ingenieria Agroindustrial",
+   "anio": "2024",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un modelo de bioeconomía para la cadena de valor del sector agropecuario del departamento",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VAloracion de un composito polimerico biodegradable de residuos lacteos como ecomaterial para bandejas almacigueras",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigacion en Ingenierias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conditions of the Cocoa fermentation process in farms at Cesar and Norte de Santander",
+   "anio": "2023",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso Internacional de Polimeros y Alimentos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Encuentro Nacional de semilleros y joven Investigador",
+   "anio": "2023",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONDICIONES AGROECOLOGICAS DE ZONAS PRODUCTORAS DE MANGOS TOMMY, HILACHA Y KEITT EN EL SUR DEL CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO ITERNACIONAL DE INVESTIGACION EN INGENIERIAS Y TECNOLOGIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN PROTOTIPO DE FERMENTADOR PARA GRANOS DE CACAO MONITOREADO POR TECNÓLOGO IOT",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis del panorama educativo y econòmico de los Estudiantes de ingeniería agroindustrial segundo periodo 2019",
+   "anio": "2022",
+   "medio": "lA INGENIERIA COMO EJE TRANVERSAL DE LA SOCIEDAD, UN ENCUENTRO DE REALIDADES EMERGENTES EN LA EDUCACIÓN SUPERIOR",
+   "autores": "Julio Cesar Socarras Ballesta, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de monitoreo de variables fisicas para el mejoramiento de la production agropecuaria en la finca del centro Agroempresarial Aguachica",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "fermentador para granos de Cacao monitoreado por tecnología IoT",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Julio Cesar Socarras Ballesta, Jhon Elier Arango Trillos, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad en la etapa de fermentación del cacao, mediante un prototipo de fermentador monitoreado por la tecnología IOT en fincas productoras del sur del Cesar",
+   "anio": "2021",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ELABORACIÓN DE UN BIOFERTILIZANTE A PARTIR DE LIXIVIADO DE THEOBROMA CACAO",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Congreso Internacional de Ingeniería Agroindustrial: agroindustria y sostenibilidad",
+   "anio": "2021",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EXTRACTO DE MORINGA OLEÍFERA: UN NOVEDOSO PROMOTOR DE CRECIMIENTO EN CULTIVO TRANSITORIO DE FRÍJOL CAUPÍ (VIGNA UNGUICULATA L.",
+   "anio": "2021",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "7° Congreso Internacional de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEGUNDO SEMINARIO ONLINE DE INOCUIDAD AGROALIMENTARIA",
+   "anio": "2021",
+   "medio": "Puerto López · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE UN PROTOTIPO PARA LA FERMENTACION DE GRANOS DE CACAO DEL CENTRO AGROEMPRESARIAL",
+   "anio": "2021",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Producción de un bio-fertilizante a partir del mucílago del cacao (Theobroma cacao), para aplicación en cultivos transitorios en el municipio de Aguachica-cesar.",
+   "anio": "2020",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SUSTITUCIÓN DE GRASA ANIMAL (CERDO) POR ACEITE DE SOJA EN LA ELABORACIÓN DE UN SALCHICHÓN TIPO ESTÁNDAR",
+   "anio": "2020",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTANDARIZACIÓN DEL PROCESO DE ELABORACIÓN DE UN CONFITE DURO (TURRÓN) CON SEMILLA DE AJONJOLÍ",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTO DE LA APLICACIÓN DE UN EXTRACTO DE MORINGA OLEÍFERA EN LA PRODUCCION DE FRIJOL CAUPÍ (Vigna unguiculata)",
+   "anio": "2020",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional Catatumbarí"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1er Congreso Virtual Agroempresarial SENA 2020",
+   "anio": "2020",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Caracterización del Mango variedad Tommy Atkins, Keitt e Hilaza producidos por la asociación Proscesar en el sur del Cesar",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFECTO DE LA APLICACIÓN DE UN EXTRACTO DE Moringa oleífera COMO ESTIMULANTE DE CRECIMIENTO EN CULTIVOS TRANSITORIOS DE FRIJOL CAUPÍ (Vigna unguiculata) Y PEPINO (Cucumis sativus)",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN BROMATOLÓGICA DE UNA BEBIDA A BASE DE LECHE Y AHUYAMA FORTIFICADA CON HIERRO",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL PROCESO DE DIGESTIÓN ANAEROBIA EN UN BIODIGESTOR CON SISTEMA DE SUPERVISIÓN PARA EL MONITOREO DE PRESIÓN Y TEMPERATURA EN TIEMPO REAL",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFECTO DE LA APLICACIÓN DE UN EXTRACTO DE MORINGA OLEÍFERA COMO ESTIMULANTE DE CRECIMIENTO EN CULTIVOS TRANSITORIOS (VIGNA UNGUICULATA, CUCUMIS SATIVUS)",
+   "anio": "2019",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA MICRO ENCAPSULACIÓN DE UN CONSORCIO DE MICROORGANISMOS PARA USO AGRÍCOLA.",
+   "anio": "2019",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CONSERVACIÓN DE PEPINO (Cucumis sativus) POR TÉCNICA DE AZUCARADO EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluacion productiva de la implementacion del cultivo organico e intensivo de Moringa Oleifera en la region sur del departamentto del Cesar",
+   "anio": "2019",
+   "medio": "Santa Marta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso nacional de sostenibilidad ambiental del centro Acuicola y Agroindustrial de Gaira"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación Productiva De La Implementación Del Cultivo Orgánico E Intensivo De Moringa Oleífera En La Región Sur Del Departamento Del Cesar",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Innovación para el Desarrollo sostenible de las Regiones Barranquilla 2019",
+   "anio": "2019",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INNOVACIÓN PARA EL DESARROLLO SOSTENIBLE DE LAS REGIONES Y SIMPOSIO NACIONAL DE INNOVACIÓN, GESTIÓN Y ACTUALIZACIÓN EN SEGURIDAD Y SALUD EN EL TRABAJO BARRANQUILLA 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación productiva de la implementación del cultivo orgánico e intensivo de Moringa oleífera en la región sur del departamento del Cesar",
+   "anio": "2019",
+   "medio": "Santa Marta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO NACIONAL DE SOSTENIBILIDAD AMBIENTAL DEL CENTRO ACUICOLA Y AGROINDUSTRIIAL DE GAIRA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL CONTENIDO NUTRICIONAL OBTENIDO EN TRES GENOTIPOS DE Zea mays CRIOLLO, HIBRIDO Y TRASGENICO, CULTIVADOS CON BIOFERTILIZANTES",
+   "anio": "2019",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Simposio Internacional Agroalimentario"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación de la Producción Intensiva Orgánica de Moringa Oleifera",
+   "anio": "2019",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Julio Cesar Socarras Ballesta, Claudia Yaneth Santos Barrera, Jose Yener Camargo Obregon, Astrid Caballero Ropero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluacion Productiva de la Implementacion de del Cultivo Organico E Intensivo de Moringa Oleifera en la Region Sur del Departamento del Cesar",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · Desde 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Formulacion y Elaboracion de un Bebida Lactea Adicionada de Ahuyama (Cucurbita maxima) Fortificada con Fierro",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · Desde 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN SISTEMA DE PRODUCCION DE CULTIVOS TRANSITORIOS BASADOS EN LA UTILIZACION DE MICROORGANISMOS AUTOCTONOS",
+   "anio": "2018",
+   "medio": "Pamplona · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL DEL MEDIO AMBIENTE - CIMADES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRODUCCIÓN DE FORRAJE VERDE HIDROPÓNICO INDUCIDO CON EXTRACTO DE MORINGA OLEIFERA",
+   "anio": "2018",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "INCIDENCIA DE BIOFERTILIZANTES (Tetrabiol Y Lactobiol) CON ABONO QUÍMICO (PO5, KCl Y UREA) EN LAS VARIABLES FITOMETRICAS DE TRES GENOTIPOS DE MAIZ (Zea mays) (Criollo Mexicano, Hibrido DK 234 Y OGM-PIONNER 30F35H)",
+   "anio": "2018",
+   "medio": "Medio ambiente y Desarrollo sostenible",
+   "autores": "Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EFECTO DE LA APLICACIÓN DE UN EXTRACTO DE MORINGA OLEÍFERA EN LA PRODUCCIÓN DE MAÍZ PARA FORRAJE",
+   "anio": "2018",
+   "medio": "The Expo 2015",
+   "autores": "Julio Cesar Socarras Ballesta, Yesly Dayana Quintero Sanchez, Steffanny Sanchez Portillo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Relacion entre las Lecturas del Medidor de Clorofila (Konica-minolñta SPAD 502Plus) y las variables vegetativas de los genotipos de Maiz ICAV 106 y Criollo cultivados en Aguachica Cesar",
+   "anio": "2017",
+   "medio": "Gestion de Empresas Agropecuarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA RENTABILIDAD DE UNA UNIDAD PORCÍCOLA A TRAVÉS DE LA UTILIZACIÓN DE ALIMENTACIÓN BALANCEADA",
+   "anio": "2017",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "INNOCAE - Revista de Divulgacion, Investigacion, Ciencia, Tecnologia e Innovacion",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1er Simposio Investigacion Aplicada e Innovacion",
+   "anio": "2017",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN SISTEMA DE PRODUCCION DE CULTIVOS TRANSITORIOS BASADOS EN LA UTILIZACION DE MICROORGANISMOS AUTOCTONOS",
+   "anio": "2017",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Simposio Investigacion Aplicada e Innovacion"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACION DE LOS VENDEDORES INFORMALES DE ALIMENTOS DE AGUACHICA.",
+   "anio": "2017",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII JORNADA DE INVESTIGACIÓN INSTITUCIONAL (XIV JORNADA DE INGENIERIAS DE SISTEMAS Y AGROINDUSTRIAL, II DE INGENIERIA DE AMBIENTAL Y SANITARIA, VI DE ADMINISTRACIÓN DE EMPRESAS, CONTADURÍA PÚBLICA, ECONOMÍA Y VIII TECNOLOGÍA AGROPECUARIA Y IX ENCUENTO DE EGRESADOS “La investigación como inclusión para la paz y desarrollo sostenible”"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "INCIDENCIA DE BIOFERTILIZANTES (Tetrabiol Y Lactobiol) CON ABONO QUÍMICO (PO5, KCl Y UREA) EN LAS VARIABLES FITOMETRICAS DE TRES GENOTIPOS DE MAIZ (Zea mays) (Criollo Mexicano, Hibrido DK 234 Y OGM-PIONNER 30F35H).",
+   "anio": "2017",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Julio Cesar Socarras Ballesta, Jose Alejandro Orozco Ochoa, Yina Paola Ortega Santiago",
+   "doi": "10.24054/01204211",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DEL CONTENIDO NUTRICIONAL DE TRES GENOTIPOS DE MAÍZ CULTIVADOS CON BIOFERTILIZANTES",
+   "anio": "2017",
+   "medio": "INNOCAE",
+   "autores": "Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Efecto nutricional de la harina de ahuyama (Cucúrbita máxima), Plátano Hartón (Mussa Aab) y proteina de soya de una harina alimenticia compuesta",
+   "anio": "2017",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Julio Cesar Socarras Ballesta, Jose Alejandro Orozco Ochoa, Wendy Veronica Castro Cortes",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico de las condiciones de producción, Inocuidad, venta y capacitación de los productores del sector alimenticio informal del municipio de Aguachica",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Efecto de la Aplicación de un Extracto de Moringa Oleífera en la Producción de Maíz para Forraje",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Divulgación De Resultados Proyectos Sennova Centro Agroempresarial 2017",
+   "anio": "2017",
+   "medio": "Extensión y responsabilidad social CTI · 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACION DE UN PRODUCTO CARNICO PROCESADO CRUDO FRESCO (CHORIZO) PREPARADO A PARTIR DE CARNE DE RES RECONSTITUIDA CON LA ENZIMA TRANSGLUTAMINASA.",
+   "anio": "2016",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN FISICOQUÍMICA Y SENSORIAL DE CARNE DE RES RECONSTITUIDA CON LA ENZIMA TRANSGLUTAMINASA",
+   "anio": "2016",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XIII ENCUENTRO DEPARTAMENTAL DE SEMILLEROS DE INVESTIGACION",
+   "anio": "2016",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN SISTEMA DE PRODUCCION DE CULTIVOS TRANSITORIOS BASADOS EN LA UTILIZACION DE MICROORGANISMOS AUTOCTONOS",
+   "anio": "2016",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Jornada de Investigacion, VI Jornada FACE, XIII Jornada de Ingenierias, VII Jornada de Tecnologia Agropecuaria y I Jornada de Ingeniería Ambiental y Sanitaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTO DE LA APLICACIÓN DE UN EXTRACTO DE MORINGA OLEIFERA EN LA PRODUCCIÓN DE FORRAJE VERDE HIDROPÓNICO (FVH).",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION Y EXTENSIÓN"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EFECTO DE LA APLICACIÓN DE UN EXTRACTO DE MORINGA OLEIFERA EN LA PRODUCCIÓN DE FORRAJE VERDE HIDROPÓNICO (FVH).",
+   "anio": "2016",
+   "medio": "CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Informe de resultados fase diagnóstica. Regional Cesar. Centro Biotecnológico del caribe",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Julio Cesar Socarras Ballesta, Carlos Alberto Vanegas Prieto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Informe de resultados. Fase diagnóstica. Regional Cesar. Centro Agroempresarial",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Julio Cesar Socarras Ballesta, Carlos Alberto Vanegas Prieto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Cortar racimos de palma de aceite de acuerdo con criterios de técnicos.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de un sistema de producción de cultivos transitorios basados en la utilización de microorganismos autóctonos",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMANA SENNOVA DE CIENCIA, TECNOLOGÍA E INNOVACIÓN",
+   "anio": "2015",
+   "medio": "Manizales · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIVULGACIÓN DE RESULTADOS PROYECTOS DE INVESTIGACIÓN APLICADA DESARROLLO TECNOLÓGICO E INNOVACIÓN EN CAMPO",
+   "anio": "2015",
+   "medio": "Manizales · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INCIDENCIA DE LOS BIOFERTILIZANTES (Tetrabiol y Lactobiol) MEZCLADOS CON ABONO QUIMICO EN LA PRODUCION DE TRES GENOTIPOS DE MAIZ (Zea mays), CRIOLLO (Criollo mexicano), HIBRIDO (DK 234 R), ORGANISMO MODIFICADOS GENÉTICAMENTE (Pionner 30F35H)",
+   "anio": "2014",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTANDARIZACIÓN DE LA LÍNEA DE PROCESO DE CAFÉ MOLIDO “ASOMAVIR” EN EL MUNICIPIO DE AGUACHICA CESAR .",
+   "anio": "2014",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL CONTENIDO NUTRICIONAL OBTENIDO EN TRES (3) GENOTIPOS DE MAÍZ (Zea mays), CRIOLLO (Criollo mexicano), HÍBRIDO (DK234R) Y TRANSGÉNICO (Pionner 30F35H) CULTIVADOS CON BIOFERTILIZANTES",
+   "anio": "2014",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Efecto de la Fertilización Combinada en la Producción de Tres Genotipos de Maiz",
+   "anio": "2014",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Rendimiento y Calidad de Pectinas Obtenidas a Partir de las Naranjas Valencia y Tangelo",
+   "anio": "2013",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACION DE LA INCIDENCIA DE BIOFERTILIZANTES EN EL CONTENIDO DE MACRONUTRIENTES PRESENTES EN EL GRANO DE MAIZ CULTIVADO EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Jornada de investigacion y I encuentro regional Universidad-Empresa \"La Universidad encuentro de saberes\"",
+   "anio": "2011",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DE LOS SUBPRODUCTOS LIGNOCELULÓSICOS DEL MANGO (Manguifera Indica) PARA LA PRODUCCIÓN DE ALCOHOL EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2010",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO Y DISEÑO PARA LA CONSTRUCCIÓN DE UN HORNO SECADOR-AHUMADOR SISTEMATIZADO, EN LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA.",
+   "anio": "2010",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DE LOS EXCEDENTES DE COSECHA DE YUCA DULCE (MANIHOT SCULENTA) EN LA ELABORACION DE UNA BEBIDA LACTEA EN EL MUNICIPIO DE AGUACHICA - CESAR",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACION DE LA PECTINA PRESENTE EN LA CASCARA DE LAS NARANJAS (VALENCIA Y TANGELO) COMO ALTERNATIVA DE APROVECHAMIENTO",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

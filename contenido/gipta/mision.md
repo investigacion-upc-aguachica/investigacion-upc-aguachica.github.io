@@ -1,0 +1,1 @@
+GIPTA investiga la producción y transformación de productos agropecuarios para darles valor agregado y responder a las necesidades del sur del Cesar y el sur de Bolívar, en agroindustria, biotecnología y sistemas integrados de gestión.

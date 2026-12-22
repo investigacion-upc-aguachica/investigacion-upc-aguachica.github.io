@@ -1,0 +1,365 @@
+{
+ "nombre": [
+  "Rodrigo Rene Cuello Marin"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN GESTION INTEGRADA: MEDIO AMBIENTE, CALIDAD Y PREVENCION",
+   "institucion": "Universidad Iberoamericana",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN GESTIÓN DE LA TECNOLOGÍA EDUCATIVA",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN ADMINISTRACIÓN DE LA INFORMÁTICA EDUCATIVA",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA PESQUERA",
+   "institucion": "UNIVERSIDAD DEL MAGDALENA",
+   "anio": "2001"
+  }
+ ],
+ "lineas": [
+  "PRODUCCION SOSTENIBLE Y GESTION AMBIENTAL",
+  "DESARROLLO AGROPECUARIO Y AGROINDUSTRIAL Y SUS EJES TEMATICOS"
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluation of Lemna minor (Duckweed) as an Alternative Feed for Juvenile Colossoma macropomum (Black Pacu) During the Rearing Stage",
+   "anio": "2025",
+   "medio": "Advances in Sciences Behind Food, Energy, and Innovation",
+   "autores": "Rodrigo Rene Cuello Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Obtención de ensilaje biológico a partir de fermentación láctica de residuos pesqueros",
+   "anio": "2023",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Rodrigo Rene Cuello Marin, Jeannie Vilardy, Iris Karine Martinez Quintero, Margarita del Rosario Salazar Sanchez, Ingris Yohana Hernandez Martinez",
+   "doi": "10.13171/mjc1070200807144",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación del rendimiento productivo y coeficiente de digestibilidad aparente en Colossoma macropomum, de un alimento formulado con Lemna minor",
+   "anio": "2023",
+   "medio": "Revista Eia",
+   "autores": "Miguel Angel Bello Armenta, Rodrigo Rene Cuello Marin",
+   "doi": "10.24050/reia.v20i40.1655",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Coeficiente de digestibilidad aparente en Colossoma macropomum, de un alimento formulado con Lemna minor",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I primer encuentro nacional de semilleros"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Ensilado biológico obtenido a partir de residuos generados por la actividad pesquera de Gamarra, Cesar",
+   "anio": "2021",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Encuentro Nacional y IX Internacional de Investigaciones de las Ciencias Pecuarias ENICIP 2021"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Ensilado biológico obtenido a partir de residuos generados por la actividad pesquera de Gamarra, Cesar",
+   "anio": "2021",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Rodrigo Rene Cuello Marin, Jeannie Vilardy, Iris Karine Martinez Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III encuentro internacional de investigación",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del uso de la Lenna minor como alternativa de alimentación en la etapa de levante de Colossoma macropomum",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACION DEL RENDIMIENTO Y COMPOSICION PROXIMAL DE LA LEMNA MINOR",
+   "anio": "2018",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL CATATUMBARÍ"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "evaluación del rendimiento y composición proximal de la Lemna minor",
+   "anio": "2018",
+   "medio": "The Expo 2015",
+   "autores": "Rodrigo Rene Cuello Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "UTILIZACIÓN DE LA Lemna minor COMO ALTERNATIVA DE ALIMENTACIÓN EN LA ETAPA DE LEVANTE DE Colossoma macropomun",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · Desde 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ELABORACIÓN DE UN JUGO PASTERIZADO A PARTIR DE Manguifera indica L. con cristales de Aloe vera L.",
+   "anio": "2016",
+   "medio": "CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Rodrigo Rene Cuello Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Estandarizacion de hambuerguesa a partir de pasta estabilizada tipo surimi elaborado con tilapian del nilo (Oreocrhomis niloticus)",
+   "anio": "2014",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Rodrigo Rene Cuello Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "PROGRAMA DE INGENIERÍA AGROINDUSTRIAL DE LA UPC, JALONANDO EL DESARROLLO EN EL SUR DEL CESAR",
+   "anio": "2014",
+   "medio": "Nexo Universitario",
+   "autores": "Rodrigo Rene Cuello Marin, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPUREZAS EN LA ALMENDRA RECUPERADA POR LA COLUMNA NEUMATICA DE LA PLANTA DE BENEFICIO DEL FRUTO DE PALMA DE ACEITE",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OBTENCIÓN DE PULPA PARA PAPEL A PARTIR DE Eichhornia crassipes",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA EXTRACCIÓN DE ACEITE DE Triportheus magdalenae Y ANÁLISIS DEL PERFIL LIPÍDICO DEL ACEITE CRUDO",
+   "anio": "2013",
+   "medio": "Guadalajara · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE BIOLOGÍA Y AGRONOMIA CIBA 2013"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "APTITUD DEL MONCHOLO Hoplias malabaricus EN LA ELABORACIÓN DE UNA PASTA ESTABILIZADA TIPO SURIMI",
+   "anio": "2013",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Rodrigo Rene Cuello Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TERCERA JORNADA DE INVESTIGACIÓN",
+   "anio": "2012",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMER CONGRESO INTERNACIONAL DE EDUCACION",
+   "anio": "2012",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "UNA MIRADA CRONOLÓGICA DEL ESTADO ACTUAL DEL AMBIENTE EN EL MUNDO",
+   "anio": "2012",
+   "medio": "Nexo Universitario",
+   "autores": "Rodrigo Rene Cuello Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE LA EXTRACCIÓN DE ACEITE DE Triportheus magdalenae Y ANÁLISIS DEL PERFIL LIPÍDICO DEL ACEITE CRUDO",
+   "anio": "2012",
+   "medio": "Revista Iberoamericana Para La Investigación Y El Desarrollo Educativo",
+   "autores": "Rodrigo Rene Cuello Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CARACTERIZACIÓN DEL ACEITE CRUDO DE LAS ESPECIES ÍCTICAS DE BAJO VALOR COMERCIAL: ARENCA (Triportheus magdalenae) Y CHANGO (Cyrtocharax magdalenae)",
+   "anio": "2011",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CARACTERIZACION Y APROVECHAMIENTO AGROINDUSTRIAL DE LOS RESIDUOS GENERADOS POR LA ACTIVIDAD PESQUERA EN LA ELABORACION DE UN ENSILADO BIOLOGICO",
+   "anio": "2011",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTANDARIZACIÓN DE CARNE PARA HAMBURGUESA A PARTIR DE PASTA ESTABILIZADA TIPO SURIMI ELABORADA CON MOJARRA (Oreochromis niloticus)",
+   "anio": "2011",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XIV encuentro nacional de semilleos de investigacion",
+   "anio": "2011",
+   "medio": "Neiva · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CARACTERIZACIÓN DEL ACEITE CRUDO DE LAS ESPECIES ÍCTICAS DE BAJO VALOR COMERCIAL: ARENCA (Triportheus magdalenae) Y CHANGO (Cyrtocharax magdalenae), EN LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DE UNA DIETA A PARTIR DE LA TARUYA Eichornia crassipes PARA PORCINOS CRUCE LANDRACE-PIETRAN EN LA ETAPA DE LEVANTE, EN EL MUNICIPIO DE AGUACHICA",
+   "anio": "2010",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTANDARIZACION DE UNA PASTA ESTABILIZADA TIPO SURIMI A PARTIR DE LA ESPECIE ICTICA MONCHOLO (Hoplias malabaricus) PARA LA ELABORACION DE PRODUCTOS CARNICOS",
+   "anio": "2010",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO, CONSTRUCCIÓN Y PUESTA EN MARCHA DE UNA TORRE DE ENFRIAMIENTO A ESCALA PILOTO PARA EL LABORATORIO DE QUÍMICA DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA.",
+   "anio": "2010",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "5 ENCUENTRO DEPARTAMENTAL DE SEMILLEROS DE INVESTIGACION",
+   "anio": "2008",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I SEMINARIO DE AGROINDUSTRIA Y DESARROLLO SOSTENIBLE",
+   "anio": "2007",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMER SIMPOSIO NACIONAL DE ECOLOGÍA Y SOCIEDAD",
+   "anio": "1999",
+   "medio": "Santa Marta · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEGUNDA SEMANA NACIONAL ALIMENTARIA",
+   "anio": "1999",
+   "medio": "Cartagena de Indias · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CONGRESO BINACIONAL DE CIENCIA Y TECNOLOGIA DE ALIMENTOS",
+   "anio": "1999",
+   "medio": "Carupano · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

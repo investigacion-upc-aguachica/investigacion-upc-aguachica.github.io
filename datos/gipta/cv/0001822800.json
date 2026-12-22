@@ -1,0 +1,125 @@
+{
+ "nombre": [
+  "Jonathan Jose Guerrero Quintero"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN",
+   "institucion": "CORPORACIÓN UNIVERSITARIA IBEROAMERICANA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2010"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+  "I Jornada de Internacionalización: Un universo de Oportunidades,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
+  "POR SU CAPACIDAD DE ENTREGA, DEDICACIÓN Y FORTALECIMIENTO DEL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2017"
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Bioplásticos a base de almidón de yuca para aplicaciones en el embolsado del cultivo de plátano",
+   "anio": "2026",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional de Investigación e Innovación en Ingeniería, Ciencia y Tecnología de Alimentos – IICTA-2026"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación De Las Propiedades Fisicoquímicas Y Sensoriales De Una Salchicha Tipo Frankfurt Elaborada Con Carne De Conejo New Zealand En Aguachica, Cesar",
+   "anio": "2026",
+   "medio": "@Limentech Ciencia y Tecnología Alimentaria",
+   "autores": "Jonathan Jose Guerrero Quintero, Orlando Bautista Arenas, Maira Fernanda Rodriguez Ospina",
+   "doi": "10.24054/limentech.v24i1.4508",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APROVECHAMIENTO DE LA ARVEJA PARA LA ELABORACIÓN DE UNA BEBIDA SEMEJANTE AL CAFÉ",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Nacional de Semilleros “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DE LA TEORÍA A LA PRÁCTICA: EXPLORANDO EL POTENCIAL DE LA MOSCA SOLDADO NEGRA EN LA GESTIÓN DE RESIDUOS ORGÁNICOS",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Nacional de Semilleros “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación Nutricional Y Productiva De La Batata (Ipomoea Batatas) En Alimentación Porcina: Revisión Sistemática",
+   "anio": "2025",
+   "medio": "@Limentech",
+   "autores": "Jonathan Jose Guerrero Quintero, Isaac Dodino Duarte, Ramon Yesid Reyes Canizares, Ingris Yohana Hernandez Martinez",
+   "doi": "10.24054/limentech.v23i2.4415",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL ACODO AÉREO PARA LA PROPAGACIÓN DE ESPECIES VEGETALES DIFÍCILES Y SU IMPACTO EN LA AGRICULTURA SOSTENIBLE",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OPTIMIZACIÓN DE MOLDEO PARA PRODUCCIÓN DE QUESILLO",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingenierías y I Jornada de Investigación: Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "IMPACTO DEL PROGRAMA INGENIERÍA AGROINDUSTRIAL DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA EN LA ACADEMIA Y EL DESEMPEÑO PROFESIONAL",
+   "anio": "2024",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Jonathan Jose Guerrero Quintero, Jacqueline Chavez Galvis, Lauren Yinett Gomez Quintero, Catherine Rodriguez Mogollon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "implementación de un programa de capacitación técnica agroindustrial con enfoque al sector lácteo, para mujeres cabeza de hogar, victimas de la violencia a través del desplazamiento forzado en la zona rural del municipio de Pelaya Cesar",
+   "anio": "2015",
+   "medio": "Ingeniería Agroindustrial",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

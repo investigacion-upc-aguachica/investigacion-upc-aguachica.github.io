@@ -1,0 +1,447 @@
+{
+ "nombre": [
+  "Belkis Xiomara Díaz Basto"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?view_op=list_works&hl=es&user=_k78MiIAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.linkedin.com/in/belkys-xiomara-diaz-basto-44968172",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-1183-6957",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "CIENCIA Y TECNOLOGÌA DE ALIMENTOS",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN GERENCIA DE LA SEGURIDAD, SALUD EN EL TRABAJO",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "docencia en practicas universitarias",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "MICROBIOLOGIA DE ALIMENTOS",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "1996"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUATION OF THE EFFECT OF A BIOFILTER TO DEGRADE WATER POLLUTANT AMMONIA IN REFRIGERATION EQUIPMENT IN THE FOOD INDUSTRY",
+   "anio": "2025",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REVIEW OF THE POTENTIAL FOR OBTAINING BIOHYDROGEN FROM OXYGENIC PHOTOSYNTHETIC BACTERIA",
+   "anio": "2025",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effects of Microwave Electromagnetic Radiation on Milk Microbiology and Physicochemical Properties",
+   "anio": "2025",
+   "medio": "Revista Eia",
+   "autores": "Belkis Xiomara Diaz Basto, Maria Camila Amaya Badillo, Isaac Dodino Duarte, Jacqueline Chavez Galvis, Erick Mauricio Lopez Diaz",
+   "doi": "10.24050/rei.v22i43.1867",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Implementación efectiva de Buenas Prácticas para la inlcuidad de productos lácteos en Tamalamenque, Cesar.",
+   "anio": "2025",
+   "medio": "@Limentech",
+   "autores": "Belkis Xiomara Diaz Basto, Isaac Dodino Duarte, Jacqueline Chavez Galvis, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.24054/limentech.v23i2.4488",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "DIPLOMADO DE INOCUIDAD ALIMENTARIAS: Módulo III: HACCP (ANÁLISIS DE PUNTOS CRÍTICOS DE CONTROL)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Belkis Xiomara Diaz Basto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTOS DE LA RADIACIÓN ELECTROMAGNÉTICA DE MICROONDAS SOBRE LA MICROBIOLOGÍA Y LAS PROPIEDADES FISICOQUÍMICAS DE LA LECHE",
+   "anio": "2024",
+   "medio": "Sao Joao de Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10° CONGRESO INTERNACIONAL DE INGENIERIA AGROINDUSTRIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluation of Attalea butyracea almond and Musa paradisiaca flour combined with the supplement for human nutrition",
+   "anio": "2024",
+   "medio": "Sao Joao de Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10° CONGRESO INTERNACIONAL DE INGENIERIA AGROINDUSTRIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REVISIÓN DEL POTENCIAL DE OBTENCIÓN DE BIOHIDRÓGENO APARTIR DE LAS BACTERIAS FOTOSINTÉTICAS OXIGÉNICAS",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Effects of microwave electromagnetic radiation on milk microbiology.",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "10° CONGRESO INTERNACIONAL DE INGENIERIA AGROINDUSTRIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTOS DE LA RADIACIÓN ELECTROMAGNÉTICA DE MICROONDAS SOBRE LA MICROBIOLOGÍA DE LA LECHE.",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "10° CONGRESO INTERNACIONAL DE INGENIERIA AGROINDUSTRIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL EFECTO DE UN BIOFILTRO PARA DEGRADAR AMONIACO CONTAMINANTE DE AGUAS EN EQUIPOS DE REFRIGERACIÓN EN LA INDUSTRIA ALIMENTARIA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EVALUACION DE PRESENCIA DE Aspergillus spp. EN PIENSOS PARA GANADO EN EPOCA DE SEQUIA EN AGUACHICA-COLOMBIA",
+   "anio": "2024",
+   "medio": "@Limentech",
+   "autores": "Belkis Xiomara Diaz Basto, Isaac Dodino Duarte, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "DIPLOMADO DE INOCUIDAD ALIMENTARIAS: Módulo III: HACCP (ANÁLISIS DE PUNTOS CRÍTICOS DE CONTROL)",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Belkis Xiomara Diaz Basto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACION DE LA PRESENCIA DE Staphylococcus COAGULASA POSITIVA EN QUESO COSTEÑO ARTESANAL EN AGUACHICA , CESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO NACIONAL DE SEMILLEROS Y JOVENES INVESTIGADORES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE LA VIABILIDAD DE LA APLICACION DE BFO COMO PRODUCTORAS DE OXÍGENO EN LA PRODUCCION DE TILAPIA ROJA (Oreochromis mossambicus",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO NACIONAL DE SEMILLEROS Y JOVENES INVESTIGADORES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CULTURA PREVENTIVA CONSCIENTE EN SEGURIDAD Y SALUD EN EL TRABAJO, PARA EQUIPOS DE ALTO DESEMPEÑO",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIX JORNADA AGROINDUSTRIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INDICADORES DE CALIDAD EN CIENCIA, TECNOLOGIA E INNOVACION EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACION DE INGENIERIAS LA INTELIGENCIA ARTIFICIAL EN LA EDUCACION SUPERIOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“DETERMINAR LA PRESENCIA PRESUNTIVA DEL GÉNERO Aspergillus EN LOS DIFERENTES PIENSOS USADOS EN GANADERÍA LECHERA”",
+   "anio": "2023",
+   "medio": "Popayán · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMER CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACION DE LA PRESENCIA DE Aspergillus spp. EN PIENSOS PARA GANADO EN EPOCA DE DE SEQUIA AGUACHICA- COLOMBIA",
+   "anio": "2023",
+   "medio": "Cúcuta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO DE SEMILLEROS DE INVESTIGACIÓN DE INGENIERIA DE ALIMENTOS Y AFINES"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Apoyo en la preparación para la auditoría externa al Sistema de Gestión Ambiental bajo los lineamientos de la norma NTC/ ISO 14001:2015, en la empresa Freskaleche S.A.S planta Aguachica, Cesar.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ELABORACIÓN DE UN BIODIGESTOR A BASE DE RESIDUOS DE CULTIVO DE YUCA (Manihot esculenta) EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PREPARACIÓN PARA AUDITORÍA EXTERNA AL SISTEMA GESTIÓN AMBIENTAL, EN UNA EMPRESA LÁCTEA UBICADA EN AGUACHICA, CESAR.",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS Y TECNOLOGIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ELABORACIÓN DE UN BIODIGESTOR A BASE DE RESIDUOS DE CULTIVO DE YUCA (Manihot esculenta) EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS Y TECNOLOGIAS"
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MODULO SISTEMAS DE GESTION DE LA INOCUIDAD",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Belkis Xiomara Diaz Basto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO Y ACOMPAÑAMIENTO TÉCNICO EN LA REVISIÓN, EVALUACIÓN, AJUSTE Y/O MODIFICACIÓN DEL SGA, SEGÚN LA NORMA ISO 14001:2015 DE UNA EMPRESA LÁCTEA.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ELABORACIÓN DE UN BIODIGESTOR A BASE DE RESIDUOS DE CULTIVO YUCA (Manihot esculenta) EN EL MUNICIPIO DE AGUACHICA,CESAR",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACION DE ACEITE ESENCIAL DE HIERBABUENA (Mentha spicata l) sobre Salmonella spp",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BACTERIAS FOTOSINTETICAS OXIGENICAS: PROCESOS QUE REALIZAN Y COMO CONTRIBUYEN A LA SOSTENIBILIDAD DEL PLANETA TIERRA",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Simposio de Innovación e Investigación Aplicada del Centro Agroempresarial SENA Regional Cesar",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACION DEL EFECTO DE LAS BACTERIAS FOTOSINTETICAS OXIGENICAS REDUCTORES DE CONTAMINACION APLICADAS A AGUAS RESIDUALES DE LA INDUSTRIA LACTEA",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMER ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "COMPARISON OF IMMUNOASSAY AND HIGH PERFORMANCE LIQUID CHROMATOGRAPHY METHODS FOR DETERMINING AFLATOXIN M1 IN RAW MILK.",
+   "anio": "2018",
+   "medio": "ADVANCE JOURNAL OF FOOD SCIENCE AND TECHNOLOGY",
+   "autores": "Belkis Xiomara Diaz Basto, Liliana Rojas Contreras, Isaac Dodino Duarte",
+   "doi": "10.19026/16.5973",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "SISTEMAS INTEGRADOS APLICADOS A LA CALIDAD",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Belkis Xiomara Diaz Basto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CUANTIFICACIÓN DE AFLATOXINA M1 EN LECHE CRUDA Y LECHE UAT COMERCIALIZADA EN AGUACHICA - CESAR, COLOMBIA",
+   "anio": "2017",
+   "medio": "Lima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX CONGRESO LATINOAMERICANO DE MICOLOGÍA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "COMPARACION DE LOS METODOS DE INUNO ENSAYO Y CROMATOGRFIA LIQUIDA (HPLC) PARA DETERMINAR AFLATOXINAS",
+   "anio": "2017",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V SIMPOSIO INTERNACIONAL AGROALIMENTARIO 2017"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación de los programas de control de plagas y abastecimiento de agua potable para el mejoramiento de las condiciones sanitarias de la empresa carnes frías lomdeli",
+   "anio": "2016",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Efecto bactericida de un gel formulado con aceite esencial de cascara de naranja (Citrus sinensis)",
+   "anio": "2015",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Actualización de los procedimientos operativos estandarizados de saneamiento en la empresa Carnisabor del Cesar.",
+   "anio": "2014",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluacion del efecto bactericida del aceite esencial de hierba buena (Mentha Spicata L) sobre Salmonella spp. en carne de hamburguesa",
+   "anio": "2014",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Calidad microbiologica del queso fresco artesanal tipo costeño comercialziado en el municipio de Aguachica, Cesar.",
+   "anio": "2013",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Belkis Xiomara Diaz Basto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementacion de un sistema de analisis de riesgos y puntos criticos de control ( HACCP) en linea de produccion de salchichon en la empresa carnes frias LA MEJOR. Aguachica- Cesar",
+   "anio": "2012",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "desarrollo de un estudio que conlleve a la obtencion de etanol a partir del lactosuero generado de la industria lactea en el municipio de aguachica cesar.",
+   "anio": "2011",
+   "medio": "Ingenieria Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Rediseño en etapa de moldeo para la elaboracion de quesillo en la planta Freskaleche ubicada en la ciudad de Aguachica, Cesar",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Elaboracion e implementacion del manual de Buenas practicas de manufactura en la planta procesadora de carnes frias la mejor, ubicada en el municipio de Aguachica, Cesar.",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

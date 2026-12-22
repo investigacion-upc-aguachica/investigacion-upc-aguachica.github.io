@@ -1,0 +1,476 @@
+{
+ "nombre": [
+  "Isaac Dodino Duarte"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN CIENCIAS DE LA EDUCACIÓN",
+   "institucion": "Universidad de Cuauhtemoc",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN INGENIERIA QUIMICA",
+   "institucion": "UNIVERSIDAD DE LOS ANDES",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN INCLUSIVA E INTERCULTURAL",
+   "institucion": "UNIVERSIDAD EL BOSQUE",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2015"
+  }
+ ],
+ "lineas": [
+  "Polímeros Biodegradables",
+  "Caracterización de Biopolímeros",
+  "Análisis térmico de Biopolímeros"
+ ],
+ "reconocimientos": [
+  "Ganador del concurso de matemáticas \"el señor Pitágoras\",UNIVERSIDAD POPULAR DEL CESAR - Marzo de 2013",
+  "Exoneración de matrícula financiera por mejor promedio académico del departamento de Ingeniería Agroindustrial,UNIVERSIDAD POPULAR DEL CESAR - Febrero de 2014",
+  "Exoneración de matrícula financiera por mejor promedio académico del departamento de Ingeniería Agroindustrial,UNIVERSIDAD POPULAR DEL CESAR - Agosto de 2014"
+ ],
+ "productos": [
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Estrategias y retos en la educación inclusiva en matemáticas: una revisión sistemática de literatura",
+   "anio": "2026",
+   "medio": "NORIA INVESTIGACIÓN EDUCATIVA",
+   "autores": "Isaac Dodino Duarte, Maria Camila Amaya Badillo, Kenia Karolina Latorre Canizares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto del ácido indolbutírico como bioestimulante en el desarrollo radicular del maíz mediante películas de almidón plastificado con urea",
+   "anio": "2025",
+   "medio": "Aguachica · Asistente , Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la influencia de diferentes métodos de cocción de la carambola (averrhoa carambola l.) en las propiedades fisicoquímicas de un vino artesanal",
+   "anio": "2025",
+   "medio": "Aguachica · Asistente , Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effects of Microwave Electromagnetic Radiation on Milk Microbiology and Physicochemical Properties",
+   "anio": "2025",
+   "medio": "Revista Eia",
+   "autores": "Isaac Dodino Duarte, Belkis Xiomara Diaz Basto, Jacqueline Chavez Galvis",
+   "doi": "10.24050/reia.v22i44.1867",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación Nutricional Y Productiva De La Batata (Ipomoea Batatas) En Alimentación Porcina: Revisión Sistemática",
+   "anio": "2025",
+   "medio": "@Limentech",
+   "autores": "Isaac Dodino Duarte, Ingris Yohana Hernandez Martinez, Jonathan Jose Guerrero Quintero, Ramon Yesid Reyes Canizares",
+   "doi": "10.24054/limentech.v23i2.4415",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Implementación Efectiva De Buenas Prácticas Para La Inocuidad De Productos Lácteos En Tamalameque, Cesar",
+   "anio": "2025",
+   "medio": "@Limentech",
+   "autores": "Isaac Dodino Duarte, Belkis Xiomara Diaz Basto, Jacqueline Chavez Galvis, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.24054/limentech.v23i2.4488",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluation of Lemna minor (Duckweed) as an Alternative Feed for Juvenile Colossoma macropomum (Black Pacu) During the Rearing Stage",
+   "anio": "2025",
+   "medio": "Advances in Sciences Behind Food, Energy, and Innovation",
+   "autores": "Isaac Dodino Duarte, Rodrigo Rene Cuello Marin, Miguel Angel Bello Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Estrategias pedagógicas para la conservación de árboles nativos en el Centro Educativo Norean: una propuesta de educación ambiental",
+   "anio": "2025",
+   "medio": "Ciencia latina",
+   "autores": "Isaac Dodino Duarte, Maritza Hernandez Murcia, Diana Cecilia Tovar Rua, Luis Alfonso Vargas Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluation of Lemna minor (duckweed) as an alternative feed for juvenile Colossoma macropomum (black pacu) during the rearing stage",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10º Congresso Internacional de Engenharia Agroindustrial - CIIA - Brasil"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluation of Attalea butyracea almond and Musa paradisiaca flour combined with the supplement for human nutrition.",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10º Congresso Internacional de Engenharia Agroindustrial - CIIA - Brasil"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementation strategies of good manufacturing practices and safety of dairy products in Tamalameque, Cesar",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10º Congresso Internacional de Engenharia Agroindustrial - CIIA - Brasil"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Effects of microwave electromagnetic radiation on milk microbiology and physicochemical properties",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10º Congresso Internacional de Engenharia Agroindustrial - CIIA - Brasil"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EVALUACIÓN DE PRESENCIA DE Aspergillus spp EN PIENSOS PARA GANADO EN ÉPOCA DE SEQUÍA EN AGUACHICA - COLOMBIA",
+   "anio": "2024",
+   "medio": "@Limentech Ciencia y Tecnología Alimentaria",
+   "autores": "Isaac Dodino Duarte, Belkis Xiomara Diaz Basto, Jacqueline Chavez Galvis",
+   "doi": "10.24054/limentech.v22i1.2873",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Development of biodegradable plastic films from cassava starch",
+   "anio": "2024",
+   "medio": "DYNA",
+   "autores": "Isaac Dodino Duarte, Ricardo Andres Garcia Leon, Leonardo Andres Quiroz Ortega, Jose Carlos Arias Benitez",
+   "doi": "10.15446/dyna.v91n233.112073",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Efecto de la aplicación foliar de biol de estiércol bovino en el cultivo de maíz híbrido",
+   "anio": "2024",
+   "medio": "Acta Agrono´mica",
+   "autores": "Isaac Dodino Duarte, Belkis Xiomara Diaz Basto, Jhon Fredy Oviedo Angarita",
+   "doi": "10.15446/acag.v72n4.112623",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DETERMINAR LA PRESENCIA PRESUNTIVA DEL GÉNERO Aspergillus EN LOS DIFERENTES PIENSOS USADOS EN GANADERÍA LECHERA",
+   "anio": "2023",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE PELÍCULAS PLÁSTICAS BIODEGRADABLES A BASE DE ALMIDÓN DE YUCA SENSIBLES A CAMBIOS DE PH",
+   "anio": "2023",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA PRESENCIA DE Aspergillus spp EN PIENSOS PARA GANADO EN ÉPOCA DE SEQUÍA AGUACHICA-COLOMBIA",
+   "anio": "2023",
+   "medio": "Cúcuta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO DE SEMILLEROS DE INVESTIGACIÓN DE INGENIERIA DEALIMENTOS Y AFINES"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE PELÍCULAS PLÁSTICAS BIODEGRADABLES A PARTIR DE UNA MEZCLA TERNARIA ENTRE ALMIDÓN DE YUCA (Manihot esculenta), GLICEROL Y QUITOSANO",
+   "anio": "2022",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UN BIOPLASTICO A PARTIR DEL ALMIDÓN DE YUCA (Manihot esculenta) CON POTENCIAL APLICACIÓN EN EMBOLSADO DE PLATANO (Musa paradisiaca) EN GAMARRA – CESAR",
+   "anio": "2022",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE PELÍCULAS PLÁSTICAS BIODEGRADABLES A BASE DE ALMIDÓN DE YUCA (Manihot esculenta) SENSIBLES A CAMBIOS DE PH",
+   "anio": "2022",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE ALTERNATIVAS DE MATERIAL BIODEGRADABLE A BASE DE ALMIDON PARA BOLSA DE POLIETILENO UTILIZADA EN LA RECOLECCIÓN DE EXCREMENTO DE MASCOTAS",
+   "anio": "2022",
+   "medio": "Maestría En Diseño de Procesos y Productos · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTANDARIZACIÓN DE LOS PROCESOS DE PALMISTE, EXTRACCIÓN DE ACEITE CRUDO DE PALMISTE Y TORTA DE PALMISTE EN LA PLANTA EXTRACTORA LA GLORIA S.A.S.",
+   "anio": "2022",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTOS DEL QUITOSANO Y LA PLASTIFICACIÓN CON UREA Y GLICERON EN PELÍCULAS DE ALMIDÓN DE YUCA",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE PELÍCULAS PLÁSTICAS BIODEGRADABLES A PARTIR DE UNA MEZCLA TERNARIA ENTRE ALMIDÓN DE YUCA (Manihot esculenta crantz,), GLICEROL Y QUITOSANO",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacioanl de Semilleros y Jóven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN BIOPLÁSTICO A PARTIR DE ALMIDÓN DE YUCA (Manihot esculenta) POTENCIALMENTE APLICABLE A CULTIVOS DE PLÁTANO.",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacioanl de Semilleros y Jóven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO TEÓRICO Y EXPERIMENTAL DE LA TRANSFERENCIA DE CALOR EN UN SISTEMA ACOLCHADO-SUELO",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL VIRTUAL DE INVESTIGADORES 2021"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTUDIO TEÓRICO Y EXPERIMENTAL DE LA TRANSFERENCIA DE CALOR EN UN SISTEMA ACOLCHADO-SUELO",
+   "anio": "2021",
+   "medio": "“COMUNICACIÓN DE LA CIENCIA EN LA ERA DIGITAL”",
+   "autores": "Isaac Dodino Duarte, Yina Paola Ortega Santiago, Lizeth Tairina Trujillo Daza, Dagoberto Lozano Rivera, Carlos Alberto Aguilar Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Innovación organizacional para el desarrollo endógeno de los cultivos de caña forrajera en el departamento del Cesar",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Isaac Dodino Duarte, Yina Paola Ortega Santiago, Fabian Armando Barbosa Paez, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DILEMAS ÉTICOS EN LA ADMINISTRACIÓN PÚBLICA: UN RETO DE CONCIENCIA CIUDADANA",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO SOBRE LA OBTENCIÓN DE BIODIESEL A PARTIR DE ACEITES RECICLADOS DE LOS PUESTOS INFORMALES DE COMIDAS RÁPIDAS EN EL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGADORES 2020 CIENCIA + TECNOLOGIA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PLANIFICACIÓN AMBIENTAL: UNA PERSPECTIVA MODERNA DESDE SUS PRINCIPIOS ORIENTADORES",
+   "anio": "2020",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL DE INNOVACIÓN Y GESTIÓN DE POLÍTICAS PÚBLICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MEDIDAS DE CONTROL EN LA GESTIÓN AMBIENTAL",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGADORES 2020 CIENCIA + TECNOLOGIA EN RED"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Objetos virtuales de Aprendizaje",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "CONTROL MEASURES IN ENVIRONMENTAL MANAGEMENT",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Isaac Dodino Duarte, Yina Paola Ortega Santiago, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ESTUDIO SOBRE LA OBTENCIÓN DE BIODIESEL A PARTIR DE ACEITES RECICLADOS DE LOS PUESTOS INFORMALES DE COMIDAS RÁPIDAS EN EL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Isaac Dodino Duarte, Yina Paola Ortega Santiago, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Objetos virtuales de Aprendizaje \"OVAS\" - Diseño de Experimentos",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Oportunidades derivadas de la sustentabilidad de los plásticos en Colombia",
+   "anio": "2019",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA LENTEJA DE AGUA Lemna minor COMO ALIMENTO ALTERNATIVO PARA ALEVINOS DE CACHAMA NEGRA Colossoma macropomum EN LA ETAPA DE LEVANTE",
+   "anio": "2018",
+   "medio": "Ingenieria Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AGRICULTURA E INGENIERÍA CULTIVANDO FUTURO",
+   "anio": "2018",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comparison of Immunoassay and High Performance Liquid Chromatography Methods for Determining Aflatoxin M1 in Raw Milk",
+   "anio": "2018",
+   "medio": "ADVANCE JOURNAL OF FOOD SCIENCE AND TECHNOLOGY",
+   "autores": "Belkis Xiomara Diaz Basto, Liliana Rojas Contreras, Isaac Dodino Duarte",
+   "doi": "10.19026/ajfst.16.5973",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE PELÍCULAS BIODEGRADABLES A BASE DE ALMIDÓN CON POTENCIAL APLICACIÓN COMO ACOLCHADO: EFECTOS DE LA ADICIÓN DE QUITOSANO Y LA PLASTIFICACIÓN CON UREA",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ELABORACIÓN DE LA DOCUMENTACIÓN DE LA ISO 9001:2008 PARA EL PROCESO DE ALIMENTACIÓN EN EL CENTRO DE DESARROLLO INFANTIL “HOGAR MÚLTIPLE MUNDO INFANTIL” DE AGUACHICA CESAR.",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XVII ENCUENTRO NACIONAL Y XI INTERNACIONAL de Semilleros de Investigación REDCOLSI",
+   "anio": "2014",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XI encuentro departamental de semilleros de investigación y jóvenes emprendedores",
+   "anio": "2014",
+   "medio": "La Paz · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XVI ENCUENTRO NACIONAL Y X INTERNACIONAL de Semilleros de Investigación REDCOLSI",
+   "anio": "2013",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X encuentro departamental de semilleros de investigación y jóvenes emprendedores",
+   "anio": "2013",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+
