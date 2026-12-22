@@ -1,0 +1,386 @@
+{
+ "nombre": ["Jose Julian Ariza Moreno"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0002-0530-472X",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN FINANZAS",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "FINANZAS CORPORATIVAS",
+   "institucion": "Colegio De Estudios Superiores De Administracion - Cesa",
+   "anio": "2005"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA FINANCIERA",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2002"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["TRABAJO DE GRADO LAUREADO: MODELO DE ESTIMACIÓN DE PÉRDIDAS ESPERADAS BAJO UN ENFOQUE GENERALIZADO SEGÚN LA NIIF 9,UNIVERSIDAD DE SANTANDER - Agosto de 2024", "Distinción Comuneros,UNIVERSIDAD DE SANTANDER - Junio de 2022", "Tesis meritoria: Prueba de eficiencia débil del mercado de valores: una mirada a los índices Latinoamericanos,UNIVERSIDAD DE SANTANDER - Septiembre de 2023", "Tesis Laureada IMPACTO COVID-19 EN EMISORES DE VALORES DEL SECTOR REAL DE ALTA BURSATILIDAD DE LA BVC,UNIVERSIDAD DE SANTANDER - Diciembre de 2023", "Proyecto de Grado Laureado - Tesis de Maestría \"Diseño, desarrollo y prueba de una herramienta financiera, aplicable al área financiera de las PYMES no bancarizadas en Colombia\",UNIVERSIDAD DE SANTANDER - Diciembre de 2021"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RESPONSABILIDAD SOCIAL EMPRESARIAL EN LA FORMACIÓN PARA EL EJERCICIO PRÁCTICO DEL CONTADOR PÚBLICO DE LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2025",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MÉTODO DE ESTIMACIÓN DE UN SCORE CREDITICIO BAJO UN ENFOQUE NIIF 9",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CASO DE ESTUDIO DE UN MODELO DE VALORACIÓN DE PERDIDAS ESPERADAS BAJO UN MÉTODO SIMPLE NO GENERALIZADO",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4TO ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR \"LA PROYECCIÓN SOCIAL Y LA INVESTIGACIÓN FORMATIVA COMO PUENTE ENTRE LA ACADEMIA Y LA INDUSTRIA EN LA ERA DE LA TRANSFORMACIÓN DIGITAL\""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Analysis of the distribution and variability of the subprime effect on high-risk assets",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "IMPLEMENTACIÓN MODELO SIMPLE DE ESTIMACIÓN DE PERDIDA ESPERADA PARA LA EVALUACIÓN DE UNA CARTERA COMERCIAL",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "VALORACIÓN DE UN SCORE CREDITICIO BAJO UN MODELO GENERAL DE DETERIORO SEGÚN LA NIIF 9",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Prueba d e Eficiencia Débil del Mercado de Valores: Una Mirada a los Índices Latinoamericanos",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "LA PRUEBA DEL 10",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MODELO DE ESTIMACIÓN DE PÉRDIDAS ESPERADAS BAJO UN ENFOQUE GENERALIZADO SEGÚN LA NIIF 9",
+   "anio": "2024",
+   "medio": "Administracion Financiera · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis Económico a los talleres técnico mecánicos de motocicletas de acuerdo al servicio que prestan en la ciudad de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Contaduría Pública · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Impacto COVID-19 en Emisores de Valores del Sector Real de Alta Bursatilidad de la BVC",
+   "anio": "2023",
+   "medio": "Maestría En Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "METODOLOGÍA DE ESTIMACIÓN DE SCORE CREDITICIO A LA CARTERA DE UN CONJUNTO RESIDENCIAL EN PIEDECUESTA – SANTANDER",
+   "anio": "2023",
+   "medio": "Administracion Financiera · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PRUEBA DE EFICIENCIA DÉBIL DEL MERCADO DE VALORES: UNA MIRADA A LOS INDICES LATINOAMERICANOS",
+   "anio": "2023",
+   "medio": "Maestría En Administración de Empresas - Mba · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de costos en La empresa La Fazenda durante el año 2022 y lo corrido del 2023",
+   "anio": "2023",
+   "medio": "Administración Financiera · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "CONSULTORÍA CIENTÍFICO TECNOLÓGICA EN LA EVALUACIÓN DE LOS RIESGOS EN LOS INSTRUMENTOS DERIVADOS EMPLEADOS POR LA ENTIDAD CREACIONES MELLIZ LTDA CON LAS DIFERENTES ENTIDADES FINANCIERAS O MEDIOS EMPLEADOS PARA EL USO DEL MERCADO OTC.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE SEGUIMIENTO DE ESTRATEGIAS PARA LA VALORACIÓN DE LA PROPIEDA PLANTA Y EQUIPO DE LA ENTIDAD CREACIONES MELLIZ LTDA, ESTIMADO AL VALOR NETO DE REALIZACIÓN",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "VALORACIÓN DE INSTRUMENTOS FINANCIEROS, los movimientos de los precios de los activos financieros y las técnicas para evaluar el mercado local o internacional",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "RESTRUCTURACIÓN DE PASIVOS FINANCIEROS BAJO NIIF EN CONDICIONES DE CRISIS",
+   "anio": "2023",
+   "medio": "Revista Aglala",
+   "autores": "Jose Julian Ariza Moreno, Mario Andres Pena Duarte",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Soluciones financieras para la generación de valor que contribuyan al fortalecimiento empresarial y",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Soluciones financieras para la generación de valor que contribuyan al fortalecimiento empresarial",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPACTO DE LA DEVALUACIÓN EN LA CONTABILIDAD COBERTURA DE EMPRESAS UBICADAS EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Contaduría Pública · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Creación de un sistema de direccionamiento estratégico para la Ferretería Quintero en el Municipio de Aguachica-Cesar",
+   "anio": "2022",
+   "medio": "Administracion Financiera",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RESTRUCTURACIÓN DE PASIVOS FINANCIEROS BAJO NIIF EN CONDICIONES DE CRISIS",
+   "anio": "2022",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE UNIVERSIDAD POPULAR DEL CESAR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS - CACE",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE RECONOCIMIENTO DE CRASH FINANCIEROS EN INSTRUMENTOS DE RENTA VARIABLE",
+   "anio": "2022",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE UNIVERSIDAD POPULAR DEL CESAR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño, Desarrollo y Prueba de una Herramienta Financiera, Aplicable al Área Financiera de las Pymes no Bancarizadas en Colombia.(Colombia)",
+   "anio": "2021",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional de Investigación, X Encuentro de investigadores, VII Encuentro de semilleros de investigación de la Red de Investigadores de ASCOLFA Capitulo Oriente RED RIACO"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "INNOVACIÓN EN EL PROCEDIMIENTO (PROCESOS) Y SERVICIOS A LA EVALUACIÓN DE LOS RIESGOS EN LOS INSTRUMENTOS DERIVADOS QUE UTILIZA LA EMPRESA CON LAS DIFERENTES ENTIDADES FINANCIERAS O MEDIOS EMPLEADOS PARA EL USO DEL MERCADO OTC",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APLICACIÓN DE LAS OPCIONES FINANCIERAS AL RIESGO CLIMÁTICO EN LA PRODUCCIÓN Y COMERCIALIZACIÓN DE ARROZ EN EL DEPARTAMENTO DEL META",
+   "anio": "2020",
+   "medio": "Contaduría Pública · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de un caso de estudio en Colombia en instrumentos derivados OTC mediante la contabilidad de cobertura",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL VIRTUAL DE INVESTIGADORES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Negociación, proyección, reconocimiento, medición y presentación de contratos forward en el sector Empresarial en condiciones normales de incertidumbre aplicados a la NIIF 9",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Análisis de un caso de estudio en Colombia en instrumentos derivados OTC mediante la contabilidad de cobertura",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ANÁLISIS DE UN CASO DE ESTUDIO EN COLOMBIA EN INSTRUMENTOS DERIVADOS OTC MEDIANTE LA CONTABILIDAD DE COBERTURA",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño, desarrollo y prueba de una herramienta tecnológica fintech, aplicable al área financiera de las pymes no bancarizadas en Colombia.",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA PEDAGOGICA PARA OPERACIONES DE DERIVADOS BAJO EL MARCO NORMATIVO CONTABLE INTERNACIONAL DE LAS PYMES EN BUCARAMANGA",
+   "anio": "2019",
+   "medio": "Administración Financiera · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DEVALUATION, CRISIS OR ARE WE FACING THE BIGGEST BUBBLE IN HISTORY?",
+   "anio": "2018",
+   "medio": "Aguachica · Compilador de memorias , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Temas transversales de las ciencias administrativas, contables y económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DEVALUACIÓN, CRISIS O ¿NOS ENFRENTAMOS A LA BURBUJA MÁS GRANDE DE LA HISTORIA?",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "1ER ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONOMICAS"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DEVALUACIÓN, CRISIS O ¿NOS ENFRENTAMOS A LA BURBUJA MÁS GRANDE DE LA HISTORIA?",
+   "anio": "2018",
+   "medio": "Temas transversales de las ciencias administrativas, contables y económicas",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación del potencial biofertilizante y viabilidad financiera de consorcios microbianos para el cultivo de Moringa y Sacha inchi en condiciones controladas",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SIMULADOR DE TES TASA FIJA, TES TRM, TES UVR, TES IPC",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Jose Julian Ariza Moreno",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

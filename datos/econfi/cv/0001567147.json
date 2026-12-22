@@ -1,0 +1,1013 @@
+{
+ "nombre": ["Sandra del Pilar Otalvarez Martinez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com.mx/citations?hl=es&view_op=list_works&gmla=AOAOcb34vwk8jp5nPp12jA32jJSsOsZY8BQj2xU7B7A0RCK3oeZqyOvc-ouN8Brakisi0tGW-nksrYUPAWS4Cypv2iHGABCUlbq_NBJ6wwiZdf1NizAxIRia&user=sOEAzEoAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://independent.academia.edu/sotalvarez",
+   "red": "Academia.edu"
+  },
+  {
+   "url": "https://www.linkedin.com/in/sandra-del-pilar-otalvarez-martinez-102435129/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-0626-5336",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "FORMACIÓN EN DIVERSIDAD",
+   "institucion": "Universidad De Manizales - Umanizales",
+   "anio": "2026"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Magister en Administración Pública",
+   "institucion": "Escuela Superior de Administración Pública - ESAP",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION PUBLICA TERRITORIAL",
+   "institucion": "Escuela Superior De Administración Pública",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "LAS RAICES AFROCUBANAS: SIGNIFICACION EN LA FORMACION INCLUSIVA",
+   "institucion": "Centro De Estudios Para El Perfeccionamiento De La Educación Superior Unive",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Técnico - nivel medio",
+   "titulo": "Técnico en Producción Pecuaria",
+   "institucion": "Servicio Nacional de Aprendizaje Sena Sede Mosquera",
+   "anio": "1998"
+  }
+ ],
+ "lineas": ["Humanidades", "ECONOMIA Y ADMINISTRACIÓN", "EDUCACIÓN Y CULTURA"],
+ "reconocimientos": ["MAGNA CUM LAUDE TESIS DOCTORAL LAS IDENTIDADES CULTURALES DE LAS COMUNIDADES NEGRAS DE GAMARRA CESAR,FACULTAD DE CIENCIAS SOCIALES Y HUMANAS - Junio de 2026", "PONENCIA TITULADA MODOS DE PRODUCCIÓN DE LA REGIÓN VALLE MAGDALENA MEDIO,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2022", "Reconocimiento al esfuerzo diplomado en gestión y desarrollo de la tecnología,Cámara de Comercio de Valledupar - Agosto de 2023"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Entre las huellas de la memoria y los suenos de ciudad Pereira despues del terremoto del 10 de agosto de 2026",
+   "anio": "2026",
+   "medio": "Doctorado Formacion En Diversidad · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LAS IDENTIDADES CULTURALES DE LAS COMUNIDADES NEGRAS DE GAMARRA: APORTES AL DESARROLLO ECONÓMICO DE LA REGIÓN DEL MAGDALENA MEDIO EN COLOMBIA",
+   "anio": "2026",
+   "medio": "Cienfuegos · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONVENCIÓN CIENTIFICA INTERNACIONAL UNIVERSIDAD DE CIENFUEGOS -III SIMPOSIO INTERNACIONAL DE ESTUDIOS HISTÓRICOS REGIONALES, ANTROPOLÓGICOS Y SOCIORRELIGIOSOS"
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Taller de historicidad de los pueblos negros arraigados cerca a los cuerpos de agua de Aguachica y Gamarra y que practican la cultura del agua; con participación de mayoras y mayores y sus historias de vida.",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación del Sistema de Administración del Riesgo de Lavado de Activos y Financiación del Terrorismo (SARLAFT), en la empresa Servicios y Transportes Morrinson SAS, Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA ENSEÑANZA PROPIA AFRODESCENDIENTE DEL BAILE CANTAO EN EL MAGDALENA MEDIO",
+   "anio": "2025",
+   "medio": "Santa Marta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V COLOQUIO INTERNACIONAL EN EDUCACION, INTERCULTURALIDAD Y TERRITORIO. SABERES DECOLONIALES PARA UNA EDUCACIÓN TRANSFORMADORA EN EL TERRITORIO"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL ORDENAMIENTO TERRITORIAL COMO ALTERNATIVA ADMINISTRATIVA PARA EL DESARROLLO ECONÓMICO LOCAL EN EL MARCO DEL POSCONFLICTO DEL CARIBE COLOMBIANO",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IDENTIFICACIÓN DE CADENAS PRODUCTIVAS DE LOS OFICIOS TRADICIONALES DEL SUR DE BOLÍVAR Y CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "construcción e implementación de la política pública hacia la transición y visión del modelo de desarrollo en diversidad.",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I encuentro de académicos e investigadores hacia el pacto por la tierra, el agua. el territorio, el ambiente y la vida"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA GENTE DEL RIO, PROCEDENCIA EN RESISTENCIA",
+   "anio": "2025",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X CONFERENCIA LATINOAMERICANA Y CARIBEÑA DE CIENCIAS SOCIALES, HORIZONTES Y TRANSFORMACIONES PARA LA IGUALDAD, DEMOCRACIAS, RESISTENCIAS, COMUNIDADES, DERECHOS Y PAZ"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "CONSTRUCCION DE LA MEMORIA DEL AGUA DESDE EL BAILE CANTAO",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Manual de procesos para la gestión documental de la secretaría de gobierno de la alcaldía municipal de Aguachica Cesar",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño de la política de Responsabilidad Social Empresarial de la empresa Geoaseo S.A.S E.S.P.",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño del esquema de implementación del Sistema de Administración de Riesgos de Lavado de Activos SARLAFT",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Yeili Marcela Chinchilla Contreras",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Elaboración de una herramienta de marketing en línea para la empresa Seguridad A Su Alcance",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Alida Bayona Sanguino, Sandra del Pilar Otalvarez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CONSTRUCCION DE LA MEMORIA DEL AGUA DESDE EL BAILE CANTAO",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento del marco empresarial desde el enfoque de innovación estratégica y tecnológica",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "CARTOGRAFIA SOCIAL DEL CONSEJO COMUNITARIO DE LAS COMUNIDADES NEGRAS MARTIN PESCADOR CORREGIMIENTO DE PUERTO VIEJO DE GAMARRA CESAR",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Procedencia en resistencia, La Gente del Rio.",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Desinformación, Factor Determinante En Las Decisiones De La Administración Territorial Integral En Colombia",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE ECONOMÍA POPULAR Y ORGANIZACIÓN COMUNITARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Caracterización de las Mypimes enfocadas en Negocios Verdes en el municipio de Aguachica Cesar",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE ECONOMÍA POPULAR Y ORGANIZACIÓN COMUNITARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Economía En La Canasta Familiar De Los Hogares Colombianos Y Su Gran Importancia",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE ECONOMÍA POPULAR Y ORGANIZACIÓN COMUNITARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INFLUENCIA DE LAS REDES SOCIALES EN LA PROMOCIÓN DE PEQUEÑAS EMPRESAS LOCALES DEL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE ECONOMÍA POPULAR Y ORGANIZACIÓN COMUNITARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA NOCIÓN DE LA INFORMALIDAD, UN ENFOQUE PARA LA MEJORA SOCIOECONÓMICA Y LA FORMALIZACIÓN EMPRESARIAL COLOMBIANA",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La baja capacidad institucional para conservar los saberes ancestrales Afro en el Departamento del Cesar",
+   "anio": "2023",
+   "medio": "IPSA Scientia, revista científica multidisciplinaria",
+   "autores": "Sandra del Pilar Otalvarez Martinez",
+   "doi": "10.25214/27114406.1633",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "COLLECTIVE MEMORY AS AN EMANCIPATING STRATEGY FOR CULTURAL SURVIVAL OF THE BLACK COMMUNITIES OF GAMARRA CESAR",
+   "anio": "2023",
+   "medio": "ATENAS",
+   "autores": "Sandra del Pilar Otalvarez Martinez",
+   "doi": "10.22533/at.ed.5583292314086",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La noción de la informalidad: Un enfoque para la mejora socioeconómica y la formalización empresarial colombiana",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Sandra del Pilar Otalvarez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN ESTUDIO PARA LA CREACIÓN DE UNA EMPRESA PRODUCTORA DE JABÓN ARTESANAL EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LOS EFECTOS PRODUCIDOS POR EL COVID-19 EN EL SECTOR TRANSPORTE PÚBLICO TERRESTRE DE PASAJEROS EN EL MUNICIPIO DE AGUACHICA, CESAR (COLOMBIA)",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estrategias De Mercadeo Implementadas Por Los Establecimientos De Comercio Ante El Surgimiento De La Pandemia COVID-19 En Aguachica, Cesar",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio para la Creación de una Empresa de Muebles Artesanales, a Partir de Llantas Recicladas en Aguachica, Cesar",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis del funcionamiento de la oficina de control interno disciplinario de la alcaldía municipal de Aguachica, Cesar",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LAS CONSECUENCIAS DEL COVID-19, EN LA RENTABILIDAD DE LOS RESTAURANTES DEL MUNICIPIO DE AGUACHICA - CESAR",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL FUNCIONAMIENTO DE LA OFICINA DE CONTROL INTERNO DISCIPLINARIO DE LA ALCALDIA MUNICIPAL DE AGUACHICA,CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LAS CONSECUENCIAS DEL COVID-19, EN LA RENTABILIDAD DE LOS RESTAURANTES DEL MUNICIPIO DE AGUACHICA - CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Generación de confianza y aceptación al sector de los hidrocarburos en la región Valle Magdalena Medio",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Generación de confianza y aceptación al sector de los hidrocarburos en la región Valle Magdalena Medio"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODOS DE PRODUCCION DE LA REGIÓN VALLE MAGDALENA MEDIO",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Del derecho a los derechos",
+   "anio": "2022",
+   "medio": "Riohacha · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional sobre prácticas formativas de y no reconocimiento de la diversidad"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "HERENCIA OLVIDADA DE LA REBELDÍA",
+   "anio": "2022",
+   "medio": "Valledupar · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "SEMANA DE LA INTERCULTURALIDAD DEL CESAR"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA AMBIENTAL SABANAS DE CORRALES MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "CARTOGRAFIA CORREGIMIENTO LA ESTACION, PUERTO VIEJO DE GAMARRA CESAR Y VEREDAS EL CRISOL Y CORRALES EN AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA BIOMAS SABANAS DE CORRALES AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA BIOMAS CORREGIMIENTO LA ESTACION GAMARRA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA VIAL SABANAS DE CORRAL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA SOCIAL DIAGNOSTICO RURAL PARTICIPATIVO VEREDA SABANAS DE CORRALES AGUACHCIA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA ECONÓMICO LA ESTACIÓN GAMARRA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA SOCIAL CORREGIMIENTO LA ESTACIÓN GAMARRA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA PREDIAL CORREGIMIENTO LA ESTACION GAMARRA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA VIAL VEREDA EL CRISOL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA PREDIAL SABANAS DE CORRALES MUNICIPIO DE AGUACHICA",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA BIOMAS VEREDA EL CRISOL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA ECONOMICO CORREGIMIENTO LA ESTACIÓN GAMARRA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA PREDIAL VEREDA EL CRISOL AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA AMBIENTAL CORREGIMIENTO LA ESTACIÓN GAMARRA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA AMBIENTAL VEREDA EL CRISOL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA VIAL CORREGIMIENTO LA ESTACION MUNICIPIO DE GAMARRA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA ECONOMICO VEREDA EL CRISOL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Proyectos de Fortalecimiento organizativo para Consejos Comunitarios y las diferentes formas y expresiones organizativas en las áreas rurales y urbanas de las Comunidades Negras, Afrocolombianas, Raizales y Palenqueras",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Taller sobre Rescate de Costumbres tradicionales",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Taller de Formulación y gestión de proyectos a las alcaldías de Gamarra y Aguachica Cesar.",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LAS ACTIVIDADES ECONÓMICAS Y SU INFLUENCIA EN LA CALIDAD DE VIDA DE LOS HABITANTES DE LA ZONA URBANA DEL MUNICIPIO DE PELAYA CESAR",
+   "anio": "2021",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV BIENAL LATINOAMERICANA Y CARIBEÑA EN PRIMERA INFANCIA, NIÑEX Y JUVENTUD. DESIGUALDADES, DIVERSIDADES Y DESPLAZAMIENTOS",
+   "anio": "2021",
+   "medio": "Manizales · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROCEDENCIA DE LAS COMUNIDADES NEGRAS EN EL MAGDALENA",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "SEMANA DE LA INTERCULTURALIDAD DEL CESAR"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "SEMILLERO DE INVESTIGACION, PRODUCCION Y DESARROLLO ORION",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Elaboración del documento maestro para la renovación del registro calificado del programa",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "MODOS DE PRODUCCIÓN Y SU IMPACTO EN EL DESARROLLO ECONÓMICO Y COMUNITARIO DE LA REGIÓN VALLE MAGDALE",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DE ALTERNATIVAS PARA LA PROMOCIÓN Y FORTALECIENDO DE LA ACTIVIDAD ARTESANAL EN EL MUNICIPIO DE AGUACHICA",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA EMPRESA DISEÑADORA Y COMERCIALIZADORA DE CALCOMANÍAS EN FORMATOS DIGITALES “ – GRAPHICS S.A.S” – EN AGUACHICA – CESAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPACTO DEL EMPRENDIMIENTO EMPRESARIAL EN ESTUDIANTES DEL PROGRAMA DE ADMINISTRACIÓN DE EMPRESAS DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA ENTRE LOS PERIODOS 2016-2020",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MODELO DE GESTIÓN PARA ORIGINAR RECURSOS FINANCIEROS EN LAS EMPRESAS FAMILIARES DE AGUACHICA CESAR",
+   "anio": "2020",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OPTIMIZACIÓN DE VENTAS Y MANEJO DE CLIENTES MEDIANTE UN SISTEMA DE SOFTWARE DE CRM A LA EMPRESA MONTEGUEZ S.A.S BOGOTA D.C.",
+   "anio": "2020",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "PRESTACIÓN DE SERVICIOS PROFESIONALES ESPECIALIZADOS A LA SECRETARIA DE GOBIERNO EN EL PROCESO DE ELABORACIÓN DEL PLAN INTEGRAL DE SEGURIDAD Y CONVIVENCIA CIUDADANA PISCC PARA EL PERIODO COMPRENDIDO 2020-2023 DEL MUNICIPIO DE REGIDOR DEPARTAMENTO DE BOLÍVAR.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "SERVICIOS PROFESIONALES ESPECIALIZADOS PARA ELABORACIÓN DEL PLAN INTEGRAL DE PREVENCIÓN DE VIOLACIONES A DERECHOS HUMANOS E INFRACCIONES AL DERECHO INTERNACIONAL HUMANITARIO DEL MUNICIPIO DE REGIDOR BOLIVAR.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "ELABORACIÓN DEL PLAN DE ATENCIÓN TERRITORIAL A VICTIMAS DEL CONFLICTO INTERNO ARMADO DE REGIDOR BOLIVAR",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ELABORACIÓN DEL ESQUEMA DE ORDENAMIENTO TERRITORIAL DE REGIDOR BOLIVAR",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Fabian Leonardo Mendoza Rangel, Luisa Fernanda Diaz Robles, Hector Camilo Alvernia Verjel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "FORMULACION PLAN DE DESARROLLO REGIDOR BOLIVAR \"DESARROLLANDO El PROGRESO\"",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Fabian Leonardo Mendoza Rangel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA USO DEL SUELO MUNICIPIO DE REGIDOR BOLÍVAR",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA VOCACION DEL SUELO MUNICIPIO DE REGIDOR BOUVAR",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PLANO HIDROLÓGICO MUNICIPIO DE REGIDOR BOLÍVAR",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA DE OFERTA AMBIENTAL MUNICIPIO DE REGIDOR BOLÍVAR",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MAPA AREA URBANA MUNICIPIO DE REGIDOR BOLÍVAR",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan Integral de seguridad y convivencia ciudadana para el periodo 2020-2023 el municipio de Regidor Departamento de Bolívar",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PLAN DE DESARROLLO MUNICIPAL REGIDOR PRIMERO DESARROLLANDO El Progreso 2020-2023",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PRESTACION DE SERVICIOS DE ASESORÍA PROFESIONAL ESPECIALIZADA A LA SECRETARIA DE PLANEACIÓN EN EL PROCESO DE ELABORACIÓN Y/O ACTUALIZACIÓN DEL ESQUEMA DE ORDENAMIENTO TERRITORIAL DEL MUNICIPIO DE REGIDOR BOLÍVAR.",
+   "anio": "2020",
+   "medio": "Investigación-Creación · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PROYECTO DE RADIODIFUSIÓN COMUNITARIA ÉTNICA RADIO CARIBE",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Formulación, seguimiento y actualización del Plan de prevención, protección y garantia de no repetición victimas del conflicto interno armado municipio de Regidor Bolivar",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan de contingencia para victimas del conflicto interno armado del municipio de Regidor Bolívar",
+   "anio": "2020",
+   "medio": "Extensión y responsabilidad social CTI · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Política pública en el marco de la diversidad cultural, para garantizar el respeto de los derechos de las Comunidades Negras, Afrocolombianas, Raizales Y Palenqueras (NARP) del municipio de Tamalameque Cesar",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Actualización del esquema de Ordenamiento Territorial de Regidor Bolívar",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan de Atención Territorial a victimas del conflicto interno armado Municipio de Regidor Bolivar 2020-2023",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ALTERNATIVA DE MEJORAMIENTO DE CONDICIONES SOCIOECONÓMICAS PARA LOS TRABAJADORES INFORMALES DEL PARQUE SAN ANTONIO, EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA AGROINDUSTRIA MECANISMO DE DIVERSIFICACIÓN IMPULSOR EN LA ECONOMÍA LOCAL",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "IMPACTO DEL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL DE LA SECCIONAL AGUACHICA, COMO INCIDENCIA EN EL ENTORNO SOCIAL Y SU GRUPO DE REFERENCIA DISCIPLINAR O PROFESIONAL",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "FORMULACIÓN DE LA POLÍTICA PÚBLICA PARA LA GARANTIA DE DERECHOS DE LOS NIÑOS, NIÑAS, ADOLESCENTES Y JOVENES 2019-2031 Y PARA EL CARGUE DE LA INFORMACIÓN EN LA RENDICIÓN PÚBLICA DE CUENTAS (RPC) DEL COMPONENTE NIÑOS, NIÑAS, ADOLESCENTES Y JOVENES DEL MUNICIPIO DE SAN MARTIN CESAR",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Fabian Leonardo Mendoza Rangel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IMPACTO DEL PROGRAMA DE INGENIERíA AGROINDUSTRIAL DE LA SECCIONAL AGUACHICA, COMO INCIDENCIA EN EL ENTORNO SOCIAL Y SU GRUPO DE REFERENCIA DISCIPLINAR O PROFESIONAL",
+   "anio": "2019",
+   "medio": "Investigación-Creación · 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IDENTIDAD CULTURAL DE LAS COMUNIDADES NEGRAS DE GAMARRA CESAR",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "POLITICAS PUBLICAS DE PROTECCION A NIÑOS, NIÑAS, ADOLESCENTES MUNICIPIO DE SAN MARTIN CESAR",
+   "anio": "2019",
+   "medio": "Extensión y responsabilidad social CTI · 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DIAGNOSTICO RURAL PARTICIPATIVO DE LAS COMUNIDADES DEL CORREGIMIENTO DE LA ESTACIÓN EN GAMARRA CESAR, VEREDAS CORRALES, SABANAS DE NOREAN, EL CRISOL EN AGUACHICA CESAR",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Sandra del Pilar Otalvarez Martinez, Luisa Fernanda Diaz Robles, Fabian Leonardo Mendoza Rangel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico Rural Participativo de las comunidades del corregimiento de la Estación en Gamarra Cesar, veredas Corrales, sabanas de Norean, el Crisol en Aguachica Cesar",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "“RECONOCIMIENTO PÚBLICO A LA EMPRESA PRESTADORA DE SERVICIOS DOMICILIARIOS BÁSICOS QUE SE DESTAQUEN POR SU COMPROMISO CON LA RESPONSABILIDAD SOCIAL DEL MUNICIPIO DE AGUACHICA, CESAR”",
+   "anio": "2016",
+   "medio": "Comunicación Social",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CARACTERIZACION DEL USO, MANEJO Y CONSERVACION DEL SUELO EN LA ZONA CAFETERA DE AGUACHICA CESAR",
+   "anio": "2014",
+   "medio": "Ciencias Agropecuarias - Area Agraria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RECOMENDACIONES PARA EL MEJORMIENTO DE LA GESTION DOCUMENTAL EN LA ALCALDIA MUNICIPAL DE FACATATIVA",
+   "anio": "2014",
+   "medio": "Administracion Publica Territorial",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "LA GESTION ADMINISTRATIVA EN LO PUBLICO COMO HERRAMIENTA DE DESCONGESTION EN LAS ETAPAS JUDICIALES Y RECOMENDACIONES. CASO TRIBUNAL ADMINISTRATIVO EN DESCONGESTION DE CUNDINAMARCA SECCION TERCERA SUBSECCION C",
+   "anio": "2013",
+   "medio": "Administracion Publica Territorial",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA IMPLEMENTACION Y ADECUACION DE UN GIMNASIO PARA LA COMUNIDAD UNIVERSITARIA DE LA ESAP TERRITORIAL CUNDINAMARCA",
+   "anio": "2013",
+   "medio": "Administracion Publica Territorial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA PARA EL DISEÑO DE LA PLANTA DE PERSONAL DEL CENTRO DE ALTO RENDIMIENTO DEPORTIVO DE CUNDINAMARCA - CERCUN- SUGERENCIAS Y RECOMENDACIONES",
+   "anio": "2013",
+   "medio": "Administracion Publica Territorial",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA MANTENIMIENTO DE LOS ESPACIOS DEPORTIVOS Y RECREATIVOS EXISTENTES E INSTALACION DE UN GIMNASIO BIOSALUDABLE PARA LOS HABITANTES DE PANDI CUNDINAMARCA",
+   "anio": "2013",
+   "medio": "Administracion Publica Territorial",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA PARA LA ELABORACION DE LOS PROYECTOS DE INVERSION. 1) POR LA LOCALIDAD DE BOSA LIBRE DE VIOLENCIA. 2) GESTION PARA LA CONVIVENCIA EN LA LOCALIDAD DE BOSA DE BOGOTA, D.C.",
+   "anio": "2012",
+   "medio": "Administracion Publica Territorial",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

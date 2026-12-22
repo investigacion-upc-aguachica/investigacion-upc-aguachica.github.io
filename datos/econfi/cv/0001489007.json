@@ -1,0 +1,116 @@
+{
+ "nombre": ["Cristian Andres Olivar Isaza"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0009-4216-1551",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Administracion de empresas",
+   "institucion": "UNIVERSIDAD SIMON BOLIVAR (SEDE CÚCUTA)",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMÍA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2026"
+  }
+ ],
+ "lineas": ["MARKETING"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Fortalecimiento institucional para la Ventanilla de Negocios Verdes de CORPOCESAR mediante la creación de un grupo técnico en la Seccional Aguachica.",
+   "anio": "2026",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Fortalecer la gestión contable de la empresa LG mediante la automatización del proceso de elaboración de información exógena, contribuyendo a la eficiencia operativa y la toma de decisiones.",
+   "anio": "2026",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propuesta diseñar estrategias de atención al cliente que contribuyan al fortalecimiento del proceso de captación de estudiantes en las Unidades Técnicas del Cesar, mediante el mejoramiento de la comunicación, el seguimiento y la atención a los prospectos interesados.",
+   "anio": "2026",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de diversificación de proveedores para el proceso de abastecimiento en P. Electric S.A.S",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Modelo de Responsabilidad Social para Instituciones de Educación Superior",
+   "anio": "2025",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR) - Santa Bárbara del Zulia - Estado Zulia – Venezuela.",
+   "autores": "Cristian Andres Olivar Isaza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluacion de las condiciones fundamentales para la creacion de una zona franca en aguachica- cesar",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024–2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "MODELO DE RESPONSABILIDAD SOCIAL PARA LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "GUIA PLAN DE MARKETING PARA LAS EMPRESAS",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Cristian Andres Olivar Isaza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DEL PLAN DE MARKETING PARA LAS MYPIMES DEL SECTOR COMERCIO DEL MUNICIPIO DE AGUACHICA - CESAR",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

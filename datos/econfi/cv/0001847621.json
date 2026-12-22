@@ -1,0 +1,132 @@
+{
+ "nombre": ["Leonel Enrique Sánchez Thomas"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "pedagogía ambiental",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "2016"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "LA REVOLUCION DIGITAL EN LA GESTION CONTABLE UN PARADIGMA TECNO-ECONOMICO PARA LA SOSTENIBILIDAD DE LAS MI PYMES EN LA ERA DE LA INFORMACION",
+   "anio": "2026",
+   "medio": "FONDO EDITORIAL PLAGCIS",
+   "autores": "Leonel Enrique Sanchez Thomas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "GERENCIAN AVANZADA EN IBEROAMERICA: INNOVACION, SOSTENIBILIDAD Y TRANSFORMACION ORGANIZACIONAL",
+   "anio": "2026",
+   "medio": "FONDO EDITORIAL PLAGCIS",
+   "autores": "Leonel Enrique Sanchez Thomas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XIII Congreso Internacional Virtual de Gestión del Conocimiento 2024: perspectiva multidisciplinaria",
+   "anio": "2024",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Asociación de Mujeres con Dignidad: estudio técnico y de mercado para el emprendimiento social en Aguachica – Cesar - Colombia",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Congreso Internacional Virtual de Gestión del Conocimiento 2024: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOSTENIBILIDAD ECONÓMICO-AMBIENTAL DE AGUACHICA-CESAR: UN ANÁLISIS DESDE LA CAPACIDAD, COBERTURA Y PRODUCCIÓN ECONÓMICA DEL SUELO.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "?Asociación de Mujeres con Dignidad: estudio técnico y de mercado para el emprendimiento social en Aguachica – Cesar – Colombia?",
+   "anio": "2024",
+   "medio": "GESTION DEL CONOCIMIENTO PERSPECTIVA MULTIDISCIPLINARIA 68",
+   "autores": "Leonel Enrique Sanchez Thomas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "VALIDACIÓN DE LA PARADOJA DE EASTERLIN EN COLOMBIA PARA EL PERIODO 2016-2021",
+   "anio": "2024",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Leonel Enrique Sanchez Thomas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MANIFESTACIONES DE VIOLENCIA DE G É NERO EN LAS ESTUDIANTES DE SEMESTRES AVANZADOS DE ECONOM Í A DE LA UNIVERSIDAD POPULAR DEL CESAR, AGUACHICA",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIN Á MICA DE LA ECONOM Í A POPULAR Y SU CONTRIBUCIÓN A LA SOSTENIBILIDAD EN AGUACHICA, CESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Índice de Competitividad Municipal 2022",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Índice de Competitividad Municipal 2022",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V NETWORK DE MACROECONOMÍA",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "nombre": ["Jesús Gutíerrez de Piñeres Orozco"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN GERENCIA DE PROYECTOS",
+   "institucion": "INSTITUCIÓN UNIVERSITARIA POLITÉCNICO GRANCOLOMBIANO",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "GERENCIA DE PROYECTOS DE INTELIGENCIA DE NEGOCIOS",
+   "institucion": "INSTITUCIÓN UNIVERSITARIA POLITÉCNICO GRANCOLOMBIANO SEDE MEDELLÌN",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2013"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IX CONGRESO INTERNACIONAL \"Tendencias en la investigación Universitaria, una visión desde latinoamerica\"",
+   "anio": "2026",
+   "medio": "Paris · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "VIABILIDAD ECONÓMICA DE UN CLUB SOCIAL PARA BIENESTAR Y RECREACIÓN EN AGUACHICA",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Dina Luz Jimenez Lobo, Jesus Gutierrez de Pineres Orozco",
+   "doi": "10.69821/REMUVAC.v3i2.357",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UN CLUB SOCIAL RELAJACIÓN ACTIVA EN AGUACHICA, CESAR",
+   "anio": "2025",
+   "medio": "Economía · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de la transformación social familiar a partir del desarrollo del deporte en San Martín Cesar entre enero 2020 hasta agosto 2024",
+   "anio": "2024",
+   "medio": "Economía · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL COMPORTAMIENTO ECONÓMICO DE COLOMBIA EN EL SECTOR DE COMERCIO, RESTAURANTE Y HOTELES, A PARTIR DE SU PARTICIPACIÓN EN LA COPA AMÉRICA ENTRE 2000-2024",
+   "anio": "2024",
+   "medio": "Economía · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOSTENIBILIDAD ECONÓMICO-AMBIENTAL DE AGUACHICA-CESAR: UN ANÁLISIS DESDE LA CAPACIDAD, COBERTURA Y PRODUCCIÓN ECONÓMICA DEL SUELO.",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Asociación de Mujeres con Dignidad: estudio técnico y de mercado para el emprendimiento social en Aguachica Cesar - Colombia",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Congreso Internacional Virtual de Gestión del Conocimiento 2024: perspectiva multidisciplinaria"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Elaboración, Asesoría, Capacitación y Acompañamiento en la Formulación y Adopción del Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Implementación de estrategias STEAM para fortalecer el pensamiento computacional en la gestión educativa disruptiva",
+   "anio": "2024",
+   "medio": "Actualidades Pedago´gicas",
+   "autores": "Jesus Gutierrez de Pineres Orozco, Miguel Jose Solano Cabarcas, Luis Manuel Palmera Quintero, Carlos Andres Jalabe Saldana",
+   "doi": "10.19052/ap.vol1.iss83.5202",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Asociación de Mujeres con Dignidad: Estudio técnico y de mercado para el emprendimiento social en Aguachica Cesar - Colombia",
+   "anio": "2024",
+   "medio": "GESTION DEL CONOCIMIENTO PERSPECTIVA MULTIDISCIPLINARIA 68",
+   "autores": "Jesus Gutierrez de Pineres Orozco",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "CONFORMACIÓN DEL SUELO DEL DEPARTAMENTO DE LA GUAJIRA: UN ANÁLISIS DESDE LA COSMOGONÍA DE LA COMUNIDAD INDÍGENA WAYUU",
+   "anio": "2024",
+   "medio": "Compilación de Investigaciones en Ciencias Sociales",
+   "autores": "Jesus Gutierrez de Pineres Orozco, Dina Luz Jimenez Lobo, Miguel Jose Solano Cabarcas, Juan Andres Guerrero Duran, Juan Camilo Nunez Quinones",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Industrialización del Maíz",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Jesus Gutierrez de Pineres Orozco",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis de la transformación social familiar a partir del desarrollo del deporte en San Martín Cesar entre enero 2020 hasta agosto 2024",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "INFORME TÉCNICO PARA IMPLEMENTACIÓN DE PROCESO DE INDUSTRIALIZACIÓN DE MAÍZ DE LA EMPRESA COLAGRO SOLUCIONES AGRICOLAS E INDUSTRIALES S.A.S.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Jesus Gutierrez de Pineres Orozco",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PROCESO DE INDUSTRIALIZACIÓN DE MAÍZ DE LA EMPRESA COLAGRO SOLUCIONES AGRICOLAS E INDUSTRIALES S.A.S.",
+   "anio": "2023",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Crecimiento empresarial",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Jesus Gutierrez de Pineres Orozco",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

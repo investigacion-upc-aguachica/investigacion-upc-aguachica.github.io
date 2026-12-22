@@ -1,0 +1,1473 @@
+{
+ "nombre": ["Ingris Yohana Hernández Martínez"],
+ "categoria": ["Investigador Asociado (I)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.es/citations?hl=es&pli=1&user=iBFGe0MAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Ingris-Hernandez-2",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/ingris-yohana-ba13851a6/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=1095794821",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0001-5059-2356",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Ciencias de la Educación",
+   "institucion": "Universidad Pedagógica Experimental Libertador - Instituto Pedagógico Gervasio Rubio",
+   "anio": "2026"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Ciências Veterinárias",
+   "institucion": "UNIVERSIDADE FEDERAL DE LAVRAS",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "MEDICINA VETERINARIA Y ZOOTECNIA",
+   "institucion": "UNIVERSIDAD COOPERATIVA DE COLOMBIA",
+   "anio": "2013"
+  }
+ ],
+ "lineas": ["Alimentación, metabolismo y nutrición animal ", "Desarrollo rural ", "Producción Agropecuaria Sostenible ", "Biotecnología animal ", "Reprodución y mejoramiento animal "],
+ "reconocimientos": ["XXXI Premiação pelo melhor trabalho na área aplicada em reprodução animal,Sociedade Brasileira de Tecnologia de Embriões - Agosto de 2017", "Desarrollo de vitrinas productivas en INPEC ,INSTITUTO NACIONAL PENITENCIARIO Y CARCELARIO INPEC - Octubre de 2026", "Mujeres que transforman la ciencia desde el territorio,UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - Marzo de 2026", "Procesos de gestión docencia, evaluación docente, compromiso y dedicación al programa de Tecnología Agropecuaria 2021-1,UNIVERSIDAD POPULAR DEL CESAR - Agosto de 2021"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Uso De Subproductos Agroindustriales En La Alimentación De Aves Como Estrategia Frente A La Crisis Económica Del Sector Avícola En Colombia",
+   "anio": "2026",
+   "medio": "Especialización En Nutrición Animal Sostenible · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN SISTEMA AUTOMATIZADO PARA PISCICULTURA CON TECNOLOGÍA BIOFLOC",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Ramon Yesid Reyes Canizares, Cesar Augusto Uron Castro, Helena Espitia Manrique",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑO, IMPLEMENTACIÓN Y VALIDACIÓN DE UN SISTEMA INFORMÁTICO PARA LA GESTIÓN PRODUCTIVA Y ADMINISTRATIVA DE UNA EMPRESA GANADERA",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Carlos Alberto Rodriguez Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cybersegurity in Connectd Medical Devices and lts Impacto n Patient Safety.",
+   "anio": "2026",
+   "medio": "Pereira · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional en Ciencia, Tecnología, Innovación y Educación en Ingeniería EXPOTECH UNAD 2026"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INNOVACIÓN DIGITAL PARA LA GESTIÓN PRODUCTIVA Y FINANCIERA EN SISTEMAS BOVINOS",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Encuentro internacional de investigación en Ingenierias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INNOVACIÓN TECNOLÓGICA MEDIANTE PLC PARA LA EFICIENCIA ENERGÉTICA EN SISTEMAS PISCÍCOLAS",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Encuentro internacional de investigación en Ingenierias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CUENTAGAN: DESARROLLO TECNOLÓGICO PARA UNA GESTIÓN INTEGRAL DE LA PRODUCCIÓN BOVINA",
+   "anio": "2026",
+   "medio": "Cúcuta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "a 12ª SEMANA INTERNACIONAL DE CIENCIA, TECNOLOGÍA E INNOVACIÓN 2026"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Encuentro de Investigación e Investigación-Creación de Estudiantes Unadistas para la Construcción Solidaria del Conocimiento en Contextos Penitenciarios,",
+   "anio": "2026",
+   "medio": "Bogotá, D.c. · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "CUENTAGAN: DESARROLLO TECNOLÓGICO PARA UNA GESTIÓN INTEGRAL DE LA PRODUCCIÓN BOVINA",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "OVA Piscicultura con sistema biofloc",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Ciberseguridad en dispositivos médicos conectados y su impacto en la seguridad del paciente",
+   "anio": "2026",
+   "medio": "Publicaciones E Investigación",
+   "autores": "Ingris Yohana Hernandez Martinez, Nayibe Tatiana Sanchez Alvarez, Carlos Alberto Rodriguez Sanchez",
+   "doi": "10.22490/25394088.11980",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de los Efectos de las Comunidades Bacterianas y Planctónicas en la Calidad del Agua en Cultivos de Tilapia Roja (Oreochromis Sp) en Tecnología Biofloc",
+   "anio": "2026",
+   "medio": "Revista Eia",
+   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Rossember Saldana Escorcia, Juanita Trejos Suarez, Nayibe Tatiana Sanchez Alvarez",
+   "doi": "10.24050/reia.v23i45.1919",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ESTRATEGIAS DE GESTIÓN DE LA INVESTIGACIÓNEN UNIVERSIDADES DE COLOMBIA",
+   "anio": "2026",
+   "medio": "Linea Imaginaria",
+   "autores": "Cesar Ameth Cardoza Herrera, Ingris Yohana Hernandez Martinez",
+   "doi": "10.56219/lneaimaginaria.v23i2.5123",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Desarrollo de una línea innovadora de alimentación natural para cachorros en etapa de crecimiento.",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Helena Espitia Manrique, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA INFORMÁTICO PARA LA GESTIÓN PRODUCTIVA Y ADMINISTRATIVA DE UNA EMPRESA GANADERA",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Carlos Alberto Rodriguez Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "SISTEMA INFORMÁTICO PARA LA GESTIÓN PRODUCTIVA Y ADMINISTRATIVA DE UNA EMPRESA GANADERA",
+   "anio": "2026",
+   "medio": "Investigación y desarrollo · Desde 2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE UNA ALTERNATIVA DE ALIMENTACIÓN NATURAL PARA ANIMALES DE COMPAÑIA",
+   "anio": "2026",
+   "medio": "Investigación y desarrollo · 2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Manual didáctico en reproducción bovina como herramienta educativa para el fortalecimiento del aprendizaje y la productividad ganadera",
+   "anio": "2025",
+   "medio": "Tecnologia Industrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Uso de probióticos y prebióticos en piscicultura: revisión narrativa crítica como estrategia sostenible frente al uso de antibióticos",
+   "anio": "2025",
+   "medio": "Maestria En Desarrollo Rural · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Apoyo al crecimiento del sector ganadero del Sur del Cesar: Suplementación nutricional y manejo de recursos en tiempos de sequía",
+   "anio": "2025",
+   "medio": "Zootecnia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "FORTALECIMIENTO SOSTENIBLE DE LA PRODUCCIÓN CACAOTERA EN LA ASOCIACIÓN NUEVO AMANECER PAILITENSE MEDIANTE LA INSTALACIÓN DE COSECHADORAS DE AGUA CON GEOMEMBRANA AUSTRALIANA Y SUMINISTRO DE INSUMOS AGRÍCOLAS",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DIAGNÓSTICO Y PLANIFICACIÓN NUTRICIONAL PARA OPTIMIZAR LA EFICIENCIA PRODUCTIVA EN SISTEMAS DE GANADERÍA DE CARNE",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Helena Espitia Manrique, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "EVALUACIÓN DE EFICIENCIA ENERGÉTICA, CALIDAD DEL AGUA Y DESEMPEÑO PRODUCTIVO",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Ramon Yesid Reyes Canizares, Cesar Augusto Uron Castro, Luis Francisco Pereira Florez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTRATEGIAS DE SUPLEMENTACIÓN Y MANEJO DE RECURSOS ALIMENTICIOS EN ÉPOCA DE SEQUÍA",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Helena Espitia Manrique, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad espermática de toros reproductores ubicados en el sur del Cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros de Investigación y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Automatización y eficiencia energética en sistema piscícola con tecnología biofloc mediante PLC.",
+   "anio": "2025",
+   "medio": "Ibagué · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congreso Internacional de Ciencias Agrarias y Ambientales: CICAA 2025 Verde digital: Innovación y Transformación Tecnológica"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "MANEJO DE LAS HABILIDADES SOCIO EMOCIONALES EN ADOLESCENTES EN SITUACIÓN DE VULNERABILIDAD",
+   "anio": "2025",
+   "medio": "Dialéctica",
+   "autores": "Cesar Ameth Cardoza Herrera, Ingris Yohana Hernandez Martinez",
+   "doi": "10.56219/dialctica.v4i26.4897",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación Nutricional Y Productiva De La Batata (Ipomoea Batatas) En Alimentación Porcina: Revisión Sistemática",
+   "anio": "2025",
+   "medio": "@Limentech Ciencia y Tecnología Alimentaria",
+   "autores": "Ramon Yesid Reyes Canizares, Ingris Yohana Hernandez Martinez",
+   "doi": "10.24054/limentech.v23i2.4415",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comparación de la Eficiencia Productiva de Tilapia Roja en Sistemas de Geomembrana con Tecnología Biofloc y Raceways",
+   "anio": "2025",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.24054/bistua.v23i1.2936",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Optimización del consumo energético en sistema piscícola con tecnología Biofloc mediante un controlador lógico programable (PLC)",
+   "anio": "2025",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Luis Francisco Pereira Florez, Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Wilfer Escalante Coronel",
+   "doi": "10.24054/rcta.v2i46.3561",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Gestión ambiental y desarrollo rural : innovaciones para un futuro sostenible",
+   "anio": "2025",
+   "medio": "Gestión ambiental y desarrollo rural : innovaciones para un futuro sostenible",
+   "autores": "Ingris Yohana Hernandez Martinez, Fanny Matilde Pinzon Candelario, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DEL ÍNDICE DE RIESGO DE LA CALIDAD DEL AGUA PARA CONSUMO HUMANO EN EL CORREGIMIENTO CUATRO BOCAS DEL MUNICIPIO DE SAN MARTÍN, CESAR",
+   "anio": "2025",
+   "medio": "Revista de Investigaciones UNAD",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Ingris Yohana Hernandez Martinez, Maria Katherine Covilla Pedrozo, Kelly Jhoana Rodelo Soto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE GESTIÓN DE HORARIOS ACADÉMICOS GESTHOR",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Wilfer Escalante Coronel, Karen Puerto Rey",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "FORTALECIMIENTO SOSTENIBLE DE LA PRODUCCIÓN CACAOTERA EN LA ASOCIACIÓN NUEVO AMANECER PAILITENSE MEDIANTE LA INSTALACIÓN DE COSECHADORAS DE AGUA CON GEOMEMBRANA AUSTRALIANA Y SUMINISTRO DE INSUMOS AGRÍCOLAS",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Innovación en la Gestión Nutricional y Productiva en ganadería bovina de Carne",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Helena Espitia Manrique, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "IMPLEMENTACIÓN DE UN SISTEMA AUTOMATIZADO BASADO EN PLC PARA LA GESTIÓN EFICIENTE DE SISTEMAS BIOFLOC EN EL CULTIVO DE TILAPIA ROJA (OREOCHROMIS SP.)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Ramon Yesid Reyes Canizares, Cesar Augusto Uron Castro, Luis Francisco Pereira Florez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE UN SISTEMA AUTOMATIZADO BASADO EN PLC PARA OPTIMIZAR LA EFICIENCIA ENERGÉTICA Y LA CALIDAD DEL AGUA EN SISTEMAS BIOFLOC PARA EL CULTIVO DE TILAPIA ROJA (Oreochromis sp.)",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · 2025–2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE UN MODELO DE GESTIÓN NUTRICIONAL PARA OPTIMIZAR LA EFICIENCIA PRODUCTIVA EN SISTEMAS DE GANADERÍA DE CARNE",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · 2025–2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECIMIENTO SOSTENIBLE DE LA PRODUCCIÓN CACAOTERA EN LA ASOCIACIÓN NUEVO AMANECER PAILITENSE MEDIANTE LA INSTALACIÓN DE COSECHADORAS DE AGUA CON GEOMEMBRANA AUSTRALIANA Y SUMINISTRO DE INSUMOS AGRÍCOLAS – ,",
+   "anio": "2025",
+   "medio": "Extensión y responsabilidad social CTI · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL PROCEDIMIENTO DE EMPACADO AL VACÍO Y TIEMPO DE PRESERVACIÓN DE LA TILAPIA ROJA (Oreochromis sp.)",
+   "anio": "2024",
+   "medio": "Maestría En Desarrollo Rural. · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicación de la etología en sistemas de pastoreo en rastrojo como mitigación de gases de efecto invernadero (G.E.I)",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII encuentro internacional de investigación en ingeniería"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPLEMENTACIÓN DE UN CONTROLADOR LÓGICO PROGRAMABLE PARA AUTOMATIZAR EL CONSUMO ENERGÉTICO EN SISTEMA PISCÍCOLA CON TECNOLOGIA BIOFLOC",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII encuentro internacional de investigación en ingeniería"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis proximal y microbiano de dos presentaciones de tilapia",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso colombiano de acuicultura"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Inseminación artificial a tiempo fijo versus inseminación artificial a celo detectado en vacas y novillas",
+   "anio": "2024",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Ingris Yohana Hernandez Martinez, Nayibe Tatiana Sanchez Alvarez, Lina Maria Monsalve Castro, Jose Fernando Solanilla Duque, Alvaro Enrique Restrepo Dominguez, Fanny Matilde Pinzon Candelario",
+   "doi": "10.24857/rgsa.v18n4-164",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de la producción de tilapia roja (oreochromis sp) criados con tecnología biofloc",
+   "anio": "2024",
+   "medio": "Revista Eia",
+   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Yesly Dayana Quintero Sanchez, Erimar Carolina Bracho Colina, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.24050/reia.v21i42.1761",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "UGMENTED REALITY: ATOOL THAT ENCOURAGES TEACHING-LEARNING",
+   "anio": "2024",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Ingris Yohana Hernandez Martinez, Calletana Lopez Baleta, Erimar Carolina Bracho Colina",
+   "doi": "10.24857/rgsa.v18n11-153",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Cuentos. Literatura ficticia: Una estrategia hacia la escritura",
+   "anio": "2024",
+   "medio": "Unicesar",
+   "autores": "Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Aplicación de la etología bovina en sistemas de pastoreo en rastrojo como mitigación de Gases de Efecto Invernadero",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Ingris Yohana Hernandez Martinez, Ramon Yesid Reyes Canizares, Roque Mauricio Rincon Galvis, Cesar Augusto Uron Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación del tratamiento alcalino con cal viva (CaO) para la reducción de microorganismos en lodos residuales generados en la PTAR vía Puerto Mosquito, Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Agricolae & Habitar",
+   "autores": "Ingris Yohana Hernandez Martinez, Nayibe Tatiana Sanchez Alvarez, Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Análisis de la actividad del Azotobacter chroococcum en cultivo demaíz hidropónico",
+   "anio": "2024",
+   "medio": "Agricolae & Habitar",
+   "autores": "Ingris Yohana Hernandez Martinez, Nayibe Tatiana Sanchez Alvarez, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Análisis proximal y microbiano de dos presentaciones de tilapia",
+   "anio": "2024",
+   "medio": "ACCUA",
+   "autores": "Ingris Yohana Hernandez Martinez, Daniel Leonardo Cala Delgado",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "LA DESERCIÓN UNIVERSITARIA EN PROGRAMAS DEL SECTOR AGROPECUARIO DESDE LAS REPRESENTACIONES SOCIALES DE LOS ACTORES EDUCATIVOS",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024–2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA GRANJA AGROECOLÓGICA EL TESORO UBICADA EN LA VEREDA LA MORENA EN AGUACHICA",
+   "anio": "2023",
+   "medio": "Economía · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Características fermentativas bromatológicas del ensilado de la carambola (averroha Carambola)en rumiantes",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Nacional de Semillero y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la eficiencia productiva y económica de la tilapia roja en dos sistemas de cultivo",
+   "anio": "2023",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso Internacional de Ciencias Agrarias y Ambientales CICCA 2023"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Características fermentativas bromatológicas del ensilado de la carambola (Averroha carambola) en rumiantes",
+   "anio": "2023",
+   "medio": "Manizales · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Encuentro Internacional de Pasantías de Investigación Delfín 2023"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Semillero de Investigación en Producción Pecuaria SINPROP",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Curso teorico práctico de piscicultura con tecnología biofloc",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Implementación de buenas prácticas de manejo en la piscicultura con tecnología biofloc y Raceways",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Obtención de ensilaje biológico a partir de fermentación láctica de residuos pesqueros",
+   "anio": "2023",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Ingris Yohana Hernandez Martinez, Iris Karine Martinez Quintero, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.24054/bistua.v21i2.2410",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Análisis de la los efectos de las comunidades bacterianas y plantónicas en la calidad del agua en cultivos de tilapia roja con tecnología Biofloc",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Rossember Saldana Escorcia, Juanita Trejos Suarez, Nayibe Tatiana Sanchez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFECTOS DEL EMPACADO Y TIEMPO DE ALMACENAMIENTO SOBRE LA CALIDAD NUTRICIONAL, ORGANOLÉPTICA Y MICROBIOLÓGICA DE LA TILAPIA ROJA (OREOCHROMIS SP) EN UN SISTEMA CON TECNOLOGÍA BIOFLOC",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023–2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la Calidad del Agua en Sistemas de Piscicultura con tecnología Biofloc: Impacto en el Crecimiento y Salud de los Peces",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis económico de las expectativas en productores ganaderos en implementación de Inseminación Artificial a Tiempo Fijo IATF",
+   "anio": "2022",
+   "medio": "Economia · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de costo en la implementación de protocolos de inseminación artificial a tiempo fijo",
+   "anio": "2022",
+   "medio": "Economia · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DE UNA MEZCLA DE HARINA ALIMENTICIA (COLADA) COMO OPCIÓN AGROINDUSTRIAL DEL PLÁTANO MAFUFO (Musa Balbisiana), ÑAME (Nyami, Dioscórea Alata) Y LENTEJA (Lens Culinaris).",
+   "anio": "2022",
+   "medio": "Ingenieria Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la eficiencia productiva y económica de la tilapia roja en dos sistemas de cultivo",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Experiencias de la piscicultura tradicional vs biofloc en la producción piscícola",
+   "anio": "2022",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estimación costo - beneficio de la producción de tilapia roja criados bajo tecnología biofloc",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Caracterización de los factores que afectan indicadores de preñez por transferencia de embriones",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“EVALUACIÓN DE LA PRODUCCIÓN DE TILAPIA ROJA (Oreochromis sp) CON TECNOLOGÍA BIOFLOC”,",
+   "anio": "2022",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV congreso internacional CATATUMBARI"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Semillero de Investigación en Producción Pecuaria SINPROP",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "curso teórico - practico denominado Biotecnologías de la reproducción con énfasis en inseminación artificial y transferencia de embriones",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Calidad del agua para el cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología biofloc",
+   "anio": "2022",
+   "medio": "Buenas prácticas de manufactura y su contribución al sector panelero",
+   "autores": "Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Rossember Saldana Escorcia, Nayibe Tatiana Sanchez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE LOS EFECTOS DE LAS COMUNIDADES BACTERIANAS Y PLANCTÓNICAS EN LA CALIDAD DEL AGUA EN CULTIVOS DE TILAPIA ROJA (Oreochromis sp) EN TECNOLOGÍA BIOFLOC",
+   "anio": "2022",
+   "medio": "Revista Semiciebb Ufpso",
+   "autores": "Ingris Yohana Hernandez Martinez, Rossember Saldana Escorcia, Juanita Trejos Suarez, Nayibe Tatiana Sanchez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE TILAPIA ROJA (Oreochromis sp) CON TECNOLOGÍA BIOFLOC",
+   "anio": "2022",
+   "medio": "Revista Semiciebb Ufpso",
+   "autores": "Ingris Yohana Hernandez Martinez, Yesly Dayana Quintero Sanchez, Erimar Carolina Bracho Colina, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Registros productivos en el ambiento agropecuario para las proyecciones de costos de producción",
+   "anio": "2022",
+   "medio": "Agricolae & Habitar",
+   "autores": "Ingris Yohana Hernandez Martinez, Erimar Carolina Bracho Colina",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "IMPLEMENTACIÓN DE UN PROGRAMA DE TRANSFERENCIA DE EMBRIONES EN LA HACIENDA LA CANDALARIA",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Análisis de la calidad del agua en piscicultura con tecnología biofloc",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Yesly Dayana Quintero Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LOS EFECTOS DE LAS COMUNIDADES BACTERIANAS Y PLANCTÓNICAS EN LA CALIDAD DEL AGUA EN CULTIVOS DE TILAPIA ROJA (OREOCHROMIS SP) EN TECNOLOGÍA BIOFLOC",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "RREINSERCIÓN SOCIAL DE LOS PRIVADOS DE LIBERTAD DEL ESTABLECIMIENTO PENITENCIARIO DE MEDIANA SEGURIDAD Y CARCELARIO DE AGUACHICA, A TRAVÉS DEL EMPRENDIMIENTO.",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFICIENCIA PRODUCTIVA Y ECONÓMICA DE LA PRODUCCIÓN DE TILAPIA ROJA (Oreochromis sp) CRIADOS EN ESTANQUES DE GEOMEMBRANA CON TECNOLOGÍA BIOFLOC Y RACEWAYS",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LA VIABILIDAD ECONÓMICA DE UN PLAN DE TECNIFICACION DEL SECTOR DE SAL EN MANAURE - LA GUAJIRA",
+   "anio": "2021",
+   "medio": "Economía · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Apoyo en la toma de datos en campo y su respectivo procesamiento para el desarrollo de un sistema integrado de mejoramiento agronómico para el cultivo de palma como respuesta a los efectos de la variabilidad climática en el departamento del Cesar",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un sistema interconectado de biodigestión anaerobia a partir de residuos pecuarios y vegetales para la producción de biogás y bioabono en la finca San Francisco Cesar",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Comparación entre la inseminación artificial a tiempo fijo e inseminación a celo detectado en vacas y novillas en la finca Villa Ricardo, Pelaya Cesar.",
+   "anio": "2021",
+   "medio": "Tecnología Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación en el crecimiento del maíz (Zea Mays) hidroponico, en diferentes sustratos para la producción de biomasa.",
+   "anio": "2021",
+   "medio": "Tecnología Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un programa de transferencia de embriones en la hacienda la Candelaria",
+   "anio": "2021",
+   "medio": "Tecnología Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del cultivo de tilapia roja (Oreochromis sp) en un sistema con tecnología biofloc en el municipio de Aguachica Cesar",
+   "anio": "2021",
+   "medio": "Tecnología Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de la planificación estratégica para la producción de tilapia roja con tecnología biofloc",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro internacional de investigación en ciencias administrativas contables y económicas CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Registros productivos en el ambiento agropecuario para las proyecciones de costos de producción",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro internacional de investigación en ciencias administrativas contables y económicas CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad del agua para cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología biofloc",
+   "anio": "2021",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso internacional de ciencias económicas y sociales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROPIEDADES CURATIVAS DE LA AUYAMA (Cucurbita máxima)",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPLEMENTACION DE UN SISTEMA DE AUTOMATIZADO DE OXIGENO EN LA PRODUCCIÓN DE TILAPIA (Oreochromis spp) BAJO TECNOLOGIA BIOFLOC",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "USOS DE CAÑANDONGA (Cassia grandis)",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROPIEDADES FÍSICAS DE UN ALIMENTO PARA PESCADO ELABORADO A BASE DE HARINAS DE SANGRE Y MAÍZ",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EXPLOTACIÓN AGROINDUSTRIAL DEL BAGRE RAYADO (Pseudoplatystoma magdaleniatum): UNA REVISIÓN DOCUMENTAL",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE LA TILAPIA ROJA (Oreochromis sp) Y BOCACHICO (Prochilodus magdalenae) CRIADOS EN UN SISTEMA BIOFLOC",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO DE UN SISTEMA INTERCONECTADO DE BIODIGESTIÓN ANAEROBIA PARA LA PRODUCCIÓN DE BIOGÁS Y BIOABONO",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INFLUENCIA DEL PERIFITON EN LA CALIDAD DEL AGUA EN CULTIVOS DE TILAPIA ROJA (OREOCHROMIS SP.) CON TECNOLOGÍA BIOFLOC",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AISLAMIENTO BACTERIANO EN CULTIVOS DE TILAPIA ROJA (OREOCHROMIS SP) EN TECNOLOGÍA BIOFLOC",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Usos de la cañandonga (Cassia grandis)",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la producción de la tilapia roja (Oreochromis sp) y bocachico (prochilodus magdalenae) criados en sistema biofloc",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aislamiento bacteriano en cultivos de tilapia roja (Oreocromis sp) en tecnología biofloc",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Toma y análisis de datos como base de un sistema integrado para el manejo agronómico del cultivo de palma como respuesta a los efectos de la variabilidad climática en el departamento del Cesar",
+   "anio": "2021",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV encuentro Internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Portafolio de oportunidades de negocio para la actualización tecnológica en empresas avícolas del estado Zulia, Venezuela",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CUARTO CONGRESO INTERNACIONAL DE INVESTIGADORES 2021"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Propuesta de manejo ambiental para una unidad productora de palma africana en Tumaco (Nariño)",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CUARTO CONGRESO INTERNACIONAL DE INVESTIGADORES 2021"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Mejoramiento de la tasa de preñez mediante la inseminación artificial a tiempo fijo en vacas doble propósito",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CUARTO CONGRESO INTERNACIONAL DE INVESTIGADORES 2021"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la tasas de preñez mediante la inseminación artificial a tiempo fijo en vacas doble proposito",
+   "anio": "2021",
+   "medio": "Medellín · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI encuentro nacional y IX internacional de investigadores de las ciencias pecuarias - Inicio 2021 - Virtual"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Importancia del manejo de los parámetros fisicoquímicos de la calidad del agua en un sistema piscícola",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de la tasa de preñez mediante la inseminación artificial a tiempo fijo en vacas doble propósito",
+   "anio": "2021",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Ingris Yohana Hernandez Martinez, Erimar Carolina Bracho Colina, Eliana Cristina Lopez Martinez, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Madurez Tecnológica de las empresas avícolas de Maracaibo, Estado Zulia, Venezuela",
+   "anio": "2021",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Ingris Yohana Hernandez Martinez, Erimar Carolina Bracho Colina, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Ensilado biológico obtenido a partir de residuos generados por la actividad pesquera de Gamarra, Cesar",
+   "anio": "2021",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Iris Karine Martinez Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Propuesta de manejo ambiental para una unidad productora de palma africana en Tumaco (Nariño)",
+   "anio": "2021",
+   "medio": "“COMUNICACIÓN DE LA CIENCIA EN LA ERA DIGITAL”",
+   "autores": "Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Mejoramiento de la tasa de preñez mediante la inseminación artificial a tiempo fijo en vacas doble propósito",
+   "anio": "2021",
+   "medio": "“COMUNICACIÓN DE LA CIENCIA EN LA ERA DIGITAL”",
+   "autores": "Ingris Yohana Hernandez Martinez, Erimar Carolina Bracho Colina, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "PORTAFOLIO DE OPORTUNIDADES DE NEGOCIO PARA LA ACTUALIZACIÓN TECNOLÓGICA EN EMPRESAS AVÍCOLAS DEL ESTADO ZULIA, VENEZUELA",
+   "anio": "2021",
+   "medio": "REVISTA LASIRC",
+   "autores": "Ingris Yohana Hernandez Martinez, Erimar Carolina Bracho Colina",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Piscicultura artesanal en sistema BIOFLOC una alternativa agroalimentaria",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE LA TILAPIA ROJA (OREOCHROMIS SP) CRIADO EN UN SISTEMA BIOFLOC",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IMPLEMENTACIÓN DE UN PROGRAMA DE TRANSFERENCIA DE EMBRIONES EN LA HACIENDA LA CANDALARIA",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Elaboración de artículos científicos",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez, Erimar Carolina Bracho Colina",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Mejoramiento de la tasa de preñez mediante la inseminación artificial a tiempo fijo en el municipio de Curumani - Cesar",
+   "anio": "2020",
+   "medio": "Tecnología Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis comparativo entre la inseminación artificial a celo detectado y la IAF en vacas y novillas",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis comparativo entre la inseminación artificial a celo detectado y la IATF en vacas y novillas",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Ensilaje de contenido ruminal como fuente de alimentación en el ganado bovino",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMINARIO VIRTUAL NUTRICIÓN Y REPRODUCCIÓN EN EL GANADO BOVINO: La virtualidad un encuentro de todos, Finalidad: Capacitar a la comunidad estudiantil y externa en temas relacionado con nutrición y reproducción animal",
+   "anio": "2020",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Inseminación Artificial a Tiempo Fijo - IATF",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Biotecnologías de la reproducción con énfasis en inseminación artificial y Palpación",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación económica de la dinámica folicular del ciclo estral normal y sincronizado en ovejas de raza Dorper",
+   "anio": "2020",
+   "medio": "Revista Aglala",
+   "autores": "Ingris Yohana Hernandez Martinez, Erimar Carolina Bracho Colina, Jenny Johanna Pacheco Lopez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Plan Estratégico de Educación rural para el Departamento del Cesar",
+   "anio": "2020",
+   "medio": "UNIVERSIDAD POPULAR DELCESAR",
+   "autores": "Ingris Yohana Hernandez Martinez, Lauren Yinett Gomez Quintero, Erimar Carolina Bracho Colina, Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Factores endocrinos involucrados en la divergencia y la dominancia folicular en bovinos",
+   "anio": "2020",
+   "medio": "Spei Domus",
+   "autores": "Ingris Yohana Hernandez Martinez, Jenny Johanna Pacheco Lopez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Comparación entre la inseminación artificial a tiempo fijo e inseminación a celo detectado en vacas y novillas",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Tasa de preñez en vacas doble propósito.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS COMPARATIVO ENTRE LA INSEMINACIÓN ARTIFICIAL A TIEMPO FIJO E INSEMINACIÓN ARTIFICIAL A CELO DETECTADO EN VACAS Y NOVILLAS",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Registros productivos en el ámbito agropecuario para las proyecciones de costos de producción en la finca Villa Ricardo",
+   "anio": "2019",
+   "medio": "Tecnología Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación económica de la dinámica folicular en la reproducción de las ovejas de la raza Dorper",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro internacional de investigación en ciencias administrativas contables y económicas \" Retos y desafíos de las Ciencias Administrativas, Contables y Económicas frente al Desarrollo Rural"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la calidad del agua para el uso pecuario en predios aledaños al municipio de Aguachica - Cesar",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Investigación Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Microalgas una alternativa para la minimizanción de gas metano (CH4) en la bovinocultura",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Investigación Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Microalgas una alternativa para la minimización del gas metano (CH4) en la bovinocultura",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II seminario internacional Catatumbarí"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANÁLISIS DE LA TASA DE PREÑEZ ENVACAS DOBLE PROPOISITO",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aplicación de la teoría microeconómica (Método de Lagranje) en la producción de ganado vacuno de carne en el departamento del Cesar, un estudio de caso.",
+   "anio": "2018",
+   "medio": "Tecnologia Agropecuaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Minimización de gas metano (CH4) por micro-algas en el ganado vacuno",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicación de la teoría microeconómica (método de Lagrange) en la producción del ganado vacuno en el departamento del Cesar Colombia, un estudio de caso",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de investigación en Ciencias Administrativas, Contable y Económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Minimización de gas metano CH4 por microalgas en ganado bovino",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1er conversatorio de experiencias de vida con el sector agropecuário de Aguachica como ciudad región",
+   "anio": "2018",
+   "medio": "Aguachica · Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Molecular and endocrine factors involved in future dominant follicle dynamics during the induction of luteolysis in Bos indicus cows",
+   "anio": "2018",
+   "medio": "THERIOGENOLOGY",
+   "autores": "Ingris Yohana Hernandez Martinez, Angela Maria Gonella Diaza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Presynchronization by induction of a largest follicle using a progesterone device in GnRH-based-ovulation synchronization protocol in crossbred dairy cows",
+   "anio": "2018",
+   "medio": "THERIOGENOLOGY",
+   "autores": "Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Aplicación de la teoría microeconómica (método de Lagrange) en la producción del ganado vacuno en el departamento del Cesar Colombia, un estudio de caso",
+   "anio": "2018",
+   "medio": "The Expo 2015",
+   "autores": "Ingris Yohana Hernandez Martinez, Catalina Suarez Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Aplicación de la teoría microeconómica (Método LaGranje) en la producción de ganado de carne en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan Estratégico de Educación rural del Departamento del Cesar",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Molecular and endocrine factors involved in future dominant follicle dynamics during the induction of luteolysys in Bos indicus cows",
+   "anio": "2017",
+   "medio": "Cabo de Santo Agostinho · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXXI Reunião anual da Sociedade Brasileira de Tecnologia em Embriões"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "presynchronization with persistent follicles in gnrh based tai protocols in lactating dairy cows",
+   "anio": "2017",
+   "medio": "Cabo de Santo Agostinho · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXXI Reunião anual da Sociedade Brasileira de Tecnologia em Embriões"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Factores endócrinos involucrados en la dinámica folicular del futuro folículo dominante durante la inducción de la luteólisis en vacas de la raza Nelore",
+   "anio": "2017",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Encuentro Nacional y VII Internacional de Investigadores de las Ciencias Pecuarias"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "13 Pre-synchronization by Induction of a Dominant Follicle Using a Progesterone Device in a GnRH-Based-Ovulation Synchronization Protocol in Lactating Dairy Cows",
+   "anio": "2017",
+   "medio": "REPRODUCTION FERTILITY AND DEVELOPMENT",
+   "autores": "Ingris Yohana Hernandez Martinez",
+   "doi": "10.1071/RDv30n1Ab13",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Molecular and endocrine factors involved in future dominant follicle dynamics during the induction of luteolysis in Bos indicus cows",
+   "anio": "2017",
+   "medio": "ANIMAL REPRODUCTION",
+   "autores": "Ingris Yohana Hernandez Martinez",
+   "doi": "10.21451/1984-3143-AR988",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Pre-synchronization by persistent dominant follicle induction using a progesterone device in GnRH-based synchronization of ovulation protocols in lactating dairy cows",
+   "anio": "2017",
+   "medio": "ANIMAL REPRODUCTION",
+   "autores": "Ingris Yohana Hernandez Martinez",
+   "doi": "10.21451/1984-3143-AR988",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Factores endocrinos involucrados en la dinámica folicular del futuro folículo dominante durante la inducción de la luteólisis en vacas de la raza Nelore",
+   "anio": "2017",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Ingris Yohana Hernandez Martinez, Angela Maria Gonella Diaza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Fatores endócrinos e moleculares envolvidos na dinâmica folicular do futuro folículo dominante durante a indução da luteólise em vacas da raça nelore",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Simpósio de Reprodução Animal: Os Impactos da Nutrição e Ambiência na Reprodução de Bovinos leiteiros",
+   "anio": "2016",
+   "medio": "Lavras · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

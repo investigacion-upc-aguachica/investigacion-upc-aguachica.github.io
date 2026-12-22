@@ -1,0 +1,29 @@
+{
+ "nombre": ["Deime Fernando Martinez Ruiz"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GESTIÓN HUMANA",
+   "institucion": "Universidad Sergio Arboleda - Sede Santa Marta",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE COMERCIO INTERNACIONAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Instituto Tecnico Industrial Laureano Gomez",
+   "anio": "2003"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": []
+}

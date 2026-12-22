@@ -1,0 +1,2024 @@
+{
+ "nombre": ["Maritza Hernandez Murcia"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0002-8464-369X",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "1998"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD COOPERATIVA DE COLOMBIA - BUCARAMANGA",
+   "anio": "1993"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["TESIS MERITORIA, - Abril de 2025", "Convocatoria de prácticas innovadoras que fomentan la transformación de los procesos de enseñanza y aprendizaje en los programas de economía, desarrollado en el marco del IX encuentro nacional de profesores de economia ,Asociación Colombiana de Facultades, Programas y Departamentos de Economía - Octubre de 2024", "Tesis meritoria,UNIVERSIDAD POPULAR DEL CESAR - Octubre de 2020", "TESIS MERITORIA,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Diciembre de 2023", "TESIS MERITORIA, - Octubre de 2022", "TESIS MERITORIA,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Diciembre de 2023"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL MARCO FISCAL DE MEDIANO PLAZO DE LA VIGENCIA 2026–2035 DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2026",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE INVERSIÓN DE LOS EXCEDENTES DE LAS UTILIDADES DE LA EMPRESA “DISTRIBUIDORA DESECHABLES PUNTO FIJO” COMO COLCHÓN FINANCIERO",
+   "anio": "2026",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL MARCO FISCAL DE MEDIAQNO PLAZO 2026-2035 DE LA ALCALDÍA MUNICIPAL DE AQGUACHICA-CESAR",
+   "anio": "2026",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GESTIÓN DE TRÁMITES DE MATRÍCULA VEHICULAR Y SU IMPACTO EN LA EFICIENCIA DEL SERVICIO PÚBLICO DE TRÁNSITO: CASO IMTTA AGUACHICA",
+   "anio": "2026",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN DE AMPLIACIÓN DE SERVICIOS Y COMERCIALIZACIÓN DE EQUIPOS DE LÍNEA MARRÓN PARA LA EMPRESA ESSA RYJ AGUACHICA.",
+   "anio": "2026",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OPTIMIZACIÓN DEL CONTROL DE INVENTARIOS Y GESTIÓN DE GASTOS ADMINISTRATIVOS EN EMPRESAS DEL SECTOR COMERCIAL: CASO AMBIFLORES DMD S.A.S.",
+   "anio": "2026",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFORME DE GESTIÓN Y APOYO ADMINISTRATIVO EN EL ÁREA DE OPERACIONES Y LOGÍSTICA DE CARGA DE LA EMPRESA CARTRAGUA S.A.S.",
+   "anio": "2026",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL MANEJO DE REGISTRO DE INFORMACIÓN DE LA ASOCIACIÓN DE HOGARES COMUNITARIOS FAMI NUEVO HORIZONTE DEL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2026",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DE UNA PROPUESTA DE POLÍTICA PÚBLICA PARA LA POBLACIÓN VÍCTIMA DEL CONFLICTO ARMADO DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2026",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL SECTOR AGROPECUARIO EN EL CRECIMIENTO ECONOMICO REGIONAL: UN ANALISIS ECONOMETRICO DE SU INCIDENCIA EL PIB DEPARTAMENTAL DEL CESAR ( 2012-2024)",
+   "anio": "2026",
+   "medio": "No Informado · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE ECONOMIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE NEGOCIO SOSTENIBLE PARA LA INDUSTRILIZACION DEL FRIJOL CAUPI EN COMUNIDADES RURALES DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2026",
+   "medio": "No Informado · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE ECONOMIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INNOVACION TECNOLOGICA EN LA AGRICULTURA : DRONES PARA EL MONITOREO Y LA GESTION DE CULTIVOS",
+   "anio": "2026",
+   "medio": "No Informado · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE ECONOMIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INCIDENCIA DE LOS HECHOS VICTIMIZANTES Y BRECHAS EN LA REPARACION : ANALISIS ESTADISTICO COMPARATIVO DE LA POBLACION VICTIMA DE AGUACHICA -CESAR",
+   "anio": "2026",
+   "medio": "No Informado · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE ECONOMIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTOS ECONOMICOS PARA AGUACHICA COMO CAPITAL DEL SUR CARIBE EN LOS SECTORES PRODUCTIVOS Y FINANCIEROS",
+   "anio": "2026",
+   "medio": "No Informado · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE ECONOMIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FORTALECIMIENTO DE LA CADENA PRODUCTIVA DEL PLATANO EN EL SUR DE BOLIVAR - COLOMBIA",
+   "anio": "2026",
+   "medio": "No Informado · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE ECONOMIA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Transformando la agricultura en Aguachica: prácticas sostenibles – formación y reducción de la pobreza rural",
+   "anio": "2026",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Maritza Hernandez Murcia, Luifer Trillos",
+   "doi": "10.17533/udea.rccp.e363698",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Cultivando oportunidades: desarrollo y mejora en la cadena productiva del plátano en las Palmas Sur de Bolívar",
+   "anio": "2026",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Maritza Hernandez Murcia, Jaime Arturo Hernandez Espinosa, Maira Alejandra Garcia Cardozo",
+   "doi": "10.17533/udea.rccp.e363698",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS INTEGRAL DE LA SITUACIONFINANCIERA Y ECONOMICA DE BODYSTETICALL DIAGNOSTICO YESTRATEGIAS DE FORTALECIMIENTO",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO ASISTENCIAL EN EL AREAADMINISTRATIVA DE AFADECO: ASAMBLEAGENERAL DE ASOCIADOS Y PLANESTRATÉGICO ASOCIATIVO",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANUAL DE FUNCIONES INGENIEROSCONSULTORES DEL ORIENTECOLOMBIANO ICOC",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UNA ESTRATEGIA INTEGRAL QUE POSICIONE A DOMESA DE COLOMBIA S.A. COMO EL PROVEEDOR LÍDER DE SERVICIOS DE MENSAJERÍA ESPECIALIZADA EN AGUACHICA CESAR",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA DE ESTRATEGIAS DELREGISTRO DE LAS ACTIVIDADESADMINISTRATIVAS EN EL ÁREA DEAUDITORÍA DE CUENTAS MÉDICAS DELHOSPITAL REGIONAL JOSÉ DAVIDPADILLA VILLAFAÑE DE AGUACHICA,CESARHOSPITAL",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INNOVACIÓN EN LA GESTIÓN TRIBUTARIA LOCAL: OPTIMIZACIÓN DEL RECAUDO DEL IMPUESTO DE INDUSTRIA Y COMERCIO, MEDIANTE ANÁLISIS COMPARATIVO DE BASE DE DATOS EN LA GLORIA - CESAR",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESQUEMA PLAN DE MEJORA DE LOSPROCESOS ADMINISTRATIVOS DE LAEMPRESA GRUPO SAMSS DEAGUACHICA,CESARGRUPO",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INNOVACIÓN EN RESILIENCIA TECNOLOGICA APLICADA A MIBANCO COLOMBIA PARA LA PREVENCIÓN DE FUGAS DE INFORMACIÓN INCIDENTES CIBERNÉTICOS",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN NORMATIVA E INNOVACIÓN DEL REGLAMENTO INTERNO DE CARTERA DEL INSTITUTO MUNICIPAL DE TRÁNSITO Y TRANSPORTE DE AGUACHICA CESAR (IMTTA).",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DEL MÓDULO DE INVENTARIO Y OPTIMIZACIÓN DE RECURSOS DEL SIG EN LA INSTITUCIÓN SAGRADO CORAZÓN DE JESÚS PARA MEJORAR PROCESOS INSTITUCIONALES",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OPTIMIZACIÓN TECNOLÓGICA EN LA PRODUCCIÓN DEL JABÓN MAXILIN EN LA EMPRESA SURTIPRODUCTOS LINEROS S.A.S EN AGUACHICA",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GESTIÓN DE DEPÓSITOS JUDICIALES ENEL INSTITUTO MUNICIPAL DE TRÁNSITO YTRANSPORTE DE AGUACHICA (IMTTA)",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE MEJORAMIENTO EN LA LOGÍSTICACOMERCIAL EN LA DISTRIBUIDORA MACPOLLO, AGUACHICA",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO EN LOS PROCESOS TECNICOS EN FORMULACION DEL PLAN ESTRATEGICOEN AFADECO: PRÁCTICA PROFESIONALEN LA DIRECCIÓN ADMINISTRATIVA",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE ACTIVIDADES DEASISTENCIA TÉCNICA EN LAIMPLEMENTACIÓN DE PROGRAMAS YPROYECTOS DE EXTENSIÓN YPROYECCIÓN SOCIAL DEL PROGRAMA DEECONOMÍA DE LA UNIVERSIDAD POPULARDEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "GESTION DEL RIESGO EN LA LOGISTICA PORTUARIA: ESTUDIO EN EL PUERTO DE CARTAGENA",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OPTIMIZACION TECNOLOGICA DEL PROCESO DE PRODUCCION DEL JABON MAXILIN EN SURTIPRODUCTOS LINEROS S.A.S EN AGUACHICA-CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROMOVER LA INCLUSION DE LAS PRACTICAS BIOTECNOLOGICAS EN EL SECTOR GANADERO: RETOS DE GESTION DEL CAMBIO EN EL CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELOS DE NEGOCIO SOSTENIBLES EN LA PYMES DEL SECTOR TEXTIL DEL SUR CARIBE COLOMBIANO: ANALISIS DE SU IMPLEMENTACION",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INNOVACION Y CAMBIO CULTURAL EN EMPRESAS TURISTICA DEL CARIBE COLOMBIANO",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTOS ECONOMICOS DE LA EXPANSION URBANA SECTOR VIA PUERTO MOSQUITO DE AGUACHICA, CESAR : DESDE UNA PERSPECTIVA ESPECIALIZADA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PYMES DE AGUACHICA,CESAR:",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MICRO Y PEQUEÑA EMPRESAS DE AGUACHICA,CESAR ; RETOS DEL CAMBIO ORGANIZACIONAL EN LA ERA DIGITAL",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL IMPACTO DEL MAL ESTADO DE LAS VIAS TERCIARIAS EN AGUACHICA CESAR Y LA COMUNIDAD RURAL",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALIZAR LOS EFECTOS QUE TENDRIA LA CREACION DEL DEPARTAMENTO SUR CARIBE SOBRE LA CIUDAD DE AGUACHICA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL SECTOR HOTELERO COMO IMPULSOR DEL DESAROLLO EN AGUACHICA,CESAR:ESTRATEGIAS ANTE ENTORNOS CAMBIANTES",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "GESTION DEL CAMBIO EN LAS ORGANIZACIONES COLOMBIANAS: RETOS DE LA TRANSFORMACION DIGITAL EN LA REGION DEL PACIFICO COLOMBIANO",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "GESTION DEL CAMBIO Y DEL RIESGO EN MIPYMES DEL CARIBE COLOMBIANO:ANALISIS DE LOS DESAFIOS DE ADAPTACION DIGITAL EN AGUACHICA,CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "la innovación desde la prevención: análisis de la influencia del sistema de gestión de seguridad y salud en el trabajo en la productividad y reputación de microempresas de Aguachica,cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II congreso internacional de posgrado"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CULTIVOS VERTICALES: UNA ESTRATEGIA INNOVADORA PARA GARANTIZAR LA SEGURIDAD ALIMENTARIA EN EL MUNICIPIO DE REGIDOR BOLIVAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "GESTION DE RIESGOS AMBIENTALES Y SOSTENIBILIDAD EN UNA EMPRESA DE SERVICIOS DE AGUACHICA-CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Barreras y facilitadores para la adopción del sg-sst en micro y pequeñas empresas del sector alimentario en aguachica",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II congreso internacional de posgrado"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RETOS Y OPORTUNIDADES DE LA ADOPCION DE NUEVAS TECNOLOGIAS DE RIEGO EN EL SECTOR AGRICOLA DEL SUR DEL CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ATRACCION DE INVERSION Y DESARROLLO EMPRESARIAL: NUEVAS RUTAS PARA AGUCHICA,CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de investigación CACE"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Caracterización del sector informal y las actividades de economía popular que afectan al municipio de Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ESTRATEGIAS PEDAGÓGICAS PARA FOMENTAR EL RECICLAJE EN ESTUDIANTES DE OCTAVO GRADO DE LA INSTITUCIÓN EDUCATIVA SAN FRANCISCO, PALANQUILLO",
+   "anio": "2025",
+   "medio": "Ciencia latina",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "10.37811/cl_rcm.v9i2.17425",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ESTRATEGIAS PEDAGÓGICAS PARA LA CONSERVACIÓN DE ÁRBOLES NATIVOS EN EL CENTRO EDUCATIVO NOREAN: UNA PROPUESTA DE EDUCACIÓN AMBIENTAL",
+   "anio": "2025",
+   "medio": "Ciencia latina",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "10.37811/cl_rcm.v9i3.17974",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ESTRATEGIAS EDUCATIVAS PARA FORTALECER LA RESPONSABILIDAD HÍDRICA EN JÓVENES DE 6 Y 8 DE BACHILLERATO DE LA INSTITUCIÓN FUNDACIÓN EN SAN ALBERRTO-CESAR",
+   "anio": "2025",
+   "medio": "Ciencia latina",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "10.37811/cl_rcm.v9i2.17374",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTIVIDADES DE EXTENSIÓN EN LA CONSOLIDACIÓN DE ASOCIACIONES Y COOPERATIVAS EN EL PROGRAMA DE ECONOMÍA, EN LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL MANUAL DE FUNCIONES Y DESCRIPCIÓN DE CARGOS PARA LA CASA HOTEL MARQUEZ DE LA RIBERA EN EL MUNICIPIO DE GAMARRA CESAR",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REVISIÓN Y ANÁLISIS DE LITERATURA SOBRE ASPECTOS FISCALES EN AMÉRICA LATINA Y EL CARIBE, BAJO LA PERSPECTIVA DEL CEER",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DE PROPUESTA DE MEJORA EN LA ESTRUCTURA DE LA EMPRESA SISTEMAS ELÉCTRICOS Y CONTROL DE COLOMBIA PARA EL CORRECTO DESEMPEÑO DE SUS FUNCIONES",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO AL AREA DE GESTIÓN HUMANA MEDIANTE EL SEGUIMIENTO DEL AUSENTISMO EN LA EMPRESA OPTECOM",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Gestión de residuos sólidos en Colombia bajo los lineamientos del objetivo de Desarrollo Sostenible número 11 “Ciudades y Comunidades Sostenibles” 2014-2022",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN MODELO ORGANIZACIONAL PARA LA UNIDAD DE EMPRENDIMIENTO DE LA UPC-S.",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IDENTIFICACIÓN DE LOS COSTOS DE INVENTARIOS Y SU DEPRECIACIÓN DE LA FUNDACIÓN AUTONOMA DE OCCIDENTE",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SANEAMIENTO DE CARTERA DE COMPARENDOS EN EL INSTITUTO MUNICIPAL DE TRANSITO Y TRANSPORTE DE AGUACHICA-CESAR (IMTTA)",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓNDEL MANUAL DE CARTERA DEL INSTITUTO MUNICIPAL DE TRÁNSITO Y TRANSPORTE DE AGUACHICA CESAR (IMTTA)",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA PARA EL ESTUDIO TECNICO DE LA MEDICION DE CARGAS DE TRABAJO EN LA PLANTA DE PERSONAL EN LA EMPRESA DE SERVICIOS PUBLICOS DE AGUACHICA E.S. P",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA DEL PLAN DE MARKETING PARA LA INTERNACIONALIZACIÓN DE EA-STORE S.A.S",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OPTIMIZACION DEL PROCESO DE GESTION DE CARTERA EN EL COLEGIO RAYITOS DE SOL",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estrategias de Marketing para el Fortalecimiento de la Comercialización de La Marquesa Vino Artesanal en Aguachica-Cesar.",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación del sistema de repositorio para la extensión y proyección social en el programa de Economía de la Universidad Popular del Cesar, Seccional Aguachica",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan De Negocio Innovador Y Sostenible para la Comercialización de Harina de Frijol Caupí: Caso Nutrifrijol Caupí S.A.S, en el Departamento del Cesar.",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS E IDENTIFICACIÓN DE LOS COSTOS INDIRECTOS DE LA FUNDACIÓN AUTONOMA DE OCCIDENTE",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO INTEGRAL A LA ASOCIACIÓN COLOMBIANA DE FACULTADES, PROGRAMAS Y DEPARTAMENTOS DE ECONOMÍA- AFADECO",
+   "anio": "2024",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de Recuperación de Cartera para la Empresa Espumados Del Litoral",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ANALISIS DE LA EXPERIENCIA DEL CLIENTE EN COMPRAS EN EL EL BOMBAZO DE LA CHANCLA UN ENFOQUE PRACTICO PARA LA MEJORA CONTINUA",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MEJORAMIENTO AL AREA COMERCIAL DEL ALMACEN “TOWN CENTER” PARA EL AUMENTO DE VENTA DE COLCHONES EN RELACION AL PERIODO DE JUNIO A DICIEMBRE DEL 2023",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Marcia Sulene Ricaurte Delgado",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DRONES PARA LA OPTIMIZACIÓN DE CULTIVOS Y LA SEGURIDAD ALIMENTARIA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FACTORES DETERMINANTES DE RETENCIÓN Y PERMANENCIA DE ESTUDIANTES EN LOS AÑOS 2021- 2022 DE ECONOMÍA EN LA UPC – SECCIONAL AGUACHICA, CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TRANSFORMANDO LA DISTRIBUCIÓN: EL IMPACTO DE LOS DRONES",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MEJORANDO LA EFECIENCIA EN PROCESOS EMPRESARIALES IMPLEMENTANDO ODOO: CASO PROFITNESS AGUACHICA, CESAR",
+   "anio": "2024",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA. UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Mejorando la eficiencia en procesos empresariales implementando Odoo",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "10.61799/v14.n30.2024",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "FACTORES DETERMINANTES DE RETENCIÓN Y PERMANENCIA DE ESTUDIANTES EN LOS AÑOS 2021-2022 DE ECONOMÍA EN LA UNIVERSIDAD POPULAR DEL CESAR, AGUACHICA-COLOMBIA",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Maritza Hernandez Murcia, Edith Patricia Uribe Santamaria, Fernando Gonzalez Mora, Crisanto Caballero Jaimes",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Análisis de la experiencia del cliente en compras en el Bombazo de la Chancla",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Diego Saravia Rios",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "XIII FERIA DE EMPRENDIMIENTO Y VII RUEDA DE NEGOCIOS Y I FERIA KIDS JUNIOR",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis de la experiencia del cliente en compras en el Bombazo de la Chancla",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO EN EL ÁREA DE COBRO COACTIVO DE LA ALCALDÍA MUNICIPAL DE AGUACHICA-CESAR",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CONSULTORÍAS A JUNTAS DE ACCIÓN COMUNAL Y ORIENTACIÓN A ESTUDIANTES DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA PARA FOMENTAR LA CULTURA EMPRENDEDORA",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL MANUAL DE FUNCIONES PARA LA EMPRESA SERVICONTA",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO EN LAS FUNCIONES FINANCIERAS, CONTABLES Y COMERCIALES DE WORLD POS SOLUTIONS A TRAVÉS DE INFORMES, INVESTIGACIONES, ANÁLISIS Y PRESENTACIONES DESDE EL ÁREA FINANCIERA",
+   "anio": "2023",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANUAL DE PROCESOS Y PROCEDIMIENTOS DEL BANCO DE PROYECTO DE LA ALCALDÍA MUNICIPAL DE AGUACHICA",
+   "anio": "2023",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ORGANIZACIÓN DOCUMENTAL DE LA CREACIÓN DE UN ARCHIVO DIGITAL PARA EL EQUIPO FACILITADOR DE PRESUPUESTO PARTICIPATIVO DE LA ALCALDÍA DE BUCARAMANGA EN LOS AÑOS DEL 2016-2023",
+   "anio": "2023",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO Y SEGUIMIENTO AL PORTAFOLIO DE SEGUROS OPTATIVOS EN MI BANCO COLOMBIA",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO EN EL ÁREA DE CARTERA DEL HOSPITAL JOSÉ DAVID PADILLA VILLAFAÑE",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UNA MATRIZ DE INDICADORES DE INVESTIGACIÓN DEL PROGRAMA DE ECONOMÍA. UPC S.A",
+   "anio": "2023",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del impacto socioeconómico en los subsectores productivos por la liquidación forzosa administrativa de “Coalcesar Ltda.” en Aguachica Cesar.",
+   "anio": "2023",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL COMPORTAMIENTO DEL INDICADOR DE CALIDAD EXPUESTO POR LA RESOLUCIÓN 256 EN EL PERIODOS 2016 AL 2022 EN EL HOSPITAL REGIONAL JOSÉ DAVID PADILLA VILLAFAÑE AGUACHICA - CESAR.",
+   "anio": "2023",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL MARCO FISCAL DE MEDIANO PLAZO DE LA ALCALDÍA MUNICIPAL DE AGUACHICA CESAR PARA LA VIGENCIA 2024–2034",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL PORTAFOLIO DE SERVICIOS DE EXTENSIÓN, DEL PROGRAMA DE ECONOMÍA DE LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2023",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementacion de Odoo para mejorar la eficiencia en la gestion de los procesos empresariales en la empresa PRO FITNESS Aguachica",
+   "anio": "2023",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "REALIZAR DE UN MANUAL DE PROCESOS Y PROCEDIMIENTOS DEL BANCO DE PROYECTO DE LA ALCALDIA MUNICIPAL DE AGUACHICA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ANÁLISIS DE LA INFORMACIÓN FINANCIERA PARA LA PRESENTACIÓN DE INFORMES TRIMESTRALES PARA ENTIDADES DEL SECTOR PÚBLICO",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Marcia Sulene Ricaurte Delgado",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "APOYO EN EL ÁREA DE COBRO COACTIVO DE LA ALCALDÍA MUNICIPAL DE AGUACHICA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ACOMPAÑAMIENTO Y GESTIÓN SOBRE EL IMPACTO DE LOS PROYECTOS TECNOLÓGICOS EN EL PYG DE MIBANCO",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑO DE UN MANUAL DE FUNCIONES PARA LA EMPRESA SERVICONTA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "FORTALECIMIENTO DE LA FUERZA DE VENTA EN LA IMPLEMENTACIÓN DE UNA NUEVA LÍNEA DENTRO DEL CATÁLOGO RUTTA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "APOYO A EMPRENDEDORES DE LA UNIVERSIDAD POPULAR DEL CESAR Y JUNTAS DE ACCIÓN COMUNAL EN EL MUNICIPIO DE AGUACHICA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑO DEL PROCEDIMIENTO DE COMPRAS, SELECCIÓN, EVALUACIÓN Y REEVALUACIÓN DE PROVEEDORES PARA LA EMPRESA MATERIALES LA 17",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ACTUALIZACIÓN DEL MARCO FISCAL DE MEDIANO PLAZO DE LA ALCALDÍA MUNICIPAL DE AGUACHICA CESAR PARA LA VIGENCIA 2024 - 2034",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "APOYO A LA RENDICIÓN DE ESTADOS FINANCIEROS Y CONTABLES DEL ALMACÉN ELÉCTRICO LA 39 EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "APOYO Y SEGUIMIENTO AL PORTAFOLIO DE PRODUCTOS DEL PROGRAMA DE SEGUROS EN MIBANCO BANCO DE LA MICROEMPRESA DE COLOMBIANA S.A.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "CONSULTORÍAS A JUNTAS DE ACCIÓN COMUNAL Y ORIENTACIÓN A ESTUDIANTES DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA PARA FOMENTAR LA CULTURA EMPRENDEDORA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ANÁLISIS DE LA INFORMACIÓN FINANCIERA PARA LA PRESENTACIÓN DE INFORMES TRIMESTRALES PARA ENTIDADES DEL SECTOR PÚBLICO. CÁMARA DE COMERCIO DE AGUACHICA-CESAR.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ANÁLISIS DE LA INFORMACIÓN PARA LA ELABORACIÓN DEL PRESUPUESTO DEL HOSPITAL LOCAL DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "APOYO FINANCIERO Y DOCUMENTAL AL PROYECTO DE MINICADENA PARA EL FORTALECIMIENTO DE LAS MIPYMES POR PARTE DE LA CAMARA DE COMERCIO DE AGUACHICA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ANÁLISIS COYUNTURAL EN LA ECONOMÍA DE LA REGIÓN CARIBE",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑO DE MARKETING PARA LA INSTITUCIÓN UNIVERSITARIA POLITÉCNICO GRANCOLOMBIANO",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "APOYO EN EL ÁREA DE CARTERA DEL HOSPITAL JOSÉ DAVID PADILLA VILLAFAÑE",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "6. DESAFÍOS ECONÓMICOS Y SOCIALES EN LA REGIÓN DE AGUACHICA: LIQUIDACIÓN DE COALCESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE-Economía Popular y Organización Comunitaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "4. Propuesta para la implementación técnica de una fábrica de vinos artesanales en Aguachica – Cesar",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE-Economía Popular y Organización Comunitaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1. El empleo informal: un camino hacia la desprotección social.",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE-Economía Popular y Organización Comunitaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PONENCIA \"PRACTICAS DE ECONOMÍA POPULAR EN PRO DE LA SOSTENIBILIDAD EN EL MUNICIPIO DE AGUACHICA CESAR\"",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL, XIX ENCUENTRO DE INVESTIGACIÓN Y VII ENCUENTRO DE INESTIGACIÓN - FCEE \" DESAFÍOS Y TENDENCIAS GLOBALES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Dinámica de la Economía Popular y su Contribución a la Sostenibilidad en Aguachica cesar",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE-Economía Popular y Organización Comunitaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "3. ESTUDIO DE VIABILIDAD PARA LA CREACIÓN DE UNA EMPRESA PRODUCTORA Y COMERCIALIZADORA DE CEBOLLA PICADA",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE-Economía Popular y Organización Comunitaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "5. SOSTENIBILIDAD Y PROSPERIDAD EN EL SIGLO XXI: EXPLORANDO MODELOS ECONÓMICOS DE PRODUCCIÓN SOSTENIBLE",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE-Economía Popular y Organización Comunitaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V SEMINARIO INTERNACIONAL DE ECONOMÍA SOCIAL Y SOLIDARIA: REFLEXIONES PARA EL DESARROLLO REGIONAL",
+   "anio": "2023",
+   "medio": "Bucaramanga · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "FORTALECIMIENTO DE LAS CAPACIDADES PRODUCTIVAS Y GENERACIÓN DE INGRESOS A PEQUEÑOS PRODUCTORES PISCÍCOLAS Y PESQUEROS DE LA JUNTA DE ACCION COMUNAL DE LA VEREDA EL PROGRESO DEL MUNICIPIO DE CHIMICHAGUA EN EL DEPARTAMENTO DEL CESAR.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "FORTALECIMIENTO DE LAS CAPACIDADES PRODUCTIVAS Y GENERACIÓN DE INGRESOS A PEQUEÑOS PRODUCTORES PISCÍCOLAS Y PESQUEROS DE LA ASOCIACIÓN SIERVOS DEL AGRO",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO DEL PROCEDIMIENTO DE COMPRAS, SELECCIÓN, EVALUACIÓN Y REEVALUACIÓN DE PROVEEDORES PARA LA EMPRESA MATERIALES LA 17",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "FORTALECIMIENTO DE LA FUERZA DE VENTA EN LA IMPLEMENTACIÓN DE UNA NUEVA LÍNEA DENTRO DEL CATÁLOGO RUTTA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "ACTUALIZACIÓN DEL MARCO FISCAL DE MEDIANO PLAZO DE LA ALCALDÍA MUNICIPAL DE AGUACHICA CESAR PARA LA VIGENCIA 2024 - 2034",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PLAN DE ACOMPAÑAMIENTO Y GESTION SOBRE EL IMPACTO DE LOS PROYECTOS TECNOLOGICOS EN EL PYG DE MI BANCO",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño de un modelo de apoyo financiero y documental para el fortalecimiento de minicadenas productivas de las MIPYMES de Aguachica-Cesar.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Análisis de la información financiera para la presentación de informes trimestrales para entidades del sector público",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "ANALISIS COYUNTURAL EN LA ECONOMIA DE LA REGION CARIBE DURANTE LOS PERIODOS 2022-2023",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño de una herramienta para la gestión, análisis y presentación de información financiera y contable del Almacén Eléctrico La 39 de Aguachica-Cesar.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño de un modelo de gestión y seguimiento del portafolio de productos del programa de seguros de Mibanco Banco de la Microempresa de Colombia S.A.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño e implementación de un modelo de acompañamiento para el fortalecimiento de emprendimientos de estudiantes de la Universidad Popular del Cesar y Juntas de Acción Comunal de Aguachica-Cesar.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO DE MARKETING PARA LA INSTITUCION UNIVERSITARIA POLITECNICO GRANCOLOMBIANO",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO DEL MANUEL DE FUNCIONES PARA LA EMPRESA SERVICONTA",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PLAN DE MEJORA PARA EL AREA DE CARTERA DEL HOSPIITAL JOSE DAVID PADILLA VILLAFAÑE",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño de una herramienta de análisis de información para fortalecer la gestión presupuestal del Hospital Local de Aguachica-Cesar",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño e implementación de un modelo de consultoría y orientación para el fortalecimiento de la cultura emprendedora en Juntas de Acción Comunal y estudiantes de la Universidad Popular del Cesar, Seccional Aguachica.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "TANIA MASIEL PICON CLAVIJO PICON CLAVIJO, Actualización del Marco Fiscal de Mediano Plazo de la Alcaldía municipal de Aguachica Cesar para la vigencia 2024 - 2034",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "XII FERIA DE EMPRENDIMIENTO Y VI RUEDA DE NEGOCIOS UPECISTA \"EN LA UPC SE EMPRENDE\"",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECIMIENTO DE LAS CAPACIDADES PRODUCTIVAS Y GENERACIÓN DE INGRESOS A PEQUEÑOS PRODUCTORES PISC",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Actualización del Marco Fiscal de Mediano Plazo de la Alcaldía municipal de Aguachica Cesar para la vigencia 2024 - 2034",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APOYO EN EL ÁREA DE COBRO COACTIVO DE LA ALCALDÍA MUNICIPAL DE AGUACHICA",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECIMIENTO DE LAS CAPACIDADES PRODUCTIVAS Y GENERACIÓN DE INGRESOS A PEQUEÑOS PRODUCTORES PISCÍ",
+   "anio": "2023",
+   "medio": "Investigación, desarrollo e Innovación · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORTALECIMIENTO DEL ÁREA CIENCIA DE DATOS EN CREDISERVIR MEDIANTE LA PROPUESTA DE GUÍAS Y PROCEDIMIENTOS, ASÍ COMO LA EJECUCIÓN DE ACTIVIDADES SOLICITADAS POR LA ADMINISTRACIÓN",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MONITOREAR LAS BAJAS DE PRODUCTOS TERMINADOS EN RELACIÓN A DESPERFECTOS Y VENCIDOS EN LOS PROCESOS INDUSTRIALES DE LA EMPRESA GASEOSAS LUX S.A.S",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE ACOMPAÑAMIENTO Y GESTION DE LA LABOR DE CARTERA METLIFE",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANUAL DE FUNCIONES PARA LA EMPRESA TRANSBORDADOR RIO VIEJO S.A.S EN EL MUNICIPIO DE RIO VIEJO BOLÍVAR",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA DE UNA NUEVA ESTRUCTURA ORGANIZACIONAL DE LA COMERCIALIZADORA Y DISTRIBUIDORA DE CALZADO EL BOMBAZO DE LA CHANCLA",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LA CAPACIDAD EMPRESARIAL DEL MUNICIPIO DE AGUACHICA, CESAR A PARTIR DE LOS DATOS SUMINISTRADOS POR LA CÁMARA DE COMERCIO DE AGUACHICA DURANTE EL PERIODO 2020–2021",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CATEGORIZACIÓN DE LAS FACTURAS CXP DEL ÁREA A&F PARA LA UNIDAD DE NEGOCIO SECCIONAL AGUACHICA DE LA EMPRESA ASEO URBANO SAS E.S.P BY VEOLIA EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DE LOS PRESUPUESTOS GENERALES DE LA CONSTRUCCIÓN DE LAS GRADERÍAS DEPORTIVAS PROYECTADOS EN LA UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION FINANCIERA DE LA EMPRESA LUXURY TENIS AGUACHICA",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO A LA SUBDIRECCIÓN DE AGUA Y SANEAMIENTO DEL DEPARTAMENTO",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE MEJORAMIENTO DEL DESEMPEÑO LABORAL EN LA DISTRIBUIDORA OLIVAR SUR S.A.S DISTRIBUIDORA OLIVAR SUR S.A.S EN EL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA EMPRESA PRESTADORA DE SERVICIOS EN ACABADOS PARA LA CONSTRUCCIÓN EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN INSTRUMENTO ESTADÍSTICO PARA EL SEGUIMIENTO DE LA DESERCIÓN Y ESTRATEGIAS DE RETENCIÓN A TRAVÉS DEL PROGRAMA PEBI",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROYECCIÓN Y EXTENSIÓN SOCIAL DEL PROGRAMA DE ECONOMÍA DE LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA PERIODO 2017-2021",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANUAL DE POLÍTICAS Y PROCEDIMIENTOS PARA EL AREA DE TESORERÍA DE LA ALCALDÍA DEL MUNICIIPIO DE GAMARRA",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTRUCTURACIÓN DE LOS INDICADORES DE GESTIÓN DE LA ALCALDÍA MUNICIPAL DE ARENAL SUR DE BOLIVAR",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INSUMOS REQUERIDOS POR LA SUBDIRECCIÓN DE PLANEACIÓN TERRITORIAL-KPT, MEDICIÓN DEL DESEMPEÑO MUNICIPAL – MDM",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "GESTIONAR DOCUMENTOS EN EL AREA ADMINISTRATIVA Y OPERATIVA DEL I.T.I. LAUREANO COMEZ CASTRO",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO DE MERCADO PARA LA EMPRESA PAREDES ESPECIALISTA EN ACABADOS S.A.S",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO FINANCIERO PARA LA EMPRESA PAREDES ESPECIALISTA EN ACABADOS S.A.S",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ANALISIS DEL COMPORTAMIENTO ECONOMICO DE LA EMPRESA ALMACEN Y TALLER SOLARTEC EN EL PERIODO 2021-2022",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO LEGAL PARA LA EMPRESA PAREDES ESPECIALISTA EN ACABADOS S.A.S",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO TECNICO PARA LA EMPRESA PAREDES ESPECIALISTA EN ACABADOS S.A.S",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑO DE UN PORTAFOLIO PARA LA EMPRESA PAREDES ESPECIALISTA EN ACABADOS S.A.S",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑO DE UN PORTAFOLIO DE SERVICIOS PARA LA EMPRESA ARAVG LOGISTIC SERVICES OIL & GAS SAS",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Marcia Sulene Ricaurte Delgado",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTRUCTURACIÓN DE LOS INDICADORES DE GESTIÓN DE LA ALCALDÍA MUNICIPAL DE ARENAL SUR DE BOLIVAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ANALISIS DEL COMPORTAMIENTO ECONOMICO QUE HA TENIDO LA EMPRESA DISTRIBUCIONESJ& SANTI DURANTE EL PERIODO 2021-2022",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MEJORA EN LOS PROCESOS ADMINISTEATIVOS CONTABLES DE LA EMPRESA AUTO SUREPUESTOS DE AGUACHICA",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACIÓN DE LA MANIHOT ESCULENTA CRANTZ “YUCA” COMO PRODUCTO ELEMENTAL DEL CRECIMIENTO ECONÓMICO Y SEGURIDAD ALIMENTARIA DE COLOMBIA",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ": V Encuentro Internacional de Investigación en ciencias administrativas contables y económicas-FACE)"
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "MANUAL DE POLÍTICAS Y PROCEDIMIENTOS PARA EL AREA DE TESORERÍA DE LA ALCALDÍA DEL MUNICIIPIO DE GAMARRA",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Elba Serna Quinones",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PROPUESTA DE UNA NUEVA ESTRUCTURA ORGANIZACIONAL DE LA COMERCIALIZADORA Y DISTRIBUIDORA DE CALZADO EL BOMBAZO DE LA CHANCLA",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Armando Toloza Avila",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "FORTALECIMIENTO DEL ÁREA CIENCIA DE DATOS EN CREDISERVIR MEDIANTE LA PROPUESTA DE GUÍAS Y PROCEDIMIENTOS, ASÍ COMO LA EJECUCIÓN DE ACTIVIDADES SOLICITADAS POR LA ADMINISTRACIÓN",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Sergio Andres Garcia Castro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "XI FERIA DE EMPRENDIMIENTO Y V RUEDA DE NEGOCIOS UPECISTA \"SOSTEMPRENDE EMPRENDIMIENTO SOSTENIBLE PARA EL DESARROLLO REGIONAL\"",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PROPUESTA DE UNA NUEVA ESTRUCTURA ORGANIZACIONAL DE LA COMERCIALIZADORA Y DISTRIBUIDORA DE CALZADO EL BOMBAZO DE LA CHANCLA",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "MANUAL DE POLÍTICAS Y PROCEDIMIENTOS PARA EL AREA DE TESORERÍA DE LA ALCALDÍA DEL MUNICIIPIO DE GAMARRA",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECIMIENTO DEL ÁREA CIENCIA DE DATOS EN CREDISERVIR MEDIANTE LA PROPUESTA DE GUÍAS Y PROCEDIMIENTOS, ASÍ COMO LA EJECUCIÓN DE ACTIVIDADES SOLICITADAS POR LA ADMINISTRACIÓN",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "INGLES BASICO - NIVEL 1",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DE ANUARIO ESTADÍSTICO POR SECTORES ECONÓMICOS EN LA CÁMARA DE COMERCIO DE AGUACHICA CESAR ENTRE LOS AÑOS 2018-2020",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DEL PLAN INDICATIVO PARA EL PLAN DE DESARROLLO MUNICIPAL DE LA ALCALDÍA DE GAMARRA",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO HOSPITAL REGIONAL JOSE PADILLA VILLAFAÑE DE AGUACHICA DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTRATEGIAS DE CRECIMIENTO ECONÓMICO PARA LA EMPRESA PAREDES ESPECIALISTA EN ACABADOS SAS",
+   "anio": "2021",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACION DE UN ANUARIO ESTADISTICO POR SECTORES ECONOMICOS EN LA CAMARA DE COMERCIO DE AGUACHICA ENTRE LOS AÑOS 2016–2020",
+   "anio": "2021",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN ESTRATÉGICO PARA EL GREMIO DE EMPRESARIOS AGROPECUARIOS",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑAR UN MODELO DE PRESUPUESTO DE VENTAS Y PLAN ANUAL DE COMPRAS PARA LA COMERCIALIZADORA EL BOMBAZO DE LA CHANCLA",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL MANUAL DE FUNCIONES ADMINISTRATIVOS DE LA EMPRESA CHATARRERÍA EL OCAÑERO EN EL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2021",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFORME DE PRACTICAS CURRICULARES EN LA ALCALDÍA DE MORALES-BOLÍVAR EN LA SECRETARÍA DE DESARROLLO SOCIAL Y ECONÓMICO PARA AFIANZAR EL PROCESO DE APRENDIZAJE",
+   "anio": "2021",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFORME DE PRÁCTICAS EMPRESARIALES PARA LA EMPRESA PRO FITNESS AGUACHICA",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA EMPRESA PRESTADORA DE SERVICIOS EN ACABADOS PARA LA CONSTRUCCIÓN EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE IMPORTACIÓN DE MATERIAS PRIMAS PARA LA EMPRESA AMBIFLORES",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MEJORAMIENTO DEL DESEMPEÑO LABORAL EN LA DISTRIBUIDORA OLIVAR SUR S.A.S EN EL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO DE MARKETING A LA DISTRIBUIDORA OLIVAR SUR S.A.S DE AGUACHICA DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO TECNICO A LA DISTRIBUIDORA OLIVAR SUR S.A.S DE AGUACHICA DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLANIFICACIÓN ESTRATÉGICA PARA LA EMPRESA PAREDES ESPECIALISTA EN ACABADOS S.A.S",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sector ganadero como eslabón estratégico para la recuperación de la crisis económica generada por el covid-19 en el Sur del Cesar.",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ": IV Encuentro Internacional de Investigación en ciencias administrativas contables y económicas-FACE)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración económico-ambiental de los reservorios de agua como base para el fortalecimiento de la seguridad alimentaria en el Sur del Cesar.",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ": IV Encuentro Internacional de Investigación en ciencias administrativas contables y económicas-FACE)"
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑAR UN MODELO DE PRESUPUESTO DE VENTAS Y PLAN ANUAL DE COMPRAS PARA LA COMERCIALIZADORA EL BOMBAZO DE LA CHANCLA",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Jose Emilio Leon Esparza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "INFORME DE PRÁCTICAS EMPRESARIALES PARA LA EMPRESA PRO FITNESS AGUACHICA",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Marlon Andres Pedraza Jaime",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ELABORACIÓN DEL PLAN INDICATIVO PARA EL PLAN DE DESARROLLO MUNICIPAL DE LA ALCALDÍA DE GAMARRA",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Jose Luis Pabon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "X JORNADA DE EMPRENDIMIENTO Y IV RUEDA DE NEGOCIOS \"EL EMPRENDIMIENTO Y LA INNOVACIÓN COMO ESTRATÉGIA DE RESILIENCIA FRENTE A LA CRISIS ECONÓMICA GENERADA POR LA PANDEMIA\"",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑAR UN MODELO DE PRESUPUESTO DE VENTAS Y PLAN ANUAL DE COMPRAS PARA LA COMERCIALIZADORA EL BOMBAZO DE LA CHANCLA",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ELABORACIÓN DEL PLAN INDICATIVO PARA EL PLAN DE DESARROLLO MUNICIPAL DE LA ALCALDÍA DE GAMARRA",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "INFORME DE PRÁCTICAS EMPRESARIALES PARA LA EMPRESA PRO FITNESS AGUACHICA",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso Autodirigido Docente Virtual Moodle",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Plataforma virtual de aprendizaje AVA",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DEL CONTEXTO FINANCIERO DE LAS MIPYMES DEL SECTOR TERCIARIO ENTRE 2017–2018 EN EL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2020",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ESTUDIO DEL CONTEXTO FINANCIERO DE LAS MIPYMES DEL SECTOR TERCIARIO ENTRE 2017 - 2018 EN EL MUNICIPIO DE AGUACHICA – CESAR.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Maritza Hernandez Murcia, Jaison Smith Rivas Contreras, Deimer Julian Niz Duran",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO DEL CONTEXTO FINANCIERO DE LAS MIPYMES DEL SECTOR TERCIARIO ENTRE 2017 - 2018 EN EL MUNICIPIO DE AGUACHICA – CESAR.",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · Desde 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BASES PARA LA CONSTRUCCIÓN DE LA POLÍTICA PUBLICA DE EMPLEO PARA EL MUNICIPIO DE GAMARRA: CULTURA ANFIBIA EN EL DESARROLLO ECONÓMICO LOCAL.",
+   "anio": "2019",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "SEGUNDO SIMPOSIO INTERNACIONAL DE CIENCIAS SOCIALES SICSO II"
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "VIII JORNADA DE EMPRENDIMIENTO Y II RUEDA DE NEGOCIOS \"LA CREATIVIDAD COMO BASE DE LA ECONOMÍA NARANJA\"",
+   "anio": "2019",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "VII JORNADA DE EMPRENDIMIENTO Y I RUEDA DE NEGOCIOS \"EL EMPRENDIMIENTO Y LA INNOVACIÓN PARA EL DESARROLLO SOSTENIBLE\"",
+   "anio": "2018",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "VI JORNADA DE EMPRENDIMIENTO \"LA INVESTIGACIÓN COMO INCLUSIÓN SOCIOEDUCATIVA, CULTURAL,INNOVADORA, TECNOLÓGICA Y FUERZA EMPRENDEDORA PARA LA PAZ Y EL DESARROLLO SOSTENIBLE",
+   "anio": "2017",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

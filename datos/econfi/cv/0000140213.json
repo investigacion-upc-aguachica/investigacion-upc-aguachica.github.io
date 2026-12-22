@@ -1,0 +1,791 @@
+{
+ "nombre": ["Steveen Alexander González Bula"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?view_op=list_works&hl=es&hl=es&user=7B33VdkAAAAJ&citft=1&citft=2&citft=3&email_for_op=salexandergonzalez%40unicesar.edu.co",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Steveen-Gonzalez-Bula?ev=hdr_xprf&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImxvZ2luIiwicGFnZSI6ImhvbWUiLCJwcmV2aW91c1BhZ2UiOiJsb2dpbiIsInBvc2l0aW9uIjoiZ2xvYmFsSGVhZGVyIn19",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/steveen-gonz%C3%A1lez-15b664207?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BAXwqRR3gTwqbgDI9oxcygw%3D%3D",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-5242-8063",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en ciencias económicas",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "INSTITUCIÓN EDUCATIVA MANUEL GERMÁN CUELLO GUTIERREZ",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Primaria",
+   "titulo": "",
+   "institucion": "INSTITUCIÓN EDUCATIVA MANUEL GERMÁN CUELLO GUTIERREZ",
+   "anio": "2006"
+  }
+ ],
+ "lineas": ["Desarrollo económico ", "Desarrollo rural", "Desarrollo humano, ética y calidad de vida. "],
+ "reconocimientos": ["2do Puesto en el Cuarto Encuentro Nacional de Semilleros y Joven Investigador con la ponencia \"Índice sintético de desarrollo regional para el departamento del Cesar 2024\",UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2025", "Otorgar la distinción de Tesis de Maestría meritoria al trabajo titulado \"Estrategias para la reactivación económica y la seguridad y soberanía alimentaria con base en la actividad piscícola de la ecorregión ciénaga de Zapatosa, Cesar\",UNIVERSIDAD DE PAMPLONA - Noviembre de 2024", "Reconocimiento por su valiosa participación en calidad de evaluador de ponencias durante el IV Network Estudios de Desarrollo: entre Tradición y Renovación,Asociación Colombiana de Facultades, Programas y Departamentos de Economía - Marzo de 2025", "Resolución 009335 ,Ministerio De Educación Nacional - Mineducación - Septiembre de 2019"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Relación entre la inestabilidad política, la salida de dinero del país y el valor de las empresas locales en Colombia",
+   "anio": "2026",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Expectativas ambientales y demandas socioeconómicas en la ciénaga de Zapatosa: un análisis para su sostenibilidad multidimensional",
+   "anio": "2026",
+   "medio": "Fondo Editorial Universidad Del Magdalena",
+   "autores": "Steveen Alexander Gonzalez Bula, Jhon Wilson Mejia Montoya, Jimmy Jolman Vargas Duarte, Richard Rios Patino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV Encuentro Nacional de Semilleros y Joven Investigador “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”.",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Congreso Internacional de Economía “Retos y desafíos para el desarrollo de las regiones en América Latina frente a escenarios de incertidumbre mundial”",
+   "anio": "2025",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Encuentro Internacional CACE - Gestión del cambio y del riesgo en las organizaciones: perspectivas regionales",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Analysis of the spatial distribution of multidimensional poverty in Colombia, an approach based on Moran´s index",
+   "anio": "2025",
+   "medio": "Journal of Infrastructure, Policy and Development",
+   "autores": "Steveen Alexander Gonzalez Bula, Miguel Jose Solano Cabarcas, Dina Luz Jimenez Lobo",
+   "doi": "10.24294/jipd11847",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "De la abundancia al olvido: economía en ruinas y conflicto social en el sector salinero de Manaure - La Guajira - Colombia",
+   "anio": "2025",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Steveen Alexander Gonzalez Bula, Dina Luz Jimenez Lobo, Miguel Jose Solano Cabarcas, Juan Camilo Nunez Quinones",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Campaña de Cultura Ciudadana “Mi parque, mi huella” Construyendo conciencia para conservar lo que es de todos Estrategia FIS - Fortalecimiento de asuntos de Interés Social",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Steveen Alexander Gonzalez Bula",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Ubicación de la Universidad Popular del Cesar - Seccional Aguachica",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Steveen Alexander Gonzalez Bula",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Índice Sintético de Desarrollo Regional Para el Departamento del Cesar 2024: Tipologías Territoriales y Análisis de Componentes Principales",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de los efectos de la transición demográfica en el mercado laboral colombiano entre 1985-2023",
+   "anio": "2024",
+   "medio": "Economía · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Encuentro Internacional CACE - Ciencia de datos y su impacto en las Ciencias Administrativas, Contables y Económicas",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (Corregimiento de Villa Nueva - Aguachica, Cesar)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal del Barrio Álvaro Pallares de Aguachica - Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (Corregimiento de Norean - Aguachica, Cesar)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (Urbanización Villa Irina - Aguachica, Cesar)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal del Barrio Montealegre de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal de la Urbanización Villa Irina de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Villa Victoria de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Villa del Prado 2da etapa de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Tierra Linda de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio La Florida Blanca de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Las Orquídeas de San Martín, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Obregón de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Solución de asuntos de interés social y comunitario - Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio San Eduardo de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Programa de codiseño y asistencia técnica para la transformación artesanal y el empoderamiento cultu",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, Formulación y Elaboración del Plan de Desarrollo Comunal y Comunitario de la Junta de Acción Comunal de la Urbanización Villa Irina de Aguachica, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, Formulación y Elaboración del Plan de Desarrollo Comunal y Comunitario de la Junta de Acción Comunal de la Urbanización ISAMAR de Aguachica, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, Formulación y Elaboración del Plan de Desarrollo Comunal y Comunitario de la Junta de Acción Comunal del Barrio Villa Victoria, Aguachica, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, Formulación y Elaboración del Plan de Desarrollo Comunal y Comunitario de la Junta de Acción Comunal del Barrio Palmira, Aguachica, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, Formulación y Elaboración del Plan de Desarrollo Comunal y Comunitario de la Junta de Acción Comunal de la Urbanización Tierra linda de Aguachica, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, Formulación y Elaboración del Plan de Desarrollo Comunal y Comunitario de la Junta de Acción Comunal del Barrio Los fundadores, Pailitas, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, Formulación y Elaboración del Plan de Desarrollo Comunal y Comunitario de la Junta de Acción Comunal del Barrio Las Orquídeas, San Martín, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, Formulación y Elaboración del Plan de Desarrollo Comunal y Comunitario de la Junta de Acción Comunal de la Urbanización Nuevo amanecer de Aguachica, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, Formulación y Elaboración del Plan de Desarrollo Comunal y Comunitario de la Junta de Acción Comunal del Barrio Los Fundadores de Pailitas, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Elaboración, asesoría, capacitación y acompañamiento en la formulación y adopción del Plan de Desarrollo Municipal para Aguachica \"Ciudad Competitiva, Estratégica y de Paz 2024-2027\"",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Environmental Expectations, Socioeconomic Demands and Sustainability of the Zapatosa Marsh, Colombia: Perspectives from Local Stakeholders",
+   "anio": "2024",
+   "medio": "SUSTAINABILITY",
+   "autores": "Steveen Alexander Gonzalez Bula, Richard Rios Patino, Jhon Wilson Mejia Montoya, Jimmy Jolman Vargas Duarte",
+   "doi": "10.3390/su162410806",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (V",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal del Barrio Álvaro Pallares",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (C",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el Departamento del Cesar",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estrategias para la reactivación económica y la seguridad y soberanía alimentaria con base en la actividad piscícola de la ecorregión ciénaga de Zapatosa, Cesar.",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal del Barrio Montealegre de Agua",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal de la Urbanización Villa Irina",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Villa Victoria de A",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Villa del Prado 2da",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Tierra Linda de Agu",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio La Florida Blanca d",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Las Orquídeas de Sa",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio Obregón de Aguachic",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración de estatutos y legalización de la Junta de Acción Comunal del barrio San Eduardo de Agua",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Programa de codiseño y asistencia técnica para la transformación artesanal y el empoderamiento cultu",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Formulación de los planes de desarrollo comunal y comunitarios de las Juntas de Acción Comunal del sur del Cesar",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de la viabilidad de aceptación de un aplicativo móvil de intermediación entre los ofertantes y demandantes del mercado gastronómico de Aguachica, Cesar.",
+   "anio": "2023",
+   "medio": "Técnico Secretariado Auxiliar Contable · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Encuentro Internacional CACE - Economía popular y organización comunitaria como práctica social para la satisfacción de necesidades e impulso de la fuerza laboral",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE - Economía popular y organización comunitaria como práctica social para la satisfacción de necesidades e impulso de la fuerza laboral"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La ruralidad en Colombia: Un análisis de desafíos y oportunidades",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE - Economía popular y organización comunitaria como práctica social para la satisfacción de necesidades e impulso de la fuerza laboral"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Colaboración multidisciplinaria para la seguridad alimentaria y el desarrollo sostenible: superando brechas y desafíos.",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Reactivación económica en la Zapatosa mediante la actividad piscícola.",
+   "anio": "2023",
+   "medio": "Pamplona · Compilador de memorias",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional - XIX Encuentro de Investigación \"Desafíos y tendencias globales\"."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Encuentro internacional - XIX Encuentro de investigación - VII Encuentro de semilleros de investigación Facultad de Ciencias Económicas y empresariales",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional - XIX Encuentro de Investigación \"Desafíos y tendencias globales\"."
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (Barrio María Eugenia Alto - Aguachica, Cesar)",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Fortalecimiento de las capacidades productivas y asociativas en el municipio de Pailitas, Cesar, mediante el desarrollo de la piscicultura como motor de empoderamiento socioeconómico y aporte a la seguridad y soberanía alimentaria.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diseño, construcción y operación de una Granja piscícola subregional en el municipio de Pailitas, Cesar.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Planta subregional de cultivo, producción, eviscerado, fileteado, conservación en frío y apoyo a la comercialización de la cadena piscícola y acuícola en el municipio de Pailitas, Cesar.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Planta agroindustrial subregional para la producción de dietas alimenticias para peces con base en las materias primas locales de la ecorregión ciénaga de Zapatosa, en el municipio de El Paso, departamento del Cesar.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "PERFIL DE PROYECTO INTEGRAL PARA PARTICIPAR EN LA CONVOCATORIA ABIERTA DE LA AGENCIA DE DESARROLLO RURAL PARA EL PERIODO 2023 II",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "INFORME TÉCNICO FORTALECIMIENTO DE LAS ORGANIZACIONES COMUNALES PARA LA EJECUCIÓN DE OBRAS DE IMPACTO SOCIAL Y COMUNITARIO 2023 EN LOS 25 MUNICIPIOS DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Steveen Alexander Gonzalez Bula",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "INFORME TÉCNICO DEL FORTALECIMIENTO A LAS CADENAS PRODUCTIVAS",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Steveen Alexander Gonzalez Bula",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Iniciativa Asociativa - Transformación de la Producción Agropecuaria - Asociación Afrocolombianos en Paz “ASOFROCOL EN PAZ”",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Steveen Alexander Gonzalez Bula",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Acompañamiento del programa de economía en la aplicación y ejecución de planes de inversión social en el marco de la convocatoria – Fortalecimiento de las organizaciones comunales para la ejecución de obras de impacto social y comunitario 2023 en los 25 mu",
+   "anio": "2023",
+   "medio": "Extensión y responsabilidad social CTI · 2023–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Acompañamiento del programa de economía en la formulación de proyectos productivos en el marco de la convocatoria “Proyectos de iniciativa asociativa, en el marco de los proyectos integrales de desarrollo agropecuario y rural” PIDAR",
+   "anio": "2023",
+   "medio": "Extensión y responsabilidad social CTI · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el Departamento del Cesar (Barrio Maria Eugenia Alto - Aguachica, Cesar)",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento de las capacidades productivas y asociativas en el municipio de Pailitas, Cesar, mediante el desarrollo de la piscicultura como motor de empoderamiento socioeconómico y aporte a la seguridad y soberanía alimentaria.",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño, construcción y operación de una Granja piscícola subregional en el municipio de Pailitas, Cesar.",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Planta subregional de cultivo, producción, eviscerado, fileteado, conservación en frío y apoyo a la comercialización de la cadena piscícola y acuícola en el municipio de Pailitas, Cesar.",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Planta agroindustrial subregional para la producción de dietas alimenticias para peces con base en las materias primas locales de la ecorregión ciénaga de Zapatosa, en el municipio de El Paso, departamento del Cesar.",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Eficiencia de la economía circular, en el sector de construcción colombiano: análisis bibliométrico.",
+   "anio": "2022",
+   "medio": "Revista Científica Profunidad Construyendo Futuro",
+   "autores": "Steveen Alexander Gonzalez Bula",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "El país de la desventaja: Políticamente incorrecto, económicamente atrasado.",
+   "anio": "2022",
+   "medio": "Amazon.com books",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Economía en tenis: Conceptos básicos para aprender economía.",
+   "anio": "2021",
+   "medio": "Amazon.com books",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA PERTINENCIA DEL CURRÍCULO DEL PROGRAMA DE ECONOMÍA DE LA UNIVERSIDAD POPULAR DEL CESAR, VERSION 2017",
+   "anio": "2018",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Encuentro Regional de Semilleros de Investigación en Economía “Desarrollo Regional y Territorial”"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "El departamento del Cesar en el contexto de la Región Caribe y sus perspectivas frente a los retos que impone el acceso a los mercados mundiales",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estudio sobre la informalidad y el subempleo en la ciudad de Valledupar",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

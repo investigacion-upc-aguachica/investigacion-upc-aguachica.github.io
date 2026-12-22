@@ -1,0 +1,81 @@
+{
+ "nombre": ["Gladis Esperanza Arias de Camargo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "ADMINISTRACION DEL RECURSO HUMANO",
+   "institucion": "Universidad Dr. Rafael Belloso Chacín",
+   "anio": "2015"
+  }
+ ],
+ "lineas": ["contabilidad gerencial"],
+ "reconocimientos": ["v, - Septiembre de 2025", "VALORACIÓN DEL BUEN NOMBRE COMO ACTIVO INTANGIBLE EN MICROEMPRESAS DEL DEPARTAMENTO DEL CESAR: UN ENFOQUE DE GESTIÓN ESTRATÉGICA , - Septiembre de 2025", "OUBLICACION DE ARTICULO CIENTIFICO, - Septiembre de 2025", "tesis aprobada, - Diciembre de 2023"],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "7 La auditoría financiera como motor de mejora en la gestión y decisiones estratégicas de las micro, pequeñas y medianas empresas colombianas",
+   "anio": "2026",
+   "medio": "Sistemas Integrados de Gestión, Innovación Educativa y Sostenibilidad: Retos Globales y Aplicaciones Locales Compiladores",
+   "autores": "Gladis Esperanza Arias de Camargo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "VALORACIÓN DEL BUEN NOMBRE COMO ACTIVO INTANGIBLE EN MICROEMPRESAS DEL DEPARTAMENTO DEL CESAR: UN ENFOQUE DE GESTIÓN ESTRATÉGICA",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Gladis Esperanza Arias de Camargo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO PARA LA CREACIÓN DE UN CENTRO DE ASESORÍAS CONTABLES EN EL MUNICIPIO DE LA GLORIA CESAR",
+   "anio": "2023",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DE LOS ACTIVOS INTANGIBLES, EL BUEN NOMBRE O PRESTIGIO ,VALUACION Y RECONOCIMIENTO FINANCIERO DE LAS EMPRESAS DEL GRUPO 2 EN COLOMBIA",
+   "anio": "2023",
+   "medio": "Investigación-Creación · 2023–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA EMPRESA MULTISERVICIOS EN EL SECTOR AGROPECUARIO DE LA VEREDA LUCAICAL DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2020",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACCION DE UNA LAVANDERIA MULTIFUNCIONAL EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2013",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO PARA LA CREACION DE UNA EMPRESA COMERCIALIZADORA Y PRESTADORA DE SERVICIOS AGRICOLA INTEGRALES EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2012",
+   "medio": "Contaduría Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

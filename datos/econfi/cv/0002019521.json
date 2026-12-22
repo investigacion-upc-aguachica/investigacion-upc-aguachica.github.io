@@ -1,0 +1,41 @@
+{
+ "nombre": ["Jerson Andres Ayala Pachon"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0002-6613-2677",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Economía",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2023"
+  }
+ ],
+ "lineas": ["Economía Política"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Identificación de riesgo político frente a la viabilidad de inversión en Bangladés",
+   "anio": "2023",
+   "medio": "Revista Aglala",
+   "autores": "Jerson Andres Ayala Pachon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Identificación de riesgo político frente a la viabilidad de inversión en Bangladés",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "nombre": ["Freddy Alfonso Medina Tovar"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en economía",
+   "institucion": "UNIVERSIDAD DEL NORTE",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN ADMINISTRACION DE EMPRESAS E INNOVACION",
+   "institucion": "UNIVERSIDAD SIMÓN BOLÍVAR",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN ESTADÍSTICA APLICADA",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "Técnico en Bancario y Comercial Sistematizado",
+   "institucion": "Centro Inca",
+   "anio": "2005"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Tesis Meritoría: Propuesta de un modelo para el desarrollo de la innovación como capacidad dinámica en una organización del sector mobiliario de la ciudad de Barranquilla,UNIVERSIDAD SIMÓN BOLÍVAR - Mayo de 2018", "2 Becas Académicas: Lograda por rendimiento Académico en el años 2003 y 2007 (Tercer y octavo semestre del programa de economía), respectivamente.,UNIVERSIDAD DEL ATLÁNTICO - Agosto de 2007", "Mención de Honor por Promedio Académico acumulado (4,70) en el programa técnico en bancario y comercial sistematizado.,Centro Inca - Diciembre de 2005", "Plan Carrera Altos Potenciales- Ejecutivos Jamar 2023. Con formación especializada habilidades directivas del EDIME-INALDE BUSINESS SCHOOL de la Universidad de la Sabana,Muebles Jamar S.A. - Diciembre de 2018"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Credit Risk Scoring Model Based on The Discriminant Analysis Technique",
+   "anio": "2023",
+   "medio": "PROCEDIA COMPUTER SCIENCE",
+   "autores": "Freddy Alfonso Medina Tovar",
+   "doi": "10.1016/j.procs.2023.03.127",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Model for the development of innovation as a dynamic capability for an organization in the furniture industry",
+   "anio": "2022",
+   "medio": "PROCEDIA COMPUTER SCIENCE",
+   "autores": "Freddy Alfonso Medina Tovar",
+   "doi": "10.1016/j.procs.2021.12.283",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "nombre": ["Rafael Eduardo Bacca Contreras"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.es/citations?hl=es&user=glL2C58AAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://ufps.academia.edu/RafaelEduardoBaccaContreras",
+   "red": "Academia.edu"
+  },
+  {
+   "url": "https://www.linkedin.com/in/rafael-bacca-10b90b165/",
+   "red": "LinkedIn"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Ciencias Sociales",
+   "institucion": "Universidad Nacional de La Plata (UNLP)",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Ciencias Sociales",
+   "institucion": "Universidad Nacional De La Plata",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "INSTITUTO TECNICO INDUSTRIAL LUCIO PABON NUÑEZ OCAÑA",
+   "anio": "2008"
+  }
+ ],
+ "lineas": ["Clases media ", "Consumo y sociedad", "Ecología y economía "],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Postergación en la intención de tener hijos en jóvenes: uso del tiempo y género en Santander (1998-2024)",
+   "anio": "2026",
+   "medio": "Bucaramanga · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Congreso Nacional de Familia y Cuidado: “Construyendo presente y futuro”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transición demográfica y economía del bienestar: factores socioeconómicos y culturales de la baja natalidad en Santander y Cesar (1998-2024)",
+   "anio": "2026",
+   "medio": "Bucaramanga · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional de Economía y Negocios: Visión, voces, valores para el desarrollo sostenible"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOSTENER LA VIDA, POSTERGAR LOS HIJOS: GÉNERO, TIEMPO Y DECISIONES REPRODUCTIVAS EN SANTANDER (1998–2024)",
+   "anio": "2026",
+   "medio": "Cúcuta · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "12 Semana Internacional de Ciencia, Tecnología e Innovación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Herencia extractivista y luchas sociales en América Latina: Caso Páramo de Santurbán (Colombia)",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX encuentro internacional de investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X Foro de Desarrollo Económico Agroempresarial del Sur del Cesar",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico participativo de prácticas bioeconómicas y biotecnológicas de la cadena de valor agropecuaria del sur del Cesar con URAGROP",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis de los determinantes de la baja natalidad en la población joven: Una comparación regional entre Santander y Cesar",
+   "anio": "2026",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Clase media, espacios habitacionales cerrados e implicaciones socioambientales desde un caso en la ciudad de Bucaramanga (Colombia)",
+   "anio": "2025",
+   "medio": "REVISTA AUSTRAL DE CIENCIAS SOCIALES",
+   "autores": "Rafael Eduardo Bacca Contreras",
+   "doi": "10.4206/rev.austral.cienc.soc.2025.n48-18",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Divulgación e intervención en debates públicos de y desde la sociología en Argentina (1983-2024)",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Acompañamiento a la Junta de Acción Comunal Barrio Altos de San Alonso para la Formulación de Planes de Desarrollo Comunal y Comunitario",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Acompañamiento a la Junta de Acción Comunal Barrio San Eduardo para la Formulación de Planes de Desarrollo Comunal y Comunitario",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Acompañamiento a la Junta de Acción Comunal Barrio siete de agosto para la Formulación de Planes de Desarrollo Comunal y Comunitario",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Acompañamiento a la Junta de Acción Comunal Barrio Nueva Colombia para la Formulación de Planes de Desarrollo Comunal y Comunitario",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Acompañamiento a la Junta de Acción Comunal Barrio Nuevo Horizonte para la Formulación de Planes de Desarrollo Comunal y Comunitario",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Acompañamiento a la Junta de Acción Comunal Barrio Libertad para la Formulación de Planes de Desarrollo Comunal y Comunitario",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Acompañamiento a la Junta de Acción Comunal Barrio Villa Irina para la Formulación de Planes de Desarrollo Comunal y Comunitario",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Acompañamiento a la Junta de Acción Comunal Barrio El Progreso para la Formulación de Planes de Desarrollo Comunal y Comunitario",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Acompañamiento a la Junta de Acción Comunal Barrio El Paraíso para la Formulación de Planes de Desarrollo Comunal y Comunitario",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La irrupción ficcionada en novelas sociales de la naciente clase media en Colombia",
+   "anio": "2024",
+   "medio": "Entramado",
+   "autores": "Rafael Eduardo Bacca Contreras",
+   "doi": "10.18041/1900-3803",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Reseña del libro: “Clases medias en América Latina: subjetividades, prácticas y genealogías”",
+   "anio": "2024",
+   "medio": "Theorein",
+   "autores": "Rafael Eduardo Bacca Contreras",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Clases medias en América Latina: subjetividades, prácticas y genealogías",
+   "anio": "2024",
+   "medio": "Theorein",
+   "autores": "Rafael Eduardo Bacca Contreras",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Mejoramiento de la infraestructura física del parque del barrio El Paraíso, Aguachica",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un modelo de bioeconomía para la cadena de valor del sector agropecuario del departamento",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "COMUNITARIO DE LA SIEMBRA DE ARBOLES EN EL BARRIO ALTOS DE SAN ALONSO DEL MUNICIPIO DE GAMARRA CESAR",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Recuperación y embellecimientode la cancha de San Eduardo ubicada en el municipio deAguachica-Cesar",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EMBELLECIMIENTO DE LA CANCHA EL 7 DE AGOSTO",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Promoción del tejido social del barrio Nueva Colombia",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Acompañamiento en el análisis de la situación general del barrio Nuevo Horizonte",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Sensibilidad educativa y ambiental barrio Libertad",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Mejoramiento y embellecimiento de la cancha del barrio Villa Irina",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación de señalización para la seguridad escolar en el Barrio El Progreso, Aguachica.",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La irrupción ficcionada de la naciente clase media colombiana: algunas obras literarias relevantes de los años treinta y cuarenta",
+   "anio": "2023",
+   "medio": "Buenos Aires · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Jornadas de Sociología. Aportes y desafíos de la Sociología para comprender y transformar nuestro tiempo"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La clase media de Bucaramanga en la incertidumbre pandémica: aproximación a su inestabilidad social y laboral desde un estudio de caso",
+   "anio": "2021",
+   "medio": "Buenos Aires · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "xiv Jornadas de sociología. Sur, pandemia y después"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Un análisis del programa de becas Ser Pilo Paga: apuntes sobre desigualdades y fronteras de clase social en Colombia",
+   "anio": "2021",
+   "medio": "REVISTA EDUCACION",
+   "autores": "Rafael Eduardo Bacca Contreras",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Una lectura en clave metodológica de “La teorí­a social, ahora”",
+   "anio": "2020",
+   "medio": "REVISTA LATINOAMERICANA DE METODOLOGIA DE LAS CIENCIAS SOCIALES",
+   "autores": "Rafael Eduardo Bacca Contreras",
+   "doi": "10.24215/18537863e084",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Recepción, apropiaciones y usos recientes de los postulados pragmático-pragmatistas en las ciencias sociales en Argentina. Un abordaje desde la metodología de la investigación en ciencias sociales",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Vejez, desigualdades sociales y acceso a medicamentos en contexto de crisis socioeconómica",
+   "anio": "2019",
+   "medio": "Buenos Aires · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Jornadas de Sociología. Las cuestiones de la Sociología y la Sociología en cuestión"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Los ambivalentes resultados de una lucha socioambiental: Parque Natural Regional Páramo de Santurbán, Colombia",
+   "anio": "2018",
+   "medio": "Sociedad Y Ambiente",
+   "autores": "Rafael Eduardo Bacca Contreras",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Los desconcertantes residuos de la mágica sociedad de consumo: Caso Nápoles",
+   "anio": "2017",
+   "medio": "Buenos Aires · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XII Jornadas de Sociología. Recorridos de una (in)disciplina La Sociología a sesenta años de la fundación de la Carrera"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La presión social y política como aperura a una política pública: Caso Páramo de Santurbán",
+   "anio": "2016",
+   "medio": "Esmeraldas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Latinoamericano de Estudiantes de Sociología (II ELES): Teoría y pensamiento crítico latinoamericano"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "La inmensa vitrina virtual en la sociedad de consumidores",
+   "anio": "2016",
+   "medio": "COLLECTIVUS REVISTA DE CIENCIAS SOCIALES",
+   "autores": "Rafael Eduardo Bacca Contreras",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III Congreso Colombiano de Estudiantes de Filosofía",
+   "anio": "2015",
+   "medio": "Manizales · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La inmensa vitrina virtual en la sociedad de consumidores",
+   "anio": "2015",
+   "medio": "Buenos Aires · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Jornadas de sociología. Coordenadas contemporáneas de la sociología: tiempos, cuerpos, saberes"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El Desenvolvimiento del estudiante contemporáneo en el marco de la educación instrumental y la lógica de la teoría de la elección racional",
+   "anio": "2014",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Jornadas de economía crítica: Productividad, universidad y pensamiento crítico"
+  }
+ ]
+}

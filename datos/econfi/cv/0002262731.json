@@ -1,0 +1,134 @@
+{
+ "nombre": ["Lisbeth Alejandra Ortiz Cañares"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0009-0491-5092",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN FINANZAS",
+   "institucion": "Universidad De Manizales - Umanizales",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN ALTA GERENCIA",
+   "institucion": "Universidad Mariana - Unimar",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD DE NARIÑO",
+   "anio": "2022"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Impacto de la planificación de recursos hospitalarios en la optimización de los servicios de urgencias: un estudio en clínicas de Aguachica, Cesar",
+   "anio": "2026",
+   "medio": "Actas Iberoamericanas de Ciencias Sociales",
+   "autores": "Lisbeth Alejandra Ortiz Canares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Estudio Organizacional para la casa del Queso",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Lisbeth Alejandra Ortiz Canares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del efecto de la inflación en la línea de pobreza monetaria de los hogares en Colombia, durante el periodo 2012-2021",
+   "anio": "2025",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Network de Métodos Cuantitativos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Plataforma E-learning como herramienta de apoyo interactiva para los estudiantes y docentes en instituciones rurales en Colombia",
+   "anio": "2025",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Educación en Ingeniería ACOFI 2025"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis Económico de la Cadena de Valor del Cultivo de Fique como Eje de Transformación Rural en el Municipio de el Tambo-Nariño",
+   "anio": "2025",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Congreso de Economistas de América Latina y el Caribe"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Las Vegas",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "El e-learning como herramienta de apoyo para estudiantes y docentes",
+   "anio": "2025",
+   "medio": "Plagcis",
+   "autores": "Lisbeth Alejandra Ortiz Canares, Luis Manuel Palmera Quintero, Fernando Gonzalez Mora, Andrea Paola Osorio Parada, Xiomara Daniela Gonzalez Mendoza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Educación en transición: retos y oportunidades en contextos contemporáneos",
+   "anio": "2025",
+   "medio": "Revista cientifica educativa y social",
+   "autores": "Lisbeth Alejandra Ortiz Canares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Distribución socioeconómica de los estudiantes de la UPC Aguachica: Curva de Lorenz (2024)",
+   "anio": "2025",
+   "medio": "Actas Iberoamericanas de Ciencias Sociales",
+   "autores": "Lisbeth Alejandra Ortiz Canares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Plataforma E-learning como herramienta de apoyo interactiva para los estudiantes y docentes en instituciones rurales en Colombia",
+   "anio": "2025",
+   "medio": "Encuentro Internacional de Educación en Ingeniería.",
+   "autores": "Lisbeth Alejandra Ortiz Canares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

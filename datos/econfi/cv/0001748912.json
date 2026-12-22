@@ -1,0 +1,418 @@
+{
+ "nombre": ["Jonathan Montes Ávila"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&authuser=1&user=lHLePRIAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.linkedin.com/in/jonathan-montes-avila-687605196/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-9858-2904",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Educación",
+   "institucion": "UTEL UNIVERSIDAD TECNOLÓGICA LATINOAMERICANA EN LÍNEA",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN EDUCACION",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Licenciatura en Filosofía y Educación Religiosa",
+   "institucion": "Universidad Santo Tomás de Aquino",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Facultad de Ciencias de la Educación y Dirlnnova",
+   "institucion": "UNIVERSIDAD EXTERNADO DE COLOMBIA",
+   "anio": "2021"
+  }
+ ],
+ "lineas": ["Didáctica - Educación", "Filosofía", "Didáctica - Educación", "Aprendizaje Basado en Problemas", "Salud mental, bienestar y prácticas psicosociales"],
+ "reconocimientos": ["Segundo puesto como ponencia de investigador en el XVIII congreso internacional de Prospecta, Colombia,Universidad Nacional Abierta y a Distancia - UNAD - Mayo de 2025", "Revisor de proyectos en la Convocatoria interna N° 14 de la Universidad Nacional Abierta y a Distancia,Universidad Nacional Abierta y a Distancia - UNAD - Septiembre de 2025", "Primer puesto en la categoría de excelencia, rigor científico y metodológico, Science Vloggers,UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - Noviembre de 2025", "Buena Práctica Organizacional de la Universidad Nacional Abierta y a Distancia,Universidad Nacional Abierta y a Distancia - UNAD - Diciembre de 2024", "Formación de Memoria Histórica y Derechos Humanos en Entornos Educativos,Centro Nacional de Memoria Histórica - Noviembre de 2017"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Filosofía Ambiental y Ética del Cuidado como Horizonte para la Sostenibilidad de la Vida",
+   "anio": "2026",
+   "medio": "Yopal · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional de Ciencias Agrarias y Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Inteligencias Híbridas y Neuro-Economías en la Construcción de la Identidad Cultural de Aguachica, Cesar",
+   "anio": "2026",
+   "medio": "Cali · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XIX Congreso Internacional de Prospectiva y X Congreso Internacional de Emprendimiento"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "SALUD MENTAL Y CONSUMO DE SUSTANCIAS PSICOACTIVAS: DESAFÍOS PARA LA ATENCIÓN INTEGRAL EN POBLACIÓN EN ALTA VULNERABILIDAD EN SAN MARTÍN, CESAR",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Deterioro Cognitivo y Estrategias de Intervención en Adultos Mayores:Análisis de Resultados del MMSE en el Asilo San Antonio",
+   "anio": "2026",
+   "medio": "Búsqueda",
+   "autores": "Andrea Catalina Caselles Navarro, Jonathan Montes Avila",
+   "doi": "10.21892/01239813.838",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Intervención psicoeducativa y bienestar en personas privadas de la libertad: estudio desde el enfoque psicosocial",
+   "anio": "2026",
+   "medio": "Búsqueda",
+   "autores": "Jonathan Montes Avila, Melissa Martinez Corina, Andrea Catalina Caselles Navarro",
+   "doi": "10.21892/01239813.835",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Deseducar en la formación universitaria, desde las tecnologías emergentes para el desarrollo sostenible",
+   "anio": "2026",
+   "medio": "Pedagogical Constellations",
+   "autores": "Jonathan Montes Avila, Beatriz Helena Afanador Quintero, Andrea Catalina Caselles Navarro, Melissa Martinez Corina",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Coloquio Internacional de Sociolingüística e Interculturalidad",
+   "anio": "2025",
+   "medio": "Manizales · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Apropiación Ética e Inclusiva de la Inteligencia Artificial y Tecnologías Emergentes en la Educación Media y Superior: una Perspectiva hacia la Equidad y la Innovación Contextualizada",
+   "anio": "2025",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso de Política, Derecho y Educación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tejidos de Neuroeducación: Innovación, Inclusión y Autonomía en el Aprendizaje Híbrido del Siglo XXI",
+   "anio": "2025",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso de Política, Derecho y Educación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Formación docente para evaluar el aprendizaje híbrido desde la educación abierta",
+   "anio": "2025",
+   "medio": "Ciudad de México · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XXI Encuentro Regional AIESAD 2025"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Liderazgo Transformacional, motor para la transformación de la educación híbrida en Colombia",
+   "anio": "2025",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVIII Congreso Internacional de Prospecta"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Deseducar en la formación Universitaria, desde las Tecnologías Emergentes para el Desarrollo Sostenible",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Deterioro Cognitivo y Estrategias de Intervención en Adultos Mayores: Resultados del MMSE en el Asilo San Antonio",
+   "anio": "2025",
+   "medio": "Cali · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso Internacional de Psicología y XV Simposio de Psicología Comunitaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Enfoque Fenomenológico y Aprendizaje Basado en Problemas: una Propuesta Didáctica para la Filosofía y Filosofía para Niños",
+   "anio": "2025",
+   "medio": "Neiva · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Simposio Internacional Virtual de Filosofía y Educación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Congreso Internacional de Psicología y XV Simposio de Psicología Comunitaria y en la estrategia Science Vloggers",
+   "anio": "2025",
+   "medio": "Cali · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Deterioro cognitivo y estrategias de intervención en adultos mayores: análisis de resultados del MMSE en el Asilo San Antonio",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Rompiendo el silencio: análisis crítico de estrategias para la prevención y abordaje del bullying escolar en Colombia",
+   "anio": "2025",
+   "medio": "Revista De Investigaciones Unad",
+   "autores": "Andrea Catalina Caselles Navarro, Jonathan Montes Avila, Melissa Martinez Corina",
+   "doi": "10.22490/issn.3073-0260",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis de la educación intercultural como iniciativa transformadora para fortalecer la identidad cultural por medio de una cartografía social",
+   "anio": "2025",
+   "medio": "Revista De Investigaciones Unad",
+   "autores": "Jonathan Montes Avila, Andrea Catalina Caselles Navarro, Melissa Martinez Corina",
+   "doi": "10.22490/issn.3073-0260",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Liderazgo Transformacional, motor para transformación de la educación híbrida en Colombia",
+   "anio": "2025",
+   "medio": "Desafíos y tendencias para la perdurabilidad de las organizaciones en escenarios de incertidumbre",
+   "autores": "Jonathan Montes Avila, Andrea Catalina Caselles Navarro, Melissa Martinez Corina, Juan Carlos Miraval Ossa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Salud mental y enfermedades infecciosas, su relación con el consumo de sustancias psicoactivas",
+   "anio": "2025",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Calidad de vida y salud mental en la vejes, un estudio en el asilo San Antonio de Aguachica, Cesar.",
+   "anio": "2025",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la empleabilidad formal en la población con hipoacusia promoviendo igualdad de oportunidades educativas y laborales en Aguachica, Cesar.",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Creatividad y la Comunicación: Fortalecen el Pensamiento crítico para la mitigación de las desigualdades sociales y educativas",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Características de la Sensibilidad Pedagógica, en el quehacer Docente en un grupo de profesionales del programa de Economía UPC-SA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Encuentro Internacional Latinoamericano de Grupos, Semilleros y Líderes de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La importancia de la motivación en los procesos de enseñanza y de aprendizaje activo en el modelo de aula invertida",
+   "anio": "2024",
+   "medio": "Santiago de Chile · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Aprendizaje Activo"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "La Creatividad y la Comunicación: Fortalecen el Pensamiento Crítico para la mitigación de las desigualdades sociales y educativas",
+   "anio": "2024",
+   "medio": "GESTION DEL CONOCIMIENTO PERSPECTIVA MULTIDISCIPLINARIA",
+   "autores": "Jonathan Montes Avila, Beatriz Helena Afanador Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Cartilla para el Abordaje del Bullying en el aula, prevención e intervención del Acoso Escolar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Andrea Catalina Caselles Navarro, Jonathan Montes Avila",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis de la estructuración de la equidad de género en las políticas de comercio internacional en Colombia, bajo el marco de los ODS 5",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024–2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un prototipo de Clúster agrícola para el municipio de San Martín",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro nacional de semilleros y joven investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Propuesta de política publica de déficit habitacional en el municipio de Aguachica",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro nacional de semilleros y joven investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sensibilidad Pedagógica en un grupo de Docentes: Habilidades blandas en educación mediada por la TIC",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE, Economía Popular y Organizaciones Comunitarias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Investigación Formativa como herramienta de enseñanza y de aprendizaje en el programa de Economía, UPC-SA",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional CACE, Economía Popular y Organizaciones Comunitarias"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Paradigma de consumo de las generaciones baby boomers, X y millennials: análisis desde la sostenibilidad ambiental",
+   "anio": "2023",
+   "medio": "EQUIDAD DESARROLLO",
+   "autores": "Jonathan Montes Avila, Dina Luz Jimenez Lobo, Gabriela Andrea Miraval Salazar",
+   "doi": "10.19052/eq.vol1.iss42.8",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Políticas Públicas en el Contexto Educativo para la Equidad y el Desarrollo: ¿Por qué nos educamos y Por qué lo hacemos?",
+   "anio": "2022",
+   "medio": "Tendencias de las ciencias administrativas, contables y económicas frente al desarrollo",
+   "autores": "Jonathan Montes Avila",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Aproximación Preliminar a Estudios de Interculturalidad y el Efecto Techo de Cristal",
+   "anio": "2022",
+   "medio": "Resiliencia de los Sectores Productivos en el Contexto de la Pandemia Covid-19",
+   "autores": "Jonathan Montes Avila",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aproximación Preliminar a Estudios de Interculturalidad y el Efecto Techo de Cristal",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Pregunta como Estrategia Pedagógica Emergente",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Internacionalización de Experiencias Académicas e Investigativas y Estrategias Pedagógicas en Tiempos de Covid-19 y Pos-Pandemia"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "La Incertidumbre de la Academia",
+   "anio": "2021",
+   "medio": "La Academia Upc",
+   "autores": "Jonathan Montes Avila",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Las Tecnologías de la Información y la Comunicación (TIC), como herramienta de Desarrollo del Cuidado",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Políticas Públicas en el Contexto Educativo para la Equidad y el Desarrollo: ¿por qué nos educamos y por qué lo hacemos?",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Investigación en ciencias Administrativas, Contables y Económicas"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Enfoque Fenomenológico para vivenciar la competencia creativa en la asignatura de Filosofía; una estrategia basada en el Aprendizaje Basado en Problemas",
+   "anio": "2018",
+   "medio": "Investigación, desarrollo e Innovación · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

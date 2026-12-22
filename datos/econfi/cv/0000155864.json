@@ -1,0 +1,298 @@
+{
+ "nombre": ["Yulieth Lopez Ortiz"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.es/citations?user=rkfqHqcAAAAJ&hl=es&authuser=2",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://independent.academia.edu/YULIETHLOPEZORTIZ",
+   "red": "Academia.edu"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-4480-4142",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN CIENCIAS CONTABLES",
+   "institucion": "UNIVERSIDAD SANTO TOMÁS, SECCIONAL BUCARAMANGA",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2011"
+  }
+ ],
+ "lineas": ["Tributaria "],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Simposio internacional de sostenibilidad Global, evidencias, retos y perspectivas en ESG",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "La revolución digital en la gestión contableUn paradigma tecno-económico para la sostenibilidad de las MiPymes en la era de la información",
+   "anio": "2026",
+   "medio": "Fondo Editorial PLAGCIS",
+   "autores": "Uberty Escalante Manosalva, Yulieth Lopez Ortiz, Luis Manuel Palmera Quintero, Leonel Enrique Sanchez Thomas, Yessika Johanna Meza Navarro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL ALCANCE DE LA JUNTA CENTRAL DE CONTADORES EN LA SUPERVISIÓN DEL CUMPLIMIENTO NORMATIVO DEL PROFESIONAL CONTABLE EN COLOMBIA",
+   "anio": "2025",
+   "medio": "Contaduria Publica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Encuentro Internacional de Posgrados de la FCAE y XI Coloquio de Investigación - Gestión Tributaria e Innovación con Impacto Global",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO DEL LAVADO DE ACTIVOS EN EL EJERCICIO DE LA PROFESIÓN CONTABLE EN COLOMBIA: DESAFÍOS, RIESGOS Y OPORTUNIDADES",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador – La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Encuentro internacional de Investigación CACE \"Gestión del Cambio y del riesgo en las organizaciones: Perspectivas regionales\"",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO DE CAUSALES DE LAS SANCIONES IMPUESTAS A CONTADORES PÚBLICOS EN EL PERIODO 2020–2023 POR LA JUNTA CENTRAL DE CONTADORES EN COLOMBIA",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis las obligaciones contables y tributarias en el almacén FERRICHAR de Aguachica - Cesar",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DE LA OBLIGACIONES CONTABLES Y TRIBUTARIAS DEL HOTEL LIGTH PLAZA EN EL MUNICIPIO DE AGUACHICA CESAR EN EL PERIODO 2020-203",
+   "anio": "2024",
+   "medio": "Contaduría Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL RECAUDO DEL IMPUESTO DE DEGÜELLO DE GANADO MENOR, EN LOS PERIODOS 2019-2023, EN EL MUNICIPIO DE GAMARRA - CESAR",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LA RESPONSABILIDAD DEL CONTADOR PUBLICO AL SERVICIO DEL ASEGURAMIENTO FRENTE AL LAVADO DE ACTIVOS Y FINANCIACION DEL TERRORISMO EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2024",
+   "medio": "Contaduría Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO DE LA PARTICIPACIÓN FEMENINA EN EL SECTOR EMPRESARIAL EN EL MUNICIPIO DE SAN MARTÍN CESAR, PARA EL PERIODO 2022 AL 2023",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACION DEL IMPACTO DEL REGIMEN SIMPLE DE TRIBUTACIÓN EN LA REDUCCION DE LA EVASION FISCAL EN GAMARRA, CESAR",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS COSTO-BENEFICIO DEL IMPUESTO DE DEGÜELLO EN GAMARRA: IMPACTO FISCAL Y SOCIOECONÓMICO (2019-2023)",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS (CACE)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V ENCUENTRO INTERNACIONAL DE EXPERIENCIAS SIGNIFICATIVAS EN INVESTIGACIÓN DE LA FACULTAD DE CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONÓMICAS",
+   "anio": "2024",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Efectividad del régimen simple de tributación en la lucha contra la evasión fiscal en el municipio de Gamarra, Cesar",
+   "anio": "2023",
+   "medio": "Especialización En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Mejorar la eficiencia y precisión de los procesos contables de OBAIR ELECTRIC S.A.S",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Yulieth Lopez Ortiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Optimización de procesos contables, con el fin de fortalecer la gestión financiera y tributaria de la empresa transportadora",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Yulieth Lopez Ortiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diseño e Implementación de un Sistema Integral de Gestión de Riesgos Operativos y Estratégicos para",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Yulieth Lopez Ortiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Impacto de la participación de las MIPYMES del sector servicios en el desarrollo económico en Colombia",
+   "anio": "2023",
+   "medio": "Ciencia Latina",
+   "autores": "Yulieth Lopez Ortiz",
+   "doi": "10.37811/cl_rcm.v7i2.5971",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación económica de la producción del cultivo de palma de aceite en la Finca Santa Fe del municipio de San Martin – Cesar, en el año 2021",
+   "anio": "2022",
+   "medio": "Contaduría Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis del recaudo del impuesto de industria y comercio den el municipio de Gamarra cesar vigencia 2019-2021",
+   "anio": "2022",
+   "medio": "Especialización En Gerencia Tributaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Organizaciones del futuro: una visión mundial para la competitividad económica, laboral y social",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Yulieth Lopez Ortiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Encuentro Internacional de Investigacion de las Ciencias Administrativas, Contables y Economicas -CACE",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Encuentro Nacional de Semilleros y Joven Investigador",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICIENCIA EN EL RECAUDO DE LOS IMPUESTOS ESTABLECIDOS EN EL ESTATUTO DE RENTAS EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONOMICAS-CACE"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Contribución de las empresas al mejoramiento social, económico y ambiental, como desarrollo en Colombia",
+   "anio": "2021",
+   "medio": "UDA AKADEM",
+   "autores": "Yulieth Lopez Ortiz, Uberty Escalante Manosalva",
+   "doi": "10.33324/udaakadem.vi8.443",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFICIENCIA EN EL RECAUDO DE LOS IMPUESTOS ESTABLECIDOS EN EL ESTATUTO DE RENTAS EN EL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DE LA ESTRUCTURA TRIBUTARIA CONTENIDA EN EL ESTATUTO DE RENTAS DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONOMICAS"
+  }
+ ]
+}

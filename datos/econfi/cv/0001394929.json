@@ -1,0 +1,620 @@
+{
+ "nombre": ["Hugo Fernando Noriega Quintana"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.es/citations?user=mTtq49gAAAAJ&hl=es",
+   "red": "Google Scholar"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD DE MEDELLIN",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "CONTADURÍA PÚBLICA",
+   "institucion": "UNIVERSIDAD SANTO TOMAS",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2002"
+  }
+ ],
+ "lineas": ["Legislación Tributaria y de Política Fiscal.", "Internacionalización de la Información Financiera en Colombia."],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "METODO DE ESTIMACION DE UN SCORE CREDITICIO BAJO UN ENFOQUE NIIF 9",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION - CACE. \"Gestion del cambio y del Riesgo en las Organizaciones: Perspectivas Regionales.\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "NIIF 18: 50 Años de Evolucion Contable.",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION - CACE \"Gestion del cambio y del Riesgo en las organizaciones: Perspectivas Regionales.\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio socioeconómico para la viabilidad de una plaza de mercado satélite en Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA. UNA VISION DESDE LATINOAMERICA."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO DE LAS REFORMAS TRIBUTARIAS EN LAS DEDUCCIONES Y EXENCIONES PARA RENTAS DE TRABAJO: ESTUDIO DE CASO.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL RECAUDO DEL IMPUESTO DE ALUMBRADO PÚBLICO EN EL MUNICIPIO DE GAMARRA, CESAR VIGENCIA 2019 - 2023.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO SOCIOECONOMICO PARA LA VIABILIDAD DE UNA PLAZA DE MERCADO SATELITE EN AGUACHICA, CESAR.",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA. UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estudio socioeconómico para la viabilidad de una plaza de mercado satélite en Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Hugo Fernando Noriega Quintana",
+   "doi": "10.61799/2216-0388.1720",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis del recaudo del impuesto de alumbrado público en el municipio de Gamarra, Cesar vigencia 2019- 2023",
+   "anio": "2023",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL CUMPLIMIENTO DEL IMPUESTO DE LAS BOLSAS PLASTICAS EN EL SECTOR DE SUPERMERCADOS EN LA CIUDAD DE AGUACHICA, CESAR.",
+   "anio": "2023",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“ANÁLISIS DEL RECAUDO \"IMPUESTO DEL ALUMBRADO PÚBLICO EN EL MUNICIPIO, GAMARRA -CESAR, VIGENCIA 2019-2023”",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE \"ECONOMÍA POPULAR Y ORGANIZACIÓN COMUNITARIA\""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis del recaudo del impuesto de alumbrado público en el municipio de Gamarra, Cesar vigencia 2019- 2023",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE FACTIBILIDAD PARA LA PRESTACIÓN DEL SERVICIO DE TRANSPORTE DE PERSONAS CON DISCAPACIDAD Y MOVILIDAD REDUCIDA EN AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LAS CAUSAS Y LOS EFECTOS POR LAS CUALES LA COOPERATIVA MULTIACTIVA COLCARMEN DE AGUACHICA NO SE ACOGE AL REGIMEN TRIBUTARIO ESPECIAL EN EL PERIODO 2017 AL 2021",
+   "anio": "2022",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GUÍA SOBRE TRIBUTACIÓN EN EL SECTOR GANADERO DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2021",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Creación de una empresa prestadora de servicios de consultoría, asesoría y auditoria de calidad en la salud del municipio de Aguachica – Cesar",
+   "anio": "2021",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO DE LAS OBLIGACIONES CONTABLES Y TRIBUTARIAS DEL SECTOR GANADERO EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2020",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DE LAS OBLIGACIONES CONTABLES Y TRIBUTARIAS DEL SECTOR EXPENDEDOR DE CARNE BOVINA EN AGUACHICA",
+   "anio": "2020",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIAGNOSTICO DE LAS OBLIGACIONES CONTABLES Y TRIBUTARIAS DEL SECTOR EXPENDEDOR DE CARNE BOVINA EN AGUACHICAICA, CESAR",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACIONES EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONOMICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIAGNOSTICO DE LAS OBLIGACIONES CONTABLES Y TRIBUTARIAS DEL SECTOR GANADERO EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACIONES EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONOMICAS"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico de las obligaciones contables y tributarias del sector ganadero en el Ciencias Contables en el Municipio de Aguachica, Cesar",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · Desde 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Impuesto predial: factores que afectan su recaudo.",
+   "anio": "2015",
+   "medio": "Economicas Cuc",
+   "autores": "Hugo Fernando Noriega Quintana",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DIAGNOSTICO CONTABLE Y FISCAL SOBRE LA APLICACION DEL IMPUESTO NACIONAL AL CONSUMO EN EL SECTOR DE RESTAURANTES, BARES Y TABERNAS EN AGUACHICA, CESAR.",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DIAGNOSTICO DEL USO DE MEDIOS DE PAGOS ELECTRONICOS DEL SECTOR COMERCIAL DEL MUNICIPIO DE AGUACHICA.",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FACTORES QUE AFECTAN EL RECAUDO DEL IMPUESTO DE INDUSTRIA Y COMERCIO EN EL MUNICIPIO DE SAN MARTIN, CESAR; AÑOS 2010 AL 2013.",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS SOBRE EL DESEMPEÑO DEL CONTADOR PUBLICO EGRESADO DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA FRENTE AL LAVADO DE ACTIVOS.",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DEL IMPACTO SOCIAL DE LA DISTRIBUCION DEL 20% EN EDUCACION SOBRE EXCEDENTES, EN LAS COOPERATIVAS ESPECIALIZADAS QUE PRESTEN SUS SERVICIOS EN EL MUNICIPIO DE AGUACHICA, CESAR.",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE MERCADO PARA LA CREACION DE UNA EMPRESA COMERCIALIZADORA DE LECHE Y QUESO COSTEÑO EN EL MUNICIPIO DE PAILITAS, CESAR AGUACHICA, CESAR",
+   "anio": "2013",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL IMPACTO SOCIOECONOMICO DEL CULTIVO DE MAIZ EN EL AREA RURAL DEL MUNICIPIO ARENAL SUR DE BOLIVAR ENTRE LOS AÑOS 2008 - 2012",
+   "anio": "2013",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE COSTOS POR ACTIVIDADES EN EL SECTOR HOTELERO ZONA URBANA DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2013",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIAGNOSTICO DE FACTORES QUE CONLLEVAN AL INCUMPLIMIENTO EN EL PAGO DEL IMPUESTO PREDIAL EN EL MUNICIPIO DE AGUACHICA, CESAR.",
+   "anio": "2013",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "SOMOS DIFERENTES PARTES, PERO CON UNA MISMA MISION"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Propuesta para realizar una valoración al proceso de recaudo de cartera, mejoramiento al proceso de cuentas por pagar y relación de egresos y cheques en la Propiedad Horizontal Edificio Castrolpol de Medellín Antioquia",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO PARA LA IMPLEMENTACIÒN DE UN SISTEMA DE CONTROL DE INVENTARIO QUE FACILITE EL BUEN MANEJO DE LA BODEGA DEL ALMACEN AVICOLA DEL CESAR EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APOYO Y FORMALIZACION DE LOS PROCESOS CONTABLES EN LAS OBLIGACIONES TRIBUTARIAS DE LOS CONTRIBUYENTES EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APOYO CONTABLE A LA INSTITUCIÓN EDUCATIVA EFIGENIO MENDOZA SIERRA EN EL MUNICIPIO ARENAL- BOLIVAR",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DIAGNOSTICO DEL IMPACTO SOCIOECONOMICO QUE GENERA EL PROGRAMA DE CONTADURIA PÚBLICA DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA EN EL MUNICIPIO DE PELAYA CESAR.",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANÁLISIS DEL IMPACTO SOCIO-ECONOMICO QUE GENERA LA PRODUCION DE MAIZ EN EL MUNICIPIO DE ARENAL SUR DE BOLIVAR.",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE UNA CARTILLA CONTABLE Y TRIBUTARIA PARA EL SECTOR GANADERO DEL SUR DEL CESAR",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO TÉCNICO Y FINANCIERO PARA EL MONTAJE DE UN MOLINO PARA MAÍZ EN EL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IMPACTO TRIBUTARIO DEL IMAS E IMAN EN PERSONAS NATURALES CLASIFICADAS COMO ASALARIADOS Y TRABAJADORES POR CUENTA PROPIA EN EL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE UN SISTEMA DE COSTOS POR ACTIVIDADES EN EL SECTOR HOTELERO DEL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Formulación de estrategias para la promoción de una cultura tributaria y contable en el sector comercial del municipio de la gloria",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE MERCADO PARA LA CREACION DE UNA EMPRESA DE AUDITORIA INTEGRAL EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2012",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL IMPACTO SOCIOECONOMICO Y FINANCIERO QUE PRODUCE EL NO RECAUDO DEL IMPUESTO PREDIAL UNIFICADO, POR LA FALTA DE FORMALIZACION LEGAL DE PREDIOS QUE PERTENECEN AL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2012",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE LA CONVERGENCIA E IMPLEMENTACION EN COLOMBIA DE LOS ESTANDERES INTERNACIONALES SOBRE LAS NOMRAS DE INFORMACION FINANCIERA EN LAS PRACTICAS CONTABLES CON RELACION A LA LEY 1314 DEL 13 DE JULIO DEL 2009",
+   "anio": "2012",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPUESTO PREDIAL, MARCO LEGAL Y SU IMPORTANCIA EN LAS FINANZAS MUNICIPALES",
+   "anio": "2012",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "MEMORIAS \"AVANZAMOS: POR LA INNOVACION & LA INVESTIGACION\""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DE LOS AJUSTES QUE SE ESTAN IMPLEMENTANDO EN LA UNIVERSIDAD DEL DEPARTAMENTO DEL CESAR FRENTE A LA LEY DE CONVERGENCIA CONTABLE EN LOS PROCESOS DE GLOBALIZACION.",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DIAGNOSTICO SOCIOECONOMICO EN LAS FINANZAS MUNICIPALES POR EL NO PAGO DEL IMPUESTO PREDIAL UNIFICADO EN EL MUNICIPIO DE GAMARRA CESAR.",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CREACION DE UNA FIRMA DE AUDITORIA EN EL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINAR EL IMPACTO SOCIECONOMICO Y FINANCIERO QUE PRODUCE EL NO RECAUDO DEL IMPUESTO PREDIAL UNIFICADO EN EL ENTE OFICIAL, POR LA FALTA DE FORMULACION LEGAL DE PREDIOS EN EL MUNICIPIO DE AGUACHICA, CESAR.",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO DE LA CONVERGENCIA E IMPLEMENTACION EN COLOMBIA DE LOS ESTANDARES INTERNACIONALES SOBRE LAS NORMAS DE INFORMACION FINANCIERA EN LAS PRACTICAS CONTABLES CON RELACION A LA LEY 1314 DEL 13 DE JULIO DEL 2009.",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO PARA LA CREACION DE UNA EMPRESA COMERCIALIZADORA DE LECHE Y QUESO COSTEÑO EN EL MUNICIPIO DE PAILITAS CESAR.",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Creacion de la Contabilidad en la Empresa Quality Farma Internacional S.A.S.",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estudio de Mercado para la Creaciòn de una Empresa de Auditoria Integral en el Municipio de Aguachica Cesar",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementacion del Departamento Financiero en Ferrelectricos Quintero.",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "INCUMPLIMIENTO EN EL PAGO DEL IMPUESTO PREDIAL: ANALISIS DE FACTORES Y SU INFLUENCIA EN EL RECAUDO",
+   "anio": "2011",
+   "medio": "Córdoba · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I SIMPOSIO NACIONAL DE TRIBUTACION Y POLITICA FISCAL"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LOS AJUSTES QUE SE ESTAN IMPLEMENTANDO EN LA UNIVERSIDAD DEL DEPARTAMENTO DEL CESAR FRENTE A LA LEY DE CONVERGENCIA CONTABLE EN LOS PROCESOS DE GLOBALIZACION",
+   "anio": "2010",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO SOCIOECONOMICO EN LAS FINANZAS MUNICIPALES POR EL NO PAGO DEL IMPUESTO PREDIAL UNIFICADO EN EL MUNICIPIO DE GAMARRA, CESAR",
+   "anio": "2010",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE COSTOS PARA LAS EMPRESAS DE PREFABRICADOS EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2010",
+   "medio": "- Productos Asociados Nombre del Producto: Estudio de Costos Para las Empresas de Prefabricados En El Municipio de Aguachica Cesar Tipo de Producto: Producción Bibliográfica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "MEMORIAS I JORNADA DE INVESTIGACION E INNOVACION EDUCATICVA \"CAMINO HACIA EL CONOCIMIENTO\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I JORNADA DE INVESTIGACION \"CAMINO HACIA EL CONOCIMIENTO\" UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AG",
+   "anio": "2010",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ORGANIZACIÓN SISTEMATIZACION Y COSTEO DEL INVENTARIO GENERAL DE LA ADMINISTRADORA PUBLICA COOPERATIVA EMPRESA SOLIDARIA DE SAN MARTIN.(A.P.C.E.S)E.S.T.",
+   "anio": "2010",
+   "medio": "Investigación, desarrollo e Innovación · 2010–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ORGANIZACIÓN DE LA INFORMACIÓN CONTABLE DE LA FUNDACIÓN DE PIE CHAPIN.",
+   "anio": "2010",
+   "medio": "Investigación, desarrollo e Innovación · 2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE COSTOS PARA LAS EMPRESAS DE PREFABRICADOS EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2009",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "OPTIMIZACIÓN DEL PROCEDIMIENTO CONTABLE EN LA ASOCIACIÓN DE PRODUCTORES DE CACAO DEL SUR DEL CESAR Y MAGDALENA MEDIO",
+   "anio": "2009",
+   "medio": "Investigación, desarrollo e Innovación · 2009–2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ACTUALIZACIÓN CONTABLE, FINANCIERA Y PRESUPUESTAL DE LA EMPRESA EMSOPEL E.S.P DEL MUNICIPIO DE PELAYA CESAR",
+   "anio": "2009",
+   "medio": "Investigación, desarrollo e Innovación · 2009–2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "estudio de costos para el cultivo de algodon en el municipio de aguachica cesar",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · Desde 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

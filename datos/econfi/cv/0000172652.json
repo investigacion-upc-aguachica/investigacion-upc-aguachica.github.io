@@ -1,0 +1,173 @@
+{
+ "nombre": ["Krisley Jaramillo Andrioly"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0001-7700-2704",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN CIENCIA POLÍTICA Y GOBIERNO",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD SANTO TOMÁS, SECCIONAL BUCARAMANGA",
+   "anio": "2014"
+  }
+ ],
+ "lineas": ["CIENCIAS POLITICAS ", "Estudios étnicos y de territorio.", "Desarrollo economico territorial", "Políticas Publicas"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Apropiación social",
+   "titulo": "DISEÑO, FORMULACION Y ELABORACION DEL PLAN DE DESARROLLO COMUNAL COMUNITARIO DE LA JUNTA ACCION COMUNAL BARRIO CAMILA SANCHEZ",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "DISEÑO, FORMULACION Y ELABORACION DEL PLAN DE DESARROLLO COMUNAL COMUNITARIO DE LA JUNTA ACCION COMUNAL DE LA VEREDA AGUABLANCA",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "DISEÑO, FORMULACION Y ELABORACION DEL PLAN DE DESARROLLO COMUNAL COMUNITARIO DE LA JUNTA ACCION COMUNAL DEL BARRIO MARÍA AUXILIADORA , DE AGUACHICA, CESAR",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "DISEÑO, FORMULACION Y ELABORACION DEL PLAN DE DESARROLLO COMUNAL COMUNITARIO DE LA JUNTA ACCION COMUNAL PARA EL BARRIO LAS VEGAS BAJO",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "DISEÑO, FORMULACION Y ELABORACION DEL PLAN DE DESARROLLO COMUNAL COMUNITARIO DE LA JUNTA ACCION COMUNAL EL BARRIO IDEMA",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "DISEÑO, FORMULACION Y ELABORACION DEL PLAN DE DESARROLLO COMUNAL COMUNITARIO DE LA JUNTA ACCION COMUNAL DE LA URBANIZACIÓN CORAZÓN DE COLOMBIA",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "CONSTRUIR EL PLAN DE VIDA DE LAS COMUNIDADES INDIGENAS WAYUU DE TOLOMSHIWOU Y KULESIAMANA PARA EL FORTALECIMIENTO DE LA MEDICINA TRADICIONAL Y DEL PAPEL DE LAS OUTSUS DEL MUNICIPIO DE URIBIA DEPARTAMENTO DE LA GUAJIRA.",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CONSTRUIR EL PLAN DE VIDA DE LAS COMUNIDADES INDIGENAS WAYUU DE TOLOMSHIWOU Y KULESIAMANA PARA EL FO",
+   "anio": "2025",
+   "medio": "Extensión y responsabilidad social CTI · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Formulacion de los Planes de Desarrollo Comunal Comunitarios de las Juntas de Accion Comunal de Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "FORTALECER LAS CAPACIDADES TÉCNICAS DE LOS PUEBLOS INDÍGENAS PARA MEJORAR SUS CONDICIONES DE VIDA EN LOS DEPARTAMENTOS DE VICHADA, ANTIOQUIA, CÓRDOBA, CHOCO, CALDAS Y LA GUAJIRA",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "FORTALECER LOS PUEBLOS INDÍGENAS EN CAPACIDADES ASOCIATIVAS Y OPERATIVAS POR MEDIO DEL CARGUE DE CENSO, DEPURACIÓN, INSCRIPCIÓN DE ASOCIACIONES Y ACTUALIZACIÓN PARA SU AUTOGOBIERNO Y ORGANIZACIÓN TERRITORIAL",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECER LAS CAPACIDADES TÉCNICAS DE LOS PUEBLOS INDÍGENAS PARA MEJORAR SUS CONDICIONES DE VIDA EN",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECER LOS PUEBLOS INDÍGENAS EN CAPACIDADES ASOCIATIVAS Y OPERATIVAS POR MEDIO DEL CARGUE DE CEN",
+   "anio": "2024",
+   "medio": "Extensión y responsabilidad social CTI · 2024–2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "fortalecimiento de la cosmovisión wayuu: intercambio de saberes entre justicia ordinaria y sistema normativo propio, identificación y representatividad del pueblo wayuu en el Departamento de la guajira",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "fortalecimiento de la cosmovisión wayuu: intercambio de saberes entre justicia ordinaria y sistema n",
+   "anio": "2023",
+   "medio": "Extensión y responsabilidad social CTI · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "POLITICA ECONOMICA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Krisley Jaramillo Andrioly",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

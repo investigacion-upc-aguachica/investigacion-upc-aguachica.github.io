@@ -1,0 +1,285 @@
+{
+ "nombre": ["Mario Andrés Peña Duarte"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN FINANZAS",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN FINANZAS",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2010"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GERENCIA TRIBUTARIA",
+   "institucion": "UNIVERSIDAD SANTO TOMÁS, SECCIONAL BUCARAMANGA",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD COOPERATIVA DE COLOMBIA - BUCARAMANGA",
+   "anio": "2004"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Colegio Nacional Integrado Custodio Garcia Rovira",
+   "anio": "1997"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["TESIS MERITORIA,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Junio de 2023", "proyecto de grado meritorio,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Julio de 2024", "exaltacion 65 años UCC (Reconocimiento al ejercicio PROFESIONAL Y SOCIAL EGRESADO),INDESCO - Universidad Cooperativa de Colombia - Diciembre de 2023", "MENCION EXELENCIA A LA DOCENCIA Y SU APORTE A LA FACULTAD DE CIENCIAS ECONOMICAS, ADMINISTRATIVAS Y CONTABLES EN EL AÑO 2019,UNIVERSIDAD DE SANTANDER - Mayo de 2020", "DISTINCION COMUNEROS, MEJOR DOCENTE DE LA UNIVERSIDAD DE SANTANDER EN 2020,UNIVERSIDAD DE SANTANDER - Junio de 2021"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación financiera del supuesto de empresa en funcionamiento entre las cinco mayores entidades de promoción de la salud de Colombia.",
+   "anio": "2026",
+   "medio": "Revista CEA",
+   "autores": "Mario Andres Pena Duarte",
+   "doi": "10.22430/24223182.3476",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Adopción inicial de la NIIF 16 en Colombia mediante estudio de caso",
+   "anio": "2026",
+   "medio": "Tendencias",
+   "autores": "Mario Andres Pena Duarte",
+   "doi": "10.22267/26272.295",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de los efectos financieros y tributarios generados por la aplicación de la contabilidad de coberturas para la gestión del riesgo cambiario en las pymes del sector comercial en Bucaramanga y su área metropolitana según el decreto único reglamentario 2420 de 2015",
+   "anio": "2025",
+   "medio": "Magíster En Ciencias Contables · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "NIIF 18: 50 AÑOS DE INVESTIGACION CONTABLE",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMANA ACADEMICA DE CONTADURIA PUBLICA",
+   "anio": "2025",
+   "medio": "Tianguistenco · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DE LOS PRINCIPALES REQUERIMIENTOS TECNICOS, DESARROLLADOS POR ENTIDADADES INTERNACIONALES SOBRE EL ASEGURAMIENTO DE REPORTES ESG",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4 ENCUENTRO INTERNACIONAL DE SEMILLEROS Y JOVENES INVESTIGADORES"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Normativa de los reportes de sostenibilidad en colombia: un análisis integral",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Mario Andres Pena Duarte",
+   "doi": "10.61799/2216-0388",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "¿Cómo desarrollar un instrumento de información sobre las responsabilidades tributarias a la población para evitar las sanciones y cumplir con las responsables del impuesto de renta y complementarios?",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de las Sanciones a los Revisores Fiscales en el Ejercicio de su Profesión en Colombia",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN FINANCIERA, DE LAS PRINCIPALES EMPRESAS PROMOTORAS DE SALUD (EPS) EN COLOMBIA.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE / DIRECTRICES NORMATIVAS PARA LA EFECTIVA REESTRUCTURACIÓN DE PASIVOS EN PERIODOS DE CRISIS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESARROLLO DE UN CHATBOT PARA EL CONSULTORIO EMPRESARIAL DE LA UNIVERSIDAD DE SANTANDER (UDES)",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACIÓN DE LAS NORMAS DE REVELACIÓN DE INFORMACIÓN DE SOSTENIBILIDAD Y CLIMA APLICABLE EN LAS EMPRESAS DE COLOMBIA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LOS PRINCIPALES REQUERIMIENTOS TÉCNICOS, DESARROLLADOS POR ENTIDADES INTERNACIONALES SOBRE EL ASEGURAMIENTO DE REPORTES ESG.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIRECTRICES NORMATIVAS PARA LA EFECTIVA REESTRUCTURACIÓN DE PASIVOS EN PERIODOS DE CRISIS",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION CACE / EVALUACIÓN FINANCIERA, DE LAS PRINCIPALES EMPRESAS PROMOTORAS DE SALUD (EPS) EN COLOMBIA."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA APLICACIÓN DE LOS MARCOS CONCEPTUALES ÉTICOS EN EL EJERCICIO DE LA PROFESIÓN DEL CONTADOR PÚBLICO EN COLOMBIA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL ESTADO ACTUAL DEL MARCO LEGAL VIGENTE EN CONTABILIDAD SOCIAL Y AMBIENTAL EN COSTA RICA Y CHILE",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO DEL PROCESO DE ADAPTACIÓN DE LOS CONTADORES PÚBLICOS EN COLOMBIA A LAS TECNOLOGÍAS EMERGENTES",
+   "anio": "2023",
+   "medio": "Contaduria Pública · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN MODELO DE SENSIBILIZACIÓN PARA LA IMPLEMENTACIÓN EFECTIVA DE LAS NIIF S1 Y NIIF S2 MEDIANTE LOS INFORMES DE SOSTENIBILIDAD PARA EL SECTOR DE PETRÓLEO Y GAS EN COLOMBIA\"",
+   "anio": "2023",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un Sistema de Control interno basado en riesgos para el ciclo operativo del Colegio Sagrado Corazón de Jesús - Hermanas Bethlemitas Bucaramanga",
+   "anio": "2023",
+   "medio": "Maestría En Administración de Empresas - Mba · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis del impacto de las KAM (Asuntos clave de auditoria) en los informes de revisores fiscales en Colombia.",
+   "anio": "2023",
+   "medio": "Contaduria Pública · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Restructuración de pasivos financieros bajo NIFF en condiciones de crisis",
+   "anio": "2023",
+   "medio": "Revista Aglala",
+   "autores": "Mario Andres Pena Duarte",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Ley de ética profesional vs. estándar internacional (IESBA)",
+   "anio": "2023",
+   "medio": "ANUARIO COLOMBIANO DE ETICA",
+   "autores": "Mario Andres Pena Duarte",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Accounting application of international financial reporting standards for colombian SMES in México",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Mario Andres Pena Duarte",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de una herramienta para la evaluacion del negocio en marcha, en las empresas del sector salud privado de la zona caribe, conforme a los nuevos requerimientos técnicos adoptados en Colombia NIIF",
+   "anio": "2022",
+   "medio": "Contaduria Pública · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Analisis del impacto de la medicion de la propiedad planta y equipo en las pymes del sector de la construccion ubicadas en el municipio de bucaramanga bajo NIIF",
+   "anio": "2021",
+   "medio": "Contaduría · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "RedActiva Bucaramanga",
+   "anio": "2021",
+   "medio": "Extensión y responsabilidad social CTI · 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "ANÁLISIS DE UN CASO DE ESTUDIO EN COLOMBIA EN INSTRUMENTOS DERIVADOS OTC MEDIANTE LA CONTABILIDAD DE COBERTURA",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Mario Andres Pena Duarte",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

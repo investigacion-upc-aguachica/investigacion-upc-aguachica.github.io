@@ -1,0 +1,66 @@
+{
+ "nombre": ["Miguel Eduardo Jaraba Nuñez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "GERENCIA EN INVESTIGACION DE PROYECTO Y DESARROLLO",
+   "institucion": "Universidad Dr. Rafael Belloso Chacín",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN FINANZAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2011"
+  }
+ ],
+ "lineas": ["ECONOMIA REGIONAL, RURAL Y URBANA"],
+ "reconocimientos": ["Trabajo Meritorio,Universidad De Santander - Campus Bucaramanga - Mayo de 2021"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INVESTIGACION BASASADA EN EL DISEÑO DE UNA HERRAMIENTA FINANCIERA APLICABLE PARA PYMES QUE FACILITE LA NEGOCIACION DE INSTRUMENTOS FINANCIEROS",
+   "anio": "2020",
+   "medio": "Maestría En Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO DE COSTO PARA LA CREACION DE UNA BIBLIOTECA DEPARTAMENTAL EN LA UNIVERSIDAD POULAR DEL CESAR SECIONAL AGUACHICA",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO DE COSTO PARA LA CREACION DE UN RESTAURANTE UNIVERSITARIO EN LA UNIVERSIDAD POPULAR DEL CESAR SECIONAL AGUACHICA",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DEL IMPACTO SOCIOECONOMICO DEL PROFESIONAL CONTABLE EGRESADO EN EL PERIODO 2006- 2011 DE LA UPC SECCIONAL AGUACHICA EN EL AREA URBANA DE LA MISMA MUNICIPALIDAD",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

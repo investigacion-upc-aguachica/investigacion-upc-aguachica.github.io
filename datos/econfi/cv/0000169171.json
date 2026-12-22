@@ -1,0 +1,146 @@
+{
+ "nombre": ["Betty Ramona Solano Espinosa"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0002-1885-9062",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Política Pública y Formación Humana",
+   "institucion": "Universidad del Estado de Río de Janeiro",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2005"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de la política de transición energética en Colombia y sus efectos en las finanzas públicas: caso Distrito de Barrancabermeja",
+   "anio": "2023",
+   "medio": "Especialización En Finanzas Públicas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Experiencias de personas LGBTI víctimas de violencia por prejuicio en Bucaramanga y su área metropolitana en el periodo 2010 - 2020",
+   "anio": "2021",
+   "medio": "Trabajo Social · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Brechas de Género y Participación Comunal: El caso de las Juntas de Acción Comunal del municipio de Gamarra, para la vigencia 2016-2021",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FACTORES SOCIOECONÓMICOS ASOCIADOS AL NIVEL DE DESEMPEÑO EN EL EXAMEN SABER 11 DE LOS ESTUDIANTES QUE INGRESARON AL PROGRAMA DE ECONOMÍA DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA DURANTE EL SEGUNDO SEMESTRE DEL AÑO 2021",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis estadístico de los resultados del examen Saber 11:propuesta desde el enfoque de género",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACION EN CIENCIAS ADMINISTRATIVAS CONTABLES ECONOMICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transversalización de la perspectiva de género en programas de economía en Colombia",
+   "anio": "2021",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Seminario de Economía. I Simposio Internacional “La equidad de género al interior de las organizaciones”"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "PLAN ESTRATÉGICO DE EDUCACION RURAL PARA EL DEPARTAMENTO DEL CESAR",
+   "anio": "2020",
+   "medio": "Ediciones Unicesar",
+   "autores": "Betty Ramona Solano Espinosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Redes empresariales en la política educativa colombiana: el caso de FEXE",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro internacional de investigación en ciencias administrativas contables y económicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Democracia en las universidades regionales colombianas: entre la teoría y la práctica",
+   "anio": "2019",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Simposio Internacional de Ciencias Sociales, Crisis de las Sociedades XXI: ¿Hacia dónde Vamos?"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "“Poder ubú” e política de morte no México",
+   "anio": "2018",
+   "medio": "ECOS ESTUDOS CONTEMPORANEOS DA SUBJETIVIDADE",
+   "autores": "Betty Ramona Solano Espinosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan Estratégico de Educación rural del Departamento del Cesar",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FUNDACIÓN EMPRESARIOS POR LA EDUCACIÓN (FEXE): ¿ACTORES LEGÍTIMOS DE LA POLÍTICA EDUCATIVA COLOMBIANA?",
+   "anio": "2017",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Simposio Internacional de Ciencias Sociales: Pensar y repensar las Ciencias Sociales ante el reto de una sociedad en transformación"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Breve análise sobre as redes do Escola sem Partido",
+   "anio": "2017",
+   "medio": "Escola “sem” partido : esfinge que ameaça a educação e a sociedade brasileira",
+   "autores": "Betty Ramona Solano Espinosa",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

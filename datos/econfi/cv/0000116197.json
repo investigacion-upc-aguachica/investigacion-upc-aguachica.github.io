@@ -1,0 +1,2334 @@
+{
+ "nombre": ["Rossember Saldaña Escorcia"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=dHFj0ycAAAAJ&hl=es&oi=ao",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Rossember-Saldana-Escorcia",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/rossember-salda%C3%B1a-escorcia-75a47812b/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=58250006500",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-5290-7072",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Educación",
+   "institucion": "CORPORACIÓN UNIVERSITARIA IBEROAMERICANA",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN GOBERNANZA EN ÁREAS PROTEGIDAS Y GESTIÓN DEL RECURSO BIOLÓGICO",
+   "institucion": "UNIVERSIDAD EL BOSQUE",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en Preservación y Conservación de los Recursos Naturales",
+   "institucion": "UNIVERSIDAD PONTIFICIA BOLIVARIANA",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingeniería Ambiental y Sanitaria",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Sistemas Integrados de Gestión HSEQ",
+   "institucion": "ESCUELA INTERNACIONAL DE NEGOCIOS Y DESARROLLO EMPRESARIAL DE COLOMBIA",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Diplomado en Cambio Climático y Desarrollo Sostenible en la Región Caribe Colombiana",
+   "institucion": "UNIVERSIDAD DEL NORTE",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Diplomado en Gestión ambiental y territorial",
+   "institucion": "UNIVERSIDAD DEL TOLIMA",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Diplomado en Procesos de Acreditación y Calidad en la Educación Superior",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Diplomado en Pedagogía",
+   "institucion": "UNIVERSIDAD TECNOLÓGICA DE PEREIRA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Seminario - Taller en Educación Inclusiva y Diseño Universal de Aprendizaje",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Diplomado en Investigación como Eje Transversal de la Educación Superior",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Auditor Interno en HSEQ",
+   "institucion": "ESCUELA INTERNACIONAL DE NEGOCIOS Y DESARROLLO EMPRESARIAL DE COLOMBIA",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Institución Educativa José María Campo Serrano",
+   "anio": "2015"
+  }
+ ],
+ "lineas": ["CRECIMIENTO Y DESARROLLO ECONÓMICO SOSTENIBLE", "Gestión Ambiental y Desarrollo Humano Sostenible ", "Gestión Integral del Recurso Hídrico"],
+ "reconocimientos": ["Segundo lugar concurso de fotografía \"Sociedad y Ambiente\",Universidad Tecnocientífica del Pacífico S.C. - Julio de 2021", "Por su compromiso y aportes en la investigación del programa de ingeniería ambiental y sanitaria,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2021", "Merito por sus aportes en Investigación, Ciencia, Innovación y Desarrollo.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2023", "Tercer puesto en el I Encuentro Nacional de Semilleros y Joven Investigador,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2022", "Segundo lugar en el concurso de fotografía \"Efectos del Cambio Climático en la Era del Antropoceno\",UNIVERSIDAD DE CIENCIAS APLICADAS Y AMBIENTALES U.D.C.A - Agosto de 2021", "Mejor ponencia en el VI Congreso Internacional de Tendencias en la Investigación Universitaria, Una Visión desde Latinoamérica,Alianza de Investigadores Internacionales SAS - Octubre de 2023"],
+ "productos": [
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Algoritmo en Python para el análisis hidráulico de acuíferos en la gestión de concesiones de aguas subterráneas",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III Congreso Colombiano de Micología, «Diversidad que conecta, ciencia que transforma»",
+   "anio": "2026",
+   "medio": "Bucaramanga · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Spatial variability of infiltration capacity and saturated hydraulic conductivity in Gallinazo Neotropical wetland, Aguachica (Cesar, Colombia)",
+   "anio": "2026",
+   "medio": "ACTA HYDROLOGICA SLOVACA",
+   "autores": "Rossember Saldana Escorcia, Rosana Otalvarez Herrera, Juan David Herrera Galviz, Rocio Ropero Pallares, Jonathan Soto Paz, Brayan Alexis Parra Orobio",
+   "doi": "10.31577/ahs-2026-0027.02.0025",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Educación ambiental en los programas de pregrado de la Universidad Popular del Cesar – Seccional Aguachica",
+   "anio": "2026",
+   "medio": "Revista Electrónica de Educación y Pedagogía",
+   "autores": "Rossember Saldana Escorcia, Kelly Viviana Duarte Chaudruc, Luz Neira Gomez Chogo",
+   "doi": "10.15658/rev.electron.educ.pedagog26.11101906",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design of the Sustainable Community Prototype \"Hábitat el Agüil\" for the El Bosque Neighborhood in the Municipality of Aguachica - Cesar",
+   "anio": "2026",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Rossember Saldana Escorcia, Dina Luz Jimenez Lobo, Luis Hernando Restrepo Sierra",
+   "doi": "10.17533/udea.rccp.e363698",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "TiO₂ Nanoparticles Synthesized from Moringa Oleifera Leaf Waste for Heterogeneous Photocatalysis: Process Optimization for Surfactant Removal and Escherichia Coli Inactivation in Municipal Wastewater",
+   "anio": "2026",
+   "medio": "WATER AIR AND SOIL POLLUTION",
+   "autores": "Rossember Saldana Escorcia, Carlos Andres Badillo Osorio, Brenda Rodriguez Oviedo, Brayan Alexis Parra Orobio, Jonathan Soto Paz",
+   "doi": "10.1007/s11270-026-09570-6",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluation of the Effects of Bacterial and Planktonic Communities on Water Quality in Red Tilapia (Oreochromis Sp) Cultures in Biofloc Technology",
+   "anio": "2026",
+   "medio": "Revista Eia",
+   "autores": "Rossember Saldana Escorcia, Juanita Trejos Suarez, Ingris Yohana Hernandez Martinez, Nayibe Tatiana Sanchez Alvarez",
+   "doi": "10.24050/reia.v23i45.1919",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "A Diatom Biotic Index (DBI) for Monitoring Water Quality in a Neotropical Swamp",
+   "anio": "2026",
+   "medio": "ENVIRONMENT AND ECOLOGY RESEARCH",
+   "autores": "Rossember Saldana Escorcia, Danier Sebastian Sarabia Vargas, Arley Rosado Lopez, Kelly Jhoana Rodelo Soto, Gabriel Antonio Pinilla Agudelo",
+   "doi": "10.13189/eer.2026.140406",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Trophic structure and functional feeding groups of macroinvertebrates in a section of the Gallinazo tropical stream",
+   "anio": "2026",
+   "medio": "LIMNOLOGY AND FRESHWATER BIOLOGY",
+   "autores": "Rossember Saldana Escorcia, Cristian Elian Casteneda Sanguino, Victor Andres Salas Ospino",
+   "doi": "10.31951/2658-3518-2026-A-1-46",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Desarrollo de un algoritmo en Python para el análisis hidráulico de acuíferos en la gestión de concesiones de aguas subterráneas en INGE AMBIENTES",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Danier Sebastian Sarabia Vargas, Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de los niveles de presión sonora equivalente corregido en áreas de interés para determinar la incidencia de operaciones férreas de una empresa de Colombia",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del aire a través de líquenes como indicadores biológicos en el área urbana del municipio de Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del agua de la ciénaga las puntas en el corregimiento de Palenquillo, municipio de Gamarra - Cesar",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficiencia adsorbente de la cáscara de mamón en la remoción de azul de metileno en soluciones acuosas",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficiencia de la cáscara del mamón común (Melicoccus Bijugatus) como un biocoagulante para el tratamiento de aguas residuales domésticas en el municipio de Aguachica, Cesar-Colombia",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la huella hídrica en la producción de subproductos avícola en planta de harina de la zona industrial del área metropolitana de Bucaramanga",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del servicio de abastecimiento de agua potable desde la percepción de los stakeholders, en Aguachica - Cesar",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Water quality in a section of the El Gallinazo stream in Aguachica, Cesar (Colombia) using the ICA and BMWP/COL indices",
+   "anio": "2025",
+   "medio": "Miami-Dade · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Twenty-first International Conference on Environmental, Cultural, Economic & Social Sustainability"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Physical, chemical and morphological characterization of mammon (Melicoccus bijugatus) shell as a potential biomaterial for wastewater treatment",
+   "anio": "2025",
+   "medio": "Basel · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4th International Online Conference on Materials"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Governance and participatory strategies in sustainable water management: a systematic analysis",
+   "anio": "2025",
+   "medio": "DYNA",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "10.15446/dyna.v92n239.121432",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Bibliometric Review of Wastewater Treatment Using Fruit Residues as a Means of Dye Adsorption: An Overview",
+   "anio": "2025",
+   "medio": "TecnoLógicas",
+   "autores": "Danilo Alfonso Pina Velasquez, Rossember Saldana Escorcia",
+   "doi": "10.22430/22565337.3455",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Um grito pela estabilidade do planeta: a crise ambiental causada por escolhas humanas",
+   "anio": "2025",
+   "medio": "Bioika",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Physical, chemical and morphological characterization of mammon (Melicoccus bijugatus) shell as a potential biomaterial for wastewater treatment",
+   "anio": "2025",
+   "medio": "Materials Proceedings",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Proyecto Ambiental Escolar \"Con ciencia ambiental\"",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Programa De Uso Eficiente Y Ahorro Del Agua",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Sistema de Gestión Ambiental (SGA) a la empresa Eco Soluciones del Cesar S.A.S.",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Kelly Viviana Duarte Chaudruc, Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del agua por medio del índice BMWP-Colombia en una sección del caño El Gallinazo (Aguachica, Cesar - Colombia)",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del impacto ambiental y la capacidad de carga turística de la quebrada Arroyo Hondo en Pailitas, Cesa",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del extracto de lluvia de oro (Cassia fistula) como coagulante natural en el tratamiento de aguas residuales domésticas en Aguachica-Cesar",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del Índice de Riesgo de la Calidad del Agua para Consumo Humano, en la empresa de Acueducto, Alcantarillado y Aseo (AAA) de la Jagua de Ibirico-Cesar",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación espacio-temporal de la calidad del agua a través del índice diatomológico de género IDG en la ciénaga de Sahaya, Costilla-Cesar.",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "18 Foro Educativo Municipal: Construyendo políticas públicas para la educación",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Microplastics: Tiny stuff, big threat to freshwater ecosystems",
+   "anio": "2024",
+   "medio": "Ciência Animal",
+   "autores": "Rossember Saldana Escorcia, Karol Lucia Fuentes Escobar",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Water quality index in a section of El Gallinazo stream, Aguachica (Cesar - Colombia)eam, Aguachica (Cesar - Colombia)",
+   "anio": "2024",
+   "medio": "ECOSISTEMAS Y RECURSOS AGROPECUARIOS",
+   "autores": "Rossember Saldana Escorcia, Kelly Jhoana Rodelo Soto, Dairo Ivan Bermudez Laiton",
+   "doi": "10.19136/era.a11n3.4104",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Use of aquatic macroinvertebrates as bioindicators of water quality in the El Gallinazo stream in Aguachica (Cesar - Colombia).",
+   "anio": "2024",
+   "medio": "Revista Semiciebb Ufpso",
+   "autores": "Rossember Saldana Escorcia, Cristian Elian Casteneda Sanguino, Victor Andres Salas Ospino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Comparative analysis of water quality indicators in a stretch of El Gallinazo stream in Aguachica, Cesar (Colombia).",
+   "anio": "2024",
+   "medio": "Revista Semiciebb Ufpso",
+   "autores": "Rossember Saldana Escorcia, Cristian Elian Casteneda Sanguino, Victor Andres Salas Ospino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Plan de Gestión Integral de Residuos Sólidos (PGIRS) en la empresa Agroindustriales el Horizonte S.A.S",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia, Duvan Antonio Munoz Arias, Kelly Viviana Duarte Chaudruc",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "Concurso ReptilArte \"Creando conciencia para la conservación de la biodiversidad\"",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la eficiencia del mamon común (Melicoccus Bijugatus) como biocoagulante en el tratamiento de aguas residuales domésticas en el municipio de Aguachica, Cesar - Colombia.",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño del prototipo de comunidad sostenible \"Habitat el Aguil\" para el barrio el Bosque del municipio de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Investigación-Creación · 2024–2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estrategía de gobernanza comunitaria para fomentar la gestión sostenible de los servicios ecosistémicos del Bosque del Aguil en Aguachica (Cesar - Colombia)",
+   "anio": "2024",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del prototipo de comunidad sostenible \"Hábitat el Aguil\" para el barrio el Bosque del municipio de Aguachica Cesar.",
+   "anio": "2023",
+   "medio": "Economía · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Biofertilizantes potenciados con microorganismos eficientes en zonas de cultivos en países neotrópicales: Una revisión de la literatura",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación del Plan De Gestión Integral De Residuos Sólidos (PGIRS) en la empresa Agroindustriales El Horizonte S.A.S",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TENDENCIAS SOBRE EL USO DE LOS MACROINVERTEBRADOS ACUÁTICOS COMO BIOINDICADORES DE LA CALIDAD DEL AGUA",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ABSORBENTES DERIVADOS DE BIOMASA FRUTAL PARA EL TRATAMIENTO DE AGUA RESIDUALES: TENDENCIAS DE USO",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE MACHINE LEARNING (ML) COMO ESTIMADOR DE LA CALIDAD DEL AGUA: CASO DE ESTUDIO",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Educación inclusiva: Un reto para las prácticas pedagógicas en la educación superior",
+   "anio": "2023",
+   "medio": "Itagüí · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigadores: Retos socioeconómicos de la actualidad en el contexto global"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Índice de calidad ecológica y macroinvertebrados acuáticos: caso de estudio caño El Gallinazo (Aguachica, Cesar)",
+   "anio": "2023",
+   "medio": "Concepción · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Latinoamericano de Macroinvertebrados y Ecosistemas Acuáticos"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "PechaKucha: Biología de la Conservación",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Servicios ecosistémicos y valoración económica: un análisis bibliométrico durante el periodo 2010-2021.",
+   "anio": "2023",
+   "medio": "Revista Aglala",
+   "autores": "Rossember Saldana Escorcia, Dina Luz Jimenez Lobo, Luis Hernando Restrepo Sierra, Alain Castro Alfaro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Assessment of the Water Footprint in Low-Income Urban Neighborhoods from Developing Countries: Case Study Fátima (Gamarra, Colombia)",
+   "anio": "2023",
+   "medio": "SUSTAINABILITY",
+   "autores": "Rossember Saldana Escorcia, Brayan Alexis Parra Orobio, Isabel Cristina Dominguez Rivera, Jonathan Soto Paz, Keiner Fernando Sanjuan Quintero",
+   "doi": "10.3390/su15097115",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Impacto De La Contaminación Auditiva Sobre El Ambiente Y La Salud Aguachica (Cesar)",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Rossember Saldana Escorcia, Elizabeth Pallares Arevalo, Kelly Viviana Duarte Chaudruc, Rocio Ropero Pallares",
+   "doi": "10.61799/2216-0388.1320",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Educação ambiental das crianças: Treinamento para a realização do desenvolvimento sustentável",
+   "anio": "2023",
+   "medio": "Sustentabilidade [livro eletrônico] : conceito articulador de saberes e práticas",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Educación inclusiva: un reto para las prácticas pedagógicas en la educación superior",
+   "anio": "2023",
+   "medio": "Retos socioeconómicos de la actualidad en el contexto global",
+   "autores": "Rossember Saldana Escorcia, Elizabeth Pallares Arevalo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTRATEGIAS DE SOSTENIBILIDAD EN EL MARCO DE LA RESPONSABILIDAD SOCIAL EMPRESARIAL EN EL GRUPO NUTRESA S.A.",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Rossember Saldana Escorcia, Elizabeth Pallares Arevalo, Wilfred Smith Torres Gutierrez de Pineres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "“Invertir en Nuestro Planeta” Un gran lema para pocas acciones, pero ¿Y qué puedo hacer yo?",
+   "anio": "2023",
+   "medio": "La Academia Upc",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Tendencias en la investigación enfocada en la gestión ambiental y la sostenibilidad basada en Scopus entre 2018 - 2022",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Influencia de las variaciones climáticas y las actividades antrópicas en la recarga hídrica: estudio de caso \"Humedal el Gallinazo\"",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Fatores que influenciam o declínio da recarga de água em zonas úmidas: Uma análise bibliométrica",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Documento Maestro Ingeniería Ambiental y Sanitaria 2023-2030",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Análisis de la los efectos de las comunidades bacterianas y plantónicas en la calidad del agua en cultivos de tilapia roja con tecnología Biofloc",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia, Ingris Yohana Hernandez Martinez, Nayibe Tatiana Sanchez Alvarez, Juanita Trejos Suarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "Concurso de fotografía: La importancia del agua",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la calidad del agua por medio del índice BMWP-Colombia en una sección del caño El Gallinazo (Aguachica, Cesar - Colombia)",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la incidencia de la calidad del agua en la prestación de los servicios ecosistemicos del Humedal el Gallinazo, en Aguachica - Cesar",
+   "anio": "2022",
+   "medio": "Especialización En Gestión Integral de Cuencas Hidrográficas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización económica de los residuos sólidos del corregimiento de La Esmeralda (Arauquita - Arauca) como base para la sensibilización sobre la separación en la fuente.",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del agua a través del Índice de Calidad Ecológica Y la Estructura del fitoplancton de la ciénaga de Sahaya, Corregimiento de Costilla, Pelaya - Cesar",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la huella hídrica como indicador de sostenibilidad en el barrio Fátima como estrategia de certificación de ecobarrio en el municipio Gamarra-Cesar",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "La ingeniería como eje transversal de la sociedad, un encuentro de realidades emergentes en la educación superior",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Juventudes y conocimientos para los territorios",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad Del Agua En El Tramo Alto Del Caño El Gallinazo Mediante Índice De Calidad Ecológica (ICE) Con Base En Macroinvertebrados Acuáticos",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros de Investigación y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación De La Educación Ambiental En El Programa De Economía De La Universidad Popular Del Cesar Seccional Aguachica",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros de Investigación y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Alternativas de disposición final de residuos sólidos convencionales en el municipio de Saravena, departamento de Arauca",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Recarga hídrica, capacidad de retención y almacenamiento de agua: humedal el gallinazo (Aguachica, Cesar - Colombia)",
+   "anio": "2022",
+   "medio": "Ocaña · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congreso Internacional CATATUMBARÍ \"Producción Agropecuaria, Desarrollo Sostenible y Medio Ambiente\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Avaliação de serviços ambientais: Estudo de caso e análises bibliométricas",
+   "anio": "2022",
+   "medio": "São José Do Rio Preto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congresso Nacional de Práticas Interdisciplinares e Sustentabildade"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Método de valoración contingente para la evaluación del mejoramiento de la calidad del agua subterránea",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Latinoamericano de Ciencias - CILAT"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Coloquio Infantil \"Semillas de Investigación, Generadores de Futuro\"",
+   "anio": "2022",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Congreso Internacional Dossier \"Una mirada hacia nuestras realidades emergentes\"",
+   "anio": "2022",
+   "medio": "Ocaña · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Congresso Nacional de Práticas Interdisciplinares e Sustentabilidade",
+   "anio": "2022",
+   "medio": "São José Do Rio Preto · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo Sostenible: Evolución e inmersión en el marco ambiental internacional",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de los efectos de las comunidades bacterianas y planctónicas en la calidad del agua en cultivos de Tilapia Roja (Oreochromis sp) en tecnología biofloc",
+   "anio": "2022",
+   "medio": "Ocaña · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congreso Internacional CATATUMBARÍ \"Producción Agropecuaria, Desarrollo Sostenible y Medio Ambiente\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III Congreso Internacional de Investigación en la Formación Posgradual: Balance y Proyecciones",
+   "anio": "2022",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad Del Agua De La Ciénaga De Sahaya (Corregimiento De Costilla-Cesar), Utilizando El Índice De Calidad Ecológica Y El Fitoplancton",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros de Investigación y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III Encuentro Internación de Investigación de Posgrados de la FCAE y IV Coloquio de Investigación",
+   "anio": "2022",
+   "medio": "Ocaña · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Primeira Infância, Educação Ambiental E Desenvolvimento Sustentável",
+   "anio": "2022",
+   "medio": "São Paulo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congresso Nacional de Práticas Interdisciplinares e Sustentabildade"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Ambiente, Economía y Desarrollo Social",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Catálogo digital 3er Concurso de Fotografía Ambiental Vol.1",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Catálogo digital 3er Concurso de Fotografía Ambiental Vol.2",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Semillero de investigación I.A.S UPCSA",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Integrando la biodiversidad al ordenamiento territorial: Caso Colombia",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Oferta hídrica superficial mediante el método lluvia-escorrentía, caso de estudio humedal el Gallinazo, Aguachica (Cesar - Colombia)",
+   "anio": "2022",
+   "medio": "Revista De Investigación Agraria Y Ambiental",
+   "autores": "Rossember Saldana Escorcia, Rosana Otalvarez Herrera, Juan David Herrera Galviz",
+   "doi": "10.22490/21456453.5959",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Avances en la aplicación de la Producción Más Limpia: Un análisis bibliométrico entre el periodo 2015-2020",
+   "anio": "2022",
+   "medio": "Revista Avances Investigacion En Ingenieria",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "10.18041/1794-4953/avances.1.7807",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "AVALIAÇÃO DE SERVIÇOS AMBIENTAIS: ESTUDO DE CASO E ANÁLISES BIBLIOMÉTRICA",
+   "anio": "2022",
+   "medio": "PRÁTICAS INTERDISCIPLINARES E SUSTENTABILIDADE",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Primeira Infância, Educação Ambiental E Desenvolvimento Sustentável",
+   "anio": "2022",
+   "medio": "PRÁTICAS INTERDISCIPLINARES E SUSTENTABILIDADE",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Percepção do conhecimento sobre resíduos sólidos em Aguachica, César: Caracterização da população",
+   "anio": "2022",
+   "medio": "Sustentabilidade: conceito articulador de saberes e práticas",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Método de valoración contingente para la evaluación del mejoramiento de la calidad del agua subterránea",
+   "anio": "2022",
+   "medio": "iencia transdisciplinar en la nueva era",
+   "autores": "Rossember Saldana Escorcia, Dina Luz Jimenez Lobo, Juan Andres Guerrero Duran",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Características morfométricas de la microcuenca del arroyo El Hormiguero - Aguachica (Cesar, Colombia) como aporte a la gestión integral del recurso hídrico",
+   "anio": "2022",
+   "medio": "Anais do Terceiro Sustentare e Sexto Wipis",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Calidad del agua para el cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología biofloc",
+   "anio": "2022",
+   "medio": "CIENCIAS MULTIDISCIPLINARIAS",
+   "autores": "Rossember Saldana Escorcia, Ingris Yohana Hernandez Martinez, Nayibe Tatiana Sanchez Alvarez, Margarita del Rosario Salazar Sanchez, Luis Carlos Rodriguez Barbosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Responsabilidad social empresarial y el desarrollo sostenible: una mirada desde las organizaciones",
+   "anio": "2022",
+   "medio": "Innovaciones y retos emergentes para el cuidado del planeta: II Congreso Internacional de Responsabilidad Social",
+   "autores": "Rossember Saldana Escorcia, Elizabeth Pallares Arevalo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Water recharge, water retention and storage capacity: El Gallinazo wetland in Aguachica, Cesar",
+   "anio": "2022",
+   "medio": "Revista Semiciebb Ufpso",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluation of the effects of bacterial and planktonic communities on water quality in cultures of red tilapia (oreochromis sp) in biofloc technology",
+   "anio": "2022",
+   "medio": "Revista Semiciebb Ufpso",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Investigaciones que pasan fronteras: Egresados y estudiantes del programa de Ingeniería Ambiental y Sanitaria de la UPC seccional Aguachica participan en eventos científicos de talla internacional",
+   "anio": "2022",
+   "medio": "La Academia Upc",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Proyecto Educativo del Programa Ingeniería Ambiental y Sanitaria 2023-2030",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Informe de Impacto del Programa de Ingeniería Ambiental y Sanitaria UPCSA 2016-2022",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "La ingeniería como eje transversal de la sociedad, un encuentro de realidades emergentes en la educación superior",
+   "anio": "2022",
+   "medio": "Editorial Unicesar",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Juventudes y conocimientos para los territorios",
+   "anio": "2022",
+   "medio": "Editorial Unicesar",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Investigaciones que pasan fronteras: Egresados y estudiantes del programa de Ingeniería Ambiental y Sanitaria de la UPC seccional Aguachica participan en eventos científicos de talla internacional",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Catálogo digital 3er Concurso de Fotografía Ambiental – \"Haz Tu Mejor Captura Del Ambiente Dentro La UPC Seccional Aguachica\"",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Proyecto Educativo del Programa de Ingeniería Ambiental y Sanitaria 2023-2030",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "Tercer Concurso de Fotografía Ambiental",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "VI Concurso de Fotografía Ambiental UBUVerde",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de los efectos de las comunidades bacterianas y planctónicas en la calidad del agua en cultivos de Tilapia roja (Oreochromis sp) en tecnología Biofloc",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento de la investigación universitaria desde un enfoque creativo",
+   "anio": "2022",
+   "medio": "Investigación-Creación · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso Rápido de Fotografía Ambiental \"Capturando la belleza de los entornos biodiversos\"",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del tratamiento alcalino con cal viva (CaO) para la reducción de microorganismos en lodos residuales generados en la PTAR vía Puerto Mosquito, Aguachica, Cesar",
+   "anio": "2021",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Efectos del perifiton en las características fisicoquímicas en cultivos de Tilapia roja (Oreochromis sp) criados en tecnología biofloc",
+   "anio": "2021",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la Calidad del Agua Empleando el Índice de Calidad de Agua (ICA) y el Fitoperifiton en el Tramo Alto del Caño El Gallinazo ubicado en Aguachica - Cesar",
+   "anio": "2021",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Manual de Estilo de la Revista Llano Adentro",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "ECO Sistemas, Tecnológicos, Agroindustriales y Ambientales \"La ingeniería en la educación 4.0\"",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración económica de bienes y servicios ecosistémicos: Análisis bibliométrico",
+   "anio": "2021",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Encuentro Nacional y IX Internacional de Investigadores de las Ciencias Pecuarias - ENICIP"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Influencia del perifiton en la calidad del agua en cultivos de tilapia roja (oreochromis sp.) con tecnología biofloc",
+   "anio": "2021",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aislamiento bacteriano en cultivos de tilapia roja (oreochromis sp) en tecnología biofloc",
+   "anio": "2021",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cultivo de tilapia roja en etapa de alevinaje con tecnología biofloc: Calidad del agua",
+   "anio": "2021",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad Del Agua Mediante Fitoperifiton En El Tramo Alto Del Caño El Gallinazo, Aguachica - Cesar",
+   "anio": "2021",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación Del Tratamiento Alcalino Para La Reducción De Microorganismos En Los Lodos Residuales Generados En La PTAR Vía Puerto Mosquito, Aguachica, Cesar",
+   "anio": "2021",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Oferta Superficial Y Recarga Hídrica En El Humedal El Gallinazo En Aguachica (Cesar, Colombia)",
+   "anio": "2021",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingenierías y Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminario Internacional de Ingeniería y sus Aplicaciones: Una perspectiva desde la Industria, la Investigación y la Educación",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad del agua para el cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología BIOFLOC.Calidad del agua para el cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología BIOFLOC.",
+   "anio": "2021",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro de socialización académica sobre experiencias investigativas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III Seminario Internacional Catatumbarí",
+   "anio": "2021",
+   "medio": "Ocaña · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad del agua para el cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología BIOFLOC.Calidad del agua para el cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología BIOFLOC",
+   "anio": "2021",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso internacional de Ciencias económicas y sociales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CONGRESO INTERNACIONAL VIRTUAL DE INVESTIGACIÓN",
+   "anio": "2021",
+   "medio": "San José · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Características Morfométricas De La Microcuenca Del Arroyo El Hormiguero - Aguachica (Cesar, Colombia) Como Aporte A La Gestión Integral Del Recurso Hídrico",
+   "anio": "2021",
+   "medio": "Campinas · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Seminários de Sustentabilidade da PUC-Campinas - VI Workshop Internacional de Pesquisa em Indicadores de Sustentabilidade"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis bibliométrico de la producción científica enfocada en utilización de bacterias en la degradación de los compuestos de petróleo en el suelo",
+   "anio": "2021",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Encuentro Nacional y IX Internacional de Investigadores de las Ciencias Pecuarias - ENICIP"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoração econômica de projetos para melhorar a qualidade das águas subterrâneas na área urbana de Aguachica, Cesar (Colômbia): O método de avaliação contingente",
+   "anio": "2021",
+   "medio": "Três Rios · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10º Simpósio de Gestão Ambiental e Biodiversidade (SIGABI)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Congresso Internacional sobre Gestão Educativa: perspectivas educativas en tempos de pandemia",
+   "anio": "2021",
+   "medio": "Campinas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Seminário Internacional de Grupos de Pesquisa",
+   "anio": "2021",
+   "medio": "Campinas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Seminario Internacional Desarrollo y Territorio",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Seminario Internacional Medio Ambiente y Desarrollo Sostenible",
+   "anio": "2021",
+   "medio": "Caldas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RESPONSABILIDAD SOCIAL EMPRESARIAL Y SU APORTE COMO MODELO DE GESTIÓN HACIA UN DESARROLLO SOSTENIBLE",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL VIRTUAL DE INVESTIGADORES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMINARIO VULNERABILIDAD, RESILIENCIA Y RIESGOS DE DESASTRES",
+   "anio": "2021",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Congreso Nacional de Seguridad Hídrica",
+   "anio": "2021",
+   "medio": "Ciudad de Guatemala · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Propuesta de restauración ecológica en un tramo del bosque seco tropical del Agüil, área prioritaria de conservación en Aguachica, Cesar - Colombia",
+   "anio": "2021",
+   "medio": "Cochabamba · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO BOLIVIANO DE RESTAURACIÓN ECOLÓGICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FORO INTERNACIONAL \"SOSTENIBILIDAD AMBIENTAL POR UN FUTURO SOSTENIBLE\"",
+   "anio": "2021",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I SIMPOSIO IBEROAMERICANO DE EDUCACION AMBIENTAL",
+   "anio": "2021",
+   "medio": "Lima · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II TALLER LATINOAMÉRICANO DE BIORREMEDIACIÓN DE SUELO Y AGUA",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Congreso Internacional ¡Vive la Ciudad Sostenible! Construyendo Hogares Ecológicos desde tu Universidad.",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII CONGRESO INTERNACIONAL DOSSIER",
+   "anio": "2021",
+   "medio": "Ocaña · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SIMPOSIO: INTERCAMBIO DE EXPERIENCIAS DE INVESTIGACIÓN SOBRE ESPECIES INVASORAS EN COLOMBIA",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Bosque del Agüil, un ecosistema por recuperar",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4° FORO REGIONAL AMBIENTAL ¡En conexión profunda con la madre tierra!"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I FORO DE BIOÉTICA EN SEGURIDAD Y SALUD EN EL TRABAJO: Protección de la vida y la salud de los trabajadores",
+   "anio": "2021",
+   "medio": "Cúcuta · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I ENCUENTRO LATINOAMERICANO DE JÓVENES POR LA AGRICULTURA Y EL AMBIENTE FRENTE AL COVID 19",
+   "anio": "2021",
+   "medio": "Lima · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV Seminário de Agroecologia e III Seminário de Educação do Campo",
+   "anio": "2021",
+   "medio": "Recife · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Responsabilidad Social Empresarial y el Desarrollo Sostenible: Una mirada desde las Organizaciones",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL EN RESPONSABILIDAD SOCIAL \"Innovaciones y retos emergentes para el cuidado del planeta\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II SIMPOSIO INTERNACIONAL Y V SIMPOSIO NACIONAL DE DESARROLLO RURAL, AGROECOLOGIA Y SOSTENIBILIDAD: \"movimientos sociales para la consolidación de la soberanía alimentaria\"",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APORTES DE LA RESPONSABILIDAD SOCIAL EMPRESARIAL AL DESARROLLO SOSTENIBLE: CASO NUTRESA, COLOMBIA,",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Educación ambiental desde la primera infancia, un camino acertado en pro del desarrollo sostenible",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Foro regional día mundial del medio ambiente - Restauración de los Ecosistemas, y su contribución a los ODS",
+   "anio": "2021",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMER COLOQUIO INTERDISCIPLINARIO LATINOAMERICANO \"RETOS EN LA CIENCIA, LA EDUCACIÓN Y LA SOCIEDAD\"",
+   "anio": "2021",
+   "medio": "Morelia · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración económica del recurso hídrico: Valoración contingente del agua subterránea en Aguachica, Cesar (Colombia)",
+   "anio": "2021",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación Universitaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II CONGRESO DE INGENIERÍA AMBIENTAL - CIAMB",
+   "anio": "2021",
+   "medio": "Cartagena de Indias · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1er Simposio Internacional y 4 Simposio Nacional I+T+S Innovación, Técnica y Sustentabilidad",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Taller Emergencia Climática y Soberanía Alimentaria",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "5 Congreso Nacional y 1 Internacional de Ciencias Ambientales",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Cultura del reciclaje",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "CONFERENCIA INTERNACIONAL (Sala 4): Responsabilidad social empresarial y su aporte como modelo de gestión hacia un Desarrollo Sostenible",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Educación ambiental, cultura ciudadana y la conservación de los ecosistemas un camino con miras al desarrollo sostenible",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "La educación ambiental y la conservación de los ecosistemas",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Código de Colores",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Datos importantes sobre el reciclaje en Colombia",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Lasirc: Responsabilidad social empresarial y su aporte como modelo de gestión hacia un desarrollo sostenible",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Alternativas para la estabilización de lodos generados en estaciones depuradoras de aguas residuales desde un enfoque sistémico: una revisión",
+   "anio": "2021",
+   "medio": "Revista De Investigación Agraria Y Ambiental",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "10.22490/21456453.4504",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis bibliométrico de la producción científica enfocada en utilización de bacterias en la degradación de los compuestos de petróleo en el suelo",
+   "anio": "2021",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "10.17533/udea.rccp.v34",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valoración económica de bienes y servicios ecosistémicos: Análisis bibliométrico",
+   "anio": "2021",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Rossember Saldana Escorcia, Dina Luz Jimenez Lobo",
+   "doi": "10.17533/udea.rccp.v34",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Especies forestales con alto potencial para la recuperación hídrica: identificación de especies nativas de la cuenca Buturama en Aguachica (Cesar, Colombia). Fase I",
+   "anio": "2021",
+   "medio": "Revista Avances Investigacion En Ingenieria",
+   "autores": "Rossember Saldana Escorcia, Jose Luis Ramos Angarita, Rosana Otalvarez Herrera",
+   "doi": "10.18041/1794-4953/avances.2.7162",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Responsabilidad Social Empresarial y su Aporte como Modelo de Gestión hacia un Desarrollo Sostenible",
+   "anio": "2021",
+   "medio": "ACELERANDO EL FUTURO. IMPORTANCIA DE LA CIENCIA Y LA TECNOLOGÍA",
+   "autores": "Rossember Saldana Escorcia, Elizabeth Pallares Arevalo, Rosana Otalvarez Herrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Educación Ambiental desde la Primera Infancia, un Camino Acertado en Pro del Desarrollo Sostenible",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Aportes de la Responsabilidad Social Empresarial al Desarrollo Sostenible: Caso Nutresa, Colombia",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Rossember Saldana Escorcia, Elizabeth Pallares Arevalo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Responsabilidad social empresarial y el desarrollo sostenible: una mirada desde las organizaciones",
+   "anio": "2021",
+   "medio": "Memorias Congreso Internacional de Responsabilidad Social",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Valoração econômica de projetos para melhorar a qualidade das águas subterrâneas na área urbana de Aguachica, Cesar (Colômbia): O método de avaliação contingente",
+   "anio": "2021",
+   "medio": "Gestão Ambiental e Biodiversidade",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "¿Es posible una soberanía alimentaria?",
+   "anio": "2021",
+   "medio": "Bioika",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Evaluación de la recarga hídrica en relación a la capacidad de retención y almacenamiento de agua del humedal El Gallinazo en Aguachica - Cesar",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "ECO Sistemas, Tecnológicos, Agroindustriales y Ambientales \"La ingeniería en la educación 4.0\"",
+   "anio": "2021",
+   "medio": "Editorial Unicesar",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "La educación ambiental como base para la conservación del recurso hídrico",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Conductividad Hidráulica Saturada del Suelo del Humedal el Gallinazo",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Capacidad de Infiltración del Suelo del Humedal el Gallinazo",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Grupos Hidrológicos de Suelo del Humedal el Gallinazo",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "Curso Rápido de Fotografía Ambiental \"Capturando la belleza de los entornos biodiversos\"",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "Concurso de Fotografía \"Sociedad y Ambiente\"",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la producción de la Tilapia roja (Oreochromis sp) y Bagre (Clarias gariepinus) criados en un sistema biofloc",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la calidad del agua mediante el fitoperifiton como bioindicador en el tramo alto del caño El Gallinazo, Aguachica - Cesar",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento de la Cultura Ciudadana a partir de la Educación Ambiental para la Conservación y Preservación de los Ecosistemas Estratégicos en el Municipio de Aguachica, Cesar.",
+   "anio": "2021",
+   "medio": "Extensión y responsabilidad social CTI · 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Responsabilidad Social Empresarial y el impacto sobre el Desarrollo Sostenible regional",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV Encuentro Internacional de E-Research - VII Encuentro Interzonal de Investigación",
+   "anio": "2020",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CICLO INTERNACIONAL DE CONFERENCIAS AGROAMBIENTALES",
+   "anio": "2020",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII ENCUENTRO PARA LA PERMANENCIA ESTUDIANTIL",
+   "anio": "2020",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I WORKSHOP DIGITAL - RETOS Y DESAFÍOS DE LA INNOVACIÓN Y LA INVESTIGACIÓN FORMATIVA EN TIEMPOS DE COVID-19",
+   "anio": "2020",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV CONGRESO INTERNACIONAL DE TECNOLOGÍA, CIENCIA Y EDUCACIÓN PARA EL DESARROLLO SOSTENIBLE",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III CONGRESO NACIONAL Y I CONGRESO INTERNACIONAL FORESTAL \"LOS ECOSISTEMAS FORESTALES Y EL CAMBIO CLIMÁTICO\"",
+   "anio": "2020",
+   "medio": "Valle de Bravo · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTIMACIÓN DE LA CALIDAD DE AGUA SUBTERRÁNEA MEDIANTE MUESTREO IN SITU, AGUACHICA / GAMARRA - CESAR",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN UNIVERSITARIA",
+   "anio": "2020",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACIÓN DE ESPECIES NATIVAS DE LA QUEBRADA BUTURAMA EN AGUACHICA, CESAR PARA LA CREACIÓN DE UN BANCO DE SEMILLAS DE BOSQUE SECO TROPICAL",
+   "anio": "2020",
+   "medio": "Villavicencio · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V SIMPOSIO DE INVESTIGACIÓN INTERINSTITUCIONAL \"EL CONOCIMIENTO Y LA INVESTIGACIÓN COMO UNA OPORTUNIDAD DE DESARROLLO TERRITORIAL\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO HIDRÁULICO DEL SISTEMA DE ALCANTARILLADO SANITARIO PARA EL CORREGIMIENTO DE BARRANCA DE LEBRIJA, AGUACHICA - CESAR",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE INVESTIGADORES \"CIENCIA + TECNOLOGÍA EN RED\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III SEMINARIO INTERNACIONAL DE INNOVACIÓN EN DIDÁCTICA UNIVERSITARIA",
+   "anio": "2020",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "WEBINAR \"GOBERNANZA Y GESTIÓN DEL AGUA\"",
+   "anio": "2020",
+   "medio": "Sumé · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CONVERSATORIO EN PRODUCCIÓN SOSTENIBLE",
+   "anio": "2020",
+   "medio": "Ocaña · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI CONGRESO INTERNACIONAL DOSSIER",
+   "anio": "2020",
+   "medio": "Ocaña · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1er SEMINARIO INTERNACIONAL DE DESARROLLO DE INGENIERÍA SOSTENIBLE",
+   "anio": "2020",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I FORO INTERNACIONAL DE BIORREFINERIAS Y ENERGÍAS RENOVABLES SOPORTADAS EN TIC - BERSTIC",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FORO REGIONAL 2020: ESTADO DEL AMBIENTE EN EL CARIBE COLOMBIANO - PERSPECTIVAS POST-PANDEMIA",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FORO INTERNACIONAL \"EXPERIENCIAS DE SUSTENTABILIDAD Y GESTIÓN DE RESIDUOS\"",
+   "anio": "2020",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESPECIES FORESTALES CON ALTO POTENCIAL PARA LA RECUPERACIÓN HÍDRICA: IDENTIFICACIÓN DE ESPECIES NATIVAS DE LA CUENCA BUTURAMA EN AGUACHICA - CESAR",
+   "anio": "2020",
+   "medio": "Bogotá, D.c. · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I COLOQUIO DE SEMILLEROS DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DE AGUA MEDIANTE BIOINDICADORES EN EL CAÑO EL PITAL, AGUACHICA, CESAR, COLOMBIA",
+   "anio": "2020",
+   "medio": "Heredia · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X TALLER ESTUDIANTIL INTERNACIONAL SOBRE MEDIO AMBIENTE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA MEDIANTE FITOPERIFITON COMO INDICADOR BIOLÓGICO EN EL TRAMO MEDIO DEL CAÑO EL PITAL EN EL MUNICIPIO DE AGUACHICA (CESAR - COLOMBIA)",
+   "anio": "2020",
+   "medio": "Ocaña · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL CATATUMBARÍ"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XI SIMPOSIO INTERNACIONAL DEL CARBONO",
+   "anio": "2020",
+   "medio": "Xochimilco · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Primer Foro Internacional de Semilleros de Investigación: \"Investigación formativa en tiempos de COVID-19\"",
+   "anio": "2020",
+   "medio": "Ocaña · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Congreso Internacional en Desarrollo Humano y Rural Sustentable: «in memoriam Manfred Max Neef - Economía descalza / Desarrollo a escala humana: conceptos, aplicaciones y reflexiones»",
+   "anio": "2020",
+   "medio": "Tame · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA MEDIANTE FITOPERIFITON COMO INDICADOR BIOLÓGICO EN EL TRAMO MEDIO DEL CAÑO EL PITAL EN EL MUNICIPIO DE AGUACHICA (CESAR - COLOMBIA)",
+   "anio": "2020",
+   "medio": "Ocaña · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V SEMINARIO NACIONAL DE GESTIÓN Y CONTROL DE LA CONTAMINACIÓN AMBIENTAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V SEMINARIO AMBIENTAL \"UNÁMONOS PARA CONSTRUIR UN AMBIENTE MÁS SOSTENIBLE\"",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMER SEMINARIO DE GESTIÓN DEL RIESGO",
+   "anio": "2020",
+   "medio": "Envigado · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DE AGUA MEDIANTE BIOINDICADORES EN EL CAÑO EL PITAL, AGUACHICA, CESAR, COLOMBIA",
+   "anio": "2020",
+   "medio": "Heredia · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI SEMINARIO CIENTÍFICO INTERNACIONAL SOBRE COOPERACIÓN UNIVERSITARIA PARA EL DESARROLLO SUSTENTABLE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V SIMPÓSIO DE ECOLOGIA E SUSTENTABILIDADE",
+   "anio": "2020",
+   "medio": "Montes Claros · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "CONFERENCIA INTERNACIONAL (Sala 4): Diseño Hidráulico Del Sistema De Alcantarillado Sanitario Para El Corregimiento De Barranca De Lebrija, Aguachica - Cesar",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Lasirc: Diseño Hidráulico Del Sistema De Alcantarillado Sanitario Para El Corregimiento De Barranca De Lebrija, Aguachica - Cesar",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Una visión al Medio Ambiente: Rossember Saldaña Escorcia",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación de la calidad de agua mediante bioindicadores en el caño el Pital, Aguachica, Cesar, Colombia.",
+   "anio": "2020",
+   "medio": "Ambiente y Sustentabilidad",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño hidráulico del sistema de alcantarillado sanitario para el corregimiento de Barranca de Lebrija, Aguachica - Cesar",
+   "anio": "2020",
+   "medio": "“CIENCIA Y TECNOLOGÍA: PILAR DEL DESARROLLO DE LA SOCIEDAD MODERNA”",
+   "autores": "Rossember Saldana Escorcia, Rosana Otalvarez Herrera, Aljady Javier Rodriguez Peinado, Carlos Eduardo Diaz Fernandez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Los humedales en Colombia... ¡Por la biodiversidad y un futuro urbano sostenible!",
+   "anio": "2020",
+   "medio": "Bioika",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "¿Crisis por el agua?",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "El agua, Un recurso vital sin fundamento de falta ¿Pero que hacemos para cuidarla?",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Economía circular un camino viable hacia el desarrollo sostenible en Colombia",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Los humedales y la biodiversidad",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "¿En Colombia nos estamos quedando sin agua?",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "6TH 35AWARDS \"International Photography Awards\"",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación del uso de los recursos eco sistémicos del humedal el Gallinazo en Aguachica Cesar",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño Del Sistema De Alcantarillado Sanitario Para El Corregimiento De Barranca De Lebrija, Aguachica - Cesar",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FITOPERIFITON COMO BIOINDICADOR DE LA CALIDAD DEL AGUA DEL CAÑO EL PITAL DE AGUACHICA - CESAR",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FASE II: IDENTIFICACIÓN DE ESPECIES FORESTALES CON ALTO POTENCIAL EN LA RECUPERACIÓN HÍDRICA DE LA CUENCA BUTURAMA EN AGUACHICA, CESAR",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FASE I: IDENTIFICACIÓN DE ESPECIES FORESTALES CON ALTO POTENCIAL PARA LA RECUPERACIÓN HÍDRICA DE LA CUENCA BUTURAMA EN AGUACHICA, CESAR.",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SEMINARIO INTERNACIONAL CATATUMBARÍ"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SELECCIÓN DE ESPECIES FORESTALES NATIVAS CON ALTO POTENCIAL DE RECUPERACIÓN HÍDRICA EN LA CUENCA BUTURAMA DE AGUACHICA, CESAR",
+   "anio": "2019",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO 2019 - Semilleros y jóvenes investigadores"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Fase I: Identificación de Especies Forestales con Alto Potencial para la Recuperación Hídrica de la Cuenca Buturama en Aguachica, César.",
+   "anio": "2019",
+   "medio": "Revista Semiciebb Ufpso",
+   "autores": "Rossember Saldana Escorcia, Jose Luis Ramos Angarita, Rosana Otalvarez Herrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "UPC Aguachica, un ambiente digno para formar los profesionales de la región",
+   "anio": "2019",
+   "medio": "Nexo Universitario",
+   "autores": "Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "5TH 35AWARDS \"International Photography Awards\"",
+   "anio": "2019",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CREACIÓN DEL BANCO DE SEMILLAS NATIVAS DE BOSQUE SECO Y HUMEDO TROPICAL COMO ALTERNATIVA DE REFORESTACIÓN DE CUENCAS",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II FORO AMBIENTAL \"EL ORDENAMIENTO DEL TERRITORIO PARA LA SOSTENIBILIDAD AMBIENTAL EN EL MAGDALENA MEDIO\"",
+   "anio": "2018",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Enfermedades Microbiológicas Transmitidas por el Consumo de Aguas Subterráneas en el Municipio de Aguachica, Cesar",
+   "anio": "2018",
+   "medio": "Upciencia",
+   "autores": "Rossember Saldana Escorcia, Rosana Otalvarez Herrera, Jose Luis Ramos Angarita",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FORO \"AMBIENTE Y POSCONFLICTO EN EL MAGDALENA MEDIO\"",
+   "anio": "2017",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "3er SEMINARIO AMBIENTAL EN GESTIÓN DE RESIDUOS PELIGROSOS, SISTEMAS DE AGUA Y SANEAMIENTO PARA EL DESARROLLO",
+   "anio": "2016",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

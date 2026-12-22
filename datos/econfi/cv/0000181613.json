@@ -1,7 +1,7 @@
 {
  "nombre": ["Juan Andres Guerrero Duran"],
  "categoria": [""],
- "actualizado": ["2026-12-21"],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?hl=es&user=bUGuF7wAAAAJ",
@@ -22,6 +22,12 @@
    "titulo": "ESPECIALIZACIÓN EN ESTADÍSTICA APLICADA",
    "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
    "anio": "2019"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Espercialización en econometria",
+   "institucion": "UNIVERSIDAD SANTO TOMAS",
+   "anio": "2026"
   },
   {
    "nivel": "Pregrado/Universitario",

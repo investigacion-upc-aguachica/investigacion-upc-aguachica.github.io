@@ -1,0 +1,195 @@
+{
+ "nombre": ["Alvaro Enrique Restrepo Dominguez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com.mx/citations?hl=es&user=iB1noxAAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://orcid.org/0009-0001-5943-559X",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "CIENCIAS GERENCIALES",
+   "institucion": "Universidad Privada Dr. Rafael Belloso Chacín, URBE",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "GERENCIA DEL TALENTO HUMANO",
+   "institucion": "INSTITUCIÓN UNIVERSITARIA POLITÉCNICO GRANCOLOMBIANO",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MASTER EN ADMINISTRACION Y GERENCIA PUBLICA",
+   "institucion": "Universidad de Alcalá de Henares",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GESTION FINANCIERA PUBLICA",
+   "institucion": "UNIVERSIDAD AUTONOMA DEL CARIBE",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "CONTADURIA PUBLICA",
+   "institucion": "UNIVERSIDAD DEL MAGDALENA",
+   "anio": "2010"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD DEL MAGDALENA",
+   "anio": "2007"
+  },
+  {
+   "nivel": "Técnico - nivel medio",
+   "titulo": "AUXILIAR CONTABLE",
+   "institucion": "CETECOS",
+   "anio": "2006"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "colegio cristiano de la costa",
+   "anio": "2001"
+  }
+ ],
+ "lineas": ["CRECIMIENTO Y DESARROLLO ECONOMICO SOSTENIBLE", "EMPRENDIMIENTO E INNOVACIÓN"],
+ "reconocimientos": ["MEDALLA AL MERITO Y A LA EXCELENCIA AL EGRESADO,UNIVERSIDAD DEL MAGDALENA - Diciembre de 2018"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Innovation as a Transformative Force in Organizational Management",
+   "anio": "2026",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Sandra Lago Padilla, Alvaro Enrique Restrepo Dominguez, Nerys Elena Diaz Acosta",
+   "doi": "10.24857/rgsa.v20n2-013",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CARACTERIZACIÓN DE LA OFERTA TURÍSTICA DEL MUNICIPIO TAMALAMEQUE, CESAR",
+   "anio": "2025",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROYECTO DE EMPRENDIMIENTO EMPRESARIAL – CREACIÓN DE UNA EMPRESA DE ASESORÍAS CONTABLES Y TRIBUTARIAS EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE POLÍTICAS Y PROCEDIMIENTOS DE LOS PROCESOS CONTABLES EN LA EMPRESA SUMFOR SAS",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RESPONSABILIDAD SOCIAL EMPRESARIAL EN LA FORMACIÓN PARA EL EJERCICIO PRACTICO DEL CONTADOR PUBLICO DE LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA.",
+   "anio": "2024",
+   "medio": "Contaduria Publica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Plan de Bienestar Laboral para el establecimiento comercial denominado Mr. CLEAN LAVASECO, perteneciente a la empresa CHONA Y BELTRAN ASOCIADOS POR ACCIONES SIMPLIFICADA - CHOBELA S.A.S.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Alvaro Enrique Restrepo Dominguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Fixed-Time Artificial Insemination Versus Artificial Insemination at Stalk Detected in Cows And Heifers",
+   "anio": "2024",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Alvaro Enrique Restrepo Dominguez, Nayibe Tatiana Sanchez Alvarez, Jose Fernando Solanilla Duque, Ingris Yohana Hernandez Martinez",
+   "doi": "10.24857/rgsa.v18n4-164",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DE LAS OBLIGACIONES CONTABLES Y TRIBUTARIAS DEL HOTEL LIGHT PLAZA EN EL MINUCIPIO DE AGUACHICA CESAR EN EL PERIODO 2020-2023",
+   "anio": "2023",
+   "medio": "Contaduria Publica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL IMPACTO DE LA INNOVACIÓN EN LA CREACIÓN DE EMPRESAS EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2023",
+   "medio": "Contaduria Publica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL RECURSO HUMANO Y LA GESTIÓN DOCUMENTAL EN LAS EMPRESAS PUBLICAS DE AGUACHICA CESAR – COLOMBIA",
+   "anio": "2023",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX CONGRESO INTERNACIONAL DOSSIER 2023- I COLOQUIO DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APROVECHAMIENTO DE MATERIAL RECICLABLE DE CASCARA DE BANANO VERDE, PARA SU TRANSFORMACIÓN EN PAPEL ARTESANAL",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X ENCUENTRO LATINOAMERICANO DE GRUPOS, SEMILLEROS Y LIDERES DE INVESTIGACIÓN 2023 “Ciencia + tecnología en Red”"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ANALISIS SITUACIONAL DE LA IMPLEMENTACIÓN DE LA GESTIÓN DOCUMENTAL EN LAS EMPRESAS PUBLICAS DE AGUACHICA",
+   "anio": "2021",
+   "medio": "ACELERANDO EL FUTURO. IMPORTANCIA DE LA CIENCIA Y LA TECNOLOGÍA",
+   "autores": "Alvaro Enrique Restrepo Dominguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DIAGNOSTICO SITUACIONAL DE LOS GOBIERNOS ELECTRÓNICOS",
+   "anio": "2020",
+   "medio": "la investigación como eje de transformación del conocimiento",
+   "autores": "Alvaro Enrique Restrepo Dominguez, Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "GOBIERNO ELECTRONICO EN LAS ALCALDIAS DEL SUR DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2019",
+   "medio": "LOGIN",
+   "autores": "Alvaro Enrique Restrepo Dominguez, Sandra Lago Padilla",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "nombre": ["Lady Nayibe Garcia Rodriguez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Master en sistemas de transporte aéreo y aeropuertos",
+   "institucion": "UNIVERSIDAD POLITÉCNICA DE MADRID",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Ingeniería de producción",
+   "institucion": "USP - Universidade de São Paulo",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "ESPECIALIZACIÓN TECNOLÓGICA EN DIAGNOSTICO Y ANALISIS ORGANIZACIONAL PARA UNIDADES PRODUCTIVAS",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2017"
+  }
+ ],
+ "lineas": ["Transporte aéreo y aeropuertos"],
+ "reconocimientos": ["Apoyo a la internacionalización del progama de economía,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2017"],
+ "productos": [
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estrategica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégicaa y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del procedimiento de proveedores para la empresa Materiales La 17",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de marketing para la Institución Universitaria Politécnico Grancolombiano",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la presencia de monopolio en la industria del mercado aéreo doméstico en Colombia en el periodo 2013-2019",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la integración empresarial de las aerolíneas Viva Colombia y Avianca bajo el marco regulatorio de Colombia",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propuesta para la implementación de una nueva línea infantil dentro del catálogo RUTTA",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Apoyo a la gestión de proyectos de minicadenas productivas de promoción y desarrollo de la Cámara de Comercio de Aguachica",
+   "anio": "2023",
+   "medio": "Economia",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis Coyuntural en la Economía de la Región Caribe",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Creación de un plan de mejora para optimizar la calidad del servicio al cliente de los autoservicios del municipio de Aguachica, Cesar",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del manual de funciones y responsabilidades para el equipo de trabajo de la empresa Estación de servicio Aguachica",
+   "anio": "2023",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "COMPORTAMIENTO MONOPOLISTA EN EL MERCADO DE TRANSPORTE AÉREO DE PASAJEROS EN COLOMBIA 2013-2019",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS FINANCIERO DE UNA POSIBLE INTEGRACIÓN EMPRESARIAL DE LAS AEROLINEAS VIVA COLOMBIA Y AVIANCA EN COLOMBIA",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA RELACION ENTRE LA DEUDA PUBLICA Y EL PIB DE COLOMBIA A TRAVÉS DE UN MODELO DE VECTORES AUTORREGRESIVOS (VAR) PARA LOS PERIODOS 1995-2019",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (Barrio María Eugenia Alto - Aguachica, Cesar)",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "FORTALECIMIENTO DE LAS UNIDADES PRODUCTIVAS A TRAVÉS DE CONVOCATORIA EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Creación de un plan de mejora para optimizar la calidad del servicio al cliente de los autoservicios del municipio de Aguachica, Cesar",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis coyuntural en la economía de la Región Caribe, Banco de la República",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de marketing para la Institución Universitaria Politécnico Grancolombiano",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación del procedimiento de proveedores para la empresa Materiales La 17",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Propuesta para la implementación de una nueva línea infantil dentro del catálogo RUTTA",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Apoyo a la gestión de proyectos de minicadenas productivas de promoción y desarrollo de la Cámara de Comercio de Aguachica",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la integración empresarial de las aerolíneas Viva Colombia y Avianca bajo el marco regulatorio de Colombia",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la presencia de monopolio en la industria del mercado aéreo doméstico en Colombia en el periodo 2013-2019",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el dapartamento del Cesar",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECIMIENTO DE LA UNIDAD PRODUCTIVA \"PERFUMES Y COSMÉTICOS SIEMPRE BELLA\"",
+   "anio": "2023",
+   "medio": "Extensión y responsabilidad social CTI · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECIMIENTO DE LA UNIDAD PRODUCTIVA \"EL BUEN SABOR\"",
+   "anio": "2023",
+   "medio": "Extensión y responsabilidad social CTI · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECIMIENTO DE LA UNIDAD PRODUCTIVA \"PELUQUERIA SAFER\"",
+   "anio": "2023",
+   "medio": "Extensión y responsabilidad social CTI · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Apoyo a la dirección del programa de economía en la gestión y revisión de los documentos correspondientes a registro calificado y documento maestro enfocado en los resultados PEBI",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI FORO DE DESARROLLO Y CRECIMIENTO ECONOMICO REGIONAL",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III NETWORK DE METODOS CUANTITATIVOS EN ECONOMIA",
+   "anio": "2022",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Apoyo a la dirección del programa de economía en la gestión y revisión de los documentos correspondientes a registro calificado y documento maestro enfocado en los resultados PEBI",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño del manual de funciones y responsabilidades para el equipo de trabajo de la empresa Estación de Servicio Aguachica",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "REGULACION AEROPORTUARIA",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Lady Nayibe Garcia Rodriguez",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

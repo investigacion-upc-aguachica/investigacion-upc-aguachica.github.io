@@ -1,0 +1,1190 @@
+{
+ "nombre": ["Luis Hernando Restrepo Sierra"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=v07VX38AAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Luis_Restrepo_Sierra",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.scopus.com/search/form.uri?display=basic#basic",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-4985-896X",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Economía y Finanzas",
+   "institucion": "UNIVERSIDAD BENITO JUÁREZ GARCÍA",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN FINANZAS",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2009"
+  }
+ ],
+ "lineas": ["Desarrollo y Crecimiento Econónomico", "Desarrollo sostenible y competitividad", "Gestión de la innovación y del conocimiento.", "Economía Financiera", "Dinámica Organizacional"],
+ "reconocimientos": ["Nota Meritoria,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2020"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "A potentially transferable composite-index framework for assessing the territorial and socioeconomic performance of logistics infrastructure in urban and regional systems: Evidence from Colombia",
+   "anio": "2026",
+   "medio": "URBAN SCIENCE",
+   "autores": "Luis Hernando Restrepo Sierra, Alejandro Acevedo Amorocho, Maria Ana Martina Chia Suarez, Jhonatan Tobar Barragan",
+   "doi": "10.3390/urbansci10110615",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valoración económico ambiental de un proyecto ecoturístico en la Ciénega Doña María en Puerto Patiño – Cesar",
+   "anio": "2026",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Luis Hernando Restrepo Sierra, Dina Luz Jimenez Lobo, Juan Andres Guerrero Duran, Ignacio Sarabia Urquijo, Ginna Marcela Rincon Avila",
+   "doi": "10.17533/udea.rccp.e363698",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Diseño del prototipo de comunidad sostenible “Hábitat el Agüil” para el barrio el Bosque del municipio de Aguachica Cesar",
+   "anio": "2026",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Luis Hernando Restrepo Sierra, Dina Luz Jimenez Lobo, Rossember Saldana Escorcia, Sheila Tatiana Munive Camargo",
+   "doi": "10.17533/udea.rccp.e363698",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "IV ENCUENTRO MULTICULTURAL: “Magdalena Vivo: memorias, culturas y raíces del territorio”",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un plan estratégico para el sector turístico en el municipio de Aguachica Cesar",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación Del Impacto Ambiental De Los Encadenamientos Productivos Del Prototipo De Comunidad Sostenible \"Hábitat el Agüil\"",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño del prototipo de comunidad sostenible “Hábitat el Aguil” para el barrio el Bosque del municipio de Aguachica Cesar",
+   "anio": "2025",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XVIII Encuentro Nacional XI Intrencional de Investigacion de las Ciencias Pecuarias"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Gloria (La Mata)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - San Alberto (La Palma)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Chimichagua (Las Vegas)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Pailitas",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Pelaya",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Pailitas (El Burro)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Curumaní",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Norte de Santander- La Esperanza (El tropezón)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Pailitas (La floresta)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Santander - Sabana de Torres (La Gomez)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño metodológico para el proceso de intervención socioeconomica a centros poblados en el marco del proeycto troncal del magdalena 2, ejecutado por la concesionaria Autopista del rio grande",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - SAbana de Toreres (La Gomez)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar.",
+   "anio": "2025",
+   "medio": "Investigación-Creación · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas de Santander.",
+   "anio": "2025",
+   "medio": "Investigación-Creación · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Elaboración, Asesoría, Capacitación y Acompañamiento en la Formulación y Adopción del Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La subestimación de la economía informal en regiones de Colombia",
+   "anio": "2024",
+   "medio": "Semestre Económico",
+   "autores": "Luis Hernando Restrepo Sierra, Julian Ricardo Rodriguez Soto, Alejandro Acevedo Amorocho",
+   "doi": "10.22395/seec.v27n62a4201",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 Norte de Santander",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - Curumaní",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 Pailitas (La Floresta)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2- La Gloria (La Mata)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2- Chimichagua Cesar",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - Pailitas (El Burro)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - San ALberto (La Palma)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - Pailitas",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - Pelaya",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar",
+   "anio": "2024",
+   "medio": "Investigación-Creación · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Norte de Santander.",
+   "anio": "2024",
+   "medio": "Investigación-Creación · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "Investigación-Creación · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "VALORACIÓN DE INSTRUMENTOS FINANCIEROS, los movimientos de los precios de los activos financieros y las técnicas para evaluar el mercado local o internacional",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Contrastación empírica y teórica del coeficiente de Gini y curva de Lorenz a partir de comunidades asentadas en barrios de invasión",
+   "anio": "2023",
+   "medio": "Revista CEA",
+   "autores": "Luis Hernando Restrepo Sierra, Genjis Alberto Ossa Gonzalez, Jose Alfonso Florez Mercado",
+   "doi": "10.22430/24223182.2721",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Servicios ecosistémicos y valoración económica: un análisis bibliométrico durante el periodo 2010-2021",
+   "anio": "2023",
+   "medio": "Revista Aglala",
+   "autores": "Luis Hernando Restrepo Sierra, Dina Luz Jimenez Lobo, Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "MÉTODOS DE MEDICIÓN DE POBREZA DESDE EL CONTEXTO DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2023",
+   "medio": "Atena Editoria",
+   "autores": "Luis Hernando Restrepo Sierra, Alejandro Acevedo Amorocho, Maria Ana Martina Chia Suarez, Helga Lucero Barrera Arciniegas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "XII Joranda de Emprendeimiento de la Universidad Popular del cesar Seccional Aguachica: \"Generando Estructuras para el Desarrollo Empresarial\"",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Soluciones financieras para la generación de valor que contribuyan al fortalecimiento empresarial",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño del prototipo de comunidad sostenible “Hábitat el Aguil” para el barrio el Bosque del municipio de Aguachica Cesar.",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023–2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL IMPACTO DE LA PANDEMIA DEL CONVID-19 EN EL MERCADO ACCIONARIO DE COLOMBIA ENTRE 2015 Y 2021",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Valoración económica de empresas ganaderas en los departamentos del Cesar y del Meta, aplicando simulación Montecarlo, a partir de un estudio de caso",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE COSTOS EN LA IMPLEMENTACIÓN DE PROTOCOLOS DE INSEMINACIÓN ARTIFICIAL A TIEMPO FIJO",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis Económico de las Expectativas en Productores Ganaderos en Implementación de Inseminación Artificial a Tiempo Fijo",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Emprendimiento Textil Para el Empoderamiento de Madres Cabeza de Hogar en Aguachica: Generando Oportunidades Económicas y Sociales en la Comunidad",
+   "anio": "2022",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el Departamento del cesar Palmira-Aguachica Cesar",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (María Eugenia Alto - Aguachica, Cesar)",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "La oferta y demanda de agua potable en el municipio de Aguachica Cesar: una estimación desde los postulados econométricos y un análisis desde la generación de valor compartido",
+   "anio": "2022",
+   "medio": "Atena Editoria",
+   "autores": "Luis Hernando Restrepo Sierra, Alejandro Acevedo Amorocho",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Revisiones y Reflexiones sobre las Teorías de las Políticas de distribución de Dividendos",
+   "anio": "2022",
+   "medio": "La Academia Upc",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "XI FERIA DE EMPRENDIMIENTO:SOSTEMPRENDE “EMPRENDIMIENTO SOSTENIBLE PARA EL DESARROLLO REGIONAL”",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Valoración económica de empresas ganaderas en los departamentos del Cesar y del Meta, aplicando simulación Montecarlo, a partir de un estudio de caso",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el Departamento del cesar Pa",
+   "anio": "2022",
+   "medio": "Investigación-Creación · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (P",
+   "anio": "2022",
+   "medio": "Investigación-Creación · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis del posicionamiento e impacto del frigorífico Aguachica S.A. como un importante generador de desarrollo económico y cambio social en la región del Sur del Cesar en el periodo 2015-2020.",
+   "anio": "2021",
+   "medio": "Economia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "NIC 41 y el Impacto en la Información Financiera de Empresas Ganaderas",
+   "anio": "2021",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Luis Hernando Restrepo Sierra, Jose Isnardi Sastoque Rubio",
+   "doi": "10.17533/udea.rccp",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LOS INDICADORES FINANCIEROS DEL COMITÉ MUNICIPAL DE LA CRUZ ROJA DE MAICAO POR LOS PERIODOS 2017 2018 Y 2019",
+   "anio": "2020",
+   "medio": "Especializacion En Gerencia En Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Métodos de Estimación del Valor Razonable y de Flujo de Caja Descontado de las Unidades Generadoras de Efectivo en las Subastas Ganaderas a partir del Método Montecarlo",
+   "anio": "2020",
+   "medio": "Montevideo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "INTERTIONAL FINANCE CONFERENCE XX MONTEVIDEO URGUAY 2020"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Derivados de cobertura climática como herramienta de sostenibilidad para la producción de arroz en Colombia",
+   "anio": "2020",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Interzonal de InvestigaciónIV Encuentro Internacional de E-Research"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Experiencia de medición del índice de Necesidades Básicas Insatisfechas en barrios en proceso de invasión en Aguachica, Cesar",
+   "anio": "2020",
+   "medio": "Revista Facultad De Ciencias Económicas: Investigación Y Reflexión",
+   "autores": "Luis Hernando Restrepo Sierra, Alain Castro Alfaro, Andrea Lopez Alba",
+   "doi": "10.18359/rfce.4913",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valoración de una opción de cobertura al riesgo climático de la producción de arroz a partir del método de Burn",
+   "anio": "2020",
+   "medio": "Revista Aglala",
+   "autores": "Luis Hernando Restrepo Sierra, Jose Isnardi Sastoque Rubio",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "PLAN ESTRATÉGICO DE EDUCACION RURAL PARA EL DEPARTAMENTO DEL CESAR",
+   "anio": "2020",
+   "medio": "Ediciones Unicesar",
+   "autores": "Luis Hernando Restrepo Sierra, Erimar Carolina Bracho Colina, Betty Ramona Solano Espinosa, Lauren Yinett Gomez Quintero, Luis Hernando Serna Cardona, Ingris Yohana Hernandez Martinez, Daneisy Ibarra Carvajalino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis del deterioro de los activos utilizados en subastas y ferias ganaderas según la Norma Internacional de Contabilidad 36 en el Departamento del Meta – Colombia",
+   "anio": "2020",
+   "medio": "Gestión del conocimiento: perspectiva multidisciplinaria Volumen 12",
+   "autores": "Luis Hernando Restrepo Sierra, Jose Isnardi Sastoque Rubio",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Conocimiento Global",
+   "anio": "2020",
+   "medio": "Conocimiento Global",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN ECONÓMICA DE LA IMPLMENTACIÓN DEL PROCESO DE ESTIMULACION HORMONAL EN VACAS DE DOBLE PROPÓSITO",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Conocimiento Global",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Retos y desafíos de las Ciencias Administrativas, Contables y Económicas frente al Desarrollo Rural.",
+   "anio": "2019",
+   "medio": "Aguachica · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS: Retos y desafíos de las Ciencias Administrativas, Contables y Económicas frente al Desarrollo Rural."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REVISIÓN DE LA FORMALIZACIÓN MATEMÁTICA DE LAS OPCIONES DE COBERTURA DEL RIESGO CLIMÁTICO APLICADO AL SECTOR ARROCERO",
+   "anio": "2019",
+   "medio": "Aguachica · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS: Retos y desafíos de las Ciencias Administrativas, Contables y Económicas frente al Desarrollo Rural."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Encuentro Internacional de Ciencias Administrativas Contables y Económicas",
+   "anio": "2019",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REVISIÓN DE LA FORMALIZACIÓN MATEMÁTICA DE LAS OPCIONES DE COBERTURA DEL RIESGO CLIMÁTICO APLICADO AL SECTOR ARROCERO.",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EPISTEMOLOGÍA DE LOS METODOS DE MEDICIÓN DE LA POBREZA",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN Y ESPÍRITU EMPRESARIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Memorias del VIII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN Y ESPÍRITU EMPRESARIAL",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN Y ESPÍRITU EMPRESARIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración de una opción de cobertura al riesgo climático de la producción de arroz a partir del método de Burn.",
+   "anio": "2019",
+   "medio": "Córdoba · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIX INTERNATIONAL FINANCE CONFERENCE"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estimación del costo de capital medio ponderado para el sector ganadero aplicando simulación montecarlo: caso Colombia",
+   "anio": "2019",
+   "medio": "Revista Aglala",
+   "autores": "Luis Hernando Restrepo Sierra, Jose Isnardi Sastoque Rubio",
+   "doi": "10.22519/221573601342",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño de modelo financiero para análisis de NIC 41 y la información contable en empresas ganaderas bovinas",
+   "anio": "2019",
+   "medio": "Gestión del conocimiento: perspectiva multidisciplinaria Volumen 12",
+   "autores": "Luis Hernando Restrepo Sierra, Jose Isnardi Sastoque Rubio, Alain Castro Alfaro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APLICACIÓN DE LAS OPCIONES FINANCIERAS AL RIESGO CLIMATICO EN LA PRODUCION Y COMERCIALIZACION DE ARROZ EN EL DEPARTAMENTO DEL META",
+   "anio": "2018",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE POBREZA MULTIDIMENSIONAL EN BARRIOS PRODUCTO DE INVASIÓN EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2018",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DE LAS CONDICIONES DE OFERTA Y DEMANDA DEL SERVICIO DE AGUA POTABLE EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2018",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Contabilidad, Impuesto y Finanzas Vol. 2",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra, Ricardo Jesus Guerrero Diaz, Hugo Fernando Noriega Quintana, Rodolfo Rincon Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REVISTA PERSPECTIVA EMPRENDEDORA DEL SUR",
+   "anio": "2018",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VII JORNADA EMPRENDIMIENTO: – EL EMPRENDIMIENTO Y LA INNOVACION PARA EL DESARROLLO SOSTENIBLE\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Temas Transversales de las Ciencias Administrativas, Contables y Económicas",
+   "anio": "2018",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan Estratégico de Educación rural del Departamento del Cesar",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio para la Creación de una Empresa Comercializadora de Flores Exóticas Tropicales en el Municipio de Aguachica, Cesar",
+   "anio": "2017",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Contabilidad, Impuesto y Finanzas Vol 2.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EXPERIENCIA DE MEDICIÓN DEL COSTO DE CAPITAL DE LA GANADERÍA COLOMBIANA",
+   "anio": "2017",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10° FORO DE FINANZAS, ADMINISTRACIÓN DE RIESGOS E INGENIERÍA FINANCIERA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La investigación como inclusión para la paz y desarrollo sostenible",
+   "anio": "2017",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Costo de capital de la producción del algodón en el contexto del Municipio de Aguachica Cesar",
+   "anio": "2017",
+   "medio": "PERFILES ECONOMICOS",
+   "autores": "Luis Hernando Restrepo Sierra, Jose Isnardi Sastoque Rubio",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DIAGNÓSTICO DE LA POBLACIÓN QUE SE ENCUENTRA PADECIENDO POBREZA EN LOS BARRIOS VILLA CONTRY, CORDILLERA, VILLA PARAGUAY Y OASIS EN EL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · Desde 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACION DE INSTRUMENTOS FINANCIEROS DERIVADOS APLICABLES PARA LA PRODUCCION ARROCERA EN EL DEPARTAMENTO DEL META.",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · Desde 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño De Un Modelo Financiero Para Analizar El Impacto De Nic 41 En La Información Financiera De Las Empresas Ganaderas Del Grupo 1 Del Departamento Del Meta",
+   "anio": "2016",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "COSTO DE CAPITAL DE LA PRODUCCIÓN DEL ALGODÓN EN EL CONTEXTO DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2016",
+   "medio": "Valparaíso · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI INTERNATIONAL FINANCE CONFERENCE IFC2016"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Memorias IFC Chile 2016 International Finance Conference",
+   "anio": "2016",
+   "medio": "Valparaíso · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI INTERNATIONAL FINANCE CONFERENCE IFC2016"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelo para el análisis de la aplicación de la NIC 41 en las empresas ganaderas en el departamento del Meta",
+   "anio": "2016",
+   "medio": "Revista Lebret",
+   "autores": "Luis Hernando Restrepo Sierra, Jose Isnardi Sastoque Rubio",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ANÁLISIS DE LA OFERTA Y DEMANDA DE LA EMPRESA DE SERVICIOS PÚBLICOS DE AGUA Y ALCANTARILLADO “EMPOAGUACHICA S.A. E.S.P.” FRENTE AL DESABASTECIMIENTO DEL SERVICIO DE AGUA POTABLE EN EL MUNICIPIO.",
+   "anio": "2016",
+   "medio": "CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "COSTO DE CAPITAL DE LA PRODUCCIÓN DEL ALGODÓN EN EL CONTEXTO DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra, Jose Isnardi Sastoque Rubio",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "RESOLUCIÓN NUMERO 16976 DE 22 DE AGOSTO DE 2016",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANÁLISIS DE LA OFERTA Y DEMANDA DE LA EMPRESA DE SERVICIOS PÚBLICOS DE AGUA Y ALCANTARILLADO “EMPOAGUACHICA S.A E.S.P.” FRENTE AL DESABASTECIMIENTO DEL SERVICIO DE AGUA POTABLE EN EL MUNICIPIO",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN SISTEMA DE INFORMACIÓN ADMINISTRATIVO, CONTABLE Y FINANCIERO PARA LA EMPRESA HADAR SERVICIOS S.A.S EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2015",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Contabilidad, Impuesto y Finanzas",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra, Ricardo Jesus Guerrero Diaz, Rodolfo Rincon Paez, Hugo Fernando Noriega Quintana",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ANÁLISIS DE DEMANDA DE PROGRAMAS DE EDUCACIÓN SUPERIOR EN EL SUR DEL CESAR",
+   "anio": "2015",
+   "medio": "Nexo Universitario",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estructura de Financiación que Minimice el Costo de Capital de la Producción Ganadera en Villavicencio Utilizando Montecarlo",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LA ESTRUCTURA ECONÓMICA DEL MUNICIPIO DE GAMARRA",
+   "anio": "2014",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS SOCIAL Y ECONÓMICO DEL SERVICIO DE TRANSPORTE FLUVIAL DE PASAJEROS EN EL MUNICIPIO DE GAMARRA CESAR",
+   "anio": "2014",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "LA MINICADENA PRODUCTIVA COMO ESTRATEGIA PARA EL DESARROLLO ENDOGENO DE LA POBLACIÓN PESCADORA DEL CORREGIMIENTO DE BARRANCA DE LEBRIJA MUNICIPIO DE AGUACHICA - CESAR.",
+   "anio": "2014",
+   "medio": "Revista Gestión Y Desarrollo",
+   "autores": "Luis Hernando Restrepo Sierra, Lina Marcela Marin Reyes",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un Modelo Financiero para Analizar el Impacto de la NIC 41 en la Información Financiera de las Empresas Ganaderas Bovinas del Departamento del Meta",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DEL IMPACTO SOCIOECONOMICO CAUSADO POR LA CONCESIONARIA RUTA DEL SOL, EN EL CERRO DE LA CAMPANA, EN AGUACHICA CESAR.",
+   "anio": "2013",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO FINANCIERO PARA EL MONTAJE DE UNA CENTRAL DE ABASTOS EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2013",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO SOCIOECONOMICO DEL MUNICIPIO DE GONZALEZ - CESAR",
+   "anio": "2013",
+   "medio": "Admisnitracion · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA MINICADENA PRODUCTIVA COMO ESTRATEGIA PARA EL DESARROLLO ENDOGENO DE LA POBLACION PESCADORA DEL CORREGIMIENTO DE BARRANCA DE LEBRIJA MUNICIPIO DE AGUACHICA - CESAR.",
+   "anio": "2013",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV JORNADA DE INVESTIGACION, III ENCUENTRO UNIVERSIDAD EMPRESA, II JORNADA FACE \"CIENCIA, EMPRENDIMIENTO Y TECNOLOGIA\""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACIÓN DE LA ESTRUCTURA DE FINANCIACIÓN QUE MINIMICE EL COSTO DE CAPITAL DE LA PRODUCCIÓN DE ALGODÓN EN EL MUNICIPIO DE AGUACHICA CESAR A PARTIR DEL MÉTODO MONTECARLO",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III JORNADA DE INVESTIGACION ,II ENCUENTRO UNIVERSIDAD EMPRESA,I JORNADA FACE.",
+   "anio": "2012",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "III JORNADA DE INVESTIGACIÓN,II ENCUENTRO UNIVERSIDAD EMPRESA I JORNADA FACE."
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO SOCIOECONOMICO AL SECTOR PESQUERO DEL CORREGIMIENTO DE BARRANCA DE LEBRIJA EN EL MUNICIPIO DE AGUACHICA - CESAR",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DEL IMPACTO QUE TIENE EL CONTRABANDO DE MERCANCIAS EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2011",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DEL IMPACTO SOCIOECONOMICO DEL CULTIVO DE CACHAMAS EN EL MUNICIPIO DE ARENAL SUR DE BOLIVAR",
+   "anio": "2011",
+   "medio": "Contaduria Publica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IX Encuentro de Semilleros NODO Cesar 2011",
+   "anio": "2011",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XXII EXPOCIENCIA INFANTIL Y JUVENIL 2011",
+   "anio": "2011",
+   "medio": "Bogotá, D.c. · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ENCUENTRO UNIVERSIDAD EMPRESA \"UN ENCUENTRO DE SABERES\"",
+   "anio": "2011",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "INFORME FINAL PROYECTO \"PROCESO DE FORTALECIMIENTO A LOS PLANES ESCOLARES PARA DESASTRES EN LAS INSTITUCIONES EDUCATIVAS EN EL MUNICIPIO DE VALLEDUAPAR AÑO 2010",
+   "anio": "2011",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PROCESO DE FORTALECIMINETO A LOS PLANES ESCOLARES PARA DESASTRES EN LAS INTITUCIONES PUBLICAS DEL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PROYECTO \"Descontaminación y protección del afluente hídrica “Acequias las Mercedes” en el casco urbano de la ciudad de Valledupar.",
+   "anio": "2009",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEGUNDO FORO NACIONAL PSICOSOCIAL",
+   "anio": "2009",
+   "medio": "Bogotá, D.c. · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ANALISIS ENCUESTA DE SALIDA PROYECTO CRC-FUPAD-USAID-ACCION SOCIAL EN EL DEPARTAMENTO DEL MAGDALENA",
+   "anio": "2009",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "INFORME FINAL DEL PROYECTO CONSTRUCCION E IMPLEMENTACION DE LOS PLANES ESCOLARES PARA DESASTRES EN LAS INSTITUCIONES EDUCATIVAS DEL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2009",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "ANALISIS ENCUESTA DE SALIDA PROYECTO CRC-FUPAD-USAID-ACCION SOCIAL EN EL DEPARTAMENTO DEL CHOCÓ",
+   "anio": "2009",
+   "medio": "",
+   "autores": "Luis Hernando Restrepo Sierra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO SOCIOECONOMICO DE LAS MICROEMPRESAS INFORMALES EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2007",
+   "medio": "Investigación y desarrollo · 2007–2008",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PERFIL DE LA POBREZA EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2007",
+   "medio": "Investigación, desarrollo e Innovación · 2007–2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

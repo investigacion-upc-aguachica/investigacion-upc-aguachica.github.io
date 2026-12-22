@@ -1,0 +1,716 @@
+{
+ "nombre": ["Genjis Alberto Ossa Gonzalez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=pZQntWAAAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Genjis-Ossa-3",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://co.linkedin.com/in/genjis-a-ossa-gonzalez-728516247",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-8194-0859",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Ciencia de Datos",
+   "institucion": "PONTIFICIA UNIVERSIDAD JAVERIANA - PUJ - SEDE CALI",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en TIC para el Desarrollo de Estrategias Didácticas en Educación",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Economía",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ciencia política",
+   "institucion": "Universidad Nacional Abierta y a Distancia - UNAD",
+   "anio": ""
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "Tecnología en Construcción",
+   "institucion": "Servicio Nacional De Aprendizaje Sena Regional Cesar",
+   "anio": "2020"
+  }
+ ],
+ "lineas": ["Finanzas Cuantitativas", "Estadistica", "Otras ciencias sociales"],
+ "reconocimientos": ["Reconocimiento por la construcción del documento maestro del registro calificado del programa de Derecho de la Universidad Popular del Cesar (Aguachica).,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Febrero de 2025", "En reconocimiento por su apoyo y compromiso social en la formulación de proyectos comunitarios del barrio Palmira,JAC Barrio Palmira - Mayo de 2026", "Reconocimiento por su aporte técnico en la formulación y diseño de proyectos de desarrollo comunitario para el barrio María Eugenia,JAC Barrio MEA - Mayo de 2026", "Reconocimiento por mejor promedio académico en el periodo 2022-2,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Marzo de 2023", "Otorgamiento de reconocimiento de mérito por destacado proyecto de grado,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Marzo de 2023", "Exaltación por sus aportes en Investigación, Ciencia, Innovación y Desarrollo,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2023"],
+ "productos": [
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Introducción a la Analítica de Datos con Power BI y SQL Workbench",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez, Sergio Andres Garcia Castro, Leonel Enrique Sanchez Thomas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Cálculo de los costos de producción y rentabilidad de los productos de la empresa Dulce Vainilla Repostería",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Elaboración de mapas temáticos de localización, conectividad vial y referentes del territorio de Aguachica y su área de influencia",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Fortalecimiento de la participación en elecciones comunales y la inclusión socioeconómica de jóvenes NINI en barrios del municipio de Aguachica, Cesar.",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis empírico de los retornos extremos del S&P 500 mediante leyes de potencia.",
+   "anio": "2026",
+   "medio": "Revista Sigma [Electronic Only]",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comparación de datos hidro climáticos en el departamento del Cesar, Colombia en los meses de febrero para 1990 y 2022",
+   "anio": "2026",
+   "medio": "Publicaciones E Investigación",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "10.22490/25394088.10719",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Procedimiento metodológico para la construcción del modelo ARCH y GARCH en series financieras.",
+   "anio": "2026",
+   "medio": "Revista Sigma [Electronic Only]",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Brechas territoriales y sostenibilidad urbana en Aguachica, Cesar",
+   "anio": "2026",
+   "medio": "Tendencias",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "10.22267/rtend.26272.304",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Proceso de apropiación social del conocimiento para el fortalecimiento de la participación en elecci",
+   "anio": "2026",
+   "medio": "Investigación-Creación · 2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Análisis de Viabilidad Financiera y Evaluación Económica del Proyecto Productivo Casa del Queso en el Municipio de Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - El Burro",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Curumaní",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Floresta",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Gomez",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Palma",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Pailitas",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Pelaya",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Las Vegas",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Gloria",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - El Tropezón",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis de las disparidades financieras en municipios del departamento del Cesar, Colombia: un estudio longitudinal (2019–2023)",
+   "anio": "2025",
+   "medio": "Tendencias",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "10.22267/rtend.252602.282",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Longitudinal review of portfolios with minimum variance approach before during and after the pandemic",
+   "anio": "2025",
+   "medio": "ArXiv",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Temperatura superficial media en Aguachica - 2022",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar",
+   "anio": "2025",
+   "medio": "Investigación-Creación · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESARROLLO DE UNA HERRAMIENTA PARA LA GESTIÓN FINANCIERA OPERACIONAL DE LA EMPRESA J & SANTI.",
+   "anio": "2024",
+   "medio": "Administración de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Elaboración, Asesoría, Capacitación y Acompañamiento en la Formulación y Adopción del Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Contrastación empírica y teórica del coeficiente de Gini y curva de Lorenz a partir de comunidades asentadas en barrios de invasión",
+   "anio": "2024",
+   "medio": "Revista CEA",
+   "autores": "Genjis Alberto Ossa Gonzalez, Luis Hernando Restrepo Sierra, Jose Alfonso Florez Mercado",
+   "doi": "10.22430/24223182.2721",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Determinación de Procesos Estocásticos Mediante el Coeficiente de Hurst para Commodities en el Mercado Internacional",
+   "anio": "2024",
+   "medio": "REVISTA DE METODOS CUANTITATIVOS PARA LA ECONOMIA Y LA EMPRESA",
+   "autores": "Miriam Rojas Dominguez, Genjis Alberto Ossa Gonzalez",
+   "doi": "10.46661/rev.metodoscuant.econ.empresa.8541",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Enfoque de volatilidad estocástica del modelo de HESTON en fondos de inversión cotizados (ETF ́s)",
+   "anio": "2024",
+   "medio": "Revista De La Facultad De Ciencias Contables, Económicas Y Administrativas",
+   "autores": "Genjis Alberto Ossa Gonzalez, Miriam Rojas Dominguez",
+   "doi": "10.47847/faccea.v14n1a6",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Construcción de Portafolios Considerando Momentos Superiores para Fondos de Inversión",
+   "anio": "2024",
+   "medio": "ANALES DEL INSTITUTO DE ACTUARIOS ESPANOLES",
+   "autores": "Genjis Alberto Ossa Gonzalez, Miriam Rojas Dominguez",
+   "doi": "10.26360/2024_01",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Construcción de portafolios en fondos de inversión considerando momentos estadísticos superiores",
+   "anio": "2024",
+   "medio": "Odeon - Observatorio De Economía Y Operaciones Numéricas",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "10.18601/17941113.n26.02",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "HERRAMIENTA PARA LA GESTIÓN FINANCIERA OPERACIONAL DE LA EMPRESA J& SANTI",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - Pailitas",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - Curumaní",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - La Esperanza",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - La Gomez",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - La Mata",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - La Floresta",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - Chimichagua",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - Pelaya",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - La Palma",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnósticos socioeconómicos de municipios y centros poblados localizados en el área de influencia de la Troncal Autopista del Río Grande Troncal del Magdalena 2 - El Burro",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Municipios del corredor minero y del sur del departamento del Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Mapa del relieve colombiano",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "División veredal del municipio de Aguachica, Cesar.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Cambio de la precipitación departamento del Cesar en los meses de febrero del 1990 y 2023",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Isócrona de la distancia en minutos en cicla para la ciudad de Bucaramanga.",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Promedios de temperatura y precipitación (1973 − 2023)",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Temperatura superficial de Colombia",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Plan de Desarrollo Municipal para Aguachica Ciudad Competitiva, Estratégica y de Paz 2024-2027",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE LA VIABILIDAD ECONÓMICA DEL COMPLEJO LOGÍSTICO DE AGUAS CLARAS EN AGUACHICA(CESAR).",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Nacional de Semilleros de Investigación y Joven investigador"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Fortalecimiento de las Organizaciones comunales para la ejecución de obras de impacto social y comunitario 2023 en los 25 municipios de departamento del Cesar (Convocatoria 5445)",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Fortalecimiento de la Cadena de Valor del Maíz en San Alberto: Infraestructura Integral para la Prosperidad Agrícola",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Proyecto Piscícola: Implementación de un sistema de acuícola para el fortalecimiento de la economía de la asociación la Fuente, de la Jagua de Ibirico",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Índice simple móvil por el método de la media geométrica para acciones del mercado de la construcción y su relación tendencial con los ICCP e ICCV durante el periodo 2015-2021",
+   "anio": "2023",
+   "medio": "REVISTA DE METODOS CUANTITATIVOS PARA LA ECONOMIA Y LA EMPRESA",
+   "autores": "Genjis Alberto Ossa Gonzalez, Miriam Rojas Dominguez",
+   "doi": "10.46661/rev.metodoscuant.econ.empresa.7323",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comparación de los modelos de Black-Litterman, Markowitz y CAPM en la estimación de los rendimientos esperados en el mercado de renta variable en Colombia",
+   "anio": "2023",
+   "medio": "Revista Estrategia Organizacional",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "10.22490/25392786.7230",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelo CAPM para la valoración de acciones de las empresas en el mercado de la construcción durante el periodo 2015 - 2020",
+   "anio": "2023",
+   "medio": "REVISTA DE METODOS CUANTITATIVOS PARA LA ECONOMIA Y LA EMPRESA",
+   "autores": "Genjis Alberto Ossa Gonzalez, Miriam Rojas Dominguez",
+   "doi": "10.46661/revmetodoscuanteconempresa.7350",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "FORWARD DE COBERTURA CAMBIARIA PARA LA IMPORTACIÓN DE PRODUCTOS ALIMENTICIOS Y ANIMALES VIVOS PARA EL TERCER TRIMESTRE DEL 2022 EN CHILE",
+   "anio": "2023",
+   "medio": "Ssrn Social Science Research Network",
+   "autores": "Genjis Alberto Ossa Gonzalez, Miriam Rojas Dominguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Propuesta de gimnasio para la Universidad Popular del Cesar, seccional Aguachica",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Propuesta de gimnasio para la Universidad Popular del Cesar, seccional Aguachica",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento de la Cadena de Valor del Maíz en San Alberto: Infraestructura Integral para la Prosperidad Agrícola",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Proyecto Piscícola: Implementación de un sistema de acuícola para el fortalecimiento de la economía de la asociación la Fuente, de la Jagua de Ibirico",
+   "anio": "2023",
+   "medio": "Investigación-Creación · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento de las Organizaciones comunales para la ejecución de obras de impacto social y comunitario 2023 en los 25 municipios de departamento del Cesar (Convocatoria 5445)",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Proyecto Piscícola: Implementación de un sistema de acuícola para el fortalecimiento de la economía",
+   "anio": "2023",
+   "medio": "Investigación-Creación · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DEL IMPACTO DE LA PANDEMIA DEL COVID-19 EN EL MERCADO ACCIONARIO DE COLOMBIA ENTRE 2015 Y 2021",
+   "anio": "2022",
+   "medio": "Economía · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FORWARD DE COBERTURA CAMBIARIA PARA LA IMPORTACIÓN DE PRODUCTOS ALIMENTICIOS Y ANIMALES VIVOS PARA EL TERCER TRIMESTRE DEL 2022 EN CHILE",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (Palmira - Aguachica, Cesar)",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "APOYO Y FORTALECIMIENTO DE LAS ORGANIZACIONES COMUNALES PARA LA EJECUCIÓN DE OBRAS DE IMPACTO SOCIAL Y COMUNITARIO 2022",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Distribución de hogares sin vivienda propia y la cantidad acumulada de metros cuadrados de construcción de Viviendas de Interés Social (VIS) por departamento en Colombia, en el período comprendido entre 2015 y abril de 2022.",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Genjis Alberto Ossa Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APOYO Y FORTALECIMIENTO DE LAS ORGANIZACIONES COMUNALES PARA LA EJECUCIÓN DE OBRAS DE IMPACTO SOCIAL Y COMUNITARIO 2022",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo comunal a través de obras de impacto social y comunitario en el departamento del Cesar (Palmira - Aguachica, Cesar)",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APOYO Y FORTALECIMIENTO DE LAS ORGANIZACIONES COMUNALES PARA LA EJECUCIÓN DE OBRAS DE IMPACTO SOCIAL",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Observación de las causas que fracturan la estructura económica de las unidades marginales de la producción agrícola familiar.",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONÓMICAS"
+  }
+ ]
+}

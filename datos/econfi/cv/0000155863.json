@@ -1,0 +1,146 @@
+{
+ "nombre": ["Juan Camilo Nuñez Quiñones"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.es/citations?hl=es&user=e04-xBcAAAAJ",
+   "red": "Google Scholar"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "pedagogia ambiental",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD SANTO TOMÁS, SECCIONAL BUCARAMANGA",
+   "anio": "2012"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["RECONOCIMIENTO POR CRACION DEL PROGRAMA DE INGENIERIA AGROPECUARIA,UNIVERSIDAD POPULAR DEL CESAR - Octubre de 2024"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis de la producción y consumo sostenible del corregimiento de Villa de San Andrés - Aguachica – Cesar",
+   "anio": "2026",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Juan Camilo Nunez Quinones, Dina Luz Jimenez Lobo, Miguel Jose Solano Cabarcas, Yerson Andres Vargas Chaparro, Laura Vanesa Trillos Pino",
+   "doi": "10.17533/udea.rccp.e363698",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis del patrón comportamental de las crisis financieras en Colombia entre 1995-2023, por medio de una red neuronal.",
+   "anio": "2025",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Pailitas (La Floresta)",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "diagnostico colectivo de saberes para la sostenibilidad de las unidades productivas del cesar",
+   "anio": "2025",
+   "medio": "Investigación-Creación · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "CONFORMACION DEL SUELO DEL DEPARTAMENTO DE LA GUAJIRA: UN ANALISIS DESDE LA COSMOGONIA DE LA COMUNIDAD INDIGENA",
+   "anio": "2024",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNAVISIÓN DESDE LATINOAMERICA",
+   "autores": "Juan Camilo Nunez Quinones, Dina Luz Jimenez Lobo, Juan Andres Guerrero Duran, Jesus Gutierrez de Pineres Orozco",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“PRODUCTIVIDAD DEL MERCADO LABORAL: UN ANÁLISIS DESDE LA EQUIDAD DE GÉNERO Y CONFLICTO ARMADO EN AGUACHICA, CESAR”",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI encuentro internacional CACE"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Fortalecimiento a la cadena productiva de maiz ACANTIVI como encadenamiento producctivo de bioeconomia agricola en Aguachica - cesar",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento a la cadena productiva de maiz ACANTIVI como encadenamiento producctivo de bioeconomia agricola en Aguachica - cesar",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación de un Plan de Negocios para la Implementación de una Agencia de Marketing en Aguachica, Cesar",
+   "anio": "2022",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFLUENCIA DEL COMERCIO CALLEJERO EN LA AVENIDA KENNEDY DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2022",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Influencia del Comercio Callejero en la Avenida Kennedy del municipio de Aguachica-cesar.",
+   "anio": "2022",
+   "medio": "Economía",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“Validación de la Paradoja de Easterlin en Colombia Para el Periodo 2016-2021”",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "v NETWORK DE MACROECONOMIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SOBERANÍA ALIMENTARIA,PROBLEMÁTICA DE LOS PRINCIPALES PRODUCTOS ALIMENTICIOS Y LA PALMA AFRICANA, EN EL SUR DEL CESAR",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ciencias Administrativas, Contables y Económicas"
+  }
+ ]
+}

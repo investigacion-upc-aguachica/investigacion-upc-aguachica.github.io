@@ -1,0 +1,299 @@
+{
+ "nombre": ["Luis Carlos Pupo Garcia"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0006-3578-3932",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN CIENCIAS SOCIALES",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN ESTADISTICA APLICADA",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN ESTADISTICA APLICADA",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD DEL MAGDALENA",
+   "anio": "2007"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "LICEO DEL CARBI",
+   "anio": "1998"
+  }
+ ],
+ "lineas": ["Valoración económica"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Exploración de múltiples valores de los ecosistemas: El caso del pueblo Gotsezhy de la etnia wiwa en la Sierra nevada de Santa Marta",
+   "anio": "2026",
+   "medio": "Bioeconomía, desarrollo y territorio",
+   "autores": "Luis Carlos Pupo Garcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Las Vegas",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Pailitas",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Pelaya",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - Curumaní,",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - El Burro,",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - El tropezón",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Floresta",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Gloria",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Gomez",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar - La Palma",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico colectivo de saberes para la sostenibilidad de las unidades productivas del Cesar",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Construcción del las bases para el sistema de información al que hace referencia el convenio No 002 de 2022 suscrito entre el DANE y el resguardo indígena Kankuamo",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valoración Económica de Bienes y Servicios ecosistemicos del Golfo de Tribugá",
+   "anio": "2017",
+   "medio": "Panorama Económico",
+   "autores": "Luis Carlos Pupo Garcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Lineamientos para la construcción de una política de desarrollo para el sector forestal",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IDENTIFICACIÓN Y CARACTERIZACIÓN DE USOS Y SISTEMAS PRODUCTIVOS EN LAS ZONAS COSTERAS COLOMBIANA",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Valoración económica de los Bienes y servicios turísticos del Golfo de tribugá",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valoración económica del uso recreativo de lugares turísticos: El caso de las Bahías de Santa Marta, El Rodadero y Taganga (Colombia)",
+   "anio": "2012",
+   "medio": "Revista De Economía Del Caribe",
+   "autores": "Luis Carlos Pupo Garcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Consultor estadístico econométrico. Proyecto evaluación “Valoración económica de la bahía de Santa Marta con base en el método de valoración por costo de viaje”. Invemar",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Consultor estadístico econométrico. Proyecto evaluación “Valoración de los manglares de bahía Málaga en Buenaventura, con base en el método de experimentación aleatoria”, Invermar.",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Asesor estadístico econométrico. Proyecto Centro de Energía y Potencia. Electricaribe.",
+   "anio": "2011",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Asesor estadístico econométrico. Proyecto de evaluación de la hotelería paralela en el distrito de Santa Marta.",
+   "anio": "2010",
+   "medio": "Investigación, desarrollo e Innovación · 2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Investigador. Proyecto de fortalecimiento institucional. Observatorio del Caribe Colombiano.",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009–2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Profesional en generación de ingresos. Proyecto Integral de Apoyo a la Reintegración. Convenio DDR-209 OIM - ACR. Fundeban",
+   "anio": "2009",
+   "medio": "Investigación, desarrollo e Innovación · 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Asesor de proyectos productivos. Fundeban",
+   "anio": "2008",
+   "medio": "Investigación, desarrollo e Innovación · 2008–2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Asesor de proyectos productivos. Fundeban.",
+   "anio": "2007",
+   "medio": "Investigación, desarrollo e Innovación · 2007–2008",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Formulador y coordinador general del proyecto: – sistema de información para el observatorio de sostenibilidad urbana para el Distrito Turístico,",
+   "anio": "2006",
+   "medio": "Investigación y desarrollo · Desde 2006",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Formulador e investigador del proyecto: “caracterización de la oferta y demanda laboral en el distrito turístico cultural e histórico de Santa Marta”.",
+   "anio": "2006",
+   "medio": "Investigación y desarrollo · Desde 2006",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

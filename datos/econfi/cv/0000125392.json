@@ -1,0 +1,219 @@
+{
+ "nombre": ["Fernel Sanchez Gonzalez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Ciencias Politicas",
+   "institucion": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN PROYECTOS DE DESARROLLO",
+   "institucion": "Escuela Superior De Administración Pública",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2003"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "4to Encuentro Nacional de Semilleros y Joven Investigador “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital ”",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONGRESO INTERNACIONAL DE ECONOMIA FINANCIERA Y ADMINISTRACION DE RIESGOS 2025",
+   "anio": "2025",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Distribución socioeconómica de los estudiantes de la UPC Aguachica: Curva de Lorenz (2024)",
+   "anio": "2025",
+   "medio": "Actas Iberoamericanas de Ciencias Sociales",
+   "autores": "Fernel Sanchez Gonzalez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "análisis de la influencia de variables externas e internas en la inflación en Colombia (2001-2023) usando modelos de regresión lineal multivariado y técnicas de machine learning",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Distribución socioeconómica de los estudiantes de la UPC Aguachica: Curva de Lorenz e índice de Gini (2024)",
+   "anio": "2024",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV CONGRESO NACIONAL DE ECONOMÍA & VII SEMANA DE ECONOMÍA UPTC",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\"",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONGRESO INTERNACIONAL DE ECONOMÍA FINANCIERA Y ADMINISTRACIÓN DE RIESGOS 2024",
+   "anio": "2024",
+   "medio": "Ciudad de México · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANÁLISIS DE LA ESTRUCTURA POLÍTICO-ADMINISTRATIVA DEL MUNICIPIO DE AGUACHICA-CESAR, COMO CAPITAL DEL NUEVO DEPARTAMENTO SUR CARIBE",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024–2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE DESARROLLO COMUNAL Y COMUNITARIO CON ENFOQUE REPARADOR Y DE RECONCILIACIÓN DEL BARRIO LAS AMÉRICAS",
+   "anio": "2023",
+   "medio": "Economía · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III CONGRESO NACIONAL DE ECONOMÍA",
+   "anio": "2023",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI NETWORK DE PENSAMIENTO E HISTORIA ECONÓMICA",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "FORTALECIMIENTO DE LAS CAPACIDADES PRODUCTIVAS Y GENERACIÓN DE INGRESOS A PEQUEÑOS PRODUCTORES PISCÍCOLAS Y PESQUEROS DE LA JUNTA DE ACCION COMUNAL DE LA VEREDA EL PROGRESO DEL MUNICIPIO DE CHIMICHAGUA EN EL DEPARTAMENTO DEL CESAR.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORTALECIMIENTO DE LAS CAPACIDADES PRODUCTIVAS Y GENERACIÓN DE INGRESOS A PEQUEÑOS PRODUCTORES PISCÍ",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Incidencia de las Finanzas Publicas en la Ejecución de los Planes de Desarrollo en el Municipio de Gamarra-Cesar en las Vigencias 2008-2011, 2012-2015 y 2016-2019",
+   "anio": "2022",
+   "medio": "Maestría En Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelo econométrico de la función de producción modelo COBB-DOUGLAS para la industria colombiana durante el periodo de 2019",
+   "anio": "2022",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Network de Métodos Cuantitativos virtual"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVIDENCIA ECONOMETRICA DE LA INFLUENCIA DE LOS INGRESOS TRIBUTARIO E INGRESOS NO TRIBUTARIOEN LOS GASTOS DE FUNCIONAMIENTO EN EL MUNICIPIO DE GAMARRA DURANTE 2012-2021",
+   "anio": "2022",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE ECONOMIA FINANCIERA Y ADMINISTRACION DE RIESGO 2022"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LAS CONDICIONES SOCIOECONÓMICAS DEL MUNICIPIO DE GAMARRA PARA EL PERIODO 2016-2021",
+   "anio": "2021",
+   "medio": "Economía · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BASES PARA LA CONSTRUCCION DE LA POLÍTICA PUBLICA DE EMPLEO PARA EL MUNICIPIO DE GAMARRA: CULTURA ANFIBIA EN EL DESARROLLO ECONÓMICO LOCAL",
+   "anio": "2019",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "SEGUNDO SIMPOSIO INTERNACIONAL DE CIENCIAS SOCIALES SICSO II"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA CONCENTRACION DE LA TIERRA COMO UNA AFRENTA AL DESARROLLO RURAL",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN CIENCIAS ADMINISTRATIVAS, CONTABLES Y ECONÓMICAS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Partidos políticos e inclusión de mujeres en el Caribe colombiano: una mirada desde Cartagena y Barranquilla 2007-2011",
+   "anio": "2014",
+   "medio": "REFLEXION POLITICA",
+   "autores": "Fernel Sanchez Gonzalez, Jaime Pereira Matos",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

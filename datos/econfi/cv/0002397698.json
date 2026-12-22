@@ -1,0 +1,102 @@
+{
+ "nombre": ["Daniel Humberto Narvaez Gallardo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en finanzas corporativas",
+   "institucion": "Universidad Nacional Abierta y a Distancia - UNAD",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en Sistemas integrados de gestión",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ECONOMIA",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2022"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Cálculo de los costos de producción y rentabilidad de los productos de la empresa Dulce Vainilla Repostería.",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Daniel Humberto Narvaez Gallardo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "DINÁMICA HISTÓRICA REGISTROS EMPRESARIALES",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Daniel Humberto Narvaez Gallardo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diagnostico de la demanda requerido para la ejecución del proyecto productivo \"Casa del queso\"",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Daniel Humberto Narvaez Gallardo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la Educación financiera de estudiantes del programa de economía de la Universidad Popular del cesar, seccional Aguachica",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL CACE \"Gestión del cambio y del riesgo en las organizaciones: perspectivas regionales\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la percepción del riesgo económico en panaderías de Aguachica Cesar ante escenarios de incertidumbre económica.",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL CACE \"Gestión del cambio y del riesgo en las organizaciones: perspectivas regionales\""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Factores de Competitividad de la Industria Láctea",
+   "anio": "2025",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm",
+   "autores": "Lener Delgado Polanco, Daniel Humberto Narvaez Gallardo, Johon Mario Gonzalez Diaz, Carlos Adrian Trigos Cervera, Brayan Andres Sanchez Coronel, Jonathan Jesus Sepulveda Sanchez, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA IMPLEMENTACIÓN DE SISTEMAS DE GESTIÓN DE LA CALIDAD EN EL SECTOR HOTELERO DE AGUACHICA CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1ER CONGRESO INTERNACIONAL DE POSGRADO \"Tendencias Emergentes en la Gestión Académica y la Investigación Científica\""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis de los factores de competitividad de la industria de lácteos en Aguachica Cesar 2018-2020",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
