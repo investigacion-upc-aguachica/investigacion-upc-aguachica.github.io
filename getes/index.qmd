@@ -1,0 +1,41 @@
+---
+pagetitle: "GE&TES"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "getes"
+encabezado(G, "index")
+cifras(G)
+```
+
+## Qué hacemos
+
+::: {.mision}
+{{< include ../contenido/getes/mision.md >}}
+:::
+
+## Líneas de investigación
+
+```{r}
+#| output: asis
+lineas(G)
+```
+
+## Publicaciones recientes
+
+```{r}
+#| output: asis
+recientes(G)
+```
+
+[Ver toda la producción](produccion.qmd){.ver}
+
+## Contacto
+
+```{r}
+#| output: asis
+contacto(G)
+fuente(G)
+```

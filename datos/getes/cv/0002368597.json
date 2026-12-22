@@ -1,0 +1,43 @@
+{
+ "nombre": [
+  "Victor Benjamin Herrera Casadiegos"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0003-3590-904",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ARQUITECTURA",
+   "institucion": "UNIVERSIDAD AUTONOMA DEL CARIBE",
+   "anio": "2005"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "revision sistemetica de las posibles contaminacion electronica en la salud humana",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro internacional de Investigacion En Ingenieria"
+  }
+ ]
+}
+

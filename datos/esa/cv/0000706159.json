@@ -1,0 +1,1539 @@
+{
+ "nombre": [
+  "Luis Hernando Montoya Armenta"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=55345630600",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0001-9809-7338",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Ingeniería Ambiental",
+   "institucion": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Máster Universitario en Investigación en Ingeniería Ambiental",
+   "institucion": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN PRACTICA DOCENTE UNIVERSITARIA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN INGENIERIA AMBIENTAL",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2008"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA QUIMICA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "1999"
+  }
+ ],
+ "lineas": [
+  "Química de Aguas",
+  "Gestión Integral del Recurso Hídrico",
+  "Contaminación Ambiental",
+  "Quimica Analitica Ambiental",
+  "Recursos hídricos y suelos",
+  "Manejo de residuos",
+  "Gestión y control ambiental"
+ ],
+ "reconocimientos": [
+  "Tesis Meritoria,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2015",
+  "Mejor Proyecto en Modalidad Póster en el X Encuentro Nacional y IV Internacional de Semilleros de Investigación,Fundacion Red Colombiana de Semilleros de Investigacion RedColsi - Nodo Bucaramanga - Octubre de 2007",
+  "Tesis Mención Cum Laude, Doctorado en Ingeniería Ambiental,Universidad del País Vasco/Euskal Herriko Unibertsitatea - Noviembre de 2013",
+  "Reconocimiento por generar proyectos que destacan la labor investigativa del programa de Ingeniería Agroindustrial de la Universidad Popular del Cesar - Seccional Aguachica,UNIVERSIDAD POPULAR DEL CESAR - Marzo de 2008",
+  "Distinción Andrés Bello,Instituto Colombiano para la Evaluación de la Educación - de 1991"
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Caracterización geoespacial de microclimas urbanos para la planificación sostenible en Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la calidad del agua en el arroyo El Pital del municipio de Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Assessment of metal pollution in the sediments of the Tucuy, Maracas, and Calenturitas rivers, Cesar department, Colombia",
+   "anio": "2025",
+   "medio": "INTERNATIONAL JOURNAL OF APPLIED MATHEMATICS",
+   "autores": "Jose Mauricio Perez Royero, Luis Hernando Montoya Armenta",
+   "doi": "10.12732/ijam.v38i9s.780",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de polímeros a base de almidón de yuca (Maniholt esculenta crantz) para elaborar empaques biodegradables con utilidad industrial",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Medición de humedad del suelo y temperatura ambiente con sensores y microbit: fomento del pensamiento computacional en educación ambiental",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Automatización del control de nivel de agua en tanques: promoviendo el pensamiento computacional en la educación mediante microbit",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICACIA DE LA SEMILLA DE Jatropha curcas COMO COAGULANTE PARA EL TRATAMIENTO DE AGUA CRUDA EN CHIRIGUANÁ, CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficacia de la semilla del piñón (Jatropha curcas) como coagulante para el tratamiento de agua cruda en el municipio de Chiriguaná, Cesar",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad del agua de tres cuerpos hídricos en el bosque El Agüil de Aguachica (Cesar), empleando el índice BMWP/Col",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad del agua de tres cuerpos hídricos en el bosque el Agüil de Aguachica - Cesar",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFICACIA DE LA SEMILLA DEL PIÑÓN (JATROPHA CURCAS) COMO COAGULANTE PARA EL TRATAMIENTO DE AGUA CRUDA EN EL MUNICIPIO DE CHIRIGUANÁ, CESAR",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE UN POLÍMERO A BASE DE ALMIDÓN DE YUCA COMO MATERIA PRIMA PARA ELABORAR EMPAQUES BIODEGRADABLES CON UTILIDAD INDUSTRIAL",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del agua de tres cuerpos hídricos en el bosque El Agüil de Aguachica (Cesar), empleando el índice de calidad del agua (ICA), los índices de contaminación (ICO) y el índice BMWP/Col",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del agua en la ciénaga Baquero (Gamarra - Cesar) mediante los índices BMWP/Col, índice de calidad del agua (ICA) e índice de contaminación (ICO)",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad en cuerpos de agua del bosque el Agüil en Aguachica, Cesar",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Humedales de flujo horizontal sub-superficial con tapas plásticas como lecho para el tratamiento de aguas residuales con baja carga orgánica",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Valoración económica ambiental de la contaminación atmosférica en La Loma, Cesar",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Identificación de zonas degradadas mediante procesamiento de fotografías aéreas en el río La Mula, Chiriguaná (Cesar)",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Electrocoagulation as an alternative treatment for mixed wastewater originated in the dairy and meat processing industry",
+   "anio": "2021",
+   "medio": "Tecnura",
+   "autores": "Luis Hernando Montoya Armenta, Yim Rodriguez Diaz, Miguel David Fuentes Guevara",
+   "doi": "10.14483/22487638.15769",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del agua del río Tucuy, en el departamento del Cesar, implementando el índice de calidad del agua (ICA) y los índices de contaminación (ICOS) para Colombia",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eliminación de olor en el agua del efluente de la PTAR de Salguero en Valledupar - Cesar por medio de filtro de carbón activado",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Influencia de la Variabilidad climática en los conflictos socioambientales en el complejo cenagoso de la Zapatosa, municipio de Chiriguaná Cesar",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SEMINARIO SOSTENIBILIDAD Y GESTIÓN AMBIENTAL “EL MUNDO DE LA CIENCIA”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Filtro de carbón activado para eliminación de olor en la STAR El Salguero de Valledupar, Cesar",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la contaminación por metales en agua y sedimento de las fuentes hídricas",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Efectos de las crecidas en el transporte de material particulado y carbono orgánico. Caso del río Oka (País Vasco, España)",
+   "anio": "2020",
+   "medio": "Tecnura",
+   "autores": "Luis Hernando Montoya Armenta, Yim Rodriguez Diaz",
+   "doi": "10.14483/22487638.15759",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA EN CUERPOS HÍDRICOS DE AGUACHICA (CESAR)",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación de la calidad del agua y su relación con metales en sólidos en suspensión en los ríos Tucuy, Maracas y Calenturitas, en el departamento del Cesar",
+   "anio": "2019",
+   "medio": "Maestría En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la contaminación ambiental asociada a la presencia de metales en los sedimentos de los ríos Tucuy, Maracas y Calenturitas en el departamento del Cesar",
+   "anio": "2019",
+   "medio": "Maestría En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACIÓN FISICOQUÍMICA Y BIOLÓGICA DEL AGUA DEL BOSQUE EL AGÜIL EN EL MUNICIPIO DE AGUACHICA - CESAR",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Ingenierías"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aplicación de la política nacional de producción y consumo sostenible, a través de una estrategia ambiental frente al manejo de residuos sólidos aprovechables en el pabellón del pescado de Valledupar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación del índice de calidad de agua (ICA) y los índices de contaminación del agua (ICOs) para el río Sororia en el municipio de la Jagua de Ibirico – Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del riesgo ambiental asociado a metales en los sólidos en suspensión de los rios Tucuy, Maracas y Calenturitas en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del riesgo ambiental asociado a la presencia de metales en los sedimentos del río Calenturitas en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del riesgo ambiental asociado a metales en los sedimentos del río Maracas en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del agua del río Maracas ubicado en el municipio de Becerril, Cesar, implementando los índices ICO e ICA para Colombia",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad del agua del río Calenturitas, en el departamento del Cesar, implementando el índice de calidad del agua (ICA) y los índices de contaminación (ICOs) para Colombia",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del riesgo ambiental asociado a metales en los sedimentos del río Tucuy en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de un sistema combinado de biofiltro Tohá y humedal de flujo horizontal sub-superficial para el tratamiento de agua residual doméstica",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tratamiento de aguas residuales provenientes de una planta de beneficio animal mediante un biofiltro Tohá en Villanueva - La Guajira",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Riesgo ambiental asociado a metales en sedimentos de los ríos Tucuy, Maracas y Calenturitas en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinación de la calidad del agua y metales en sólidos en suspensión en los ríos Tucuy, Maracas y Calenturitas, en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Planificación ambiental y gestión de los residuos de construcción, demolición y especiales",
+   "anio": "2018",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Evaluación de la capacidad biorremediadora de los hongos Pleurotus ostreatus y Pleurotus pulmonarius aplicados a suelos contaminados con gasolina",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluacion del riesgo ambiental asociado a la presencia de metales en los sedimentos de los ríos Tucuy, Maracas y Calenturitas en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACIÓN DE LA CALIDAD DEL AGUA Y METALES EN SÓLIDOS EN SUSPENSIÓN EN LOS RÍOS TUCUY, MARACAS Y CALENTURITAS, EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación de la huella hídrica gris directa del río Cesar en el área urbana del municipio de Valledupar - Cesar, para el año 2015",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Monitoreo y análisis de la concentración de material particulado PM10 y PM2,5 en el casco urbano del corregimiento de la Loma en el municipio El Paso - Cesar.",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia en el tratamiento de aguas residuales provenientes de la planta de beneficio animal (Frigorifico Villanueva) utilizando un sistema de biofiltro Tohá en el municipio de Villanueva - La Guajira",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la gestión integral del aceite vehicular usado resultante del mantenimiento de motocicletas en la comuna de Valledupar",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación del plan institucional de gestión ambiental del Batallón de Ingenieros N° 10 \"General Manuel Alberto Murillo González\" (BIMUR) de la ciudad de Valledupar - Cesar, Colombia",
+   "anio": "2017",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la producción de biomasa y proteína unicelular de Geotrichum candidum variando los factores temperatura, pH y concentración de melaza en lactosuero de quesería en el municipio de Valledupar",
+   "anio": "2017",
+   "medio": "Maestría En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Valoración económica de los bienes y servicios ambientales del Parque Natural Regional Los Besotes, jurisdicción de Valledupar - Cesar",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "HACIA UNA GUÍA DE DISEÑO DE INDICADORES AMBIENTALES",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Luis Hernando Montoya Armenta, Erlin Carpio Vega",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Muestreo de sedimentos en fuentes hídricas y análisis de metales pesados",
+   "anio": "2017",
+   "medio": "Valledupar · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Recursos Hídricos: Inclusión de la planificación ambiental, variabilidad climática y estrategias de ordenamiento",
+   "anio": "2017",
+   "medio": "Valledupar · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Foro Impactos socio-ambientales del Fracking",
+   "anio": "2017",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Taller Universidades: Colombia y ConocoPhillips Explorando Juntos \"Hablemos sobre yacimientos no convencionales\"",
+   "anio": "2017",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Exportación de metales asociados a sólidos suspendidos en el río Oka (España), periodo 2009–2012",
+   "anio": "2017",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Seminario de Gestión y Control de la Contaminación Ambiental Urbana"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Capacidad biorremediadora de los hongos Pleurotus ostreatus y Pleurotus pulmonarius en suelos contaminados con gasolina",
+   "anio": "2017",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Seminario de Gestión y Control de la Contaminación Ambiental Urbana"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de metales asociados al sedimento de fondo y sólidos en suspensión en las fuentes hídricas",
+   "anio": "2017",
+   "medio": "Aguachica · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transporte de contaminantes ambientales en cuencas hidrográficas: caso río Oka (España)",
+   "anio": "2017",
+   "medio": "Aguachica · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Recursos hídricos: Inclusión de la planificación ambiental, variabilidad climática y estrategias de ordenamiento",
+   "anio": "2017",
+   "medio": "Aguachica · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Gestión ambiental en el ciclo proyectos",
+   "anio": "2017",
+   "medio": "Aguachica · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Biorremediación de un suelo contaminado con gasolina mediante los hongos Pleurotus ostreatus y Pleurotus pulmonarius",
+   "anio": "2017",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Amenazas del cambio climático y la actividad entrópica sobre sistemas suelo y agua en el caribe seco: Posibilidades de mitigación desde la biotecnología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la capacidad biorremediadora de los hongos Pleurotus ostreatus y Pleurotus pulmonarius aplicados a suelos contaminados con gasolina",
+   "anio": "2017",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "The Expo 2017"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación de la capacidad biorremediadora de los hongos Pleurotus ostreatus y Pleurotus pulmonarius aplicados a suelos contaminados con gasolina",
+   "anio": "2017",
+   "medio": "The Expo 2015",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "EQUIPO INTEGRAL CON MANDOS ELECTRÓNICOS DESTINADO AL CONTROL DE PESO DE COMPONENTES, MEZCLA HOMOGÉNEA Y DOSIFICACIÓN DE ALIMENTO BALANCEADO PARA BOVINOS",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Luis Hernando Montoya Armenta, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación del Sistema Institucional de Gestión Ambiental de la Universidad Popular del Cesar basado en la norma ISO 14001 de 2015",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización de residuos sólidos en el relleno sanitario regional de Bosconia. Departamento del Cesar",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Priorización y formulación de planes de manejo para el cumplimiento de las normas de certificación de Rainforest Alliance en la finca comercial Catie en Costa Rica",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la capacidad biorremediadora de los hongos Pleurotus ostreatus y Pleurotus pulmonarius aplicados a suelos contaminados con gasolina",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación de la huella de carbono de la Universidad Popular del César sedes Campus Universitario Sábanas, Campus Deportivo Parque La Vallenata y Granja Experimental en Valledupar - Cesar",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Impacto ambiental del control de patógenos de hortalizas con agroinsumos y aceites esenciales en el Caribe seco Colombiano",
+   "anio": "2016",
+   "medio": "Maestría En Ciencias Ambientales · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un sistema de indicadores de desarrollo sostenible para el municipio de La Jagua de Ibirico, Cesar (Colombia)",
+   "anio": "2016",
+   "medio": "Maestría En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de gestión integral de residuos peligrosos generados en el campus universitario Sabanas de la Universidad Popular del Cesar",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conversatorio Transferencia de tecnologías en los sistemas de tratamiento de aguas residuales",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto de las crecidas en el transporte de material particulado y contaminantes ambientales. Aplicación al caso del río Oka (País Vasco, España)",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de la descontaminación de aguas: Evolución, tendencias y desafíos en las tecnologías para el tratamiento del agua residual",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Ingeniería bioinspirada en la selección de sistemas de tratamiento de aguas residuales",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Encuentro Nacional de Estudiantes de Ingeniería Sanitaria, Ambiental y Áreas Afines - ENEISA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto de las crecidas en el transporte de material particulado y contaminantes ambientales en una cuenca forestal del País Vasco, España",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Encuentro Nacional de Estudiantes de Ingeniería Sanitaria, Ambiental y Áreas Afines - ENEISA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Panel foro contaminantes de los ríos y residuos sólidos",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Crecimiento en plántulas de café por la aplicación de abonos orgánicos obtenidos a partir de los residuos de su poscosecha",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comparación de dos métodos para la separación de los componentes de flujo en crecidas del río Oka (País Vasco, España)",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación del estado de cumplimiento legal-ambiental de los proyectos de material de arrastre del corredor minero, departamento del Cesar",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efectos de las crecidas en el transporte de material particulado y carbono orgánico. Caso del río Oka (País Vasco, España)",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Seminario Nacional Control de la Contaminación Ambiental \"Tecnología para el tratamiento de agua\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Panel Foro Causa de la Crisis del Agua en Valledupar",
+   "anio": "2016",
+   "medio": "Ciudad del Cabo · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad del agua en el río Badillo – Cesar (Balneario La Vega), implementando los índices BMWP e ICO para Colombia",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efectos de la removilización en la solubilización de metales pesados asociados a los sedimentos del río Oka (País Vasco, España)",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comportamiento de un polímero natural (Quitosano) durante el post-tratamiento de aguas asociadas a la producción de aceite de palma",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Seminario Nacional Control de la Contaminación Ambiental \"Tecnología para el tratamiento de agua\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un Sistema de Indicadores de Desarrollo Sostenible para el Municipio de La Jagua de Ibirico, Cesar",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Problemática Socio - Ambiental Canal del Barrio Panamá",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Conversatorio Problemática Socio - Ambiental Canal del Barrio Panamá"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Panel Foro Madre Tierra Viva",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Panel Foro Ciudad Resiliente: Capítulo Árbol y Expansión Urbana",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño de un Sistema de Indicadores de Desarrollo Sostenible para el Municipio de La Jagua de Ibirico, Cesar",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Luis Hernando Montoya Armenta, Erlin Carpio Vega",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Comparación de dos métodos para la separación de los componentes de flujo en crecidas del río Oka (País Vasco, España)",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Efectos de la removilización en la solubilización de metales pesados asociados a los sedimentos del río Oka (País Vasco, España)",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación del estado de cumplimiento legal-ambiental de los proyectos de material de arrastre del corredor minero, Departamento del Cesar",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Luis Hernando Montoya Armenta, Erlin Carpio Vega",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación de la calidad del agua del río Badillo, en el balneario La Vega - Cesar, implementando los índices BMWP e ICO para Colombia",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Luis Hernando Montoya Armenta, Andrea Paola Morales Vega, Maria Angelica Soto Trespalacios",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Crecimiento en plántulas de café por la aplicación de abonos orgánicos obtenidos a partir de los residuos de su poscosecha",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Luis Hernando Montoya Armenta, Kenia Yalena Amaya Alvear, Ana Isabel Ternera Amaya",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CARACTERIZACIÓN DE RESIDUOS SÓLIDOS EN EL RELLENO SANITARIO REGIONAL DE BOSCONIA EN EL MARCO DEL ESQUEMA REGIONAL DE ASEO DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LA CAPACIDAD BIORREMEDIADORA DE LOS HONGOS PLEUROTUS OSTREATUS Y PLEUROTUS PULMONARIUS APLICADOS A SUELOS CONTAMINADOS CON GASOLINA",
+   "anio": "2016",
+   "medio": "Investigación, desarrollo e Innovación · 2016–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Eliminación de olor en lagunas de oxidación de la PTAR Salguero del municipio de Valledupar - Cesar por medio de filtro de carbón activado",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Eliminación de olor en lagunas de oxidación de la PTAR salguero del municipio de Valledupar - Cesar por medio de dos sales de hierro",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA DEL RÍO CALENTURITAS EN EL DEPARTAMENTO DEL CESAR, IMPLEMENTANDO EL ÍNDICE DE CALIDAD DEL AGUA (ICA) Y LOS ÍNDICES DE CONTAMINACIÓN (ICOs) PARA COLOMBIA",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación de un sistema de tratamiento para las aguas residuales de lavandería en la clínica Santa Isabel en el municipio de Valledupar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la capacidad biorremediadora de los hongos Pleurotus ostreatus y Pleurotus pulmonarius aplicados a suelos contaminados con gasolina en el municipio de La Paz (Cesar)",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización de residuos sólidos en el relleno sanitario regional de Bosconia. Esquema regional de aseo, departamento del Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del crecimiento en plántulas de café (coffea) por la aplicación de abonos orgánicos obtenidos a partir de los residuos generados de la producción de café en la vereda Filo de Machete, jurisdiccion del municipio de La Paz - Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinación de la dinámica del transporte de sedimentos en suspensión y carbono orgánico durante crecidas para una cuenca forestal al norte de España",
+   "anio": "2015",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Educación, Tecnología y Ciencia CIETyC 2015"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de asimilación de carga contaminante y calidad microbiológica del río Cesar por el efluente residual del municipio de Valledupar",
+   "anio": "2015",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Educación, Tecnología y Ciencia CIETyC 2015"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conversatorio Río Guatapurí, Alma y Vida Nuestra",
+   "anio": "2015",
+   "medio": "Pasto · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conferencia en Concierto Acero en el Ozono",
+   "anio": "2015",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conversatorio Operación Pacific Rubiales. El video que Pacific Rubiales no quiere que veamos",
+   "anio": "2015",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluation of hydrology suspended sediment and Nickel loads in a small watershed in Basque Country (Northern Spain) using eco-hydrological model SWAT",
+   "anio": "2015",
+   "medio": "ANNALES DE LIMNOLOGIE",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACION DEL CRECIMIENTO EN PLANTULAS DE CAFÉ (COFFEA) POR LA APLICACIÓN DE ABONOS ORGANICOS OBTENIDOS A PARTIR DE LOS RESIDUOS GENERADOS DE LA PRODUCCION DE CAFÉ EN LA VEREDA FILO DE MACHETE, JURISDICCION DEL MUNICIPIO DE LA PAZ - CESAR",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACIÓN DE LA HUELLA DE CARBONO DE LA UNIVERSIDAD POPULAR DEL CÉSAR SEDES CAMPUS UNIVERSITARIO SÁBANAS, CAMPUS DEPORTIVO PARQUE LA VALLENATA Y GRANJA EXPERIMENTAL EN VALLEDUPAR - CESAR",
+   "anio": "2015",
+   "medio": "Investigación, desarrollo e Innovación · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN SISTEMA DE TRATAMIENTO PARA LAS AGUAS RESIDUALES DE LAVANDERÍA EN LA CLÍNICA SANTA ISABEL EN EL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2015",
+   "medio": "Investigación, desarrollo e Innovación · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estimación del potencial industrial de aceite de los racimos de fruta fresca mediante el estudio de tiempos y movimientos, y midiendo el licor de prensas por vertedero en la planta de Palmaceite S.A.",
+   "anio": "2014",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Metales en sedimentos recolectados por tres métodos de muestreo en el río Oka (País Vasco, España)",
+   "anio": "2014",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efectos de las crecidas en el transporte de material particulado y carbono orgánico. Caso del río Oka (País Vasco, España)",
+   "anio": "2014",
+   "medio": "Maracaibo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Jornada Binacional de Investigación: \"Hacia una estrategia global de investigación en el siglo XXI\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cuantificación de la tasa de exportación de metales pesados asociados a sólidos en suspensión, en el marco de la gestión integrada del recurso hídrico en la cuenca del río Oka (País Vasco, España)",
+   "anio": "2014",
+   "medio": "Santa Marta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Seminario Internacional de Gestión Ambiental y II Seminario de Investigación en Ciencias Ambientales SUE-CARIBE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "57° Congreso Internacional del Agua, Saneamiento, Ambiente y Energías Renovables",
+   "anio": "2014",
+   "medio": "Santa Marta · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Storm Water",
+   "anio": "2014",
+   "medio": "Santa Marta · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Metales en sedimentos recolectados por tres métodos de muestreo en el río Oka (País Vasco, España)",
+   "anio": "2014",
+   "medio": "“La Investigación Científica En El Tercer Milenio”:La Investigación Como Proceso De Competitividad, Desarrollo Tecnológico Y Científico De La Sociedad",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Estudiar en el exterior al alcance de los profesionales del Cesar",
+   "anio": "2014",
+   "medio": "La Academia Upc",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTIMACIÓN DEL POTENCIAL INDUSTRIAL DE ACEITE DE LOS RACIMOS DE FRUTA FRESCA MEDIANTE EL ESTUDIO DE TIEMPOS Y MOVIMIENTOS, Y MIDIENDO EL LICOR DE PRENSAS POR VERTEDERO EN LA PLANTA DE PALMACEITE S.A.",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS DEL SECTOR EMPRESARIAL AGROINDUSTRIAL Y SU PERSPECTIVA EN EL CAMPO ACADEMICO, LABORAL E INVESTIGATIVO DEL PROGRAMA DE INGENIERA AGROINDUSTRIAL DE LA UNIVERSIDAD POPULAR DEL CESAR SECCIONAL AGUACHICA",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la remoción de aceites y grasas en aguas residuales de la empresa Coolesar S.A. de Valledupar mediante un sistema piloto de flotación por aire disuelto (DAF) con ayuda de coagulante",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis hidroquímicos e índices de contaminación en la empresa Carnisabor y la quebrada Buturama en Aguachica Cesar",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluation suspended sediment loads in a watershed using eco-hydrological model SWAT",
+   "anio": "2013",
+   "medio": "Toulouse · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "2013 International SWAT Conference & Workshops"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Assessment of three fluvial sediment sampling methods for understanding the evolution of heavy metals and their toxicity in Oka River catchment (northern Spain)",
+   "anio": "2013",
+   "medio": "Toulouse · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "29th International Conference on Environmental Geochemistry and Health (SEGH 2013)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Factors controlling the sediment and organic carbon transport during flood events in the Oka river catchment (Basque Country, Northern Spain)",
+   "anio": "2013",
+   "medio": "Toulouse · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "29th International Conference on Environmental Geochemistry and Health (SEGH 2013)"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACION DE LA REMOCION DE ACEITES Y GRASAS EN AGUAS RESIDUALES DE LA EMPRESA COOLESAR S.A DE VALLEDUPAR MEDIANTE UN SISTEMA PILOTO DE FLOTACION POR AIRE DISUELTO (DAF) CON AYUDA DE COAGULANTE",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS HIDROQUIMICOS E INDICES DE CONTAMINACION EN LA EMPRESA CARNISABOR Y LA QUEBRADA BUTURAMA EN AGUACHICA CESAR",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Quantifying suspended sediment export rate from the Oka river (Basque Country, northern Spain) during two hydrological years",
+   "anio": "2012",
+   "medio": "San Sebastián · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "7ª Asamblea Hispano-Portuguesa de Geodesia y Geofísica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Remobilization effects on the solubilisation and bioavailability of heavy metal associated with suspended solids. Case Oka river (Basque Country)",
+   "anio": "2012",
+   "medio": "Sevilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "International Congress of Chemical Engineering (ANQUE-ICCE 2012)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Assessment of heavy metals and organic pollutants related to suspended sediments transport during flood events in an urban catchment of Gipuzkoa county (Basque Country, north of Spain)",
+   "anio": "2012",
+   "medio": "Sevilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "International Congress of Chemical Engineering (ANQUE-ICCE 2012)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Heavy metal solubilisation and bioavalability during a remobilization event in the Oka river (Basque Country, Spain)",
+   "anio": "2012",
+   "medio": "Galway · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "2012 Sino-European Symposium on Environment and Health (SESEH 2012)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Heavy metal distribution and speciation in sediments from the Oka river (Basque Country, north of Spain)",
+   "anio": "2012",
+   "medio": "Galway · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "2012 Sino-European Symposium on Environment and Health (SESEH 2012)"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación y elaboración de productos alimenticios obtenidos a partir de la flor de Jamaica (Hibiscus sabdariffa)",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Respuesta del cultivo de tomate (Lycopersicum esculentum) a la aplicación edáfica de diferentes dosis de humus sólido estabilizado obtenido en el proceso de lombricultivo en la ciudad de Aguachica",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aprovechamiento de la cascarilla de arroz generada en el proceso de molinería en las arroceras del municipio de Aguachica, para la elaboración de láminas drywall",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Respuesta del cultivo de algodón (Gossypium hirsutum) a la aplicación edáfica de diferentes concentraciones de humus líquido de lombriz en la finca Guatavita ubicada en Gamarra - Cesar",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aprovechamiento de los residuos sólidos orgánicos provenientes de plazas de mercado y fincas ganaderas a través del proceso de lombricultivo para la obtención de lombriabono",
+   "anio": "2009",
+   "medio": "Ocaña · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro de Facultades de Ciencias Agropecuarias y del Ambiente del Nororiente Colombiano"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APROVECHAMIENTO DE LOS RESIDUOS SÓLIDOS ORGÁNICOS PROVENIENTES DE PLAZAS DE MERCADO Y FINCAS GANADERAS DEL SUR DEL CESAR A TRAVÉS DEL PROCESO DE LOMBRICULTIVO PARA LA OBTENCIÓN DE LOMBRIABONO",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APROVECHAMIENTO DE LA CASCARILLA DE ARROZ GENERADA EN EL PROCESO DE MOLINERIA EN LAS ARROCERAS DEL MUNICIPIO DE AGUACHICA, PARA LA ELABORACIÓN DE LÁMINAS DE DRAIBOL",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "RESPUESTA DEL CULTIVO DE TOMATE (Lycopersicum esculentum) A LA APLICACIÓN EDÁFICA DE DIFERENTES DOSIS DE HUMUS SÓLIDO ESTABILIZADO OBTENIDO EN EL PROCESO DE LOMBRICULTIVO EN LA CIUDAD DE AGUACHICA",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "RESPUESTA DEL CULTIVO DE ALGODÓN (Gossypium hirsutum) A LA APLICACIÓN EDÁFICA DE DIFERENTES CONCENTRACIONES DE HUMUS LÍQUIDO DE LOMBRIZ EN LA FINCA GUATAVITA UBICADA EN GAMARRA - CESAR",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORMULACIÓN Y ELABORACIÓN DE PRODUCTOS ALIMENTICIOS OBTENIDOS A PARTIR DE LA FLOR DE JAMAICA (Hibiscus sabdariffa)",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso Manejo Integral de Residuos Sólidos",
+   "anio": "2008",
+   "medio": "",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aprovechamiento de los residuos sólidos orgánicos provenientes de plazas de mercado y fincas ganaderas del Sur del Cesar a través del proceso de lombricultivo para la obtención de lombriabono",
+   "anio": "2008",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Elaboración de la guía de manejo de residuos sólidos orgánicos provenientes de plazas de mercado y fincas ganaderas del sur del Cesar a través del proceso de lombricultivo",
+   "anio": "2008",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "5to Encuentro Departamental de Semilleros de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Elaboración de la guía de manejo de residuos sólidos orgánicos provenientes de plazas de mercado y fincas ganaderas del sur del Cesar a través del proceso de lombricultivo",
+   "anio": "2008",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Encuentro Nacional y V Internacional de Semilleros de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Alternativa de tratamiento para las aguas residuales domésticas a través de la implementación de un proceso de fitoremediación",
+   "anio": "2008",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Encuentro Nacional y V Internacional de Semilleros de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto de la aplicación en plantas de maíz, tomate y arroz de humus líquido y sólido estabilizado obtenido en el proceso de lombricultivo.",
+   "anio": "2008",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Encuentro Nacional y V Internacional de Semilleros de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Contaminación del Agua",
+   "anio": "2008",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Minicursos Agroambientales"
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso Manejo Integral de Residuos Sólidos",
+   "anio": "2007",
+   "medio": "",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Contaminación Ambiental",
+   "anio": "2007",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Jornada de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminario Internacional del Medio Ambiente y Desarrollo Sostenible",
+   "anio": "2007",
+   "medio": "Bucaramanga · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Monitoreo y Caracterización Fisicoquímica del Agua",
+   "anio": "2007",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Seminario de Agroindustria y Desarrollo Sostenible"
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso Manejo Integral de Residuos Sólidos",
+   "anio": "2005",
+   "medio": "",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso en Manejo de Hornillas Paneleras",
+   "anio": "2005",
+   "medio": "",
+   "autores": "Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminario Tecnologías Ambientalmente Sanas",
+   "anio": "1997",
+   "medio": "Bucaramanga · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

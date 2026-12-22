@@ -1,0 +1,107 @@
+{
+ "nombre": [
+  "Victor Manuel Trigos Buendia"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": {
+
+ },
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Innovation as a Transformative Force in Organizational Management",
+   "anio": "2026",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Sandra Lago Padilla, Victor Manuel Trigos Buendia",
+   "doi": "10.24857/rgsa.v20n2-013",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Prototipo de incubadora automatizada para optimizar la eclosión y reducir riesgos en huevos de babilla (Crocodilus)",
+   "anio": "2025",
+   "medio": "Cantón de San Carlos · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Congreso Internacional de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la viabilidad tecnológica y funcional para el desarrollo de una incubadora automatizada destinada a mejorar la eclosión de huevos de reptiles en cautiverio",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Posgrado \"Sistemas Integrados de Gestión, Innovación Educativa y Sostenibilidad: Retos Globales y Aplicaciones Locales\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la eficiencia de protocolos de emergencia en instituciones educativas de San Alberto-Cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Posgrado \"Sistemas Integrados de Gestión, Innovación Educativa y Sostenibilidad: Retos Globales y Aplicaciones Locales\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estrategias didácticas a partir de estilos de aprendizaje para la enseñanza, apoyados en elementos robóticos",
+   "anio": "2024",
+   "medio": "Cantón Ambato · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional de Ciencias de la Computación, Electrónica e Ingeniería Industrial (CSEI 2024)"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DESARROLLO E IMPLEMENTACIÓN DE ESTRATEGIAS DIDÁCTICAS A PARTIR DE ESTILOS DE APRENDIZAJE PARA LA ENSEÑANZA EN LA ASIGNATURA CIRCUITOS LÓGICOS DE LA UPCA, APOYADOS EN ELEMENTOS ROBÓTICOS Y DE COMUNICACIONES ANDROID",
+   "anio": "2022",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Victor Manuel Trigos Buendia, Francisco Chinchilla Torres",
+   "doi": "10.24054/rcta.v1i39.1406",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO DE UN LABORATORIO EXPERIMENTAL AUTOMATIZADO, PARA EVALUAR EL COMPORTAMIENTO DE LOS CULTIVOS TRANSITORIOS, QUE SE PRODUCEN, BAJO CONDICIONES CLIMÁTICAS EXTREMAS EN LA REGIÓN SUR DEL CESAR.",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Adquisición de datos de sistemas de humedad y temperatura para el control interno de una incubadora.",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "sistema de adquisicion y control de datos para monitoreo de oxigeno",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

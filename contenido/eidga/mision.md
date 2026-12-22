@@ -1,0 +1,1 @@
+EIDGA desarrolla investigación interdisciplinaria en ingeniería y gestión para llevar conocimiento y soluciones prácticas a la industria y la sociedad, en temas como procesos industriales, seguridad alimentaria, industria 4.0 y gestión empresarial.

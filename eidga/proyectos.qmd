@@ -1,0 +1,36 @@
+---
+pagetitle: "EIDGA: proyectos y semilleros"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "eidga"
+encabezado(G, "proyectos", "Proyectos y semilleros")
+```
+
+## Semilleros de investigación
+
+Semilleros adscritos al grupo con aval institucional en 2025, por programa.
+
+```{r}
+#| output: asis
+semilleros(G)
+```
+
+## Proyectos
+
+```{r}
+#| output: asis
+proyectos(G)
+```
+
+## Redes de conocimiento
+
+Redes en las que participan integrantes del grupo.
+
+```{r}
+#| output: asis
+redes(G)
+fuente(G)
+```

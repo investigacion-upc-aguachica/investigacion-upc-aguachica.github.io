@@ -1,0 +1,1 @@
+GE&TES investiga cómo hacer sostenible el desarrollo del territorio en la región del Magdalena Medio, con trabajos en gestión ambiental, saneamiento básico, producción agropecuaria y desarrollo económico.

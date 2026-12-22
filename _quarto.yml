@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: _site
   pre-render: R/fichas.R
-  render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd", "buterama/*.qmd", "buterama/integrante/*.qmd", "gipta/*.qmd", "gipta/integrante/*.qmd"]
+  render: ["*.qmd", "econfi/*.qmd", "econfi/integrante/*.qmd", "buterama/*.qmd", "buterama/integrante/*.qmd", "gipta/*.qmd", "gipta/integrante/*.qmd", "getes/*.qmd", "getes/integrante/*.qmd", "esa/*.qmd", "esa/integrante/*.qmd", "eidga/*.qmd", "eidga/integrante/*.qmd"]
   resources: ["estilos/sitio.js", "imagenes/logos/*", "imagenes/fotos/**"]
 
 lang: es
@@ -34,9 +34,9 @@ website:
       - text: "GIPTA"
         href: gipta/index.qmd
       - text: "GE&TES"
-        href: index.qmd#proximamente
+        href: getes/index.qmd
       - text: "ESA"
-        href: index.qmd#proximamente
+        href: esa/index.qmd
       - text: "GIDEATIC"
         href: index.qmd#proximamente
       - text: "GITESP"
@@ -44,7 +44,7 @@ website:
       - text: "GIPSCA"
         href: index.qmd#proximamente
       - text: "EIDGA"
-        href: index.qmd#proximamente
+        href: eidga/index.qmd
       - text: "PSIKO"
         href: index.qmd#proximamente
   page-footer:

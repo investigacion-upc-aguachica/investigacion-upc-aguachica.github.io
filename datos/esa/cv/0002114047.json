@@ -1,0 +1,97 @@
+{
+ "nombre": [
+  "Johon Mario Gonzalez Diaz"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN",
+   "institucion": "CORPORACIÓN UNIVERSITARIA IBEROAMERICANA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "derecho",
+   "institucion": "Universidad De Santander - Campus Valledupar",
+   "anio": "2016"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "redes sociales, culturales politicas y participacion politica juvenil en el Departamento del Cesar, Colombia",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II simposio internacional de sostenibilidad global"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un modelo operacional sostenible para un ferry turístico en el rio Magdalena: Evaluación logística, ambiental y socioeconómica del trayecto Gamarra, el Banco y Mompox",
+   "anio": "2026",
+   "medio": "No Informado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4° Encuentro Internacional de Difusión Científica E.Couture"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Fortalecimiento de las competencias en ciencias sociales implementando el aprendizaje cooperativo como estrategia didáctica a través de una página web interactiva",
+   "anio": "2026",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago, Jesús María Semprum",
+   "autores": "Johon Mario Gonzalez Diaz, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transporte fluvial sostenible: ferry turístico rio Magdalena entre Gamarra - El Banco.",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Encuentro Internacional de Investigación y Espiritú Empresarial"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Factores de Competitividad de la Industria Láctea",
+   "anio": "2025",
+   "medio": "Fondo Editorial Universitario",
+   "autores": "Daniel Humberto Narvaez Gallardo, Johon Mario Gonzalez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Congreso Internacional: Tendencias en la Investigación Universitaria una visión desde Latinoamérica.",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

@@ -1,0 +1,106 @@
+{
+ "nombre": [
+  "Viviana Julieth Martinez Quintero"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN SALUD PUBLICA",
+   "institucion": "Universidad De Santander - Campus Valledupar",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN SISTEMAS DE CALIDAD Y AUDITORIA DE SERVICIOS DE SALUD",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Bacteriología y Laboratorio Clínico",
+   "institucion": "Universidad De Santander - Campus Bucaramanga",
+   "anio": "2005"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "“Fortalecimiento de la explicación de fenómenos científicos con pensamiento computacional y Moodle en primaria”",
+   "anio": "2026",
+   "medio": "Tecnología, aprendizaje e innovación experiencias transformadoras en enseñanza superior universitaria",
+   "autores": "Miguel Alberto Rincon Pinzon, Viviana Julieth Martinez Quintero, Ana Dolores Vargas Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA HACCP EN LA PLANTA DE TRATAMIENTO Y ENVASADO DE AGUA POTABLE – AGUA PURA SED",
+   "anio": "2025",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "DISEÑO DE UN SISTEMA HACCP EN LA PLANTA DE TRATAMIENTO Y ENVASADO DE AGUA POTABLE – AGUA PURA SED",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Roland Marin Garnica, Viviana Julieth Martinez Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de riesgos y medidas preventivas para garantizar la inocuidad en el expendio cárnico del Mercado Público de Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional: Tendencias en la Investigación Universitaria una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Simuladores Virtuales como Estrategia Pedagógica para la Resolución de Problemas",
+   "anio": "2025",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm",
+   "autores": "Viviana Julieth Martinez Quintero, Jairo Florez Paez, Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Ramon Rincon Quintero, Luis Eduardo Galezo Guerra, Wilfred Smith Torres Gutierrez de Pineres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "INOCUIDAD ALIMENTARIA DEL SECTOR CÁRNICO EN EL MERCADO PÚBLICO DE AGUACHICA-CESAR",
+   "anio": "2025",
+   "medio": "TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA",
+   "autores": "Viviana Julieth Martinez Quintero, Dagoberto Lozano Rivera, Marly Dodino Pedraza, Carlos Andres Romero Camelo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN ESTRATÉGICO DE MARKETING DIGITAL PARA PROMOVER LA SUBASTA ELECTRÓNICA DE LA SOCIEDAD SUGABERRIO S.A, EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

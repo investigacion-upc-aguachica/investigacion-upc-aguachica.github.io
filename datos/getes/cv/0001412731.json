@@ -1,0 +1,157 @@
+{
+ "nombre": [
+  "Yeny Paola Casallas Zapata"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://www.researchgate.net/profile/Yeny-Casallas?ev=hdr_xprf",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://orcid.org/0009-0003-1715-5287",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN INGENIERÍA DE RECURSOS HIDRÁULICOS",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GERENCIA DE PROYECTOS E INTERVENTORIA DE OBRAS CIVILES",
+   "institucion": "UNIVERSIDAD PONTIFICIA BOLIVARIANA SECCIONAL BUCARAMANGA",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA CIVIL",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE SISTEMAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2011"
+  }
+ ],
+ "lineas": [
+  "desarrollo de aplicacion de tecnologias de la informacion y la comunicacion (automatizacion)",
+  "INGENIERIA CIVIL",
+  "SANEAMIENTO BASICO"
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LA EFICACIA DE LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES DEL CORREGIMIENTO DE LA MATA CESAR",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL IMPACTO SANITARIO ASOCIADO A DEFICIENCIA EN EL SISTEMA DE ALCANTARILLADO DEL BARRIO LOS HALCONES, ANALIZANDO ESTRATEGIAS DE INTERVENCIÓN PARA SU MITIGACIÓN",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELACION DE INUNDACIONES URBANAS COMO HERRAMIENTA PARA LA GESTION DEL RIESGO EN CIUDADES INTERMEDIAS DE COLOMBIA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE LA RED DE ALCANTARILLADO SANITARIO UBICADO EN EL CORREGIMIENTO DE VILLA DE SAN ANDRES DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN TÉCNICO - FINANCIERA PARA LA ADECUACIÓN DEL SISTEMA DE ACUEDUCTO DEL CORREGIMIENTO PUERTO PATIÑO, MUNICIPIO DE AGUACHICA - CESAR",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SIMULACION DE CLORO EN LA RED DE DISTRIBUCION DE AGUA POTABLE DE AGUACHICA SECTOR 11: ESTRATEGIA PARA LA GESTION EFICIENTE",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Prueba",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Yeny Paola Casallas Zapata",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE FACTIBILIDAD PARA EL USO DE CONTENEDORES INTELIGENTES EN EL MUNICIPIO DE AGUACHICA-CESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño y elaboración de un prototipo de incubadora para el control de producción de babillas garantizando la sostenibilidad en los procesos y en la vida silvestre de la región",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO ITERNACIONAL DE INVESTIGACION EN INGENIERIAS Y TECNOLOGIA"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "diseño y elaboracion de un prototipo para el control industrial de la incubacion de huevos de babilla",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · Desde 2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "encuentro nacional de semilleros de investigacion",
+   "anio": "",
+   "medio": "Medellín · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

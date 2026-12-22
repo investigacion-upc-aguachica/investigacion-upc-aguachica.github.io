@@ -1,0 +1,12 @@
+---
+pagetitle: "EIDGA: integrantes"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "eidga"
+encabezado(G, "integrantes", "Integrantes", "Formación y producción")
+integrantes(G)
+fuente(G)
+```

@@ -1,0 +1,172 @@
+{
+ "nombre": [
+  "Karen Cristina Coronel Robles"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&view_op=list_works&gmla=AO4B3jsSELmn_Kqv3QMjv0h9nGRkcsZ1fnRl8Nxj8J77TgvYcG8ttjE-Erh02ynAt4BQIUhWKrrnaf9J-dkg2K1AfK4M97YQGA&user=IA1xGnoAAAAJ",
+   "red": "Google Scholar"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN DERECHO",
+   "institucion": "UNIVERSIDAD EXTERNADO DE COLOMBIA",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Ingeniería Ambiental",
+   "institucion": "UNIVERSIDAD SANTIAGO DE CALI",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y DE SANEAMIENTO",
+   "institucion": "Instituto Universitario De La Paz - Unipaz",
+   "anio": "2006"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Sistema de Analisis de datos abiertos para evaluar la calidad del aire y el clima en sectores rurales del Cesar",
+   "anio": "2026",
+   "medio": "El espectro de las ingenierías. Investigaciones situadas en contextos regionales (Vol. I)",
+   "autores": "Karen Cristina Coronel Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "GESTIÓN SOSTENIBLE DE RESIDUOS Y PLÁSTICOS: ENFOQUES CIRCULARES FRENTE AL CAMIO CLIMÁTICO",
+   "anio": "2025",
+   "medio": "",
+   "autores": "Karen Cristina Coronel Robles",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Uso de drones y aplicaciones móviles como modelo estratégico para la productividad, sostenibilidad y equidad agrícola",
+   "anio": "2025",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Karen Cristina Coronel Robles",
+   "doi": "10.1145/69821",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Caracterización Del Sector Informal Y Las Actividades De Economía Popular Que Afectan Al Municipio De Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Maritza Hernandez Murcia, Karen Cristina Coronel Robles",
+   "doi": "10.1145/10.61799",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "Exposición de piezas arqueologicas \"Los Hombres Sonrientes del Mono Araña\"",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BIOMIMETICA: ALTERNATIVA DE SOSTENIBILIDAD PARA OPTIMIZAR LOS SISTEMAS DE DRENAJE PLUVIAL",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Efectos en la Salud Pública Generados por las heces de las especies de golondrinas ubicadas en el casco urbano de Aguachica-Cesar",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de Manejo Ambiental del Cementerio Central de Aguchica, Cesar",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SEGUIMIENTO Y CONTROL DEL PLAN DE GESTIÓN INTEGRAL DE RESIDUOS HOSPITALARIOS DEL HOSPITAL REGIONAL DE AGUACHICA",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aguachica como simiente de economía popular",
+   "anio": "2023",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Economía Social y Solidaria Reflexiones para el Desarrollo Regional"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Prácticas de economía popular en pro de la sostenibilidad en el municipio de Aguachica - Cesar",
+   "anio": "2023",
+   "medio": "Pamplona · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XIX EENCUENTRO DE INVESTIGACIÓN FACULTAD DE CIENCIAS ECONÓMICAS Y EMPRESARIALES \"DESAFÍOS Y TENDENCIAS GLOBALES\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño y elaboración de un prototipo de incubadora para el control de producción de babillas y así garantizar una mejor sostenibilidad en los procesos y en la vida silvestre de la región",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "APOYO A LA CAPACIDAD DE GESTIÓN INSTITUCIONAL",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APOYO A LA CAPACIDAD DE GESTIÓN INSTITUCIONAL",
+   "anio": "2021",
+   "medio": "Extensión y responsabilidad social CTI · 2021–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

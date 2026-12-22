@@ -47,6 +47,7 @@ clave <- function(x) gsub("[^A-Z0-9]", "", toupper(sin_tilde(x)))
 # ScienTI cambia comillas y guiones por "¿" o "?": ¿texto¿ o ?texto? -> “texto”; palabra ¿ palabra -> palabra – palabra
 # Las preguntas de verdad (¿...?) no se tocan.
 arreglar_signos <- function(x) {
+  x <- gsub("¿{2,}", "¿", x)
   y <- gsub("(^|[\\s(])\\?(?=\\S)([^¿?]*[^¿?\\s])\\?(?![\\p{L}\\d])", "\\1“\\2”", x, perl = TRUE)
   y <- gsub("(?<=\\s)\\?(?=\\s)|(?<=[\\p{L}\\d])\\?(?=[\\p{L}\\d])", "–", y, perl = TRUE)
   y <- gsub("(^|[\\s(])\\?(?=\\S)([^¿?]*[^¿?\\s])\\?(?![\\p{L}\\d])", "\\1“\\2”", y, perl = TRUE)      # otra vez: adentro podía haber guiones dañados
@@ -56,6 +57,10 @@ arreglar_signos <- function(x) {
   z <- sub("\\s*–\\s*$", "", sub("^¿", "", z))
   y <- ifelse(k, z, y)
   y <- gsub("(?<=\\d) ?– ?(?=\\d)", "–", y, perl = TRUE)
+  # letras con tilde que se perdieron: GESTI¿N, GU¿A, DISE¿OS (solo palabras seguras)
+  y <- gsub("(?<=[CS])I ?– ?N\\b", "IÓN", y, perl = TRUE)
+  for (r in list(c("\\bGESTI ?– ?N\\b", "GESTIÓN"), c("\\bGU ?– ?A\\b", "GUÍA"), c("\\bDISE ?– ?O(S?)\\b", "DISEÑO\\1"), c("\\bHIDR ?– ?ULIC", "HIDRÁULIC"), c("\\bR ?– ?GID", "RÍGID")))
+    y <- gsub(r[1], r[2], y, perl = TRUE)
   trimws(gsub("covid ?– ?19", "COVID-19", y, ignore.case = TRUE, perl = TRUE))
 }
 extraer <- function(x, patron) {            # primer grupo de captura, o ""
@@ -203,6 +208,8 @@ procesar <- function(html, fecha = Sys.Date()) {
                medio = medio_de(t, d$detalle), autores = nombre_propio(gsub("\\s*,\\s*", ", ", sub("[ ,]+$", "", aut))), doi = doi)
   }))
   brutos <- nrow(prod)
+  # a veces el título del trabajo de grado termina con los nombres de los estudiantes: "TÍTULO. NOMBRE / NOMBRE"
+  k <- prod$tipo == "Formación"; prod$titulo[k] <- sub("(*UCP)\\. +(\\p{Lu}+ ){1,4}\\p{Lu}+( / (\\p{Lu}+ ?)+)+$", "", prod$titulo[k], perl = TRUE)
   prod <- prod[prod$titulo != "", ]
   prod$titulo <- arreglar_signos(prod$titulo); prod$medio <- arreglar_signos(prod$medio)
   # los autores vienen sin tildes ni eñes: a los integrantes se les pone el nombre de la lista del grupo
@@ -277,6 +284,7 @@ if (sys.nframe() == 0) {
     malos <- character(); seguidos <- 0
     for (j in seq_len(nrow(fi))) {
       if (seguidos == 5) { message("  ScienTI dejó de responder: se dejan los demás CvLAC como estaban"); malos <- c(malos, fi$nombre[j:nrow(fi)]); break }
+      if (length(arg) && !file.exists(file.path(arg[1], paste0(fi$cod_rh[j], ".html")))) next      # no está en la carpeta
       sal <- file.path(dir, "cv", paste0(fi$cod_rh[j], ".json"))
       ok <- tryCatch({
         f <- traer(paste0(URL_C, fi$cod_rh[j]), paste0(fi$cod_rh[j], ".html"), minimo = 2000, intentos = 2)

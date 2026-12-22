@@ -1,0 +1,229 @@
+{
+ "nombre": [
+  "Hector Camilo Alvernia Verjel"
+ ],
+ "categoria": [
+  "Investigador Junior (IJ)"
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0003-2599-6302",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en educación",
+   "institucion": "Universidad Pedagógica El Libertador - Instituto pedagógico Rural \"Gervasio Rubio\"",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Magíster en gestión ambiental",
+   "institucion": "Fundación Universitaria del Área Andina. Sede Valledupar",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en gestión ambiental",
+   "institucion": "Fundación Universitaria del Área Andina. Sede Valledupar",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y DE SANEAMIENTO",
+   "institucion": "Instituto Universitario De La Paz - Unipaz",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION PUBLICA",
+   "institucion": "INSTITUCIÓN UNIVERSITARIA POLITÉCNICO GRANCOLOMBIANO",
+   "anio": "2020"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valoración del aprendizaje basado en problemas desde la perspectiva de los docentes en la media técnica",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Hector Camilo Alvernia Verjel",
+   "doi": "10.61799/2216-0388.2008",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Propuesta para el diseño de un objeto virtual de aprendizaje en Moodle para inglés en la Universidad Popular del Cesar, Aguachica",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL BIOL OBTENIDO A PARTIR DE LA DIGESTIÓN DE ESTIÉRCOL BOVINO COMO FERTILIZANTE PARA EL CULTIVO DE MAÍZ (Zea Mays)",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10° Congresso Internacional de Engenharia Agroindustrial"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Educación Virtual En Robótica: Implementación De Steam, Scratch Y Arduino Para El Pensamiento Computacional En Bachillerato",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Hector Camilo Alvernia Verjel",
+   "doi": "10.61799/2216-0388.1718",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IA PARA EL DESARROLLO SOSTENIBLE: TRANSFORMANDO RESIDUOS EN OPORTUNIDADES",
+   "anio": "2023",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Perspectivas sobre la calidad del servicio académico en Ingeniería Agroindustrial UPCSA 2022-I",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMEROCA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de las competencias del perfil de egreso del ingeniero agroindustrial: Una evaluación basada en conocimientos y habilidades",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMEROCA\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis de las competencias del perfil de egreso del ingeniero agroindustrial",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Hector Camilo Alvernia Verjel",
+   "doi": "10.61799/2216-0388.1351",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "PERSPECTIVA SOBRE LA CALIDAD DEL SERVICIO ACADEMICO EN INGENIERIA AGROINDUSTRIAL DE LA UPCSA 2022-I",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Henry Ali Montes Montealegre, Hector Camilo Alvernia Verjel, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA OFERTA Y DEMANDA DE AGUA POTABLE EN EL LARGO PLAZO EN EL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE RESIDUOS ALIMENTARIOS Y LIGNOCELULÓSICOS COMO BIOMASA APROVECHABLE PARA LA PRODUCCIÓN DE ENMIENDAS ORGÁNICAS SÓLIDAS",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro internacional de investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA OFERTA Y DEMANDA DE AGUA POTABLE EN EL LARGO PLAZO EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro internacional de investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Logística en el proceso de agua en bolsa en las empresas de servicios públicos de acueducto del sur del departamento del Cesar\"",
+   "anio": "2022",
+   "medio": "Guanajuato · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso internacional \" TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA PROBLEMÁTICA CAUSADA POR FALTA DEL DRENAJE DE LAS AGUAS PLUVIALES EN LA ZONA COMERCIAL DEL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro internacional de investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "La oferta y demanda de agua potable en el municipio de Aguachica Cesar: una estimación desde los postulados econométricos y un análisis desde la generación de valor compartido",
+   "anio": "2022",
+   "medio": "atena",
+   "autores": "Jacqueline Chavez Galvis, Hector Camilo Alvernia Verjel, Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Alejandro Acevedo Amorocho, Luis Hernando Restrepo Sierra, Maria Ana Martina Chia Suarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo “Cradle to Cradle” para grasas saturadas: un gran paso hacia la bioeconomía circular",
+   "anio": "2022",
+   "medio": "ciencia, tecnología e innovación: Biotecnología, seguridad alimentaria y tecnología e innovación",
+   "autores": "Hector Camilo Alvernia Verjel, Fabian Armando Barbosa Paez, Dagoberto Lozano Rivera, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OFERTA HÍDRICA DE LA CUENCA DE LA QUEBRADA BUTURAMA EN AGUACHICA CESAR",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso internacional de investigadores 2021 CIENCIA + TECNOLOGÍA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la capacidad de almacenamiento y liberación de principios activos bajo la técnica de encapsulamiento",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro internacional de investigación en Ingenierías y Tecnología- Ecosistema, Tecnológicos Agroindustriales y Ambientales"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "LOGÍSTICA EN EL PROCESO DE AGUA EN BOLSA EN LAS EMPRESAS DE SERVICIOS PÚBLICOS DE ACUEDUCTO DEL SUR DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2021",
+   "medio": "Tendencias en la Investigación Universitaria una visión desde latinoamerica",
+   "autores": "Hector Camilo Alvernia Verjel, Dagoberto Lozano Rivera, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

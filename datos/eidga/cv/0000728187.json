@@ -1,0 +1,298 @@
+{
+ "nombre": [
+  "Fabian Armando Barbosa Páez"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0003-3227-423",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN EFICIENCIA ENERGETICA Y ENERGIA RENOVABLE",
+   "institucion": "CORPORACION UNIVERSIDAD DE LA COSTA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Energía Renovable",
+   "institucion": "UNIVERSIDAD DE LA COSTA CUC",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2010"
+  }
+ ],
+ "lineas": [
+  "Energías Renovables"
+ ],
+ "reconocimientos": [
+  "Mención de Honor ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Octubre de 2022"
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE PROGRAMACIÓN LINEAL PARA LA OPTIMIZACIÓN DE LA RENTABILIDAD APLICADA A MICROEMPRESAS FINANCIERAS MEDIANTE EL MÉTODO SIMPLEX",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación \"Gestión del cambio para la sostenibilidad socioeconómica de las Naciones\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA EFECTIVIDAD DE INICIATIVAS CONTRA EL ACOSO ESCOLAR EN EL INSTITUTO LAUREANO GÓMEZ CASTRO DE AGUACHICA CESAR",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación \"Gestión del cambio para la sostenibilidad socioeconómica de las Naciones\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“CARACTERIZACIÓN SOLAR EN LA ZONA SUR DEL DEPARTAMENTO DEL CESAR COMO POTENCIAL PARA PROYECTOS FOTOVOLTAICOS”",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Nacional de Semilleros \"La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del estilo de vida de estudiantes del programa de ingeniería Agroindustrial de la Universidad Popular de Cesar, Seccional Aguachica",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Enceuntro Internacional de Investigación En Ingenierías, I Jornada de Investigación: Ingeniería Agropecuaria \"Tecnologías Emergentes, Energías Limpias y Entornos Sostenibles\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Políticas comparadas para el fomento y participación de las fuentes no convencionales de energías renovables: Colombia, California, España y Alemania",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓNEDUCACIÓN-TECNOLOGÍA (CISIET 2024)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LAS ORIENTACIONES PARA LA IMPLEMENTACIÓN DE LA RESPONSABILIDAD SOCIAL EMPRESARIAL BAJO LA APLICACIÓN DE LA NORMA ISO 26.000 EN EMPRESAS AGROINDUSTRIALES",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10º Congreso Internacional de Ingeniería Agroindustrial CIIA Brasil 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE IMPACTO AMBIENTAL PARA LA CONSTRUCCIÒN DE PROYECTOS SOLARES FOTOVOLTAICA EN ZONAS RURALES",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10º Congreso Internacional de Ingeniería Agroindustrial CIIA Brasil 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del ciclo de vida de los equipos usados en panadería: un estudio de caso centrado en el uso de sistemas alternos para la cocción de muffis",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓNEDUCACIÓN- TECNOLOGÍA (CISIET 2024)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Agroindustria sostenible: un análisis comparativo del ciclo de vida en el envasado de combustibles líquidos bajo diferentes materiales",
+   "anio": "2024",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Iberoamericano de Educación Ambiental: Culturas y Territorios en Paz con la Naturaleza."
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis del estrilo de vida de estudiantes del programa de ingeniería Agroindustrial de la Universidad Popular del Cesar, Seccional Aguachica",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Fabian Armando Barbosa Paez, Dagoberto Lozano Rivera, Maria del Mar Prieto Manosalva, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE LA EMPLEABILIDAD DE EGRESADOS DEL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL",
+   "anio": "2024",
+   "medio": "Revista Temario Científico",
+   "autores": "Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REVISIÓN EXHAUSTIVA DE LA MEDICIÓN DE HUMEDAD EN SUELO SOPORTADA EN MACHINE LEARNING PARA CULTIVOSS DE CAFÉ",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS \"LA INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN SUPERIOR\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPLEMENTACIÓN DEL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO EN HOTELES DE AGUACHICA, CESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS \"LA INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN SUPERIOR\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LAS PROPIEDADES MECÁNICAS DEL PAPEL ARTESANAL OBTENIDO DEL ASERRÍN GENERADO EN ASERRÍOS LOCALES",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS \"LA INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN SUPERIOR\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la empleabilidad de egresados del programa de Ingeniería Agroindustrial",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNAVISIÓN DESDE LATINOAMERICA\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Energy Performance Analysis of a Solar Refrigerator Using Ecological Refrigerants",
+   "anio": "2023",
+   "medio": "JOURNAL OF SUSTAINABLE DEVELOPMENT OF ENERGY WATER AND ENVIRONMENT SYSTEMS",
+   "autores": "Fabian Armando Barbosa Paez, Carlos Amaris Castilla, Milen Balbis Morejon",
+   "doi": "10.13044/j.sdewes.d11.0446",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de papel artesanal a partir de hidrólisis básica de tusa de maíz (Zea mays linneo 1953), y almidón de yuca (Manihot esculenta crantz 1766) como aglutinante",
+   "anio": "2022",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un sistema solar fotovoltáico para el proceso agroindustrial del secado de maíz",
+   "anio": "2022",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE RESIDUOS ALIMENTARIOS Y LIGNOCELULÓSICOS COMO BIOMASA APROVECHABLE PARA LA PRODUCCIÓN DE ENMIENDAS ORGÁNICAS SÓLIDAS",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo \"Cradle to Cradle\" para grasas saturadas: un gran paso hacia la bioeconomía circular",
+   "anio": "2022",
+   "medio": "ciencia, tecnología e innovación: Biotecnología, seguridad alimentaria y tecnología e innovación",
+   "autores": "Fabian Armando Barbosa Paez, Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Hector Camilo Alvernia Verjel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación del nivel de riesgo de los datos del programa de egresados de la Universidad Popular del Cesar seccional Aguachica",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingeniería"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Crianza y beneficio de chivos (Capra aegagrus hircus) en Colombia",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Investigación en Ingeniería"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Gestión ambiental de las empresas de servicios públicos en el manejo de aguas residuales",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Fabian Armando Barbosa Paez, Dagoberto Lozano Rivera, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Innovación organizacional para el desarrollo endógeno de los cultivos de caña forrajera en el departamento del Cesar",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Fabian Armando Barbosa Paez, Dagoberto Lozano Rivera, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "RIESGO A LA SALUD POR IRRADIACIÓN IONIZANTE EN LA CONSTRUCCIÒN DEL OLEODUCTO DE LOS LLANOS, SAN FERNANDO APIAY",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "OFERTA HÍDRICA DE LA CUENCA DE LA QUEBRADA BUTURAMA EN AGUACHICA CESAR",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DISEÑO, CONSTRUCCIÓN Y PUESTA EN MARCHA DE UNA TORRE DE ENFRIAMIENTO A ESCALA PILOTO",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTUDIO TÉCNICO PARA LA PRODUCCIÓN FORESTAL MEDIANTE EL APROVECHAMIENTO DE LAS AGUAS RESIDUALES URBANAS TRATADAS",
+   "anio": "2021",
+   "medio": "la ciencia como eje de desarrollo de las naciones",
+   "autores": "Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

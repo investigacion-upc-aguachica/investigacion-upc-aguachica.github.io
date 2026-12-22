@@ -1,0 +1,1001 @@
+{
+ "nombre": [
+  "Yina Paola Ortega Santiago"
+ ],
+ "categoria": [
+  "Investigador Junior (IJ)"
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=Aw-BkSMAAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Yina-Ortega-2?ev=hdr_xprf",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://independent.academia.edu/YinaPaolaOrtegaSantiago",
+   "red": "Academia.edu"
+  },
+  {
+   "url": "https://www.linkedin.com/in/yina-ortega-728a8bb8/?originalSubdomain=co",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-2718-0374",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN INGENIERIA",
+   "institucion": "UNIVERSIDAD DE LOS ANDES",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN DISEÑO DE PROCESOS Y PRODUCTOS",
+   "institucion": "UNIVERSIDAD DE LOS ANDES",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2014"
+  }
+ ],
+ "lineas": [
+  "Beneficio y Tecnología de productos y subproductos con aplicaciones de procesos agroindustriales (alimentarios y no alimentarios)",
+  "PRODUCCIÓN SOSTENIBLE Y GESTION AMBIENTAL"
+ ],
+ "reconocimientos": [
+  "MEJOR TESIS DE MAESTRÍA EN DISEÑO DE PROCESOS Y PRODUCTOS 2018-2,UNIVERSIDAD DE LOS ANDES - Marzo de 2019",
+  "FINANCIACIÓN AL PROYECTO DE INVESTIGACIÓN ,Ministerio de Ciencia, Tecnología e Innovación. - Febrero de 2014",
+  "actividad de clase espejo, en articulación con el docente MARLON JOSÉ BASTIDAS BARRANCO y el programa de INGENIERÍA AGROINDUSTRIAL.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Julio de 2022",
+  "participación como docente de investigación del programa de ingeniería agroindustrial de la universidad popular del cesar- seccional Aguachica, en el evento titulado ¿Bioeconomy Changemakers Festival ¿ Satellite/Brandenburg¿,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Abril de 2024",
+  "meritoria actividad de movilidad docente como participante en el evento ¿VIII Congreso Iberoamericano de Educación Ambiental¿ en articulación con el programa de Ingeniería Agroindustrial,,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
+  "meritoria actividad de estancia de investigación en articulación con el Centro de Estudios e Investigaciones Interdisciplinarios para el Doctorado en Ciencias,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Abril de 2023",
+  "meritoria actividad como participante en el evento de ¿I Jornada de Internacionalización: ¿Un universo de Oportunidades¿ en articulación con el programa de ¿Ingeniería Agroindustrial¿,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
+  "meritoria actividad como ponente en el evento internacional ¿Webinar: La Convergencia entre la Microbiología y la Agroindustria¿ en articulación con el programa de Ingeniería Agroindustrial,,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Octubre de 2024",
+  "PARTICIPACIÓN EN I CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS ¿ CIPA 2023.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2023",
+  "cabo meritoria actividad de movilidad docente como participante en el evento internacional ¿Congresso Internacional de Engenharia Agroindustrial¿ en articulación con el programa de ¿Ingeniería Agroindustrial¿,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
+  "meritoria actividad de clase espejo en articulación con el programa de Ingeniería Agroindustrial, en el VI Congreso Internacional: Tendencias en La Investigación Universitaria. Una Visión Desde Latinoamérica.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2023",
+  "ACREDITACIÓN A FERIA INTERNACIONAL,FUNDACIÓN RED LATINOAMERICANA DE JOVENES E INVESTIGADORES - Febrero de 2021"
+ ],
+ "productos": [
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Fortalecimiento de procesos organizacionales relacionados con la gestión de la calidad, la gestión ambiental y la seguridad y salud en el trabajo (HSEQ).",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Jesus Pajaro Perez, Ruby Julieth Coronel Centeno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Acompañamiento técnico en Gestión de la calidad y Mejora Continua",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Dagoberto Lozano Rivera, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "CONSULTORÍA EN OPTIMIZACIÓN DE PROCESOS ADEARTE",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tecnología educativa para la construcción activa del conocimiento en la enseñanza de ingeniería",
+   "anio": "2026",
+   "medio": "Bogotá, D.c. · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "BOOTCAMP: CÓMO APLICAR TECNOLOGÍA EDUCATIVA EN CLASE"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS TEÓRICO DEL DESARROLLO DE BIOPLÁSTICOS BIODEGRADABLES PARA EMPAQUES NO ALIMENTARIOS DE USO AGRÍCOLA A PARTIR DE AGUAS RESIDUALES DE LA INDUSTRIA CAFICULTORA.",
+   "anio": "2025",
+   "medio": "Ingeniería Agro Industrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XIII Encuentro Interno de Semilleros de Investigación",
+   "anio": "2025",
+   "medio": "Medellín · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Molecular compatibility analysis between proteins and their inhibitors: a case study in the formulation of the monoclonal antibody 4trp: Análisis de la compatibilidad molecular",
+   "anio": "2025",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Yina Paola Ortega Santiago",
+   "doi": "10.24054/bistua.v23i1.3563",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación Holística De La Cuna A La Cuna Del Envasado De Alimentos Líquidos",
+   "anio": "2025",
+   "medio": "@Limentech Ciencia y Tecnología Alimentaria",
+   "autores": "Yina Paola Ortega Santiago, Jose Miguel Pinto Gomez, Marlon Lopez Mendez",
+   "doi": "10.24054/01nsvt23",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "OPTIMIZACION EN EL AREA DE PRODUCCION DEL RESTAURANTE M&M",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE IMPACTO AMBIENTAL PARA LA CONSTRUCCIÒN DE PROYECTOS SOLARES FOTOVOLTAICA EN ZONAS RURALES",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10° Congreso Internacional de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Agroindustria sostenible : Un análisis comparativo del ciclo de vida en el envasado de combustibles líquidos bajo diferentes materiales",
+   "anio": "2024",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Iberoamericano de Educación Ambiental \" Culturas y territorios en paz con la naturaleza\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Políticas comparadas para el fomento y participación de las fuentes no convencionales de energías renovables: Colombia, California, España y Alemania",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓN EDUCACIÓN-TECNOLOGÍA -CISIET 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BIOSÓLIDOS LÁCTEOS COMO FUENTE DE MATERIA ORGÁNICA PARA EL DESARROLLO DE SUSTRATOS COMPRIMIDOS: UN ESTUDIO APLICADO EN PLANTAS DE TOMATE (Lycopersicum esculentum mill)",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10° Congreso Internacional de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la calidad microbiológica y físico-química del agua almacenada en los hogares de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓN EDUCACIÓN-TECNOLOGÍA -CISIET 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE PROGRAMACIÓN LINEAL PARA LA OPTIMIZACIÓN DE LA RENTABILIDAD APLICADA A MICROEMPRESAS FINANCIERAS MEDIANTE EL MÉTODO SIMPLEX",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Congreso Internacional de Posgrados. \"Tendencias Emergentes en la gestión académica y la Investigación Científica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO DE LA RESPONSABILIDAD SOCIAL EMPRESARIAL EN EL SECTOR HOTELERO DE AGUACHICA, CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Congreso Internacional de Posgrados. \"Tendencias Emergentes en la gestión académica y la Investigación Científica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del ciclo de vida de los equipos usados en panadería: un estudio de caso centrado en el uso de sistemas alternos para la cocción de muffis",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓN EDUCACIÓN-TECNOLOGÍA (CISIET 2024)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL ESTILO DE VIDA DE ESTUDIANTES DEL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL DE LA UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de parámetros de enmienda orgánica a partir de residuos sólidos urbanos según la norma técnica colombiana 5167 de 2004",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓN EDUCACIÓN-TECNOLOGÍA -CISIET 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de riesgos y medidas de control para asegurar la inocuidad de expendidos cárnicos en el mercado público de Aguachica - Cesar",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓN EDUCACIÓN-TECNOLOGÍA -CISIET 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la compatibilidad molecular entre proteínas y sus inhibidores: un estudio de caso en la formulación del anticuerpo monoclonal 4TRP",
+   "anio": "2024",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓN EDUCACIÓN-TECNOLOGÍA (CISIET 2024)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO CINÉTICO DEL CRECIMIENTO DE LA SEMILLA DE MANÁ (KÉFIR DE AGUA) EN EL PROCESO FERMENTATIVO DEL GUARAPO",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valor agronómico de los biosólidos lácteos",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "WEBINAR: LA CONVERGENCIA ENTRE LA MICROBIOLOGÍA Y LA AGROINDUSTRIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIA DE ACCESO Y DISPONIBILIDAD PARA LA PRODUCCIÓN CASERA DE LECHUGA CRESPA (Lactuca sativa L), MEDIANTE UN SISTEMA HIDROPÓNICO VERTICAL DE PEQUEÑA ESCALA.",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10° Congreso Internacional de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BEBIDA REFRESCANTE PIEL Y PULPA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XX JORNADA AGROINDUSTRIAL \"Hacia una Agroindustria Eficiente: Innovación al Servicio del Progreso\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VELAS ECOLÓGICAS A PARTIR DE ACEITE USADO",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XX JORNADA AGROINDUSTRIAL \"Hacia una Agroindustria Eficiente: Innovación al Servicio del Progreso\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "UNA ALTERNATIVA DE CIERRE DEL CICLO PARA LA INDUSTRIA LÁCTEA EN EL CESAR: Aprovechamiento de biosólidos en el campo agrícola.",
+   "anio": "2024",
+   "medio": "Villavicencio · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "TALLER TEÓRICO PRÁCTICO DE MICROORGANISMOS DEGRADADORES DE RESIDUOS AGRÍCOLAS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Engineering the mangrove soil microbiome for selection of polyethylene terephthalate-transforming bacterial consortia",
+   "anio": "2024",
+   "medio": "TRENDS IN BIOTECHNOLOGY",
+   "autores": "Yina Paola Ortega Santiago",
+   "doi": "10.1016/j.tibtech.2024.08.013",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis del estilo de vida de estudiantes del Programa de Ingeniería Agroindustrial de la Universidad Popular del Cesar - Seccional Aguachica - Cesar - Colombia",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL BIOL OBTENIDO A PARTIR DE LA DIGESTIÓN DE ESTIÉRCOL BOVINO COMO FERTILIZANTE PARA EL CULTIVO DE MAIZ (Zea Mays)",
+   "anio": "2023",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE LA VIABILIDAD TÉCNICA DE LA PRODUCCIÓN DE BIODIESEL DE SEGUNDA GENERACIÓN EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2023",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementación del sistema de gestión de seguridad y salud en el trabajo en hoteles de Aguachica",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN DE INGENIERÍAS \" La inteligencia artificial en la educación superior\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El Ecodiseño: Un llamado a la conciencia en el uso de polímeros Biodegradables y No Biodegradables",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro nacional de Semilleros y joven investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL IMPACTO AMBIENTAL EN LA ELABORACIÓN DE BIOPRODUCTOS A PARTIR DE LA VALORIZACIÓN DE RESIDUOS AGROINDUSTRIALES DE LA INDUSTRIA VITIVINICOLA DE PARRAS, COAHUILA.",
+   "anio": "2023",
+   "medio": "Viesca · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "PRIMER CONGRESO CIENCIA Y COMUNIDAD"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la deshidratación de alimentos a velocidad constante mediante curvas de secado",
+   "anio": "2023",
+   "medio": "Apartadó · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA\"",
+   "anio": "2023",
+   "medio": "Apartadó · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementación del Sistema de Gestión De Seguridad Y Salud en el Trabajo en Hoteles de Aguachica, Cesar.",
+   "anio": "2023",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la liberación de principios de principios activos en medios ácidos y neutros bajo la técnica de encapsulamiento",
+   "anio": "2023",
+   "medio": "Apartadó · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración de un Compósito Polimérico Biodegradable de Residuos lácteos como Eco-Material para Bandejas Almacigueras",
+   "anio": "2023",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sanitización y aprovechamiento de la gallinaza como fertilizante orgánico para las granjas en Colombia",
+   "anio": "2023",
+   "medio": "Apartadó · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la empleabilidad de egresados del programa de ingeniería Agroindustrial",
+   "anio": "2023",
+   "medio": "Apartadó · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis Ambiental para el Empacado de elche entera bajo el sistema Tetra Pack y bolsa Multicapas",
+   "anio": "2023",
+   "medio": "Fusagasugá · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO TRANSLOCAL LATINOAMERICANO DE SEMILLEROS DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación del efecto de diversos pretratamientos de la grasa Bovina en la conversión de ácidos grasos.",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro nacional de Semilleros y joven investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Based on Dairy wastes and Biodegradable Polymers for Agricultural Applications",
+   "anio": "2023",
+   "medio": "No Informado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "31st European Biomass Conference & Exhibition"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de las Propiedades Mecánicas del Papel Artesanal obtenido del Aserrín generado en los Aserríos locales",
+   "anio": "2023",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la liberación de principios activos en medios ácidos y neutros bajo la técnica de encapsulamiento",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Una perpicaz idea basada en el aprovechamiento de residuos lácteos para la elaboración de láminas de agromantos",
+   "anio": "2023",
+   "medio": "Apartadó · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DEVELOPMENT OF COMPOSITE MATERIALS BASED ON DAIRY WASTE THE ADDITION OF BIODEGRADABLE POLYMERS",
+   "anio": "2023",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "El Ecodiseño: un llamado a la conciencia en el uso de polímeros biodegradables y no biodegradables.",
+   "anio": "2023",
+   "medio": "Gestión Y Ambiente",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Jose Miguel Pinto Gomez, Sergio Andres Julio Rivas",
+   "doi": "10.15446/ga.v26n1.110077",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTRATEGIAS PARA EL DISEÑO DE AGROMANTOS EN SUELOS DEGRADADOS: APROVECHAMIENTO DE RESIDUOS LÁCTEOS Y PROPUESTA DE VALOR",
+   "anio": "2023",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Sergio Andres Julio Rivas, Jose Miguel Pinto Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ANÁLISIS DE LA DESHIDRATACIÓN DE ALIMENTOS A VELOCIDAD CONSTANTE MEDIANTE CURVAS DE SECADO",
+   "anio": "2023",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Jose Miguel Pinto Gomez, Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Marly Dodino Pedraza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación de la liberación de metileno en medios ácidos y neutros bajo la técnica de encapsulamiento",
+   "anio": "2023",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Jose Miguel Pinto Gomez, Marly Dodino Pedraza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "GESTIÓN SOSTENIBLE DE LA GALLINAZA EN OCAÑA, NORTE DE SANTANDER: FERTILIZANTE ORGÁNICO PARA POTENCIAR LA AGRICULTURA",
+   "anio": "2023",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, German Delreal Caceres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Caracterización de la actividad enzimática de accesiones del Banco de Microorganismos de Agrosavia para su potencial uso en estrategias de agricultura sostenible",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE UN COMPUESTO POLIMÉRICO A PARTIR DE BIOSÓLIDOS LÁCTEOS COMPOSTADOS COMO MATERIAL ECOLÓGICO PARA MACETAS ALMACIGUERAS",
+   "anio": "2022",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DE UN JABON DE TOCADOR CON COLÁGENO OBTENIDO A PARTIR DE ESCAMAS DE PESCADO",
+   "anio": "2022",
+   "medio": "Ingeniería Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Development of biomanto sheets based on composted dairy waste with the addition of biodegradable poymers",
+   "anio": "2022",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional de Biorrefinerías y Energías Renovables Soportadas en TIC - BERSTIC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Logística en el proceso de agua en bolsa en las empresas de servicios públicos de acueducto del sur del departamento del Cesar\"",
+   "anio": "2022",
+   "medio": "Guanajuato · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso internacional \" TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA UNA VISIÓN DESDE LATINOAMÉRICA\""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "LA OFERTA Y DEMANDA DE AGUA POTABLE EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "editorial atena",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Hector Camilo Alvernia Verjel, Alejandro Acevedo Amorocho, Luis Hernando Restrepo Sierra, Maria Ana Martina Chia Suarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "CÁPSULAS DE AGAR-AGAR (Gelidium sesquipedale) CON INCLUSIÓN DE SORBATO DE POTASIO EN LA CONSERVACIÓN DE SALSAS DE TOMATE (Solanum lycopersicum)",
+   "anio": "2022",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Andres Miguel Ardila Martinez, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "LOGÍSTICA EN EL PROCESO DE AGUA EN BOLSA EN LAS EMPRESAS DE SERVICIOS PÚBLICOS DE ACUEDUCTO DEL SUR DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2022",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Hector Camilo Alvernia Verjel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modelo Cradle to Cradle para grasas saturadas: un gran paso hacia la bioeconomía circular",
+   "anio": "2022",
+   "medio": "ciencia, tecnología e innovación: Biotecnología, seguridad alimentaria y tecnología e innovación",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Fabian Armando Barbosa Paez, Hector Camilo Alvernia Verjel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "VALORACIÓN DE UN COMPOSITO POLIMÉRICO BIODEGRADABLE DE RESIDUOS LÁCTEOS COMO ECOMATERIAL PARA BANDEJAS ALMACIGUERAS",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de películas plásticas biodegradables a partir de una mezcla ternaria entre almidón de yuca (Manihot esculenta), glicerol y quitosano",
+   "anio": "2021",
+   "medio": "Ingeniería Agroindustrial",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un bioplástico a partir del almidón de yuca (Manihot esculenta) con potencial aplicación en embolsado de plátano (Musa paradisiaca) en Gamarra, Cesar",
+   "anio": "2021",
+   "medio": "Ingeniería Agroindustrial",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO, CONSTRUCCIÓN Y PUESTA EN MARCHA DE UNA TORRE DE ENFRIAMIENTO A ESCALA PILOTO",
+   "anio": "2021",
+   "medio": "La Paz · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021 CINCIA + TECNOLOGÍA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OBTENCIÓN DE BIOGAS A PARTIR DE BIOMASA DE NOPAL A NIVEL DE LABORATORIO",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLSIS DE LA APTITUD ALCOHOLÍGENA DEL LACTOSUERO PARA LA PRODUCCIÓN DE ETANOL DE TERCERA GENERACIÓN",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE RESIDUOS ALIMENTARIOS Y LIGNOCELULÓSICOS COMO BIOMASA APROVECHABLE PARA LA PRODUCCIÓN DE ENMIENDAS ORGÁNICAS SÓLIDAS",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL MUCILAGO DE CACAO COMO ALTERNATIVA DE PRODUCCIÓN LIMPIA PARA LA OBTENCIÓN DE BIOFERTILIZANTES",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OBTENCIÓN DE BIODIESEL A PARTIR DE GRASAS SATURADAS E INSATURADAS",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA CAPACIDAD DE ALMACENAMIENTO Y LEBRACIÓN DE PRINCIPIOS ACTIVOS BAJO LA TÉCNICA DE ENCAPSULAMIENTO",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CRIANZA Y BENEFICIO DE CHIVOS EN COLOMBIA",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL NIVEL DE RIESGO DE LOS DATOS DEL PROGRAMA DE EGRESADOS DE LA UNIVERSIDAD POPULAR DEL CESAR- SECCIONAL AGUACHICA",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OFERTA HÍDRICA DE LA CUENCA DE LA QUEBRADA BUTURAMA EN AGUACHICA CESAR",
+   "anio": "2021",
+   "medio": "La Paz · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021 CINCIA + TECNOLOGÍA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO TÉCNICO PARA LA PRODUCCIÓN FORESTAL MEDIANTE EL APROVECHAMIENTO DE LAS AGUAS RESIDUALES URBANAS TRATADAS",
+   "anio": "2021",
+   "medio": "La Paz · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021- CIENCIA +TECNOLOGÍA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RIESGO A LA SALUD POR IRRADIACIÓN IONIZANTE EN LA CONSTRUCCIÒN DEL OLEODUCTO DE LOS LLANOS, SAN FERNANDO APIAY",
+   "anio": "2021",
+   "medio": "La Paz · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021 CINCIA + TECNOLOGÍA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO TÉCNICO PARA LA PRODUCCIÓN FORESTAL MEDIANTE EL APROVECHAMIENTO DE LAS AGUAS RESIDUALES URBANAS TRATADAS",
+   "anio": "2021",
+   "medio": "La Paz · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE INVESTIGADORES 2021 CINCIA + TECNOLOGÍA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EXTRACTO DE MORINGA OLEÍFERA: UN NOVEDOSO PROMOTOR DE CRECIMIENTO EN CULTIVO TRANSITORIO DE FRÍJOL CAUPÍ (VIGNA UNGUICULATA L. WALP)",
+   "anio": "2021",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "7° CONGRESO INTERNACIONAL DE INGENIERÍA AGROINDUSTRIAL-Agroindustria y Sostenibilidad"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO TEÓRICO Y EXPERIMENTAL DE LA TRANSFERENCIA DE CALOR EN UN SISTEMA DE ACOLCHADO-SUELO",
+   "anio": "2021",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL VIRTUAL DE INVESTIGADORES 2021"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTUDIO TEÓRICO Y EXPERIMENTAL DE LA TRANSFERENCIA DE CALOR EN UN SISTEMA ACOLCHADO-SUELO",
+   "anio": "2021",
+   "medio": "“COMUNICACIÓN DE LA CIENCIA EN LA ERA DIGITAL”",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Isaac Dodino Duarte",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Innovación organizacional para el desarrollo endógeno de los cultivos de caña forrajera en el departamento del Cesar",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis de la gestión ambiental de las empresas de servicio público en las aguas residuales urbanas tratadas del Sur del Cesar,",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "HERRAMIENTAS TIC EN EL CAMPO PEDAGÓGICO PARA EL DESARROLLO DE COMPETENCIAS INGENIERILES DESDE LA EDUCACIÓN MEDIA",
+   "anio": "2021",
+   "medio": "Tendencias en la investigación universitaria. Una visión desde Latinoamérica",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Yerly Cristancho Portillo, Maria Dilia Cordoba Murillo, Jose Gregorio Jorge Garcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de prefactibilidad técnico-económico del aprovechamiento de la cáscara de huevo en la producción de empaste para interiores en ALCAMPO Colombia S.A.S - Girón Santander.",
+   "anio": "2020",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MEDIDAS DE CONTROL EN LA GESTIÓN AMBIENTAL",
+   "anio": "2020",
+   "medio": "La Paz · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE INVESTIGADORES 2020 - CIENCIA + TECNOLOGÍA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO SOBRE LA OBTENCIÓN DE BIODIESEL A PARTIR DE ACEITES RECICLADOS DE LOS PUESTOS INFORMALES DE COMIDAS RÁPIDAS EN EL MUNICIPIO DE AGUACHICA – CESAR",
+   "anio": "2020",
+   "medio": "La Paz · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE INVESTIGADORES 2020 - CIENCIA + TECNOLOGÍA EN RED"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PLANIFICACIÓN ANBIENTAL: Una perspectiva moderna desde sus principios orientadores",
+   "anio": "2020",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL DE INNOVACIÓN Y GESTIÓN DE POLÍTICAS PÚBLICAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DILEMAS ÉTICOS EN LA ADMINISTRACIÓN PÚBLICA: UN RETO DE CONCIENCIA CIUDADANA",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "CONTROL MEASURES IN ENVIRONMENTAL MANAGEMENT",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Isaac Dodino Duarte",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ESTUDIO SOBRE LA OBTENCIÓN DE BIODIESEL A PARTIR DE ACEITES RECICLADOS DE LOS PUESTOS INFORMALES DE COMIDAS RÁPIDAS EN EL MUNICIPIO DE AGUACHICA - CESAR",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Yina Paola Ortega Santiago, Isaac Dodino Duarte, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "EL POTENCIAL DE LA AGROINDUSTRIA , A TRAVÉS DE LA INVESTIGACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN Y EL DESARROLLO AMBIENTAL",
+   "anio": "2020",
+   "medio": "Ediciones Unicesar",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "CURSO TALLER GESTION DE LA INVESTIGACIÓN",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA AUYAMA (CUCURBITA MÁXIMA) COMO FUENTE DE ENRIQUECIMIENTO EN VITAMINA C EN LA ELABORACIÓN DE UN YOGURT",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFECTO DE SUSTRATOS COMPRIMIDOS A PARTIR DEL BIOSÓLIDO DE LAS INDUSTRIAS LÁCTEAS EN EL DESARROLLO VEGETATIVO DE PLANTAS DE TOMATE (lycopersicum esculentum mill)",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE RESIDUOS GRASOS DE ORIGEN BOVINO COMO MATERIA PRIMA PARA LA PRODUCCIÓN DE BIODIESEL, EN EL MUNICIPIO DE AGUACHICA CESAR.",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE MICROCÁPSULAS DE AGAR-AGAR (GELIDIUM SESQUIPEDALE) CON INCLUSIÓN DE SORBATO DE POTASIO EN LA CONSERVACIÓN DE SALSAS DE TOMATE (SOLANUM LYCOPERSICUM).",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OBTENCIÓN DE BIODIESEL A PARTIR DE ACEITES USADOS DE ORIGEN VEGETAL Y ANIMAL",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA BIODEGRADACIÓN Y PROPIEDADES MECÁNICAS EN LÁMINAS DE BIOMANTO ELABORADAS A PARTIR DE RESIDUOS LÁCTEOS COMPOSTADOS",
+   "anio": "2019",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI SIMPOSIO INTERNACIONAL AGROALIMENTARIO"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "INCIDENCIA DE BIOFERTILIZANTES (Tetrabiol Y Lactobiol) CON ABONO QUÍMICO (PO5, KCl Y UREA) EN LAS VARIABLES FITOMETRICAS DE TRES GENOTIPOS DE MAIZ (Zea mays) (Criollo Mexicano, Hibrido DK 234 Y OGM-PIONNER 30F35H).",
+   "anio": "2017",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Yina Paola Ortega Santiago, Jesus Orlando Tafur Chinchilla, Julio Cesar Socarras Ballesta, Jose Alejandro Orozco Ochoa",
+   "doi": "10.24054/01204211",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ELABORACIÓN DE LÁMINAS DE BIOMANTO A PARTIR DE RESUOS LACTEOS COMPOSTADOS",
+   "anio": "2017",
+   "medio": "Investigación, desarrollo e Innovación · 2017–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EFECTO DE LA FERTILIZACIÓN COMBINADA EN LA PRODUCCIÓN DE TRES GENOTIPOS DE MAIZ",
+   "anio": "2014",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Yina Paola Ortega Santiago, Jesus Orlando Tafur Chinchilla, Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "INCIDENCIA DE LOS BIOFERTILIZANTES (TETRABIOL Y LACTOBIOL) MEZCLADOS CON ABONO QUIMICO (PO5, KCl Y UREA) EN LA PRODUCION DE TRES GENOTIPOS DE MAIZ (ZEA MAYS), CRIOLLO (CRIOLLO MEXICANO), HIBRIDO (DK 234), ORGANISMO MODIFICADOS GENÉTICAMENTE (PIONNER 30F35",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

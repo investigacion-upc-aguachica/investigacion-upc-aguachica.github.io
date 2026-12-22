@@ -1,0 +1,59 @@
+{
+ "nombre": [
+  "Roque Sanchez Casallas"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://www.researchgate.net/profile/Roque-Sanchez-2?ev=hdr_xprf",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://orcid.org/0009-0003-6417-486X",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN",
+   "institucion": "CORPORACIÓN UNIVERSITARIA IBEROAMERICANA",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "POSGRADO INGENIERIA MECANICA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA MECANICA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2019"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "\"optimización del proceso de cargue de explosivo en la malla de perforación bajo parámetros técnicos, operativos y seguros que garanticen la eficaz fragmentación del material estéril para su extracción en el proyecto minero Mina El Toro\"",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL: Evidencias, Retos y Perspectivas en ESG"
+  }
+ ]
+}
+

@@ -1,0 +1,133 @@
+{
+ "nombre": [
+  "Guillermo Eduardo Sinning Guerrero"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Centro de Investigación en Ciencia Aplicada y Tecnología Avanzada",
+   "institucion": "Instituto Politécnico Nacional de México",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN ENSEÑANZA DE LAS CIENCIAS EXACTAS Y NATURALES",
+   "institucion": "UNIVERSIDAD NACIONAL DE COLOMBIA SEDE MEDELLÍN",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "LICENCIATURA EN CIENCIAS FISICO-MATEMATICAS Y COMPUTACION",
+   "institucion": "UNIVERSIDAD DEL MAGDALENA",
+   "anio": "1999"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+  "Reconocimiento a la labor y meritos profesionales a un maestro cesarense,Gobernación del departamento del César - Mayo de 2013"
+ ],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "Fortalecimiento de las competencias en ciencias sociales implementando el aprendizaje cooperativo como estrategia didáctica a través de una página web interactiva",
+   "anio": "2026",
+   "medio": "Colección Academia y Ciencia",
+   "autores": "Guillermo Eduardo Sinning Guerrero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Encuentro Internacional de Investigación en Ingenierías, II Jornada de Investigación de Ingeniería Agropecuaria.",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FASE II: CONTAMINACIÓN ELECTROMAGNÉTICA A TRAVÉS DE LAS ANTENAS DE WIFI EN LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Ingenierías"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Desarrollo de habilidades en la construcción, implementación y utilización de prototipos tecnológicos como la fotocompuerta en la enseñanza de la física experimental en los estudiantes de educación media vocacional para el aprendizaje del concepto de la constante de gravedad",
+   "anio": "2019",
+   "medio": "Latin American Journal Of Science Education",
+   "autores": "Guillermo Eduardo Sinning Guerrero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de habilidades en la construccíon, implementación y utilización de prototipos tecnológicos como la fotocompuerta en la enseñanza de la física experimental en los estudiantes de educación media vocacional para el aprendizaje del concepto de la constante de gravedad",
+   "anio": "2018",
+   "medio": "Guayaquil · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Seminario de la Asociación Latinoamericana de Investigación en Educación en Ciencias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Contaminación electromagnética de las antenas de Wi-Fi de la Universidad Popular del Cesar Seccional Aguachica",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de habilidades experimentales en estudiantes de educación media vocacional mediante el uso de prototipos para el aprendizaje del concepto de la constante de gravedad",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de Habilidades Experimentales en Estudiantes de Educación Media Vocacional Mediante el Uso de Prototipos para el Aprendizaje del Concepto de la Constante de Gravedad",
+   "anio": "2016",
+   "medio": "Df · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XII CONFERENCIA INTERAMERICANA DE EDUCACIÓN EN FÍSICA 2016"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LASERA 2015",
+   "anio": "2015",
+   "medio": "Ibagué · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE LA FOTOCOMPUERTA PARA LA MODERNIZACIÓN DEL LABORATORIO DE FÍSICA EN CADA UNA DE LAS EXPERIENCIAS DE MECÁNICA DEL GRADO 10° DE LA INSTITUCIÓN TÉCNICA EDUCATIVA “NUESTRA SEÑORA DEL CARMEN” DE AGUACHICA - CESAR",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

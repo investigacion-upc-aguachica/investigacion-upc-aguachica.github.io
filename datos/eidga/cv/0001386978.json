@@ -1,0 +1,79 @@
+{
+ "nombre": [
+  "Fernando Gonzalez Mora"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialista en Ingenieria de software",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en TIC para el diseño de Estrategias Didácticas en la Educación",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ingeniería de sistemas",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2011"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valoración del buen nombre como activo intangible en microempresas del departamento del Cesar: un enfoque de gestión estratégica",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Fernando Gonzalez Mora",
+   "doi": "10.61799/2216-0388.2024",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "E-learning como herramienta de apoyo para estudiantes y docentes",
+   "anio": "2025",
+   "medio": "FONDO EDITORIAL PLAGGIS",
+   "autores": "Fernando Gonzalez Mora",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Factores determinantes de retención y permanencia de estudiantes en los años 2021- 2022 de Economía en la Universidad Popular del Cesar - Seccional Aguachica - Colombia",
+   "anio": "2025",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Fernando Gonzalez Mora, Edith Patricia Uribe Santamaria, Maritza Hernandez Murcia, Crisanto Caballero Jaimes",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Mejorando La Eficiencia En Procesos Empresariales Implementando Odoo",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Fernando Gonzalez Mora",
+   "doi": "10.61799/2216-0388.1725",
+   "evento": ""
+  }
+ ]
+}
+

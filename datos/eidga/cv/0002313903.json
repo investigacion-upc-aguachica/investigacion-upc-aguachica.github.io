@@ -1,0 +1,147 @@
+{
+ "nombre": [
+  "Carlos Mauricio Pacheco Sarabia"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&user=mNnnA_QAAAAJ&view_op=list_works&gmla=AEk_c1s3NgQERy451bSIvvkpF2dfjJ8Eb3OKJtXpckWa3bOvw0tFIX7Ce2pK1-dkmKibBfc9pXMCTH56Cpdlkd6AM-pDJNC88GUpFfWR",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.linkedin.com/in/ingpacheko",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0009-0002-4860-6960",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN EVALUACION Y GERENCIA DE PROYECTOS",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA INDUSTRIAL",
+   "institucion": "UNIVERSIDAD SANTO TOMÁS, SECCIONAL BUCARAMANGA",
+   "anio": "2013"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+  "director de proyecto ,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2025",
+  "Ponente: La Omnicanalidad Como Estrategia Innovadora En La Gestión Del Community Manager Para El Posicionamiento De Comercios En Aguachica, Colombia¿,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2025",
+  "Ponente: El Efecto Anestésico De La Ia Sobre El Pensamiento Crítico En La Educación Superior En Colombia, 7mo. Coloquio Nacional y 5to. Coloquio Internacional Interuniversitario: ¿Generación de Conocimiento Colectivo¿, Administración y Recursos Humanos,Univ. Veracruzana - Noviembre de 2025",
+  "Ponente: La Gestión Del Community Manager En El Posicionamiento Del Sector Comercio En Aguachica Cesar, Sexto coloquio nacional y cuarto internacional interuniversitario,Universidad Politécnica de Tlaxcala - Diciembre de 2024",
+  "Ponente: Implementación De Un Sistema Erp (Odoo) Para Fomentar Un Desarrollo Innovador En Los Procesos De Facturación, Inventario Y Costos En La Empresa Mr Frap, VII I Coloquio Internacional Interuniversitario De Investigación CACE 2024,UNIVERSIDAD POPULAR DEL CESAR - Mayo de 2025",
+  "Organizador: 3 Encuentro Nacional De Semilleros Y Joven Investigador 2024,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2024",
+  "director de proyecto ,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2025",
+  "publicación artículo de Investigación: Revista Multidisciplinaria Voces de América y el Caribe,Plataforma de Acción, Gestión e Investigación Social S.A.S. - Febrero de 2026",
+  "Organizador: 2 Coloquio Infantil De Investigacion ,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2024",
+  "Organizador: VII Encuentro Internacional De Cace 2024,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2024"
+ ],
+ "productos": [
+  {
+   "tipo": "Otros artículos",
+   "titulo": "a Omnicanalidad Como Estrategia Innovadora En La Gestión Del Community Manager Para El Posicionamiento De Comercios En Aguachica, Colombia",
+   "anio": "2026",
+   "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
+   "autores": "Carlos Mauricio Pacheco Sarabia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación De Un Sistema Erp (Odoo) Para Fomentar Un Desarrollo Innovador En Los Procesos De Facturación, Inventario Y Costos En La Empresa Mr Frap",
+   "anio": "2025",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis De Las Condiciones Laborales De Los Colocadores Independientes De La Empresa Red Empresarial De Servicios S.A (Súper Giros).",
+   "anio": "2025",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementación de un sistema ERP (Odoo) para fomentar un desarrollo innovador en los procesos de facturación, inventario y costos en la empresa Mr Frap",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Coloquio Internacional Interuniversitario de Investigación en Administración “Fomentando la cultura de datos para la gestión de la investigación”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La omnicanalidad como estrategia innovadora del community manager para el posicionamiento de comercios en Aguachica, Colombia",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación “Gestión del cambio y del riesgo en las organizaciones: perspectivas regionales”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El efecto anestésico de la IA sobre el pensamiento crítico en la Educación Superior en Colombia",
+   "anio": "2025",
+   "medio": "Tlaxcala · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "7mo. Coloquio Nacional y 5to. Coloquio Internacional Interuniversitario: “Generación de Conocimiento Colectivo”, Administración y Recursos Humanos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Organizador. 3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\"",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Gestión del comunnity Manager en el posicionamiento del Sector Comercio",
+   "anio": "2024",
+   "medio": "Tlaxcala · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "6to Coloquio Nacional 4to Coloquio internacional Interuniversitario \"generación de conocimiento colectivo\" Admistración y Recursos Humanos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Organizador. II Coloquio Infantil de Investigación “Semillas de Investigación Generadores de Futuro”",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "II Coloquio Infantil de Investigación “Semillas de Investigación Generadores de Futuro”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Organizador. 7 Encuentro Internacional de Investigación de Cace 2024 \"Ciencia de Datos en las Ciencias Administrativas, Contables y Económicas\"",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "7 Encuentro Internacional de Investigación de Cace 2024 \"Ciencia de Datos en las Ciencias Administrativas, Contables y Económicas\""
+  }
+ ]
+}
+

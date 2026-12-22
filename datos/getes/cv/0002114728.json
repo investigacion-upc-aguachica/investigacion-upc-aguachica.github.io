@@ -1,0 +1,122 @@
+{
+ "nombre": [
+  "Jose Javier Cabrera Cabrera"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://www.researchgate.net/profile/Jose-Cabrera-Cabrera?ev=hdr_xprf",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://orcid.org/0009-0000-1821-1453",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Master en Energias renovables",
+   "institucion": "Universidad Internacional de la Rioja de España",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN INGENIERIA AMBIENTAL- AREA SANITARIA",
+   "institucion": "UNIVERSIDAD NACIONAL DE COLOMBIA SEDE MANIZALES",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA QUIMICA",
+   "institucion": "UNIVERSIDAD NACIONAL DE COLOMBIA SEDE MANIZALES",
+   "anio": "2016"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de biofiltración para la reducción de gases y olores ofensivos en el parque tecnológico ambiental Las Bateas, Aguachica, Cesar",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN AMBIENTAL, ECONÓMICA Y SOCIAL EN LA SIMULACIÓN DE LA PRODUCCIÓN DE ÁCIDO SULFÚRICO",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Environmental, Economic and Social Assessment in the Simulation of Sulfuric Acid Production",
+   "anio": "2025",
+   "medio": "Actas Iberoamericanas de Ciencias Sociales",
+   "autores": "Luisa Fernanda Villalobos Perez, Jose Javier Cabrera Cabrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la viabilidad de aprovechamiento de lodos de la PTAP de Aguachica Cesar mediante la recuperación del agente coagulante para su posterior aplicación en agua residual",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficacia de los sistemas de tratamiento de los sistemas de tratamiento de aguas residuales domesticas (STARD) de la empresa Palmas del Cesar S.A.",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRODUCCIÓN DE ETANOL A PARTIR DE LA FERMENTACIÓN DE MIEL B CON Saccharomyces cerevisiae",
+   "anio": "2024",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congreso Internacional Catatumbarí"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA FERMENTACIÓN ALCOHÓLICA MEDIANTE LA LEVADURA Sacharomyces Cerevisiae",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingenierías, I Jornada de Investigación: Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Estrategias sostenibles implementadas en Colombia para la adaptación al cambio climático desde el sector agrícola",
+   "anio": "2024",
+   "medio": "GESTION DEL CONOCIMIENTO PERSPECTIVA MULTIDISCIPLINARIA",
+   "autores": "Jose Javier Cabrera Cabrera",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

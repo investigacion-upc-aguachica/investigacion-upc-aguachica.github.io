@@ -1,0 +1,190 @@
+{
+ "nombre": [
+  "Daneisy Ibarra Carvajalino"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0002-5820-7421",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN PEDAGOGÍA AMBIENTAL PARA EL DESARROLLO SOSTENIBLE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN DERECHO DEL MEDIO AMBIENTE",
+   "institucion": "UNIVERSIDAD EXTERNADO DE COLOMBIA",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2006"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FORTALECIMIENTO DE LA CULTURA AMBIENTAL A TRAVÈS DE LA LUDICA EN COMUNIDADES Y SECTORES PRODUCTIVOS DE AGUACHICA Y GAMARRA CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVEESTIGACIÒN EN INGEENIERIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL BOSQUE EL ÁGÜIL: ENTRE LA HUELLA HUMANA Y LA RESILIENCIA DE LA NATURALEZA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÒN EN INGENIERIAS - I JORNADA DE INVESTIGACIÒN: INGENIERIA AGROPECURAIA \"Tecnologias emergentes, Energias limpias y entornos sostenibles\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“EL RETO DE LA EDUCACIÓN AMBIENTAL EN COMUNIDADES DE LOS MUNICIPIOS DE AGUACHICA Y GAMARRA (CESAR)- COLOMBIA”",
+   "anio": "2024",
+   "medio": "Panamá · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL DE EDUCACIÓN - \"Educación y Escuela en la Era Digital: Tensiones, Desafíos y Perspectivas para los Sujetos Educativos."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA GESTIÓN DEL RIESGO DE DESASTRES EN INSTITUCIONES EDUCATIVAS, LA VULNERABILIDAD ESCOLAR EN COLOMBIA",
+   "anio": "2023",
+   "medio": "Aguachica · Compilador de memorias , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SEGUIMIENTO AL PROGRAMA DE RIESGO QUÍMICO, BIOLÓGICO Y AMBIENTAL DE LA EMPRESA ASEO URBANO S.A.S Y PARQUE TECNOLÓGICO AMBIENTAL, LAS BATEAS DEL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EJECUCIÓN DEL PLAN DE GESTIÓN AMBIENTAL PARA EL PROYECTO “FORTALECIMIENTO DE LA CADENA DE GANADERÍA MEDIANTE LA IMPLEMENTACIÓN DE SISTEMAS SILVOPASTORILES Y CERCADO ELÉCTRICO ALIMENTADO POR PANELES SOLARES EN EL MUNICIPIO DE MORALES, BOLIVAR”",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DEL PLAN DE GESTIÓN INTEGRAL DE LOS RESIDUOS GENERADOS EN LA ATENCIÓN EN SALUD Y OTRAS ACTIVIDADES (PGIRASA) DEL HOSPITAL LOCAL DE AGUACHICA E.S.E.",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "\"LA GESTIÓN DE RIESGO DE DESASTRES A TRAVÉS DE PLANES ESCOLARES DE GESTIÓN DE RIESGO (PEGR), EN INSTITUCIONES EDUCATIVAS PÚBLICAS DEL MUNICIPIO EL BANCO, MAGDALENA-COLOMBIA\".",
+   "anio": "2022",
+   "medio": "Sevilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL SOBRE INNOVACIÓN PEDAGÓGICA Y PRAXIS EDUCATIVA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "GESTIÓN AMBIENTAL EN PROYECTOS AGROPECUARIOS: EL RETO DE TRABAJAR CON COMUNIDADES RURALES",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "No tenemos Planeta \"B\"",
+   "anio": "2022",
+   "medio": "La Academia Upc",
+   "autores": "Daneisy Ibarra Carvajalino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROPUESTA VIDEO -DOCUMENTAL \"TODOS SOMOS BOSQUE EL AGÛIL\"",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IDENTIFICACIÓN DE ESCENARIOS DE RIESGOS EN AGUACHICA CESAR, A PARTIR DE LA IMPLEMENTACIÓN DE SIG,",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS- UNIVERSIDAD POPULAR DEL CESAR, SECCIONAL AGUACHICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PERCEPCION DE LA INCORPORACIÓN DE LA GESTION DEL RIESGO EN LOS PEI DE (9) NUEVE INSTITUCIONES EDUCATIVAS PUBLICAS DE AGUACHICA.",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II encuentro internacional en Ingenierías"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "PLAN ESTRATEGICO DE EDUCACIÒN RURAL PARA EL DEPARTAMENTO DEL CESAR",
+   "anio": "2019",
+   "medio": "UNIVERSIDAD POPULAR DELCESAR",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIAGNÓSTICO DE LOS PLANES ESCOLARES PARA LA GESTIÓN DEL RIESGO EN INSTITUCIONES EDUCATIVAS - CASCO URBANO AGUACHICA",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "¡Colombia un país en vía de desarrollo!...¿y los residuos?",
+   "anio": "2018",
+   "medio": "Nexo Universitario",
+   "autores": "Daneisy Ibarra Carvajalino",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

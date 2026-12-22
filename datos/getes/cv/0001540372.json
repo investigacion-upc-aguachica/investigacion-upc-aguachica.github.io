@@ -1,0 +1,113 @@
+{
+ "nombre": [
+  "Luis Carlos Rodriguez Barbosa"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?view_op=list_works&hl=es&user=8yiJal4AAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://orcid.org/0000-0001-5595-7668",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN PEDAGOGÍA AMBIENTAL PARA EL DESARROLLO SOSTENIBLE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Pedagogia ambienl",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Bacteriologia",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": ""
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "Estrategias didacticas para el fortalecimiento de practicas sanitarias ambientales en comunidades Aguachica-Cesar-Colombia",
+   "anio": "2026",
+   "medio": "Coleccion Academica y Ciencia",
+   "autores": "Luis Carlos Rodriguez Barbosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICIENCIA ANTIMICROBIANA DEL ACEITE ESENCIAL DE Citrus sinensis EN Escherichia coli AISLADA DE FUENTE HIDRICA DEL BOSQUE DEL AGUIL, AGUACHICA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Analisis Microbiologico del agua en instituciones educativas de Aguachica",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Luis Carlos Rodriguez Barbosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Calidad del agua para el cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología biofloc",
+   "anio": "2022",
+   "medio": "CIENCIAS MULTIDISCIPLINARIAS",
+   "autores": "Luis Carlos Rodriguez Barbosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Administración y gestión de proyect",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Luis Carlos Rodriguez Barbosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Herramientas de aprendizaje significativo",
+   "anio": "2011",
+   "medio": "",
+   "autores": "Luis Carlos Rodriguez Barbosa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Publisher",
+   "anio": "2011",
+   "medio": "",
+   "autores": "Luis Carlos Rodriguez Barbosa",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

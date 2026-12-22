@@ -1,0 +1,55 @@
+{
+ "nombre": [
+  "José Alfonso Flórez Mercado"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://www.linkedin.com/in/jos%C3%A9-alfonso-fl%C3%B3rez-mercado-0b3180114/",
+   "red": "LinkedIn"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE PETROLEOS",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Economía",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2023"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Contrastación empírica y teórica del coeficiente de Gini y curva de Lorenz a partir de comunidades asentadas en barrios de invasión",
+   "anio": "2024",
+   "medio": "Revista CEA",
+   "autores": "Luis Hernando Restrepo Sierra, Jose Alfonso Florez Mercado, Genjis Alberto Ossa Gonzalez",
+   "doi": "10.22430/24223182.2721",
+   "evento": ""
+  }
+ ]
+}
+

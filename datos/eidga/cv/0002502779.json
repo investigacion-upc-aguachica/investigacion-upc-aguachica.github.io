@@ -1,0 +1,73 @@
+{
+ "nombre": [
+  "Carlos Andrés Sánchez Arias"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0004-0681-5611",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN GERENCIA DE LA SEGURIDAD Y SALUD EN EL TRABAJO",
+   "institucion": "UNIVERSIDAD ECCI",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GESTION PUBLICA",
+   "institucion": "Escuela Superior De Administración Pública",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "INSTITUCIÓN UNIVERSITARIA POLITÉCNICO GRANCOLOMBIANO",
+   "anio": "2016"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de herramientas de control administrativo aplicadas en proyectos de obras civiles en el sur del Departamento del Cesar.",
+   "anio": "2026",
+   "medio": "Tlaxcala · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Sexto congreso internacional interuniversitario generación de conocimiento colectivo administrativo y capital humano"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicación de herramientas y técnicas de control administrativo en proyectos de obras civiles",
+   "anio": "2026",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro internacional de investigación en administración y organizaciones"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Influencia del talento humano en la gestión de registros en entidades públicas de Aguachica, Colombia",
+   "anio": "2026",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Carlos Andres Sanchez Arias",
+   "doi": "10.24857/rgsa.v20n7-006",
+   "evento": ""
+  }
+ ]
+}
+

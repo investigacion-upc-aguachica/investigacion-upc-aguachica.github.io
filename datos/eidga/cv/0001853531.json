@@ -1,0 +1,64 @@
+{
+ "nombre": [
+  "Lenyn Antonio Criado Montagut"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0002-3469-2124",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "División de Ingenierías y Arquitectura",
+   "institucion": "UNIVERSIDAD SANTO TOMÁS, SECCIONAL BUCARAMANGA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "administración y gerencia",
+   "institucion": "UNIVERSIDAD PONTIFICIA BOLIVARIANA SECCIONAL BUCARAMANGA",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ciencias agrarias y del ambiente",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2019"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto del uso de lixiviado a base de cáscara de plátano (Musa paradisiaca L.) en el crecimiento de la Crotalaria (Crotalaria juncea L.) para restauración de suelos en la Universidad Popular del Cesar.",
+   "anio": "2026",
+   "medio": "Medellín · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONES DE INVESTIGAÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE CICLO DE VIDA PARA LA SELECCIÓN DE MATERIALES DE ENVASE EN LA INDUSTRIA ALIMENTARIA",
+   "anio": "2026",
+   "medio": "Paris · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IX CONGRESO INTERNACIONA \"Tendencia de la Investigación Universitaria. Una visión desde Latinoamérica\""
+  }
+ ]
+}
+

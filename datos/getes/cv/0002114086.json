@@ -1,0 +1,91 @@
+{
+ "nombre": [
+  "Luz Neira Gomez Chogo"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN",
+   "institucion": "CORPORACIÓN UNIVERSITARIA MINUTO DE DIOS - UNIMINUTO",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN TIC PARA EL DISEÑO DE ESTRATEGIAS DIDÁCTICAS EN EDUCACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "COMUNICACION SOCIAL",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "EDUCACIÒN",
+   "institucion": "POLITECNICO SUPERIOR DE COLOMBIA",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Ingenieria ambiental y sanitaria",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2023"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Encuentro Internacional de Investigación en Ingenierías",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII Simposio y VIII Seminario Internacional de Educación Ambiental y Desarrollo Sustentable",
+   "anio": "2025",
+   "medio": "Texcoco · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ÀNALISIS DE LA DEPENDENCIA Y EL MAL USO DE LA TECNOLOGIA, EN LOS ESTUDIANTES DE GRADO QUINTO A DE LA INSTITUCIÒN EDUCATIVA GUILLERMO LEON VALENCIA DE AGUACHICA - CESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ENCUENTRO INTERNACIONAL DE INVESTIGACIÒN EN INGENIERIAS"
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Universidad popular del cesar seccional Aguachica realizó inducción a docentes para el semestre 2021-2",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Luz Neira Gomez Chogo",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

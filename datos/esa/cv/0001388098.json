@@ -1,0 +1,547 @@
+{
+ "nombre": [
+  "Jorge Luis Rangel Acosta"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=W0oYeNcAAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Jorge-Rangel-Acosta",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=57190441176",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-1837-8696",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN CIENCIAS NATURALES",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2026"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Biología",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "BIOLOGIA",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "INSTITUCIÓN EDUCATIVA MANUEL FRANCISCO OBREGÓAN",
+   "anio": "2004"
+  },
+  {
+   "nivel": "Primaria",
+   "titulo": "",
+   "institucion": "INSTITUCIÓN EDUCATIVA MANUEL FRANCISCO OBREGÓAN",
+   "anio": "1998"
+  }
+ ],
+ "lineas": [
+  "Entomología",
+  "Ecología Urbana",
+  "Ecología"
+ ],
+ "reconocimientos": [
+  "Joven Investigador Colciencias-Uniatlantico 2013,UNIVERSIDAD DEL ATLÁNTICO - Enero de 2013",
+  "Joven Investigador e Innovador Colciencias-Uniatlántico 2014.,UNIVERSIDAD DEL ATLÁNTICO - Abril de 2014",
+  "Rendimiento académico II semestre de maestría en biología. Primer periodo 2014 (Exoneración de los costó de matrícula financiera).,UNIVERSIDAD DEL ATLÁNTICO - Febrero de 2014",
+  "Rendimiento académico IV semestre de maestría en biología. Primer periodo 2015 (Exoneración de los costó de matrícula financiera).,UNIVERSIDAD DEL ATLÁNTICO - Enero de 2015",
+  "Estudiante becado para estudios de maestrías en biología nacional en la Universidad del Atlántico,UNIVERSIDAD DEL ATLÁNTICO - Junio de 2014",
+  "Rendimiento académico semestre VIII segundo periodo 2009 (exoneración matricula financiera),UNIVERSIDAD DEL ATLÁNTICO - Agosto de 2009",
+  "Rendimiento académico semestre IX primer periodo 2010 (exoneración matricula financiera),UNIVERSIDAD DEL ATLÁNTICO - Marzo de 2010",
+  "Rendimiento académico semestre X segundo periodo 2010 (exoneración matricula financiera),UNIVERSIDAD DEL ATLÁNTICO - Septiembre de 2010"
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Contribucion de un bosque urbano y dos parques para la conservación de mariposas diurnas en Aguachica-Cesar, Colombia",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la calidad del agua en cuerpos hídricos del bosque El Agüil, Aguachica-Cesar",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Permanent or Transitory Crops? The Dilemma for Biodiversity Conservation: A Case Study with Dung Beetles (Scarabaeidae: Scarabaeinae) in the Colombian Caribbean",
+   "anio": "2025",
+   "medio": "DIVERSITY BASEL",
+   "autores": "Jorge Luis Rangel Acosta, Neis Jose Martinez Hernandez, Alfonso Siado Garcia, Carlos Andres Daza Guerra",
+   "doi": "10.3390/d17080574",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Incidencia de la temporalidad y el tipo de hábitat sobre el cambio de las comunidades de escarabajos coprófagos (Scarabaeidae: Scarabaeinae) en un paisaje en San Jacinto, Bolívar.",
+   "anio": "2024",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "51 CONGRESO SOCOLEN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS PRELIMINAR DEL APORTE DE LOS ESCARABAJOS COPRÓFAGOS A LA REMOCIÓN DE ESTIÉRCOL Y LOS CAMBIOS FISICOQUÍMICOS DEL SUELO",
+   "anio": "2024",
+   "medio": "Aguachica · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII encuentro internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Sampling coverage of a bioindicator group in Colombia: The case of dung beetles (Coleoptera: Scarabaeidae). How good is our knowledge, and how much has been published?",
+   "anio": "2024",
+   "medio": "Hacia un entorno más sano: Resultados de investigación para una gestión ambiental territorial",
+   "autores": "Jorge Ari Noriega Alvarado, Neis Jose Martinez Hernandez, Sandy Garcia Atencia, Jorge Luis Rangel Acosta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIVERSIDAD DE ESCARABAJOS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) Y FUNCIONES ECOSISTÉMICAS EN UN FRAGMENTO DE BOSQUE URBANO Y POTREROS ADYACENTES EN AGUACHICA-CESAR, COLOMBIA",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LA FACTIBILIDAD DE UN PROCESO DE REFORESTACIÓN PARA LA PROTECCIÓN DE LOS BOSQUES RIPARIOS ASOCIADOS A LA BOCATOMA DEL ACUEDUCTO DE CURUMANÍ EN LA MICROCUENCA DEL RIO SAN PEDRO, CESAR.",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Contribución de los parques urbanos a la conservación de la diversidad de grupos de importancia ambiental como las hormigas (Hymenoptera Formicidae) en Aguachica-Cesar",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "¿Cultivos permanentes o transitorios? el dilema para la conservación de la biodiversidad. Un caso de estudio con escarabajos coprófagos en el Caribe",
+   "anio": "2023",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro internacional de investigación en ingenierías y tecnología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "¿Cultivos permanentes o transitorios? El dilema para la conservación de la biodiversidad. Un caso de estudio con escarabajos coprófagos en el Caribe",
+   "anio": "2023",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Simposio Colombiano de Coleopterología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Congreso Colombiano de Zoología- 2023",
+   "anio": "2023",
+   "medio": "Montería · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIVERSIDAD DE HORMIGAS (HYMENOPTERA: FORMICIDAE) DEL FRAGMENTO DE BOSQUE SECO TROPICAL EL AGUIL, AGUACHICA-CESAR, COLOMBIA",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Rehabilitación de suelos degradados por tránsito de maquinaria pesada dentro de las instalaciones de la planta de agua potable EMSOPEL E.S.P Pelaya-Cesar",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Respuesta de los ensamblajes de escarabajos coprófagos (Scarabaeinae) en un paisaje fragmentado en los Montes de María: relación entre diversidad funcional y remoción de estiércol",
+   "anio": "2022",
+   "medio": "Maestría En Biología · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "V Encuentro internacional de investigación en ingeniería y tecnología",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Jorge Luis Rangel Acosta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Encuentro internacional de investigación en ingenierías y tecnología",
+   "anio": "2022",
+   "medio": "Aguachica · Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "¿Cultivos permanentes o transitorios? El dilema para la conservación de la biodiversidad. Un caso de estudio en el Caribe colombiano con escarabajos coprófagos (Scarabaeidae: Scarabaeinae)¿",
+   "anio": "2022",
+   "medio": "Barranquilla · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "X Simposio biodiversidad Caribe"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "¡El tamaño sí importa! Incidencia del tamaño del cebo en la captura de escarabajos coprófagos en el bosque seco tropical",
+   "anio": "2022",
+   "medio": "REVISTA DE BIOLOGIA TROPICAL",
+   "autores": "Neis Jose Martinez Hernandez, Jorge Luis Rangel Acosta, Hernando Javier Beltran Diaz, Carlos Andres Daza Guerra",
+   "doi": "10.15517/rbt.v70i0.46712",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Respuesta de dos grupos de Scarabaeoidea a los cambios de uso de suelo en el neotrópico: una revisión bibliográfica y un caso de estudio en el Caribe Colombiano",
+   "anio": "2021",
+   "medio": "Biología · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diversidad de escarabajos coprófagos (Scarabaeidae: Scarabaeinae) y remoción de excremento de mamíferos nativos e introducidos en un paisaje de bosques seco tropical en los Montes de María, Caribe Colombiano",
+   "anio": "2021",
+   "medio": "Investigación, desarrollo e Innovación · 2021–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estratificación vertical de hormigas (Hymenoptera: Formicidae) en fragmentos de bosque seco tropical en el departamento del Atlántico, Colombia",
+   "anio": "2020",
+   "medio": "Río de Janeiro · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Simposio Iberoamericano de Mirmecología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Variación espacio-temporal de las hormigas (Hymenoptera: Formicidae) en fragmentos de bosque seco tropical en el departamento del Atlántico, Colombia.",
+   "anio": "2020",
+   "medio": "Gerona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Internacional de Mirmecología. TAXOMARA 2020 – Virtual"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Respuesta de los escarabajos coprófagos (Scarabaeidae: Scarabaeinae) a la modificación del hábitat causada por un incendio forestal en la Reserva Bijibana, Atlántico-Colombia",
+   "anio": "2020",
+   "medio": "REVISTA MEXICANA DE BIODIVERSIDAD",
+   "autores": "Jorge Luis Rangel Acosta, Neis Jose Martinez Hernandez",
+   "doi": "10.22201/ib.20078706e.2020.91.2879",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Hormigas en fragmentos de Bosque Seco Tropical en el departamento de Atlántico: Análisis de la variación espacio-temporal y la estratificación vertical.",
+   "anio": "2019",
+   "medio": "Maestría En Biología · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estratificación vertical de arañas tejedoras (Araneae) en fragmentos de bosque seco tropical del Caribe colombiano",
+   "anio": "2019",
+   "medio": "REVISTA DE BIOLOGIA TROPICAL",
+   "autores": "Luis Guillermo Quijano Cuervo, Jorge Luis Rangel Acosta, Neis Jose Martinez Hernandez",
+   "doi": "10.15517/RBT.V67I1.33168",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFECTOS DE LA MODIFICACIÓN DEL HÁBITAT CAUSADA POR UN INCENDIO FORESTAL SOBRE EL ENSAMBLAJE DE ESCARABAJOS COPRÓFAGOS (COLEOPTERA: SCARABAEINAE) EN LA RESERVA NATURAL BANCO EL TOTUMO BIJIBANA, REPELÓN, ATLÁNTICO, COLOMBIA",
+   "anio": "2018",
+   "medio": "Biología · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diversidad de escarabajos coprófagos (Scarabaeidae: Scarabaeinae) asociadas a diferentes tipos de cobertura del suelo (fragmento de bosque, aguacate, cacao y palmas) en San Jacinto-Bolívar",
+   "anio": "2018",
+   "medio": "Biología · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Variación temporal y vertical de los escarabajos coprófagos (Scarabaeidae: Scarabaeinae) en dos fragmentos de bosque seco tropical en el departamento del Atlántico-Colombia",
+   "anio": "2018",
+   "medio": "BOLETIN CIENTIFICO DEL CENTRO DE MUSEOS",
+   "autores": "Jorge Luis Rangel Acosta, Jorge Andres Solano Torres, Neis Jose Martinez Hernandez",
+   "doi": "10.17151/bccm.2018.22.1.15",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comparación de los ensamblajes de escarabajos copronecrófagos (Scarabaeidae: Scarabaeinae) entre fragmentos de bosque seco tropical y la matriz adyacente en el departamento del Atlántico-Colombia",
+   "anio": "2017",
+   "medio": "REVISTA MEXICANA DE BIODIVERSIDAD",
+   "autores": "Jorge Luis Rangel Acosta, Neis Jose Martinez Hernandez",
+   "doi": "10.1016/j.rmb.2017.03.012",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Efecto del tamaño de la ronda hidráulica sobre las comunidades de escarabajos coprófagos (Scarabaeidae: Scarabaeinae) en la cuenca media y baja del rio Cesar, Colombia.",
+   "anio": "2016",
+   "medio": "ENTOMOTROPICA",
+   "autores": "Jorge Luis Rangel Acosta, Neis Jose Martinez Hernandez, Bleydis Paola Gutierrez Rapalino, Luis Carlos Gutierrez Moreno, Rafael Antonio Borja Acuna",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Escarabajos copro-necrófagos (Scarabaeidae: Scarabaeinae) en diferentes usos del suelo en la reserva campesina La Montaña (RCM) en el departamento del Atlántico, Colombia.",
+   "anio": "2016",
+   "medio": "BOLETIN CIENTIFICO DEL CENTRO DE MUSEOS",
+   "autores": "Jorge Luis Rangel Acosta",
+   "doi": "10.17151/bccm.2016.20.1.7",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Variación temporal y vertical de escarabajos coprófagos (Scarabaeidae: Scarabaeinae) en fragmentos de bosque seco tropical en el departamento del Atlántico, Colombia",
+   "anio": "2014",
+   "medio": "Biologia",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTRATIFICACIÓN VERTICAL DE INSECTOS (SCARABAEINAE, FORMICIDAE Y NYMPHALIDAE) EN FRAGMENTOS DE BOSQUE SECO TROPICAL EN EL DEPARTAMENTO DEL ATLÁNTICO, COLOMBIA.",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFECTO DE LA MATRIZ DEL PAISAJE EN LA DISTRIBUCIÓN Y ABUNDANCIA DE ESCARABAJOS COPRO-NECRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN FRAGMENTOS DE BOSQUE SECO EN EL DEPARTAMENTO DEL ATLÁNTICO, COLOMBIA.",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "COLEÓPTEROS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) ASOCIADOS A EXCREMENTOS DE MAMÍFEROS EN LA RESERVA NATURAL LURIZA (RNL), DEPARTAMENTO DEL ATLÁNTICO, COLOMBIA",
+   "anio": "2012",
+   "medio": "Boletin De La S.E.A.",
+   "autores": "Jorge Luis Rangel Acosta, Orlando Ricardo Blanco Rodriguez, Bleydis Paola Gutierrez Rapalino, Neis Jose Martinez Hernandez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Simposio de Biodiversidad en el caribe colombiano: Estado actual y perspectivas sobre la biodiversidad vegetal.",
+   "anio": "2011",
+   "medio": "Puerto Colombia · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII Encuentro Departamental de Semilleros de Investigación",
+   "anio": "2011",
+   "medio": "Barranquilla · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PREFERENCIA DE CEBO DE LOS COLEOPTEROS COPROFAGOS (SCARABAEIDAE: SCARABAEINAE) EN UN REMANENTE DE BOSQUE SECO TROPICAL (Bs-T) EN LA RESERVA NATURAL LURIZA (RNL), ATLÁNTICO, COLOMBIA.",
+   "anio": "2011",
+   "medio": "Valencia · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "XXII CONGRESO VENEZOLANO DE ENTOMOLOGÍA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ENSAMBLAJE DE COLEÓPTEROS COPRO-NECRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN EL AGROPAISAJE DE TIERRA ARENA, DEPARTAMENTO DEL ATLÁNTICO, COLOMBIA",
+   "anio": "2011",
+   "medio": "Valencia · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "XXII CONGRESO VENEZOLANO DE ENTOMOLOGÍA"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Escarabajos coprófagos (Coleoptera: Scarabaeidae: Scarabaeinae) en un fragmento de bosque seco tropical en Tierra Arena, Atlántico, Colombia.",
+   "anio": "2011",
+   "medio": "8 Explorando El Caribe: Una Visión Desde Las Ciencias Básicas, Farmacia E Ingeniería",
+   "autores": "Neis Jose Martinez Hernandez, Luis Carlos Gutierrez Moreno, Lidis Maria Canas Mercado, Jorge Luis Rangel Acosta, Jeison Manuel Barraza Mendez, Jenilee Montes Fontalvo, Orlando Ricardo Blanco Rodriguez, Jesus David Mendoza Polo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Encuentro sobre la investigación y conservación de la Biodiversidad en el Departamento del Atlántico y la región caribe",
+   "anio": "2010",
+   "medio": "Puerto Colombia · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "COLEÓPTEROS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN UN FRAGMENTO DE BOSQUE SECO TROPICAL EN EL DEPARTAMENTO DEL ATLÁNTICO, COLOMBIA",
+   "anio": "2010",
+   "medio": "Boletin Del Museo De Entomologia De La Universidad Del Valle",
+   "autores": "Neis Jose Martinez Hernandez, Lidis Maria Canas Mercado, Jorge Luis Rangel Acosta, Jeison Manuel Barraza Mendez, Jenilee Montes Fontalvo, Orlando Ricardo Blanco Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "COLEÓPTEROS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN LA RESERVA NATURAL LAS DELICIAS (RND), SIERA NEVADA DE SANTA MARTA (SNSM), COLO MBIA",
+   "anio": "2010",
+   "medio": "BOLETIN CIENTIFICO DEL CENTRO DE MUSEOS",
+   "autores": "Neis Jose Martinez Hernandez, Lidis Maria Canas Mercado, Jorge Luis Rangel Acosta, Orlando Ricardo Blanco Rodriguez, Jesus David Mendoza Polo, Sandra Marcela Cohen Ballesteros",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ENSAMBLAJE DE COLEÓPTEROS COPRÓFAGOS (COLEOPTERA: SCARABAEIDAE) EN LA RESERVA NATURAL LAS DELICIAS, SANTA MARTA, COLOMBIA",
+   "anio": "2009",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXXVI Congreso Sociedad Colombiana de Entomología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "NOTAS SOBRE LOS ESCARABAJOS COPRÓFAGOS (COLEOPTERA: SCARABAEIDAE) EN FRAGMENTOS DE BOSQUES SECOS EN EL DEPARTAMENTO DEL ATLÁNTICO,COLOMBIA",
+   "anio": "2009",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXXVI Congreso Sociedad Colombiana de Entomología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PREFERENCIA DE CEBO DE LOS COLEÓPTEROS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN UN REMANENTE DE BOSQUE SECO TROPICAL EN LA RESERVA LURIZA, ATLÁNTICO, COLOMBIA.",
+   "anio": "2009",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXXVI Congreso Sociedad Colombiana de Entomología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ENSAMBLAJE DE COLEÓPTEROS COPRÓFAGOS (COLEOPTERA: SCARABAEIDAE) EN LA RESERVA ECOLOGICA TIERRA ARENA, ATLÁNTICO, COLOMBIA.",
+   "anio": "2009",
+   "medio": "Medellín · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "XXXVI Congreso Sociedad Colombiana de Entomología SOCOLEN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Encuentro Departamental de Semilleros de Investigación",
+   "anio": "2009",
+   "medio": "Puerto Colombia · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ENSAMBLAJE DE COLEÓPTEROS COPRO-NECRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN EL AGROPAISAJE DE TIERRA ARENA, DEPARTAMENTO DEL ATLÁNTICO, COLOMBIA",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009–2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PREFERENCIA DE CEBO DE LOS COLEOPTEROS COPROFAGOS (SCARABAEIDAE: SCARABAEINAE) EN UN REMANENTE DE BOSQUE SECO TROPICAL (Bs-T) EN LA RESERVA NATURAL LURIZA (RNL), ATLÁNTICO, COLOMBIA.",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "COLEÓPTEROS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN LA RESERVA NATURAL LAS DELICIAS, SANTA MARTA, COLOMBIA",
+   "anio": "2008",
+   "medio": "Santa Marta · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE ECOSISTEMAS SECOS"
+  }
+ ]
+}
+

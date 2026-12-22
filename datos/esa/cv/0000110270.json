@@ -1,0 +1,112 @@
+{
+ "nombre": [
+  "Jose Luis Ramos Angarita"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN PEDAGOGÍA AMBIENTAL PARA EL DESARROLLO SOSTENIBLE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "BIOLOGIA",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Institucion educativa tecnica guillermo león valencia",
+   "anio": "2005"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Crisis ambiental y sanitaria en el Parque Potosí y el Caño el Cristo, una problemática de salud Pública.",
+   "anio": "2026",
+   "medio": "Libro de Ingeniería y CACE",
+   "autores": "Jose Luis Ramos Angarita",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CRISIS AMBIENTAL Y SANITARIA EN EL PARQUE POTOSÍ Y EL CAÑO EL CRISTO, UNA PROBLEMÁTICA DE SALUD PÚBLICA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO DEL DETERIORO VIAL EN LA SALUD DE LOS HABITANTES DE LA CARRERA 12 VIA TERMINAL DE TRANSPORTE AGUACHICA CESAR",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INTERNACIONAL “TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMÉRICA”"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Impacto Del Deterioro Vial En La Salud De Los Habitantes De La Carrera 12 Via Terminal De Transporte Aguachica Cesar",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Jose Luis Ramos Angarita",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FASE II IDENTIFICACIÓN DE ESPECIES FORESTALES CON ALTO POTENCIAL DE RECUPERACIÓN HÍDRICA EN LA CUENCA BUTURAMA DE AGUACHICA, CESAR",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SELECCIÓN DE ESPECIES FORESTALES NATIVAS CON ALTO POTENCIAL DE RECUPERACIÓN HÍDRICA EN LA CUENCA BUTURAMA DE AGUACHICA, CESAR",
+   "anio": "2019",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO SEMILLEROS & JÓVENES INVESTIGADORES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CREACIÓN DEL BANCO DE SEMILLAS NATIVAS DE BOSQUE SECO Y HUMEDO TROPICAL COMO ALTERNATIVA DE REFORESTACIÓN DE CUENCAS HÍDRICAS",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INEGENIERÍAS"
+  }
+ ]
+}
+

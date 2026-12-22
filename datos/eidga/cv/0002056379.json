@@ -1,0 +1,70 @@
+{
+ "nombre": [
+  "Erika Andrea Cerinza Vila"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "EDUCACIÓN",
+   "institucion": "UNIVERSIDAD COOPERATIVA DE COLOMBIA - CAMPUS BOGOTÁ",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "EDUCACIÓN",
+   "institucion": "UNIVERSIDAD COOPERATIVA DE COLOMBIA - CAMPUS BOGOTÁ",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "LICENCIATURA EN ESPAÑOL-INGLÉS",
+   "institucion": "UNIVERSIDAD PEDAGÓGICA NACIONAL",
+   "anio": "2016"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROTOTIPO DE INCUBADORA AUTOMATIZADA PARA OPTIMIZAR LA ECLOSIÓN Y REDUCIR RIESGOS EN HUEVOS DE BABILLA (Crocodilus)",
+   "anio": "2025",
+   "medio": "Cantón de San Carlos · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Congreso Internacional de Ingeniería Agroindustrial y VI Foro Centroamericano de Agroindustria"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Prototipo de incubadora automatizada para optimizar la eclosión y reducir riesgos en huevos de babilla",
+   "anio": "2025",
+   "medio": "XI Congreso Internacional de Ingeniería Agroindustrial",
+   "autores": "Erika Andrea Cerinza Vila",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Biosólidos: Del desafío a la oportunidad en la Agricultura",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "La convergencia entre la microbilogía y la agroindustria"
+  }
+ ]
+}
+

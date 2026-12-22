@@ -1,0 +1,255 @@
+{
+ "nombre": [
+  "Luisa Fernanda Villalobos Perez"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=jwaoNDsAAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Luisa-Villalobos?ev=hdr_xprf",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://orcid.org/0009-0008-0499-2808",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Magister en finanzas",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingenieria de minas",
+   "institucion": "Fundación Universitaria del Área Andina. Sede Valledupar",
+   "anio": "2019"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“Optimización del proceso de cargue de explosivo en la malla de perforación bajo parámetros técnicos, operativos y seguros que garanticen la eficaz fragmentación del material estéril para su extracción en el proyecto minero Mina El Toro”.",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Simposio Internacional de Sostenibilidad Global: Evidencias, Retos y Perspectivas en ESG."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“Evaluación de la viabilidad para la implementación de una planta de beneficio bovino en Aguachica, Cesar: un enfoque de plan de negocios.”",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación: “La sostenibilidad como modelo convergente de las dimensiones social, económica y ambiental”."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DESAFÍOS ADMINISTRATIVOS Y FINANCIEROS QUE AFECTAN LA CADENA PRODUCTIVA DE CACAO EN PAILITAS, CESAR,",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional De Invetsigación CACE \"Gestión del Cambio y del riesgo en las organizaciones perspectivas regionales\"s"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTIMACIÓN DE COSTOS PARA UNA INTERVENCIÓN AMBIENTAL EN LA PLAZA DE MERCADO DE AGUACHICA: DE LA CONTAMINACIÓN A LA ACCIÓN.",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Encuentro Nacional de Semilleros y Joven Investigador “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación Ambiental, Económica y Social en la Simulación de la Producción de Ácido Sulfúrico.",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías. I Jornada de Investigación de Ingeniería Agropecuaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Alternativa Nutricional en la Alimentación Porcina Mediante un Subproducto Lácteo",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Coloquio Internacional de Investigación de Pregrado y Posgrado Facultad de Ciencias Agrarias y del Ambiente"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Intervención Ambiental en el Centro de Abastos de Aguachica: Un Caso de estudio",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Coloquio Internacional de Investigación de Pregrado y Posgrado Facultad de Ciencias Agrarias y del Ambiente"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIABILIDAD TÉCNICO-ECONÓMICA PARA LA FABRICACIÓN DE BLOQUES DE CONSTRUCCIÓN A BASE DE CASCARILLA DE ARROZ (Oryza sativa)",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional \"Tendencias en la investigación Universitaria, una visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Almidón de Yuca como Materia Prima Para Un Balanceado Porcicola",
+   "anio": "2025",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Coloquio Internacional de Investigación de Pregrado y Posgrado Facultad de Ciencias Agrarias y del Ambiente"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Viabilidad técnico-económica para la fabricación de bloques de construcción a base de cascarilla de arroz.",
+   "anio": "2025",
+   "medio": "Mundo Fesc",
+   "autores": "Luisa Fernanda Villalobos Perez, Brandon Abdul Barrero Holguin, Laura Talia Picon Gonzalez, Lisbeth Katerine Escalante Rincon",
+   "doi": "10.61799/2216-0388.2002",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Environmental, Economic and Social Assessment in the Simulation of Sulfuric Acid Production",
+   "anio": "2025",
+   "medio": "Actas Iberoamericanas de Ciencias Sociales",
+   "autores": "Jose Javier Cabrera Cabrera, Luisa Fernanda Villalobos Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE FACTORES DETERMINANTES EN LA PERMANENCIA Y CRECIMIENTO DE LOS NEGOCIOS DE REPOSTERÍA FORMALIZADOS EN AGUACHICA, CESAR, ENTRE 2018 Y 2024",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Producción de etanol a partir de la fermentación de miel B con Saccharomyces cerevisiae.",
+   "anio": "2024",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL CATATUMBARI"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transición energética en Colombia, el impacto de las energías renovables y el compromiso de Ecopetrol hacia un futuro sostenible",
+   "anio": "2024",
+   "medio": "Campeche · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "2do CONGRESO NACIONAL E INTERNACIONAL DE REDES DE INVESTIGACIÓN MILTIDISCIPLINAR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TRANSFORMACIÓN ECONÓMICA Y AMBIENTAL A TRAVÉS DE FINANZAS SOSTENIBLES: BENEFICIOS CLAVES Y DESAFÍOS ESTRATÉGICOS",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "COSTOS Y GASTOS AMBIENTALES: UNA ENFOQUE PARA EMPRESA DE TRATAMIENTO DE AGUAS RESIDUALES",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA FERMENTACIÓN ALCOHÓLICA MEDIANTE LA LEVADURA Sacharomyces cerevisiae",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación En Ingenierías, I Jornada de Investigación: Ingenieria Agropecuaria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO EMPRESARIAL DE BASE TECNOLÓGICA COMO PROMOTOR DE DESARROLLO ECONÓMICO LOCAL",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN CACE \" Ciencia de Datos y su Impacto en las Ciencias Administrativas, Contables y Económicas\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO SOCIOAMBIENTAL MINERO EN EL CESAR: LUCHA DE COMUNIDADES PARA LA PROTECCIÓN DE SU TERRITORIO",
+   "anio": "2024",
+   "medio": "Texcoco · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Simposio y VII Seminario Internacional de Educación Ambiental y Desarrollo Sustentable"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Adaptación empresarial al cambio climático, estrategias innovadoras para mitigar impactos y fomentar la sostenibilidad",
+   "anio": "2024",
+   "medio": "Texcoco · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Simposio y VII Seminario Internacional de Educación Ambiental y Desarrollo Sustentable – (SIEA 2024),"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estrategias sostenibles implementadas en Colombia para la adaptación al cambio climático desde el sector agrícola",
+   "anio": "2024",
+   "medio": "Santa Bárbara · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Congreso Internacional Virtual de Gestión del Conocimiento 2024: perspectiva multidisciplinaria,"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI ENCUENTRO INTERNACIONAL CACE",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Modelo de automatización para la modernización de una granja avícola mediante la metodología de Scrum",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

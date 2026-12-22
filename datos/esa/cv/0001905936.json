@@ -1,0 +1,265 @@
+{
+ "nombre": [
+  "Maria del Mar Prieto Manosalva"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&user=7603XVUAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Maria-Prieto-Manosalva",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/mar%C3%ADa-del-mar-prieto-manosalva-085894161/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0003-1593-3834",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN INGENIERIA",
+   "institucion": "UNIVERSIDAD DE LOS ANDES",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN INGENIERIA QUIMICA",
+   "institucion": "UNIVERSIDAD DE LOS ANDES",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE PETROLEOS",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2017"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "Estrategias didácticas para el fortalecimiento de prácticas sanitarias ambientales en comunidades de Aguachica – Cesar - Colombia",
+   "anio": "2026",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm",
+   "autores": "Maria del Mar Prieto Manosalva, Dagoberto Lozano Rivera, Yisseth Mariotte Sanchez Ojeda, Liceth Lorayne Sanchez Carreno, Luis Carlos Rodriguez Barbosa, Jose Luis Ramos Angarita",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación de las prácticas de fermentación poscosecha del cacao en Cesar y Norte de Santander",
+   "anio": "2026",
+   "medio": "Revista Científica Horizontes Multidisciplinarios",
+   "autores": "Maria del Mar Prieto Manosalva, Dagoberto Lozano Rivera, Jacqueline Chavez Galvis, Julio Cesar Socarras Ballesta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELO DE PROGRAMACIÓN LINEAL PARA LA OPTIMIZACIÓN DE LA RENTABILIDAD APLICADA A MICROEMPRESAS FINANCIERAS MEDIANTE EL MÉTODO SIMPLEX",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación “Gestión del cambio para la sostenibilidad socioeconómica de las naciones”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA VALORACIÓN AMBIENTAL DE LOS RESIDUOS DEL BENEFICIO HÚMEDO DEL CAFÉ A LO LARGO DEL CICLO DE VIDA",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR “La proyección social y la investigación formativa como puente entre la academia y la industria en la era de la transformación digital”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA EFECTIVIDAD DE INICIATIVAS CONTRA EL ACOSO ESCOLAR EN EL INSTITUTO LAUREANO GÓMEZ CASTRO DE AGUACHICA CESAR",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación “Gestión del cambio para la sostenibilidad socioeconómica de las naciones”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estrategias tecnológicas con enfoque en Economía circular para el aprovechamiento de subproductos agroindustriales en Aguachica, Colombia",
+   "anio": "2025",
+   "medio": "Cantón de San Carlos · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Congreso Internacional de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis de la efectividad de iniciativas contra el acoso escolar en el Instituto Laureano Gómez Castro de Aguachica Cesar",
+   "anio": "2025",
+   "medio": "GESTIÓN DEL CAMBIO PARA LA SOSTENIBILIDAD SOCIOECONÓMICA DE LAS NACIONES",
+   "autores": "Maria del Mar Prieto Manosalva, Dagoberto Lozano Rivera, Yina Paola Ortega Santiago, Fabian Armando Barbosa Paez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE IMPACTO AMBIENTAL PARA LACONSTRUCCIÒN DE PROYECTOS SOLARES FOTOVOLTAICA EN ZONAS RURALES",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10° Congreso Internacional de Ingeniería Agroindustrial CIIA ."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del estilo de vida de estudiantes del programa de Ingeniería Agroindustrial de la Universidad Popular del Cesar, seccional Aguachica",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INGENIERÍAS EN INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LAS ORIENTACIONES PARA LA IMPLEMENTACIÓN DE LA RESPONSABILIDAD SOCIAL EMPRESARIAL BAJO LA APLICACIÓN DE LA NORMA ISO 26.000 EN EMPRESAS AGROINDUSTRIALES",
+   "anio": "2024",
+   "medio": "São João del Rei · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10° Congreso Internacional de Ingeniería Agroindustrial CIIA"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis del estilo de vida de estudiantes del Programa de Ingeniería Agroindustrial de la Universidad Popular del Cesar - Seccional Aguachica - Cesar - Colombia.",
+   "anio": "2024",
+   "medio": "Una mirada a las ciencias desde la investigación",
+   "autores": "Maria del Mar Prieto Manosalva, Fabian Armando Barbosa Paez, Yina Paola Ortega Santiago, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE LA EMPLEABILIDAD DE EGRESADOS DEL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL",
+   "anio": "2024",
+   "medio": "Revista Temario Científico",
+   "autores": "Maria del Mar Prieto Manosalva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REVISIÓN EXHAUSTIVA DE LA MEDICIÓN DE HUMEDAD EN SUELO SOPORTADA EN MACHINE LEARNING PARA CULTIVOS DE CAFE",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO UNTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS: LA INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN SUPERIOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LAS PROPIEDADES MECÁNICAS DEL PAPEL ARTESANAL OBTENIDO DEL ASERRÍN GENERADO EN ASERRÍOS LOCALES",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO UNTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS: LA INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN SUPERIOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPLEMENTACIÓN DEL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO EN HOTELES DE AGUACHICA, CESAR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO UNTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS: LA INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN SUPERIOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA EMPLEABILIDAD DE EGRESADOS DEL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL: TENDENCIAS EN LA INVESTIGACIÓN UNIVERSITARIA. UNA VISIÓN DESDE LATINOAMERICA."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conditions of the Cocoa Fermentation Process in Farms at Cesar and Norte de Santander departments of Colombia",
+   "anio": "2023",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL DE POLIMEROS Y ALIMENTOS \"INNOVACIÓN COMO EJE PARA EL DESARROLLO\""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Multi-period Optimization for Long-Term Oilfield Production Planning",
+   "anio": "2023",
+   "medio": "JOURNAL OF OPTIMIZATION THEORY AND APPLICATIONS",
+   "autores": "Maria del Mar Prieto Manosalva, Jorge Mario Gomez Ramirez, Jadier Augusto Aristizabal Castro, Diego Camilo Pradilla Ragua, Lizzet Yurany Vargas Valencia",
+   "doi": "10.1007/s10957-023-02191-7",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DEL IMPACTO SOCIAL DEL MOTOTAXISMO EN LA INSEGURIDAD DE AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA GESTION ADMINISTRATIVA REALIZADA POR LOS HOTELES DE AGUACHICA CESAR, PARA LA CAPTACIÓN DE CLIENTES",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL CACE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL IMPACTO SOCIAL POR EL VERTIMIENTO PUNTUAL DE LAS AGUAS RESIDUALES URBANAS DEL BARRIO CEDRITOS EN EL CAÑO PITAL DE AGUACHICA - CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS Y TECNOLOGIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ELABORACIÓN DE UN COMPOSTAJE ORGÁNICO A BASE DE RESIDUOS ORGÁNICOS GENERADOS POR RESTAURANTES DEL CERRO DE LOS CHIVOS EN AGUACHICA CESAR",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS Y TECNOLOGIA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Simultaneous numerical simulation of the hydraulic fractures geometry in multi-stage fracturing for horizontal shale gas wells.",
+   "anio": "2022",
+   "medio": "JOURNAL OF NATURAL GAS SCIENCE AND ENGINEERING",
+   "autores": "Maria del Mar Prieto Manosalva, Jadier Augusto Aristizabal Castro, Diego Camilo Pradilla Ragua, Jorge Mario Gomez Ramirez",
+   "doi": "10.1016/j.jngse.2022.104567",
+   "evento": ""
+  }
+ ]
+}
+

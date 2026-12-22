@@ -1,0 +1,256 @@
+{
+ "nombre": [
+  "Danilo Alfonso Piña Velásquez"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://www.linkedin.com/in/danilo-velasquez-5a907aab/",
+   "red": "LinkedIn"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Ciencia de materiales",
+   "institucion": "Universidade Federal De Pernambuco",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA METALURGICA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2016"
+  }
+ ],
+ "lineas": [
+  "Tratamiento de Aguas "
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA SEMILLA DE LLUVIA DE ORO (CASSIA FISTULA) COMO COAGULANTE NATURAL EN EL TRATAMIENTO DE AGUAS RESIDUALES DOMÉSTICAS EN AGUACHICA-CESAR.",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación da la eficiencia de un adsorbente de la cáscara de mamón en la remoción de azul de metileno en soluciones acuosas",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Caracterización física, química y morfológica de la cascára de mamón (Melicoccus bijugatus) como potencial bioadsorbente para el tratamiento de aguas residuales",
+   "anio": "2025",
+   "medio": "Berna · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "The 4th International online conference on Materials"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aprovechamiento de biomasa como coagulante natural en el tratamiento de aguas residuales domésticas en Aguachica-Cesar",
+   "anio": "2025",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Cuarto congreso de ingeniería, desarrollo humano y sostenibilidad global"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Bioadsorbente de cáscara de mandarina (citrus reticulata): Caracterización química, física y morfológica",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII encuentro de investigación ingenierías"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Bibliometric Review of Wastewater Treatment Using Fruit Residues as a Means of Dye Adsorption: An Overview",
+   "anio": "2025",
+   "medio": "TecnoLógicas",
+   "autores": "Danilo Alfonso Pina Velasquez",
+   "doi": "10.22430/22565337.3455",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio del impacto del tráfico de carga pesada en la salud de los residentes cercanos a la terminal de transporte",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro nacional de semilleros y joven investigador \"investigación e innovación, pilar del desarrollo sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio de eficiencia de la cascara de naranja (citrus sinesis) como bioadsorbente en la eliminación de azul de metileno",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII encuentro Internacional de investigación en ingenierías \"tecnologías emergentes, energías limpias y entornos sostenibles\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Impacto del deterioro vial en la salud de los habitantes de la carrera 12 vía terminal de transporte Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII congreso internacional tendencias en la investigación universitaria una visión desde Latinoamérica"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Gamificación para la clasificación",
+   "anio": "2024",
+   "medio": "Ciencia latina",
+   "autores": "Danilo Alfonso Pina Velasquez",
+   "doi": "10.37811/cl_rcm.v8i4.12646",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Impacto Del Deterioro Vial En La Salud De Los Habitantes De La Carrera 12 Vía Terminal De Transporte Aguachica Cesar",
+   "anio": "2024",
+   "medio": "Mundo Fesc",
+   "autores": "Danilo Alfonso Pina Velasquez",
+   "doi": "10.61799/v14.n30.2024",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio de la eficiencia de un bioadsorbente en la eliminación de azul de metileno en solución",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "encuentro internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Adsorbentes derivados de biomasa frutal para el tratamiento de aguas residuales: Tendencias de uso",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "encuentro internacional de investigación en ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de residuos agrícolas como bioadsorbente de colorantes orgánicos presentes en aguas residuales de la industria textil",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II encuentro nacional de semilleros y joven investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "tendencias sobre el uso de biomasa frutal como adsorbente de colorantes en aguas residuales",
+   "anio": "2023",
+   "medio": "Popayán · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I congreso internacional de polímeros y alimentos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Síntesis electroquímica de nanocristales para la producción fotoelectroquímica de hidrogeno verde\"",
+   "anio": "2022",
+   "medio": "Cantón Alausí · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso internacional de Química del Ecuador: \"Química para la vida y la sociedad\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un juego de mesa pedagógico para la clasificación de residuos sólidos",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro internacional de investigación en ingenierías y tecnología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El sol como fuente de energía: Recientes avances y perspectivas",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro internacional de investigación en ingenierías y tecnología"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Perovskite CoTiO3/TiO2 hybrid nanotubes synthesis via pulsed anodization for photoelectrochemical application",
+   "anio": "2021",
+   "medio": "MATERIALS LETTERS",
+   "autores": "Danilo Alfonso Pina Velasquez",
+   "doi": "10.1016/j.matlet.2020.128975",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Boosting the performance of TiO2 nanotubes with ecofriendly AgIn5Se8 quantum dots for photoelectrochemical hydrogen generation",
+   "anio": "2021",
+   "medio": "JOURNAL OF POWER SOURCES",
+   "autores": "Danilo Alfonso Pina Velasquez",
+   "doi": "10.1016/j.jpowsour.2021.230165",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Fabrication of hybrid system for generation hydrogen by means of water splitting",
+   "anio": "2020",
+   "medio": "São Paulo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "The second Pan-American Nanotechnology conference"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Producao fotoeletroquimica de hidrogenio com nanotubos TiO2 sensibilizados com nanocristais AgIn5Se8",
+   "anio": "2020",
+   "medio": "São Paulo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Reuniao Bienal da Sociedade Brasileira de electroquimica e electroanalítica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Luminecent properties of cubic phase of silver indium selenide nanocrystals",
+   "anio": "2020",
+   "medio": "São Paulo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encontro de outono 2020 Sociedade Brasileira de Física"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Fabrication of AgInSe2/TiO2 Hybrid Photocatalysts for photoelectrochemical water splitting",
+   "anio": "2019",
+   "medio": "Balneário Camboriú · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVII Brazil MRS Meeting 2019 (SBPMat)"
+  }
+ ]
+}
+

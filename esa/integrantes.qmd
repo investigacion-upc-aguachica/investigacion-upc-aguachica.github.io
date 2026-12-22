@@ -1,0 +1,12 @@
+---
+pagetitle: "ESA: integrantes"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "esa"
+encabezado(G, "integrantes", "Integrantes", "Formación y producción")
+integrantes(G)
+fuente(G)
+```

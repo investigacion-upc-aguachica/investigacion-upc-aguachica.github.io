@@ -1,0 +1,12 @@
+---
+pagetitle: "GE&TES: integrantes"
+---
+
+```{r}
+#| output: asis
+source("../R/componentes.R")
+G <- "getes"
+encabezado(G, "integrantes", "Integrantes", "Formación y producción")
+integrantes(G)
+fuente(G)
+```

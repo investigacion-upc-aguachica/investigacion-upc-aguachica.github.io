@@ -1,0 +1,125 @@
+{
+ "nombre": [
+  "Yisseth Mariotte Sanchez Ojeda"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://www.researchgate.net/profile/Yisseth-Sanchez",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/yisseth-sanchez-ojeda-881317141/",
+   "red": "LinkedIn"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "programa de Especialización en Aplicación de TIC para la Enseñanza",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA QUIMICA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2015"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "Estrategias didácticas para el fortalecimiento de prácticas sanitarias ambientales en comunidades de Aguachica - Cesar - Colombia",
+   "anio": "2026",
+   "medio": "Colección Académica y de Ciencia",
+   "autores": "Yisseth Mariotte Sanchez Ojeda, Luis Carlos Rodriguez Barbosa, Liceth Lorayne Sanchez Carreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Eficiencia antimicrobiana del aceite esencial de Citrus sinensis en Escherichia coli aislada de fuente hídrica del Bosque del Agüil, Aguachica",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigación en Ingenierías y II Jornada de Investigación: Ingeniería Agropecuaria bajo el tema \"Innovación Tecnológica y Sostenibilidad: el rol de las Ingenierías en la construcción de una sociedad integral\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comparación de métodos de extracción aceite esencial de (Rosmarinus officinalis) y (Mentha piperita) mediante arrastre con vapor e hidrodestilación asistida",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Cuarto Encuentro Nacional de Semilleros y Joven Investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación del proceso de extracción del aceite de noni ¨Morinda citrifolia¨ mediante soxhlet y arrastre con vapor de agua",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Tercer encuentro nacional de semilleros y joven investigador"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del Impacto Alelopático del Aceite Esencial de Noni (Morinda citrifolia) sobre el Ectoparásito (Stomoxys calcitrans) que afecta la Ganadería.",
+   "anio": "2024",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Nacional de Semilleros de Investigación de Ciencias Ambientales y Biológicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA ACTIVIDAD ANTIMICROBIANA DE EXTRACTOS DE LIMONARIA (Cymbopogon spp.) Y NONI (Morinda citrifolia) CONTRA COLIFORMES TOTALES Y FECALES",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro Internacional de Investigación en Ingenierías y I Jornada de Investigación: Ingeniería Agropecuaria bajo el tema \"Tecnologías emergentes, energías limpias y entornos sostenibles\""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del efecto alelopático producido por el aceite esencial de noni (Morinda citrifolia), sobre los ectoparásitos (Stomoxys calcitrans & Haematobia irritans) influyentes en la ganadería",
+   "anio": "2023",
+   "medio": "Ingeniera Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EXTRACCIÓN DE ALMIDÓN A PARTIR DEL PERGAMINO DE CAFÉ PARA LA FABRICACIÓN DE MATERIALES ENVOLTORIOS DE ALIMENTOS",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS “LA INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN SUPERIOR”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CARACTERIZACION DEL PROCESO DE DESTILACION POR ARRASTRE DE VAPOR ASISTIDA POR MICROONDAS PARA LA EXTRACCION DE HIDROLATOS DE MATERIAL VEGETAL",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS Y TECNOLOGIA"
+  }
+ ]
+}
+

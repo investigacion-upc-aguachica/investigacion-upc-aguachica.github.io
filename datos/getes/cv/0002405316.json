@@ -1,0 +1,67 @@
+{
+ "nombre": [
+  "Olmer Edilson Zapata Logatto"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0006-6205-6730",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialista en gestión ambiental",
+   "institucion": "Fundación Universitaria del Área Andina. Sede Valledupar",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2015"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GUÍA PARA EL RECONOCIMIENTO Y SELECCIÓN DE ESPECIES DE FLORA QUE PUEDAN SER UTILIZADAS EN ACTIVIDADES DE REFORESTACIÓN EN LA COMUNIDAD EL CARDÓN, CORREGIMIENTO DEL MUNICIPIO DE URIBIA, DEPARTAMENTO DE LA GUAJIRA",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación de los programas uso eficiente y ahorro del agua (PUEAA), energía (PUEAE) y actualización PGIRASA según resolución 591 de 2024 del hospital local de Aguachica E.S.E.",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Especies de Flora para Reforestacion en la Comunidad el Cardon, Uribia, La Guajira",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro internacional de investigacion en ingenierias - II jornadade investigacion de ingenieria agropecuaria"
+  }
+ ]
+}
+

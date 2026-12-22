@@ -111,6 +111,7 @@ cifras <- function(id) {
   y <- leer("datos", id, "proyectos.csv"); d <- grupo_datos(id)
   n <- c(nrow(i), sum(p$tipo == "Artículos científicos"), sum(p$tipo %in% c("Libros", "Capítulos de libro")), nrow(y))
   e <- c("integrantes actuales", "artículos científicos", "libros y capítulos de libro", "proyectos registrados")
+  e[n == 1] <- c("integrante actual", "artículo científico", "libro o capítulo de libro", "proyecto registrado")[n == 1]
   a <- c("integrantes.html", "produccion.html?tipo=Art%C3%ADculos%20cient%C3%ADficos", "produccion.html?tipo=Cap%C3%ADtulos%20de%20libro", "proyectos.html")
   a[3] <- "produccion.html"
   html('<ul class="cifras">', paste0('<li><a href="', a, '"><strong>', num(n), "</strong><span>", e, "</span></a></li>", collapse = ""), "</ul>")

@@ -1,0 +1,100 @@
+{
+ "nombre": [
+  "Carlos Andres Jalabe Saldaña"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0003-1040-4113",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN",
+   "institucion": "CORPORACIÓN UNIVERSITARIA IBEROAMERICANA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "INGENIERIAS Y TECNOLOGIAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ARQUITECTURA E INGENIERIAS",
+   "institucion": "UNIVERSIDAD DE PAMPLONA",
+   "anio": "2011"
+  }
+ ],
+ "lineas": [
+
+ ],
+ "reconocimientos": [
+
+ ],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Optimización del proceso de cargue de explosivo en la malla de perforación bajo parámetros técnicos, operativos y seguros que garanticen la eficaz fragmentacion del material esteril para su extraccion en el proyecto minero Mina El Toro",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SIMPOSIO INTERNACIONAL DE SOSTENIBILIDAD GLOBAL"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Resolución de problemas geométricos de vectores en el espacio tridimensional mediante Python",
+   "anio": "2026",
+   "medio": "Investigación educativa en América Latina. Estudios sobre formación docente, prácticas innovadoras y gobernanza institucional (Volumen I)",
+   "autores": "Carlos Andres Jalabe Saldana",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRESENCIA DE RECURSOS TECNOLÓGICOS PARA REDUCIR EL IMPACTO DEL CAMBIO CLIMÁTICO EN LA PRODUCTIVIDAD AGRÍCOLA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Implementación de estrategías STEAM para fortalecer el pensamiento computacional en la gestión educativa disruptiva",
+   "anio": "2024",
+   "medio": "Actualidades Pedago´gicas",
+   "autores": "Carlos Andres Jalabe Saldana",
+   "doi": "10.19052/ap.vol1.iss83.5202",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MODELOS ECONÓMICOS PARA EL DESARROLLO SOSTENIBLE ROMPIENDO LA BARRERA DEL CETERIS PARIBUS",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS Y TECNOLOGIA"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de un prototipo para la fermentación de granos de cacao en campo monitoreado por tecnología de internet de las cosas \"IoT\"",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+

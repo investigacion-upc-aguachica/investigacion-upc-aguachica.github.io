@@ -1,0 +1,472 @@
+{
+ "nombre": [
+  "Kelly Jhoana Rodelo Soto"
+ ],
+ "categoria": [
+  ""
+ ],
+ "actualizado": [
+  "2026-12-14"
+ ],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&user=HQM6QkAAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Kelly-Rodelo?ev=hdr_xprf",
+   "red": "ResearchGate"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Biologia",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "BIOLOGIA",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Colegio José Fernandez de Madrid",
+   "anio": "2003"
+  },
+  {
+   "nivel": "Primaria",
+   "titulo": "",
+   "institucion": "Concentración Mixta Ezequiel Atencio Campo",
+   "anio": "1997"
+  }
+ ],
+ "lineas": [
+  "Ecología Acuática",
+  "Gestión ambiental y desarrollo humano sostenible"
+ ],
+ "reconocimientos": [
+  "Meritorio,UNIVERSIDAD POPULAR DEL CESAR - Octubre de 2025",
+  "Ponencia titulada Calidad del agua de la ciénaga de Sahaya (Corregimiento de Costilla-Cesar) utilizando el índice de calidad ecológica ICE y el fitoplancton.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2022"
+ ],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Impact of open‑air dumping of urban solid waste on soil toxicity and properties in a tropical environment",
+   "anio": "2026",
+   "medio": "ENVIRONMENTAL SCIENCE AND POLLUTION RESEARCH",
+   "autores": "Kelly Jhoana Rodelo Soto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "A Diatom Biotic Index (DBI) for Monitoring Water Quality in a Neotropical Swamp",
+   "anio": "2026",
+   "medio": "ENVIRONMENT AND ECOLOGY RESEARCH",
+   "autores": "Kelly Jhoana Rodelo Soto",
+   "doi": "10.13189/eer.2026.140406",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CONGRESO COLOMBIANO DE LIMNOLOGÍA Y X SEMINARIO DE LIMNOLOGÍA",
+   "anio": "2025",
+   "medio": "Rionegro · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MEMORIAS CIENTIFICAS DEL CONGRESO INTERNACIONAL BIODIVERSIDAD, AMBIENTE Y DESARROLLO PRODUCTIVO",
+   "anio": "2025",
+   "medio": "Cantón Santa Elena · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL BIODIVERSIDAD, AMBIENTE Y DESARROLLO PRODUCTIVO"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RELACIÓN ESPACIAL ENTRE EL ZOOPLANCTON (GRUPOS MAYORES) Y LAS ACTIVIDADES ANTRÓPICAS EN LA CIÉNAGA DE SAHAYA, PELAYA -CESAR",
+   "anio": "2025",
+   "medio": "Cantón Santa Elena · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL BIODIVERSIDAD, AMBIENTE Y DESARROLLO PRODUCTIVO"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE METALES PESADOS EN DOS ESPECIES DE AVES (Ardea alba, Cochlearius cochlearius) Y SEDIMENTOS DEL HUMEDAL DE LAS PAILAS, SUR DE BOLÍVAR.",
+   "anio": "2024",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA ACTIVIDAD MICROBIANA DE EXTRACTOS DE LIMONARIA (Cymbopogon spp.) y NONI (Morinda citrifolia) CONTRA COLIFORMES TOTALES Y FECALES.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS Y I JORNADA DE INVESTIGACIÓN: INGENIERÍA AGROPECUARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ICTIOPLANCTON COMO INDICADOR DE LA CALIDAD DE AGUA DE LA CIÉNAGA DE SAHAYA, EN PELAYA-CESAR, COLOMBIA",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CALIDAD DEL AGUA A TRAVÉS DEL ÍNDICE DE CALIDAD ECOLÓGICA Y LA ESTRUCTURA DEL FITOPLANCTON-CIÉNAGA DE SAHAYA PELAYA-CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS Y I JORNADA DE INVESTIGACIÓN: INGENIERÍA AGROPECUARIA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "METALES PESADOS EN DOS ESPECIES DE AVES (ARDEA ALBA, PHALACROCORAX BRASILIANUS) Y SEDIMENTOS DEL HUMEDAL LAS PAILAS, SUR DE BOLÍVAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ICTIOPLANCTON COMO INDICADOR DE LA CALIDAD DE AGUA DE LA CIÉNAGA DE SAHAYA, EN PELAYA-CESAR, COLOMBIA",
+   "anio": "2024",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL CATATUMBARI"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Índice de calidad del agua en una sección del arroyo El Gallinazo, Aguachica (Cesar -Colombia)",
+   "anio": "2024",
+   "medio": "ECOSISTEMAS Y RECURSOS AGROPECUARIOS",
+   "autores": "Rossember Saldana Escorcia, Kelly Jhoana Rodelo Soto, Dairo Ivan Bermudez Laiton",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL PLAN DE REFORESTACIÓN Y RECUPERACIÓN DEL FRAGMENTO DE BOSQUE SECO TROPICAL EN LA RONDA HÍDRICA DE LA CUENCA DE LA QUEBRADA BUTURAMA EN LA VEREDA CARACOLI DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2023",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ICTIOPLANCTON COMO INDICADOR DE LA CALIDAD DEL AGUA DE LA CIÉNAGA DE SAHAYA PELAYA - CESAR, COLOMBIA.",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN ESPACIO-TEMPORAL DE LA CALIDAD DEL AGUA A TRAVÉS DEL INDICE DIATOMOLÓGICO DE GÉNERO IDG EN LA CIÉNAGA DE SAHAYA, COSTILLA-CESAR",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RELACIÓN ESPACIAL ENTRE EL ZOOPLANCTON (GRUPOS MAYORES) Y LAS ACTIVIDADES ANTRÓPICAS EN LA CIÉNAGA DE SAHAYA, PELAYA - CESAR",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CALIDAD DEL AGUA DE LA CIÉNAGA DE SAHAYA, PELAYA-CESAR, CON BASE EN COMUNIDADES PLANCTÓNICAS",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación en Ingenierías: La inteligencia artificial en la educación superior"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL ÍNDICE DE RIESGO DE LA CALIDAD DEL AGUA PARA CONSUMO HUMANO EN EL CORREGIMIENTO CUATRO BOCAS DEL MUNICIPIO DE SAN MARTÍN, CESAR.",
+   "anio": "2022",
+   "medio": "Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la Calidad del Agua a Través del Índice de Calidad Ecológica y la Estructura del Fitoplancton de la Ciénaga de Sahaya Pelaya-Cesar",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DERTEMINACIÒN MINERALOGICA Y TOXICOLÒGICA EN SUELO USADO COMO BOTADERO DE BASURA A CIELO ABIERTO EN EL MUNICIPIO DE EL BANCO, MAGDALENA-COLOMBIA.",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Encuentro Internacional de Investigación en Ingenierías y Tecnologías",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA EMPLEANDO EL ÍNDICE DE CALIDAD DEL AGUA (ICA) Y EL FITOPERIFITON EN EL TRAMO ALTO DEL CAÑO EL GALLINAZO UBICADO EN AGUACHICA – CESAR.",
+   "anio": "2021",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Foro regional día mundial del medio ambiente - Restauración de los Ecosistemas, y su contribución a los ODS",
+   "anio": "2021",
+   "medio": "Cartagena de Indias · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "CEBIOSOST",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la calidad de agua mediante el fitoperifiton como bioindicador en el tramo alto en el caño El Gallinazo, Aguachica - Cesar.",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OBSERVACIÓN DE AVES Y BUENAS PRÁCTICAS DE PAJAREO: Recomendaciones y sugerencias para ser un buen amigo de la Aves.",
+   "anio": "2020",
+   "medio": "Ocaña · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "5To seminario ambiental Veolia aseo Santander y Cesar",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la calidad de agua mediante bioindicadores en el Caño el Pital, Aguachica, Cesar-Colombia.",
+   "anio": "2020",
+   "medio": "Heredia · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI seminario científico internacional sobre cooperación universitaria para el desarrollo sustentable-X taller estudiantil internacional sobre medio ambiente."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V SEMINARIO NACIONAL DE GESTIÓN Y CONTROL DE LA CONTAMINACIÓN AMBIENTAL; III CONGRESO INTERNACIONAL CATATUMBARÍ",
+   "anio": "2020",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Composición y estructura fitoperifitica de la cuenca media y baja del río Cesar, departamento Cesar-Colombia",
+   "anio": "2017",
+   "medio": "REVISTA MVZ CORDOBA",
+   "autores": "Kelly Jhoana Rodelo Soto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Simposio Biodiversidad Del Caribe",
+   "anio": "2015",
+   "medio": "Tunja · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Composición del Fitoplancton y su relación con la fisicoquímica de la Ciénaga de Luruaco, Atlántico Colombia.",
+   "anio": "2015",
+   "medio": "Cajicá · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Contribución de las Ciencias Básicas al Desarrollo del Agro"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Variación de la comunidad de Algas Perifíticas en la cuenca media y baja del Río Cesar, Departamento del Cesar, Colombia.",
+   "anio": "2014",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Nacional de Limnología"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Caracterización y Análisis Fisicoquímico de las Ciénagas del Departamento del Magdalena",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estado Actual de los recursos Hidrobiológicos de las Ciénagas del Sur del Departamento del Atlántico y Subregión Canal del Dique.",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III Simposio BIODIVERSIDAD CARIBE",
+   "anio": "2013",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PLAN DE ORDENAMIENTO DEL RECURSO HIDRICO DEL RÍO CESAR (PORH)",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FITOPLANCTON DE LAS ZONAS COSTERA DEL DEPARTAMENTO DEL ATLANTICO Y AREA DE INFLUENCIA DE LA CIENAGA DE ASTILLERO",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO DE MODELACIÓN DE LA CAPACIDAD DE CARGA DEL EMBALSE EL GUAJARO",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Simposio Internacional de Restauración de Ecosistemas: Retos y Estrategias de Restauración en el Caribe Colombiano",
+   "anio": "2012",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "CARACTERIZACIÓN FISICOQUÍMICA Y BIOLÓGICA DEL AGUA EN LA CUENCA MEDIA Y BAJA DEL RÍO CESAR",
+   "anio": "2012",
+   "medio": "Universidad del Atlántico",
+   "autores": "Kelly Jhoana Rodelo Soto",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Simposio de Biodiversidad en el caribe colombiano: EStado actual y perspectivas sobre la biodiversidad vegetal.",
+   "anio": "2011",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "COMPOSICIÓN Y ESTRUCTURA DE LA COMUNIDAD DE ALGAS PERIFÍTICAS DEL RÍO CESAR ASOCIADO A VARIABLES FISICO-QUÍMICAS E HIDROLÓGICAS",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Encuentro sobre Investigación y Conservación de la Biodiversidad",
+   "anio": "2010",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Gestión de Resíduos Peligrosos",
+   "anio": "2010",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}
+
