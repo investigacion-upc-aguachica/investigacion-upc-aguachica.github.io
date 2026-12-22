@@ -21,11 +21,32 @@ website:
     logo-alt: "Universidad Popular del Cesar"
     background: "#ffffff"
     foreground: "#1F2A24"
+    collapse-below: xl
     right:
       - text: "Grupos"
         href: index.qmd
       - text: "ECONFI"
         href: econfi/index.qmd
+      - text: "BUTERAMA"
+        href: index.qmd#proximamente
+      - text: "TRICOFI"
+        href: index.qmd#proximamente
+      - text: "GIPTA"
+        href: index.qmd#proximamente
+      - text: "GE&TES"
+        href: index.qmd#proximamente
+      - text: "ESA"
+        href: index.qmd#proximamente
+      - text: "GIDEATIC"
+        href: index.qmd#proximamente
+      - text: "GITESP"
+        href: index.qmd#proximamente
+      - text: "GIPSCA"
+        href: index.qmd#proximamente
+      - text: "EIDGA"
+        href: index.qmd#proximamente
+      - text: "PSIKO"
+        href: index.qmd#proximamente
   page-footer:
     background: "#0B4A29"
     foreground: "#ffffff"

@@ -30,7 +30,7 @@ Lo que está en `datos/` lo escribe el script; no se edita a mano. Para corregir
 1. En `grupos.csv`, poner su número de GrupLAC en `nro` y `activo` en `si`.
 2. Copiar la carpeta `econfi/` con el `id` del grupo y cambiar `G <- "econfi"` y los títulos en sus cuatro páginas.
 3. Crear `contenido/<id>/` con `mision.md` y `semilleros.csv`.
-4. En `_quarto.yml`, agregar `"<id>/*.qmd"` en `render` y su enlace en el menú.
+4. En `_quarto.yml`, agregar `"<id>/*.qmd"` en `render` y cambiar su `href` en el menú por `<id>/index.qmd`.
 5. Correr `Rscript R/actualizar.R`.
 
 ## Reglas de los datos
