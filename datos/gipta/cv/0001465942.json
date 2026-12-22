@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Yina Paola Ortega Santiago"
- ],
- "categoria": [
-  "Investigador Junior (IJ)"
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Yina Paola Ortega Santiago"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?user=Aw-BkSMAAAAJ&hl=es",
@@ -50,24 +44,8 @@
    "anio": "2014"
   }
  ],
- "lineas": [
-  "Beneficio y Tecnología de productos y subproductos con aplicaciones de procesos agroindustriales (alimentarios y no alimentarios)",
-  "PRODUCCIÓN SOSTENIBLE Y GESTION AMBIENTAL"
- ],
- "reconocimientos": [
-  "MEJOR TESIS DE MAESTRÍA EN DISEÑO DE PROCESOS Y PRODUCTOS 2018-2,UNIVERSIDAD DE LOS ANDES - Marzo de 2019",
-  "FINANCIACIÓN AL PROYECTO DE INVESTIGACIÓN ,Ministerio de Ciencia, Tecnología e Innovación. - Febrero de 2014",
-  "actividad de clase espejo, en articulación con el docente MARLON JOSÉ BASTIDAS BARRANCO y el programa de INGENIERÍA AGROINDUSTRIAL.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Julio de 2022",
-  "participación como docente de investigación del programa de ingeniería agroindustrial de la universidad popular del cesar- seccional Aguachica, en el evento titulado ¿Bioeconomy Changemakers Festival ¿ Satellite/Brandenburg¿,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Abril de 2024",
-  "meritoria actividad de movilidad docente como participante en el evento ¿VIII Congreso Iberoamericano de Educación Ambiental¿ en articulación con el programa de Ingeniería Agroindustrial,,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
-  "meritoria actividad de estancia de investigación en articulación con el Centro de Estudios e Investigaciones Interdisciplinarios para el Doctorado en Ciencias,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Abril de 2023",
-  "meritoria actividad como participante en el evento de ¿I Jornada de Internacionalización: ¿Un universo de Oportunidades¿ en articulación con el programa de ¿Ingeniería Agroindustrial¿,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
-  "meritoria actividad como ponente en el evento internacional ¿Webinar: La Convergencia entre la Microbiología y la Agroindustria¿ en articulación con el programa de Ingeniería Agroindustrial,,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Octubre de 2024",
-  "PARTICIPACIÓN EN I CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS ¿ CIPA 2023.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2023",
-  "cabo meritoria actividad de movilidad docente como participante en el evento internacional ¿Congresso Internacional de Engenharia Agroindustrial¿ en articulación con el programa de ¿Ingeniería Agroindustrial¿,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
-  "meritoria actividad de clase espejo en articulación con el programa de Ingeniería Agroindustrial, en el VI Congreso Internacional: Tendencias en La Investigación Universitaria. Una Visión Desde Latinoamérica.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2023",
-  "ACREDITACIÓN A FERIA INTERNACIONAL,FUNDACIÓN RED LATINOAMERICANA DE JOVENES E INVESTIGADORES - Febrero de 2021"
- ],
+ "lineas": ["Beneficio y Tecnología de productos y subproductos con aplicaciones de procesos agroindustriales (alimentarios y no alimentarios)", "PRODUCCIÓN SOSTENIBLE Y GESTION AMBIENTAL"],
+ "reconocimientos": ["MEJOR TESIS DE MAESTRÍA EN DISEÑO DE PROCESOS Y PRODUCTOS 2018-2,UNIVERSIDAD DE LOS ANDES - Marzo de 2019", "FINANCIACIÓN AL PROYECTO DE INVESTIGACIÓN ,Ministerio de Ciencia, Tecnología e Innovación. - Febrero de 2014", "actividad de clase espejo, en articulación con el docente MARLON JOSÉ BASTIDAS BARRANCO y el programa de INGENIERÍA AGROINDUSTRIAL.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Julio de 2022", "participación como docente de investigación del programa de ingeniería agroindustrial de la universidad popular del cesar- seccional Aguachica, en el evento titulado ¿Bioeconomy Changemakers Festival ¿ Satellite/Brandenburg¿,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Abril de 2024", "meritoria actividad de movilidad docente como participante en el evento ¿VIII Congreso Iberoamericano de Educación Ambiental¿ en articulación con el programa de Ingeniería Agroindustrial,,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024", "meritoria actividad de estancia de investigación en articulación con el Centro de Estudios e Investigaciones Interdisciplinarios para el Doctorado en Ciencias,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Abril de 2023", "meritoria actividad como participante en el evento de ¿I Jornada de Internacionalización: ¿Un universo de Oportunidades¿ en articulación con el programa de ¿Ingeniería Agroindustrial¿,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024", "meritoria actividad como ponente en el evento internacional ¿Webinar: La Convergencia entre la Microbiología y la Agroindustria¿ en articulación con el programa de Ingeniería Agroindustrial,,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Octubre de 2024", "PARTICIPACIÓN EN I CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS ¿ CIPA 2023.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2023", "cabo meritoria actividad de movilidad docente como participante en el evento internacional ¿Congresso Internacional de Engenharia Agroindustrial¿ en articulación con el programa de ¿Ingeniería Agroindustrial¿,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024", "meritoria actividad de clase espejo en articulación con el programa de Ingeniería Agroindustrial, en el VI Congreso Internacional: Tendencias en La Investigación Universitaria. Una Visión Desde Latinoamérica.,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2023", "ACREDITACIÓN A FERIA INTERNACIONAL,FUNDACIÓN RED LATINOAMERICANA DE JOVENES E INVESTIGADORES - Febrero de 2021"],
  "productos": [
   {
    "tipo": "Consultorías e informes",
@@ -125,20 +103,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Molecular compatibility analysis between proteins and their inhibitors: a case study in the formulation of the monoclonal antibody 4trp: Análisis de la compatibilidad molecular",
-   "anio": "2025",
-   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
-   "autores": "Yina Paola Ortega Santiago",
-   "doi": "10.24054/bistua.v23i1.3563",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Evaluación Holística De La Cuna A La Cuna Del Envasado De Alimentos Líquidos",
    "anio": "2025",
    "medio": "@Limentech Ciencia y Tecnología Alimentaria",
    "autores": "Yina Paola Ortega Santiago, Jose Miguel Pinto Gomez, Marlon Lopez Mendez",
    "doi": "10.24054/01nsvt23",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Molecular compatibility analysis between proteins and their inhibitors: a case study in the formulation of the monoclonal antibody 4trp: Análisis de la compatibilidad molecular",
+   "anio": "2025",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Yina Paola Ortega Santiago",
+   "doi": "10.24054/bistua.v23i1.3563",
    "evento": ""
   },
   {
@@ -998,4 +976,3 @@
   }
  ]
 }
-

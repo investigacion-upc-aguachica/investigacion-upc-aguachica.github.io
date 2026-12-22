@@ -1,0 +1,2425 @@
+{
+ "nombre": ["José Fernando Solanilla Duque"],
+ "categoria": ["Investigador Senior (IS)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=wM5RP7AAAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Jose-Fernando-Solanilla-Duque",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://ut-co.academia.edu/JoseFernandoSolanillaDuque",
+   "red": "Academia.edu"
+  },
+  {
+   "url": "https://www.linkedin.com/in/jose-fernnando-solanilla-duque-42a46a15a/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=56010510500",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0001-6664-9134",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Ciencia y Tecnología en Coloides e Interfaces",
+   "institucion": "Universidad Pablo De Olavide",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Suficiencia investigadora de estudios avanzados en química física",
+   "institucion": "Universidad Pablo De Olavide",
+   "anio": "2005"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Quimica en Productos Naturales",
+   "institucion": "UNIVERSIDAD DEL TOLIMA",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERÍA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD LA GRAN COLOMBIA SECCIONAL ARMENIA",
+   "anio": "1996"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Tecnólogo Agroindustrial",
+   "institucion": "UNIVERSIDAD LA GRAN COLOMBIA SECCIONAL ARMENIA",
+   "anio": "1991"
+  }
+ ],
+ "lineas": ["Características y propiedades potenciales de residuos agroindustriales", "Bioactividad de componentes funcionales alimentarios", "Simulación de sistemas coloidales: dinámica molecular y browniana", "Modelación, simulación y experimentación de propiedades fisicoquímicas de biomoléculas", "Propiedades Interfaciales y funcionales de sistemas coloidales y dispersos (Emulsiones, suspesiones, Geles y Espumas)", "Tecnología, formación y estabilidad de sistemas coloidales y dispersos", "Procesos Agroindustriales", "Reología Interfacial y propiedades viscoelásticas"],
+ "reconocimientos": ["Grupo Cedagritol Puesto 11 a nivel Nacional - Ranking Grup-Sapiens 2014,Sapiens Research SAS - Febrero de 2014", "Puesto 11 en el Ranking Grup-Sapiens 2014,Sapiens Research SAS - Noviembre de 2014", "Beneficiario de la convocatoria para estudios de postgrado UPO - Junta de Andalcía Sevilla España,Universidad Pablo De Olavide - Enero de 2005", "Beneficiario de la convocatoria para estudios de postgrado UPO - Junta de Andalcía Sevilla España,Universidad Pablo De Olavide - Abril de 2004", "Trabajo de especialización Laureado - Valoración del potencial antioxidante de mollinedia racemosa (ramadizo) ,UNIVERSIDAD DEL TOLIMA - Junio de 2012", "Trabajo de investigación Cum Laude: \"Ingeniería de productos en sistemas dispersos y formulados con base en hidrolizados protéicos\",Universidad Pablo De Olavide - Julio de 2009", "Director de Tesis de Maestría Laureada - Evaluación de propiedades bioactivas, funcionales y termofísicas en cáscara, semilla y parte comestible de feijoa (Acca sellowiana (O. Berg) Burret) en madurez fisiológica,UNIVERSIDAD DEL TOLIMA - Septiembre de 2015", "Codirector trabajo grado Laureado - Evaluacion de parámetros bromatológicos, fitoquímicos y funcionalidad antioxidante de frutos de bromelia karatas (bromeliaceae),UNIVERSIDAD DEL TOLIMA - Octubre de 2012", "Medalla al mérito académico,UNIVERSIDAD DEL TOLIMA - Noviembre de 2010", "Mención al mejor trabajo en la modalidad de póster ¿Evaluación de la actividad fungistática in-vitro del extracto etanólico de propóleos (EEP) frente a hongos fitopatógenos de impacto en postcosecha?,Instituto De Ciencia Y Tecnologia De Alimentos - A.C.T.A. - Noviembre de 2011", "Tesis Laureada de Doctorado al Estudiante Camilo Elías Montilla,UNIVERSIDAD DEL CAUCA - Julio de 2023"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Rheological behavior of quinoa, lentil, and rice flour mixtures under different pH conditions",
+   "anio": "2025",
+   "medio": "FOOD HYDROCOLLOIDS",
+   "autores": "Alvaro Javier Pastrana Pastrana, Adriana Carolina Flores Gallegos, Diego Fernando Roa Acosta, Raul Rodriguez Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.foodhyd.2024.110457",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Plant proteins, insects, edible mushrooms and algae: more sustainable alternatives to conventional animal protein",
+   "anio": "2025",
+   "medio": "JOURNAL OF FUTURE FOODS",
+   "autores": "Alvaro Javier Pastrana Pastrana, Raul Rodriguez Herrera, Jose Fernando Solanilla Duque, Adriana Carolina Flores Gallegos",
+   "doi": "10.1016/j.jfutfo.2024.07.004",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Potential of Plantain Pseudostems (Musa AAB Simmonds) for Developing Biobased Composite Materials",
+   "anio": "2024",
+   "medio": "POLYMERS",
+   "autores": "Jose Fernando Solanilla Duque, Juan Pablo Castaneda Nino, Jose Herminsul Mina Hernandez",
+   "doi": "10.3390/polym16101357",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluation of the effect of the incorporation of poly (lactic acid) and maleic anhydride in the thermoshrinkage of films from thermoplastic starch",
+   "anio": "2024",
+   "medio": "JOURNAL OF APPLIED POLYMER SCIENCE",
+   "autores": "Jose Fernando Solanilla Duque, Rudy Alberto Gomez Lopez, Hector Samuel Villada Castillo, Camilo Elias Montilla Buitrago",
+   "doi": "10.1002/app.55562",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aerobic biodegradation of poly (lactic acid)(PLA) in thermoplastic starch (TPS) blends in soil induced by gelatin",
+   "anio": "2024",
+   "medio": "INTERNATIONAL BIODETERIORATION BIODEGRADATION",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.ibiod.2024.105831",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Dietary Factors and Production Season Effect on the Properties of Goat Cheese",
+   "anio": "2024",
+   "medio": "DAIRY",
+   "autores": "Jose Fernando Solanilla Duque, Adriana Carolina Flores Gallegos, Raul Rodriguez Herrera",
+   "doi": "10.3390/dairy5030028",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Biodegradable flexible foam: novel material based on cassava TPS obtained by extrusion",
+   "anio": "2024",
+   "medio": "COLLOID AND POLYMER SCIENCE",
+   "autores": "Jose Fernando Solanilla Duque, Pedro Alban Bolanos, Alfredo Adolfo Ayala Aponte, Hector Samuel Villada Castillo",
+   "doi": "10.1007/s00396-023-05204-z",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Avances en métodos de muestreo para la caracterización de microplásticos en ecosistemas fluviales",
+   "anio": "2024",
+   "medio": "Revista Ambiental Agua, Aire Y Suelo",
+   "autores": "Jose Fernando Solanilla Duque, Margarita del Rosario Salazar Sanchez, Rosmery Carolina Imbachi Hoyos",
+   "doi": "10.24054/raaas.v15i1.2834",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluation of the moisture percentage of gluten-free pasta mix from hyperprotein quinoa flour and its effect on cooking characteristics and color in the final product",
+   "anio": "2024",
+   "medio": "I+T+C Investigación, Tecnología Y Ciencia",
+   "autores": "Jose Fernando Solanilla Duque, Astrid Carolina Vanegas Guilombo, Diego Fernando Roa Acosta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Plant proteins, insects, edible mushrooms and algae: more sustainable alternatives to conventional animal protein",
+   "anio": "2024",
+   "medio": "JOURNAL OF FUTURE FOODS",
+   "autores": "Jose Fernando Solanilla Duque, Raul Rodriguez Herrera, Alvaro Javier Pastrana Pastrana, Adriana Carolina Flores Gallegos",
+   "doi": "10.1016/j.jfutfo.2024.07.004",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Thermal and structural changes of a starch flexible film and cellulosic semi-rigid tray during the biodegradation process under controlled composting conditions",
+   "anio": "2024",
+   "medio": "INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES",
+   "autores": "Jhon Jairo Palechor Trochez, Liliana Serna Cock, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.ijbiomac.2024.134595",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Fixed-time artificial insemination versus artificial insemination at stalk detected in cows and heifers",
+   "anio": "2024",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Ingris Yohana Hernandez Martinez, Jose Fernando Solanilla Duque",
+   "doi": "10.24857/rgsa.v18n4-164",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Assessment of HACCP plans and Colombian regulations in municipal cattle slaughterhouses for the assurance of standardised food safety and quality management systems",
+   "anio": "2024",
+   "medio": "HELIYON",
+   "autores": "Jose Fernando Solanilla Duque, Sandra Morales Velasco, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.1016/j.heliyon.2024.e40944",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Uso de residuos vegetales para la generación sostenible de energía calórica: una revisión",
+   "anio": "2024",
+   "medio": "AGROALIMENTARIA",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Sustainable Use of Andean Tubers: Nutritional, Bioactive, and Functional Properties",
+   "anio": "2024",
+   "medio": "Sustainable Environment and Health",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Proximal characteristics, phenolic compounds profile, and functional properties of Ullucus tuberosus and Arracacia xanthorrhiza",
+   "anio": "2024",
+   "medio": "EXPLORATION OF FOODS AND FOODOMICS",
+   "autores": "Steffanny Sanchez Portillo, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Adriana Carolina Flores Gallegos, Raul Rodriguez Herrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Andean Tubers, Morphological Diversity, and Agronomic Management: A Review",
+   "anio": "2023",
+   "medio": "PLANT SCIENCE TODAY",
+   "autores": "Steffanny Sanchez Portillo, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Raul Rodriguez Herrera",
+   "doi": "10.14719/pst.2504",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Development of a composite based on polylactic acid and lignocellulosic waste: new packaging for meat food storage",
+   "anio": "2023",
+   "medio": "FRONTIERS IN SUSTAINABLE FOOD SYSTEMS",
+   "autores": "Jose Fernando Solanilla Duque, Karen Sofia Munoz Pabon, Hector Samuel Villada Castillo, Alfredo Adolfo Ayala Aponte, Jose Luis Hoyos Concha",
+   "doi": "10.3389/fsufs.2023.1265091",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Biological control of pathogens in artisanal cheeses",
+   "anio": "2023",
+   "medio": "INTERNATIONAL DAIRY JOURNAL",
+   "autores": "Jose Fernando Solanilla Duque, Adriana Carolina Flores Gallegos, Raul Rodriguez Herrera",
+   "doi": "10.1016/j.idairyj.2023.105612",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Tendencias en el aprovechamiento de residuos de mango para la obtención de materiales no alimentarios",
+   "anio": "2023",
+   "medio": "@Limentech Ciencia y Tecnología Alimentaria",
+   "autores": "Jose Fernando Solanilla Duque, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.24054/limentech.v21i2.2742",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Preliminary study of physicochemical, thermal, rheological, and interfacial properties of quinoa",
+   "anio": "2023",
+   "medio": "F1000RESEARCH",
+   "autores": "Jose Fernando Solanilla Duque, Diego Fernando Roa Acosta, Jesus Eduardo Bravo Gomez, Cristhian Camilo Castano Angel, Jesus Alexander Tarapues Cuasapud",
+   "doi": "10.12688/f1000research.134134.1",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effect of the Addition of Fique Bagasse Cellulose Nanoparticles on the Mechanical and Structural Properties of Plastic Flexible Films from Cassava Starch",
+   "anio": "2023",
+   "medio": "POLYMERS",
+   "autores": "Jose Fernando Solanilla Duque, Jhon Jairo Palechor Trochez, Hector Samuel Villada Castillo, Eduardo Argote Ortiz, Adriana Rocio Chantre Lopez",
+   "doi": "10.3390/polym15194003",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Preliminary study of physicochemical, thermal, rheological, and interfacial properties of quinoa oil",
+   "anio": "2023",
+   "medio": "F1000RESEARCH",
+   "autores": "Jesus Eduardo Bravo Gomez, Diego Fernando Roa Acosta, Jose Fernando Solanilla Duque",
+   "doi": "10.12688/f1000research.134134.1",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Biodegradable Polymers: Concepts and Applications",
+   "anio": "2023",
+   "medio": "Crc Press-Taylor & Francis Group",
+   "autores": "Jose Fernando Solanilla Duque, Margarita del Rosario Salazar Sanchez, Raul Rodriguez Herrera, Felipe Avalos Belmotes",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Fundamentos de interacciones intermoleculares de proteínas de interés industrial",
+   "anio": "2023",
+   "medio": "universidad del cauca.",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Raul Rodriguez Herrera, Aide Saenz Galindo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Rheology Properties of Biodegradable Polymers",
+   "anio": "2023",
+   "medio": "Biodegradable Polymers: Concepts and Applications",
+   "autores": "Jose Fernando Solanilla Duque, Jose Herminsul Mina Hernandez, Juan Pablo Castaneda Nino, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Applications of Biodegradable Polymers in Food Industry",
+   "anio": "2023",
+   "medio": "Biodegradable Polymers: Concepts and Applications",
+   "autores": "Jose Fernando Solanilla Duque, Diego Fernando Roa Acosta, Luis Daniel Daza Ramirez, Darwin Carranza Saavedra, Henry Alexander Vaquiro Herrera, Juan Pablo Quintero Ceron",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Structural Analysis of Polymers and Composite Materials",
+   "anio": "2023",
+   "medio": "Biodegradable Polymers: Concepts and Applications",
+   "autores": "Jose Fernando Solanilla Duque, Juan Pablo Castaneda Nino, Jose Herminsul Mina Hernandez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Microbial Biodiversity in Agricultural Production Processes",
+   "anio": "2023",
+   "medio": "Microbial Biodiversity, Biotechnology and Ecosystem Sustainability",
+   "autores": "Jose Fernando Solanilla Duque, Ivan Dario Otero Ramirez, Jose Luis Hoyos Concha, Diego Fernando Roa Acosta, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Waste Processes to Obtain Biogas and Bioethanol",
+   "anio": "2023",
+   "medio": "Microbial Biodiversity, Biotechnology and Ecosystem Sustainability",
+   "autores": "Jose Aldemar Munoz Hernandez, Carlos Arturo Sanchez Jimenez, Diego Fernando Roa Acosta, Jesus Eduardo Bravo Gomez, Jose Fernando Solanilla Duque, Helmer Munoz Hernandez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "II Congreso Internacional de Polímeros y Alimentos",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Investigación y para el Fortalecimiento de la Cadena Productiva de la Fresa en el Departamento del Cauca (Sistema General de Regalias)",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Actividad antiinflamatoria y anticancerígena de diferentes tipos de harinas de quinua empleadas en la formulación de un producto tipo nuggets",
+   "anio": "2022",
+   "medio": "Ciencia y Tecnología de los Alimentos · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Vigilancia tecnológica para determinar las propiedades de mucilagos de frutos y su potencial en recubrientos comestibles",
+   "anio": "2022",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Desorption and thermophysical properties of feijoa pulp as affected by temperature and moisture content",
+   "anio": "2022",
+   "medio": "INTERNATIONAL JOURNAL OF FOOD PROPERTIES",
+   "autores": "Jose Fernando Solanilla Duque, Andrea Milena Sanchez Riano, Henry Alexander Vaquiro Herrera",
+   "doi": "10.1080/10942912.2022.2125008",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Study of morphological, structural, and thermal changes of biodegradable material in simulated natural environmental conditions",
+   "anio": "2022",
+   "medio": "ENVIRONMENTAL QUALITY MANAGEMENT",
+   "autores": "Rosmery Carolina Imbachi Hoyos, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque",
+   "doi": "10.1002/tqem.21854",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Intestinal microbiome changes of Ulomoides dermestoides (Chevrolat, 1878) fed with a film based on thermoplastic cassava starch and polylactic acid",
+   "anio": "2022",
+   "medio": "ENVIRONMENTAL QUALITY MANAGEMENT",
+   "autores": "Margarita del Rosario Salazar Sanchez, Adriana Carolina Flores Gallegos, Raul Rodriguez Herrera, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque",
+   "doi": "10.1002/tqem.21876",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Antioxidant potential of extruded snacks enriched with hyper-protein quinoa flour and vegetable extracts",
+   "anio": "2022",
+   "medio": "Food Science and Technology",
+   "autores": "Diego Fernando Roa Acosta, Jesus Eduardo Bravo Gomez, Jose Fernando Solanilla Duque",
+   "doi": "10.1590/fst.74621",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Soil Biodegradation of a Blend of Cassava Starch and Polylactic Acid",
+   "anio": "2022",
+   "medio": "INGENIERIA E INVESTIGACION",
+   "autores": "Margarita del Rosario Salazar Sanchez, Laura Isabel Delgado Calvache, Juan Carlos Casas Zapata, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque",
+   "doi": "10.15446/ing.investig.93710",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Efectos de la inclusión de Bacillus Coagulans en las propiedades fisicoquímicas y sensoriales de snacks expandidos de quinoa",
+   "anio": "2022",
+   "medio": "Publicaciones E Investigación",
+   "autores": "Karen Sofia Munoz Pabon, Jose Luis Hoyos Concha, Jose Fernando Solanilla Duque",
+   "doi": "10.22490/25394088.6504",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Characterization and antimicrobial efficacy of active biocomposite containing polylactic acid, oregano essential oil and nisin for pork storage",
+   "anio": "2022",
+   "medio": "Food Science and Technology",
+   "autores": "Karen Sofia Munoz Pabon, Alfredo Adolfo Ayala Aponte, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque",
+   "doi": "10.1590/fst.67420",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Physical and culinary analysis of long gluten-free extruded pasta based on high protein quinoa flour",
+   "anio": "2022",
+   "medio": "FRONTIERS IN SUSTAINABLE FOOD SYSTEMS",
+   "autores": "Jose Fernando Solanilla Duque, Deiny Maryeli Cordoba Ceron, Darwin Carranza Saavedra, Henry Alexander Vaquiro Herrera",
+   "doi": "10.3389/fsufs.2022.1017324",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Physicochemical and bioactive properties of avocado (Persea americana Mill. cv. Lorena)",
+   "anio": "2022",
+   "medio": "INTERNATIONAL JOURNAL OF FOOD ENGINEERING",
+   "autores": "Adriana Marcela Bonilla Loaiza, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.1515/ijfe-2021-0237",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Temperature effect on sensory attributes, thermal and rheological properties of concentrated aguamiel syrups of two Agave species",
+   "anio": "2022",
+   "medio": "MEASUREMENT FOOD",
+   "autores": "Adriana Carolina Flores Gallegos, Angela Mariela Gonzalez Montemayor, Raul Rodriguez Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.meafoo.2022.100041",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Physicochemical Characterization of Quinoa (Chenopodium quinoa cv. Nariño) Co-products Obtained by Wet Milling",
+   "anio": "2022",
+   "medio": "FRONTIERS IN SUSTAINABLE FOOD SYSTEMS",
+   "autores": "Vicente Ortiz Gomez, Diego Fernando Roa Acosta, Jesus Eduardo Bravo Gomez, Jose Fernando Solanilla Duque",
+   "doi": "10.3389/fsufs.2022.851433",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Preliminary characterization of structural and rheological behavior of the quinoa hyperprotein-defatted flour",
+   "anio": "2022",
+   "medio": "FRONTIERS IN SUSTAINABLE FOOD SYSTEMS",
+   "autores": "Vicente Ortiz Gomez, Jhon Edinson Nieto Calvache, Diego Fernando Roa Acosta, Jose Fernando Solanilla Duque, Jesus Eduardo Bravo Gomez",
+   "doi": "10.3389/fsufs.2022.852332",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Potential of lignocellulosic residues from coconut, fique, and sugar cane as substrates for pleurotus and ganoderma in the development of biomaterials",
+   "anio": "2022",
+   "medio": "ENVIRONMENTAL QUALITY MANAGEMENT",
+   "autores": "Jose Fernando Solanilla Duque, Margarita del Rosario Salazar Sanchez, Raul Rodriguez Herrera",
+   "doi": "10.1002/tqem.21826",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effect of the addition of fique bagasse microparticles in obtaining a biobased material based on cassava starch",
+   "anio": "2022",
+   "medio": "INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES",
+   "autores": "Amanda Parra Campos, Liliana Serna Cock, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.ijbiomac.2022.03.016",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Quinoa extruded snacks with probiotics: physicochemical and sensory properties",
+   "anio": "2022",
+   "medio": "FRONTIERS IN SUSTAINABLE FOOD SYSTEMS",
+   "autores": "Jose Fernando Solanilla Duque, Karen Sofia Munoz Pabon, Jose Luis Hoyos Concha",
+   "doi": "10.3389/fsufs.2022.935425",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Ulomoides dermestoides Coleopteran action on Thermoplastic Starch/Poly(lactic acid) films biodegradation: a novel, challenging and sustainable approach for a fast mineralization process",
+   "anio": "2022",
+   "medio": "CARBOHYDRATE POLYMERS",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.carbpol.2021.118989",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effect of pH on the interfacial and foaming properties of Maillard reaction-modified proteins",
+   "anio": "2022",
+   "medio": "BIOPHYSICAL CHEMISTRY",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.bpc.2022.106906",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "I Congreso Internacional de Polímeros y Alimentos",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL EFECTO DE LA HARINA HIPERPROTEICA DE QUINUA EN LA OBTENCIÓN DE PRODUCTOS EMULSIONADOS TIPO NUGGETS",
+   "anio": "2021",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propiedades fisicoquímicas, bioactivas y nutrimentales de Ullucus tuberosus y Arracacia xanthorrhiza para el desarrollo de un snack funcional",
+   "anio": "2021",
+   "medio": "Ciencia y Tecnología de los Alimentos · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de vigilancia tecnológica para identificar el potencial agroindustrial de las saponinas provenientes de la quinua Chenopodium quinoa Willd",
+   "anio": "2021",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Optimization of parameters of a single effect evaporator for agave syrup production",
+   "anio": "2021",
+   "medio": "DYNA",
+   "autores": "Jose Fernando Solanilla Duque, Raul Rodriguez Herrera, Adriana Carolina Flores Gallegos",
+   "doi": "10.15446/dyna.v88n219.97085",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "A review of trends in the development of bionanocomposites from lignocellulosic and polyacids biomolecules as packing material making alternative: A bibliometric analysis",
+   "anio": "2021",
+   "medio": "INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES",
+   "autores": "Jose Fernando Solanilla Duque, Hector Samuel Villada Castillo, Jhon Jairo Palechor Trochez",
+   "doi": "10.1016/j.ijbiomac.2021.10.003",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Microbial exopolysaccharides in traditional Mexican fermented beverages",
+   "anio": "2021",
+   "medio": "FERMENTATION BASEL",
+   "autores": "Jose Fernando Solanilla Duque, Raul Rodriguez Herrera",
+   "doi": "10.3390/fermentation7040249",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Green Bean, Pea and Mesquite Whole Pod Flours Nutritional and Functional Properties and Their Effect on Sourdough Bread",
+   "anio": "2021",
+   "medio": "FOODS",
+   "autores": "Angela Mariela Gonzalez Montemayor, Jose Fernando Solanilla Duque, Raul Rodriguez Herrera",
+   "doi": "10.3390/foods10092227",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Study of Carbohydrate Hydrolysis From Arracacha Roots (Arracacia Xanthorriza Bancroft) to Produce Fermentable Sugars",
+   "anio": "2021",
+   "medio": "INGENIERIA E INVESTIGACION",
+   "autores": "Darwin Carranza Saavedra, Jorge Andres Alvarado Nunez, Jose Fernando Solanilla Duque, Claudia Patricia Valenzuela Real",
+   "doi": "10.15446/ing.investig.v41n2.87365",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Study of biological activities and physicochemical properties of Yamú (Brycon siebenthalae) viscera hydrolysates in sodium alginate-based edible coating solutions",
+   "anio": "2021",
+   "medio": "INTERNATIONAL JOURNAL OF FOOD ENGINEERING",
+   "autores": "Darwin Carranza Saavedra, Jose Edgar Zapata Montoya, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.1515/ijfe-2021-0036",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effect of Plasticizers on Properties, Retrogradation, and Processing of Extrusion-Obtained Thermoplastic Starch: A Review",
+   "anio": "2021",
+   "medio": "STARCH STAERKE",
+   "autores": "Camilo Elias Montilla Buitrago, Rudy Alberto Gomez Lopez, Jose Fernando Solanilla Duque, Liliana Serna Cock, Hector Samuel Villada Castillo",
+   "doi": "10.1002/star.202100060",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Contrato de financiamiento de reembolso condicional FIDUPREVISORA S.A y la Universidad del Identificación del potencial tecnológico y de mercado de un contenedor biodegradable fabricado a partir de los subproductos del cultivo de arracacha y fique",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento agroindustrial de la quinoa mediante el escalamiento de prototipos en ambientes releVantes para la industria Caucana.",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Kinetic behavior of the adsorption properties of the quinoa (Chenopodium Quinoa Wild) protein",
+   "anio": "2020",
+   "medio": "Campinas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII CIPCA International Conference on Food Proteins and Colloids"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Anaerobic biodegradation under slurry thermophilic conditions of poly (lactic acid)/starch blend compatibilized by maleic anhydride",
+   "anio": "2020",
+   "medio": "INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES",
+   "autores": "Ricardo Camacho Munoz, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.ijbiomac.2020.09.183",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Structural and thermal properties of the amaranth starch granule obtained by high-impact wet milling",
+   "anio": "2020",
+   "medio": "INTERNATIONAL JOURNAL OF FOOD ENGINEERING",
+   "autores": "Diego Fernando Roa Acosta, Jose Fernando Solanilla Duque, Lina Marcela Agudelo Laverde, Hector Samuel Villada Castillo, Marcela Tolaba",
+   "doi": "10.1515/ijfe-2020-0024",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Hyper-protein quinoa flour (Chenopodium Quinoa Wild): Monitoring and study of structural and rheological properties",
+   "anio": "2020",
+   "medio": "LWT FOOD SCIENCE AND TECHNOLOGY",
+   "autores": "Diego Fernando Roa Acosta, Jesus Eduardo Bravo Gomez, Miguel Angel Garcia Parra, Raul Rodriguez Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.lwt.2019.108952",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Bioactive potential of Colombian feijoa in physiological ripening stage",
+   "anio": "2020",
+   "medio": "JOURNAL OF THE SAUDI SOCIETY OF AGRICULTURAL SCIENCES",
+   "autores": "Jose Fernando Solanilla Duque, Andrea Milena Sanchez Riano, Henry Alexander Vaquiro Herrera, Jonh Jairo Mendez Arteaga",
+   "doi": "10.1016/j.jssas.2019.05.002",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Biogenerated polymers: an enviromental alternative",
+   "anio": "2020",
+   "medio": "DYNA",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jorge Arturo Canas Montoya, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque, Raul Rodriguez Herrera, Felipe Avalos Belmotes",
+   "doi": "10.15446/dyna.v87n214.82163",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Section B: Uses of Renewable Feedstocks",
+   "anio": "2020",
+   "medio": "Green Chemistry and Applications",
+   "autores": "Jose Fernando Solanilla Duque, Margarita del Rosario Salazar Sanchez, Hector Samuel Villada Castillo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Lactic Acid Fermentation as a Tool for Obtaining Bioactive Compounds from Cruciferous Vegetables",
+   "anio": "2020",
+   "medio": "Bioprocessing of Agri-Food Residues for Production of Bioproducts",
+   "autores": "Jose Fernando Solanilla Duque, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "COMPOSICIÓN Y PROCESO DE FABRICACIÓN DE PELÍCULAS TERMOENCOGIBLES A PARTIR DE ALMIDÓN",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Hector Samuel Villada Castillo, Camilo Elias Montilla Buitrago, Diego Fabian Joaqui Daza, Alcy Rene Ceron Mosquera, Rudy Alberto Gomez Lopez, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "COMPOSICIÓN Y PROCESO DE FABRICACIÓN DE ESPUMAS TERMOPLÁSTICAS A PARTIR DE ALMIDÓN",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Hector Samuel Villada Castillo, Alcy Rene Ceron Mosquera, Pedro Alban Bolanos, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación pre-comercial de concentrado extruido con inclusión de subproductos de pescado.",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · 2020–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del efecto de la incorporación de nanopartículas de bagazo de fique en la biodegradación de una película a base de almidón de yuca",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un material espumado biodegradable tipo relleno suelto",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de nanopartículas de celulosa a partir de bagazo de fique para su uso como refuerzo en una matriz de almidón de yuca",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Efecto del gluten de trigo en las propiedades de espumas extruídas biodegradables",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DE UN MATERIAL COMPUESTO A PARTIR DE RESIDUOS LIGNOCELULOSICOS POR COLONIZACIÓN FÚNGICA DE Pleurotus Ostreatus",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DE UN MATERIAL ESPUMADO BIODEGRADABLE MEDIANTE COLONIZACIÓN FÚNGICA DE Ganoderma lucidium EN FIBRAS NATURALES",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de una película termoencogible a partir de almidón de yuca termoplástico y acido poliláctico por extrusión soplado",
+   "anio": "2019",
+   "medio": "Doctorado En Ciencias Agrarias y Agroindustriales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de un bionanocompuesto a partir de almidón de yuca y nanopartículas de bagazo de fique",
+   "anio": "2019",
+   "medio": "Doctorado En Ciencias Agrarias y Agroindustriales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un empaque espumado biodegradable para el embalaje de aguacate Hass (Persa americana mil)",
+   "anio": "2019",
+   "medio": "Maestria En Ingenieria de Alimentos · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propiedades funcionales y tecnológicas de un producto de panificación adicionado con harinas fermentadas de leguminosa",
+   "anio": "2019",
+   "medio": "Doctorado En Ciencia y Tecnología de Alimentos · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicaciones de biomoléculas en el desarrollo de productos agroindustriales.",
+   "anio": "2019",
+   "medio": "Montería · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Simposio Internacional Agroalimentario \"Innovación para el emprendimiento y Desarrollo Alimentario Sostenible\"- SIAL19"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Prosopis spp. functional activities and its applications in bakery products",
+   "anio": "2019",
+   "medio": "TRENDS IN FOOD SCIENCE TECHNOLOGY",
+   "autores": "Jose Fernando Solanilla Duque, Raul Rodriguez Herrera",
+   "doi": "10.1016/j.tifs.2019.09.023",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Structural changes of cassava starch and polylactic acid films submitted to biodegradation process",
+   "anio": "2019",
+   "medio": "INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES",
+   "autores": "Margarita del Rosario Salazar Sanchez, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.ijbiomac.2019.01.187",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Bio-based Nanoemulsions: Concept, Formulation and Applications",
+   "anio": "2019",
+   "medio": "Nanobiotechnology in Bioformulations",
+   "autores": "Jose Fernando Solanilla Duque, Margarita del Rosario Salazar Sanchez, Raul Rodriguez Herrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CINÉTICA ENZIMÁTICA DE Pleurotus ostreatus Y Ganoderma lucidum SOBRE FIBRA DE COCO Y FIQUE",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFECTO DE LA ASIMILACIÓN DE UN POLÍMERO COMO DIETA DE UN COLEÓPTERO (Tenebrionidae)",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · Desde 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "OBTENCIÓN DE UN BIONANOCOMPUESTO A PARTIR DE ALMIDÓN DE YUCA Y NANOPARTÍCULAS DE BAGAZO DE FIQUE",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · Desde 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de una mezcla alimentaria funcional de quinua con inclusión de probióticos en la empresa SEGALCO",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Cinética Pleurotus enzimática ostreatus de y Ganoderma lucidum sobre fibra de coco y fique.",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Obtención y caracterización de aislado de proteína de quinua y sus hidrolizados para su inclusión en un alimento funcional.",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Extracción e incorporación de micropartículas de bagazo de fique en un material espumado obtenido a partir de almidón de yuca",
+   "anio": "2018",
+   "medio": "Maestría En Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL PORCENTAJE DE BIODEGRADACIÓN AEROBIA DE DOS MATERIALES DE EMPAQUE ELABORADOS A PARTIR DE ALMIDÓN Y HARINA DE YUCA",
+   "anio": "2018",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de Nanomateriales Poliméricos Mediante Vías Amigables a Base de Polímeros Aminados con Nanoestructuras de Carbono",
+   "anio": "2018",
+   "medio": "Ciencia y Tecnología de Materiales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Actividad citotóxica de biocompuestos de cáscara de granada Punica Granatum L",
+   "anio": "2018",
+   "medio": "Ciencia y Tecnología de Alimentos · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effect of temperature, starch and plasticizer concentrations on color parameters of ulluco ( Ullucus tuberosus Caldas) edible films",
+   "anio": "2018",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Angie Katherine Homez Jara, Luis Daniel Daza Ramirez, Jose Fernando Solanilla Duque, Henry Alexander Vaquiro Herrera",
+   "doi": "10.1088/1757-899X/437/1/012003",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effects of temperature, starch concentration, and plasticizer concentration on the physical properties of ulluco (Ullucus tuberosus Caldas)-based edible films",
+   "anio": "2018",
+   "medio": "INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES",
+   "autores": "Luis Daniel Daza Ramirez, Angie Katherine Homez Jara, Jose Fernando Solanilla Duque, Henry Alexander Vaquiro Herrera",
+   "doi": "10.1016/j.ijbiomac.2018.09.211",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comparison of two pretreatments methods to produce second-generation bioethanol resulting from sugarcane bagasse",
+   "anio": "2018",
+   "medio": "INDUSTRIAL CROPS AND PRODUCTS",
+   "autores": "Daniel Jose Bernier Oviedo, John Anderson Rincon Moreno, Jose Aldemar Munoz Hernandez, Jose Fernando Solanilla Duque, Henry Alexander Vaquiro Herrera",
+   "doi": "10.1016/j.indcrop.2018.06.012",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Characterization of chitosan edible films obtained with various polymer concentrations and drying temperatures",
+   "anio": "2018",
+   "medio": "INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES",
+   "autores": "Angie Katherine Homez Jara, Luis Daniel Daza Ramirez, Diana Marcela Aguirre Fernandez, Jose Aldemar Munoz Hernandez, Jose Fernando Solanilla Duque, Henry Alexander Vaquiro Herrera",
+   "doi": "10.1016/j.ijbiomac.2018.03.057",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ELABORACIÓN DE UN MATERIAL COMPUESTO A PARTIR DE RESIDUOS LIGNO-CELULÓSICOS AGROINDUSTRIALES PARA EL DESARROLLO DE EMPAQUES BIODEGRADABLES. INNOVACCIÓN CAUCA",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO BÁSICO DE UN PROTOTIPO DE ALIMENTOS FUNCIONAL A BASE DE PÉPTIDOS OBTENIDOS DE LA QUINUA EN EL CAUCA",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO Y VALIDACIÓN DE TECNOLOGÍAS PARA INCREMENTAR LA PRODUCTIVIDAD DEL CULTIVO DE AGUACATE HASS EN EL DEPARTAMENTO DEL CAUCA",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Uso de proteínas en la obtención de espumados extruidos biodegradables de almidón de yuca y acido poliláctico para embalaje",
+   "anio": "2017",
+   "medio": "Doctorado En Ciencias Agrarias y Agroindustriales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Efecto de la isosorbida sobre los cambios estructurales de películas de almidón termoplástico de yuca y ácido poliláctico",
+   "anio": "2017",
+   "medio": "Maestría En Ingeniería Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un empaque activo biodegradable para alimentos perecederos. Aplicación en carne de cerdo",
+   "anio": "2017",
+   "medio": "Maestría En Ingeniería de Alimentos · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un empaque espumado biodegradable para el embalaje de aguacate Hass – (Persa americana mil)",
+   "anio": "2017",
+   "medio": "Maestría En Ingeniería de Alimentos · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis por luminometría en expendios de pescado de las plazas de mercado de Ibagué, Tolima (Colombia)",
+   "anio": "2017",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V SIMPOSIO INTERNACIONAL AGROALIMENTARIO SIAL-17"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluation of heat shrinkage during storage in biodegradable films obtained with cassava starch and polylactic acid",
+   "anio": "2017",
+   "medio": "Munich · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "2nd Innovations in Food Packaging, Shelf Life and Food Safety Conference 2017"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluation of heat shrinkage storage in biodegradable films obtain with cassava starch and polylactic acid",
+   "anio": "2017",
+   "medio": "Erding · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "2nd Innovations in Food Packaging, Shelf Life and Food Safety Conference"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Preliminary characterization of the enzyme polyphenol oxidase and rheological behavior from Averrhoa carambola juice",
+   "anio": "2017",
+   "medio": "REVISTA FACULTAD NACIONAL DE AGRONOMIA MEDELLIN",
+   "autores": "Elizabeth Murillo Perea, Juan Guillermo Aristizabal Soto, Walter Murillo Arango, Albert Ibarz Ribas, Jonh Jairo Mendez Arteaga, Jose Fernando Solanilla Duque",
+   "doi": "10.15446/rfna.v70n1.61769",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Thermal and physicochemical properties of starches from three Colombian rice varieties",
+   "anio": "2017",
+   "medio": "AGRONOMIA COLOMBIANA",
+   "autores": "Diego Rodriguez Torres, Walter Murillo Arango, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.15446/agron.colomb.v35n1.58682",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Fish viscera protein hydrolysates: production, potential applications and funtional and bioactive properties",
+   "anio": "2017",
+   "medio": "FOOD CHEMISTRY",
+   "autores": "Oscar Eduardo Villamil Lozano, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.foodchem.2016.12.057",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Functional and rheological properties of piñuela (bromelia karatas) in two ripening stages",
+   "anio": "2017",
+   "medio": "INTERNATIONAL JOURNAL OF FOOD ENGINEERING",
+   "autores": "Maria Natalia Osorio Ruiz, Diego Fernando Moyano D, Elizabeth Murillo Perea, Walter Murillo Arango, Albert Ibarz Ribas, Jose Fernando Solanilla Duque",
+   "doi": "10.1515/ijfe-2016-0154",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "INVESTIGACION Y DESARROLLO DE EMPAQUES BIODEGRADABLES",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017–2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de las condiciones de inocuidad en el beneficio de pescado basado en técnicas rápidas de detección por bioluminiscencia en la asociación ACUAPEZ, Huila",
+   "anio": "2016",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Congreso Internacional de Conservación para la Industria Agroalimentaria CINCIA 2016",
+   "anio": "2016",
+   "medio": "Pasto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Caracterización fisicoquímica de películas a base de goma xantán",
+   "anio": "2016",
+   "medio": "VITAE",
+   "autores": "Leidy Carolina Ayala Sanchez, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.26175/20779691",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Physicochemical characterization and nutritional composition analysis of pineapple guava at three different ripening stages",
+   "anio": "2016",
+   "medio": "AGRONOMIA COLOMBIANA",
+   "autores": "Lina Maria Garcia Rivera, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.15446/agron.colomb.v34n2.56030",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelización de la adsorción en la interfase aire-agua de proteína de pescado mediante lógica borrosa",
+   "anio": "2016",
+   "medio": "AGRONOMIA COLOMBIANA",
+   "autores": "Darwin Carranza Saavedra, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.15446/agron.colomb.v34n1supl.58117",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Luminometría: una técnica para la evaluación de la inocuidad en los productos de la pesca",
+   "anio": "2016",
+   "medio": "AGRONOMIA COLOMBIANA",
+   "autores": "Juan David Guzman Sanchez, Darwin Carranza Saavedra, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.15446/agron.colomb.v34n1supl.58151",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Hidrólisis enzimática de vísceras de pescado utilizando pepsina y pancreatina",
+   "anio": "2016",
+   "medio": "AGRONOMIA COLOMBIANA",
+   "autores": "Jesus Alberto Ramirez Uchubos, Manuel Guillermo Mora Uruena, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "10.15446/agron.colomb.v34n1supl.58030",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelamiento de la cinética enzimática para la obtención de hidrolizados de vísceras de pescado",
+   "anio": "2016",
+   "medio": "AGRONOMIA COLOMBIANA",
+   "autores": "Daniel Alexander Mendez Reyes, Darwin Carranza Saavedra, Jose Fernando Solanilla Duque, Henry Alexander Vaquiro Herrera",
+   "doi": "10.15446/agron.colomb.v34n1supl.58209",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Efecto de la temperatura de secado sobre propiedades físicas y microbiológicas de películas de quitosano",
+   "anio": "2016",
+   "medio": "AGRONOMIA COLOMBIANA",
+   "autores": "Diana Marcela Aguirre Fernandez, Angie Katherine Homez Jara, Jose Fernando Solanilla Duque, Henry Alexander Vaquiro Herrera, Jose Aldemar Munoz Hernandez",
+   "doi": "10.15446/agron.colomb.v34n1supl.58204",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Modelling of drying kinetics during non-isothermal convective drying of passion fruit seeds",
+   "anio": "2016",
+   "medio": "JAPAN JOURNAL OF FOOD ENGINEERING",
+   "autores": "Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque, Javier Telis Romero",
+   "doi": "10.11301/jsfe.17.117",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Investigación y socialización de evaluación microbiológica en canales bovinas y estandarización del proceso de maduración en carne bovina del proyecto Colciencias - UT código 150113",
+   "anio": "2015",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un empaque a partir de recubrimientos comestibles a base de péptidos con capacidad funcional para prolongar la vida útil y conservación de los atributos de calidad en carne bovina madurada",
+   "anio": "2015",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de péptidos a partir de vísceras pescado mediante hidrólisis enzimática",
+   "anio": "2015",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la inocuidad del proceso de maduración de la carne en condiciones controladas de almacenamiento",
+   "anio": "2015",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estandarización de protocolos para el estudio del proceso de maduración y efecto microbiológico sobre la carne",
+   "anio": "2015",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estandarización de protocolos para la obtención de péptidos a partir de vísceras de pescado",
+   "anio": "2015",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio del efecto antimicrobiano de un recubrimiento comestible a base de quitosano para la conservación de la calidad de filetes de tilapia (Oreochromis niloticus)",
+   "anio": "2015",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Degradación biológica de una película de almidón de yuca y ácido poliláctico por Ulomoides dermestoides (Chevrolat, 1878)",
+   "anio": "2015",
+   "medio": "Doctorado En Ciencias Agrarias y Agroindustriales · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Alternativas para el Uso de subproductos derivados de la agroindustria Piscicola",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminario de calidad e inocuidad en el sector cárnico \"SCI\"",
+   "anio": "2015",
+   "medio": "Ibagué · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Pretratamiento de residuos de plátano (Musa paradisiaca (L.) AAB) y arracacha (Arracacia xanthorrhiza Bancroft) para la obtención de azúcares fermentables",
+   "anio": "2015",
+   "medio": "Revista Venezolana De Ciencia Y Tecnología De Alimentos",
+   "autores": "Darwin Carranza Saavedra, Daniel Alexander Mendez Reyes, Claudia Patricia Valenzuela Real, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "AUNAR ESFUERZOS TECNICOS ADMINISTRASTIVOS Y FINANCIEROS ENTRE EL DEPÀRTAMENTO DEL TOLIMA – SECRETARIA DE DESARROLLO ECONOMICO Y LA UNIVERSIDAD DEL TOLIMA – PARA LA CONSTRUCCION DE LOS LINEAMIENTOS Y PROPUESTA DE LA POLITICA PUBLICO MINERO AMBIENTAL PARA LA PEQUEÑA Y MEDIANA MINERIA CON ENFASIS",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Jose Aldemar Munoz Hernandez, Carlos Arturo Sanchez Jimenez, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de recubrimientos a base de quitosano para incrementar la vida útil de filetes de tilapia en condiciones de almacenamiento.",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015–2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño del proceso de nanoencapsulación de productos Formulados a base de lipidos para la proteccion y transporte de Hidrolizados proteicos a partir de desechos agroindustriales y su aplicación en la industria alimentaria",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "“Lineamientos y propuesta de la política público - minero-ambiental para la pequeña y mediana minería con énfasis en la seguridad alimentaria”",
+   "anio": "2015",
+   "medio": "Extensión y responsabilidad social CTI · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de las condiciones de inocuidad en el beneficio de pescado basado en técnicas rápidas de detección por bioluminiscencia en la Asociación ACUAPEZ",
+   "anio": "2015",
+   "medio": "Investigación, desarrollo e Innovación · 2015–2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del comportamiento postcosecha y calidad de la Gulupa (Passiflora edulis Sims) en diferentes condiciones de empacado en el municipio de Cajamarca Tolima.",
+   "anio": "2014",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la inocuidad en expendios de pescados en la plaza de la 28 de Ibagué, Tolima.",
+   "anio": "2014",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio del estado actual de la cadena bovina a nivel internacional, nacional y regional",
+   "anio": "2014",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluacion del efecto de la adicion de particulas de cera de abejas sobre propiedades fisicoquimicas e interfaciales de recubrimientos y peliculas compuestas",
+   "anio": "2014",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Mathematical modeling of drying kinetics of passion fruit seeds in a generalized coordinate system",
+   "anio": "2014",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "International Conference Science & Technology of Drying 2014"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Rheological properties of Costa Rican guava (Psidium friedrichsthalianum (O.Berg) Niedenzu) pulp",
+   "anio": "2014",
+   "medio": "Karlsruhe · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "9th Annual European Rheology Conference - AERC 2014"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto de la radiación UV-C sobre la capacidad antioxidante de uchuva (Physalis peruviana L.)",
+   "anio": "2014",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XII Congreso Nacional de Ciencia y Tecnología de Alimentos CONACTA 2014"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración del contenido de vitamina c y b-caroteno en guayaba agria y feijoa en diferentes estadíos de madurez",
+   "anio": "2014",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Investigación e Innovación en Ingeniería, Ciencia y Tecnología de Alimentos - IICTA 2014"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cinética de Degradación Térmica del Ácido L-ascórbico en Jugo de Curuba (Passiflora tripartita variedad Mollissima)",
+   "anio": "2014",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Investigación e Innovación en Ingeniería, Ciencia y Tecnología de Alimentos - IICTA 2014"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto del Solvente de Extracción Sobre la Actividad Antioxidante de Feijoa",
+   "anio": "2014",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Investigación e Innovación en Ingeniería, Ciencia y Tecnología de Alimentos - IICTA 2014"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Caracterización de Películas Comestibles Bicapa (Quitosano-Alginato) con Nanoemulsiones de Aceite de Sacha Ichi (Plukenetia Volubilis)",
+   "anio": "2014",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Investigación e Innovación en Ingeniería, Ciencia y Tecnología de Alimentos - IICTA 2014"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación del Nivel de Cumplimiento Normativo e Inocuidad en Plantas de Beneficio Bovino",
+   "anio": "2014",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Investigación e Innovación en Ingeniería, Ciencia y Tecnología de Alimentos - IICTA 2014"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de Indicadores Microbiológicos de Inocuidad y Calidad en Plantas de Benefi cio de Ganado Bovino",
+   "anio": "2014",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Investigación e Innovación en Ingeniería, Ciencia y Tecnología de Alimentos - IICTA 2014"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración del contenido de vitamina c y b-caroteno en guayaba agria y feijoa en diferentes estadíos de madurez",
+   "anio": "2014",
+   "medio": "Valencia · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Congreso Iberoamericano de Ingeniería de Alimentos"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Alginato de sodio en el desarrollo de películas comestibles",
+   "anio": "2014",
+   "medio": "Revista Venezolana De Ciencia Y Tecnología De Alimentos",
+   "autores": "Daniel Alexander Mendez Reyes, Juan Pablo Quintero Ceron, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de Indicadores Microbiológicos de Inocuidad y Calidad en Plantas de Benefi cio de Ganado Bovino",
+   "anio": "2014",
+   "medio": "REVISTA FACULTAD NACIONAL DE AGRONOMIA MEDELLIN",
+   "autores": "Lina Maria Garcia Rivera, Darwin Carranza Saavedra, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Cinética de Degradación Térmica del Ácido L-ascórbico en Jugo de Curuba (Passiflora tripartita variedad Mollissima)",
+   "anio": "2014",
+   "medio": "REVISTA FACULTAD NACIONAL DE AGRONOMIA MEDELLIN",
+   "autores": "Darwin Carranza Saavedra, Daniel Alexander Mendez Reyes, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Assessment of Phaseolus vulgaris L and Vigna unguiculata (L.) Walp leaves for antifungal metabolites against two bean fungal pathogens Colletotricum lindemuthianum and Phaeoisariopsis griseola",
+   "anio": "2014",
+   "medio": "AFRICAN JOURNAL OF BIOTECHNOLOGY",
+   "autores": "Diana Alexandra Norena Ramirez, Oscar Julian Velasquez Ballesteros, Elizabeth Murillo Perea, Jonh Jairo Mendez Arteaga, Jose Fernando Solanilla Duque, Walter Murillo Arango",
+   "doi": "10.5897/AJB2013.12810",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación del Nivel de Cumplimiento Normativo e Inocuidad en Plantas de Beneficio Bovino",
+   "anio": "2014",
+   "medio": "REVISTA FACULTAD NACIONAL DE AGRONOMIA MEDELLIN",
+   "autores": "Luis Miguel Osorio Murt, Lina Maria Garcia Rivera, Darwin Carranza Saavedra, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Caracterización de Películas Comestibles Bicapa (Quitosano-Alginato) con Nanoemulsiones de Aceite de Sacha Ichi (Plukenetia Volubilis)",
+   "anio": "2014",
+   "medio": "REVISTA FACULTAD NACIONAL DE AGRONOMIA MEDELLIN",
+   "autores": "Fabian Andres Velazques Ayala, Daniel Alexander Mendez Reyes, Juan Pablo Quintero Ceron, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Determinación del Contenido de b-caroteno en Feijoa y Guayaba Agria en Dos Estados de Madurez",
+   "anio": "2014",
+   "medio": "REVISTA FACULTAD NACIONAL DE AGRONOMIA MEDELLIN",
+   "autores": "Melisa Stefania Longo, Lina Maria Garcia Rivera, Andrea Milena Sanchez Riano, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque, Andrea Milena Sanchez Riano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "In Vitro Fungistatic Activity of Ethanolic Extract of Propolis against Postharvest Phytopathogenic Fungi: Preliminary Assessment",
+   "anio": "2014",
+   "medio": "ACTA HORTICULTURAE",
+   "autores": "Juan Pablo Quintero Ceron, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque, Elizabeth Murillo Perea, Jonh Jairo Mendez Arteaga",
+   "doi": "10.17660/ActaHortic.2014.1016.22",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Efecto del Solvente de Extracción Sobre la Actividad Antioxidante de Feijoa",
+   "anio": "2014",
+   "medio": "REVISTA FACULTAD NACIONAL DE AGRONOMIA MEDELLIN",
+   "autores": "Andrea Milena Sanchez Riano, Lina Maria Garcia Rivera, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque, Andrea Milena Sanchez Riano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Valoración del contenido de vitamina c y b-caroteno en guayaba agria y feijoa en diferentes estadíos de madurez",
+   "anio": "2014",
+   "medio": "Libro De Resumenes - Cibia 9",
+   "autores": "Lina Maria Garcia Rivera, Andrea Milena Sanchez Riano, Henry Alexander Vaquiro Herrera, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Conversión de residuos lignocelulósicos de vástago de plátano y bagazo de caña panelera en bioetanol",
+   "anio": "2014",
+   "medio": "Aprovechamiento De Biomasa Lignocelulosica, Algunas Experiencias De Investigación En Colombia",
+   "autores": "Darwin Carranza Saavedra, Daniel Jose Bernier Oviedo, Natalia Andrea Salazar Camacho, John Anderson Rincon Moreno, Claudia Patricia Valenzuela Real, Jose Fernando Solanilla Duque, Jose Aldemar Munoz Hernandez, Jonh Jairo Mendez Arteaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "caracterización y estandarización de la calidad e inocuidad en procesos e instalaciones plantas de sacrificio de animales bovinos",
+   "anio": "2014",
+   "medio": "Investigación, desarrollo e Innovación · 2014–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Convenio especial cooperación celebrado entre el departamento delCauca y la Universidad del Cauca No. 11932013 InVestigación y desarrollo de biodegradables",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del Nivel de Cumplimiento Normativo e Inocuidad en Plantas de Beneficio Bovino",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinacion y cálculo de la actividad del agua en diferentes muestras de pulpa de aguacate Lorena (persea america)",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de Indicadores Microbiológicos de Inocuidad y Calidad en canales Bovinos",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del efecto de la adición de péptidos sobre propiedades fisicoquímicas de emulsiones formadoras de películas y recubrimientos comestibles",
+   "anio": "2013",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Alternativa para el tratamiento de aguas residuales cromadas con quitosano extraído del exoesqueleto de camarón",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Elaboración y caracterización de películas comestibles en sistemas doble capa enriquecidas con nano encapsulados de aceite de sacha inchi (plukenetia volubilis)",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación de B-caroteno en feijoa y guayaba agria en diferentes estados de madurez y en dos partes diferentes del fruto (pulpa y cáscara)",
+   "anio": "2013",
+   "medio": "Ingeniría Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del efecto de la radiación UV-C, sobre parámetros de calidad y extensión de la vida útil de frutos de uchuva (Physalis peruviana L.) bajo condiciones comerciales de almacenamiento",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de las propiedades interfaciales y espumantes de emulsiones a base de aceite y proteína para la formación de recubrimientos comestibles",
+   "anio": "2013",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluacion de recubrimientos comestibles con actividad biológica a partir de extractos origen vegetal sobre la calidad y parametros fisicoquimicos de productos carnicos",
+   "anio": "2013",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelo matemático de un montaje experimental para la determinación de propiedades térmicas en alimentos fluidos Tipo de contribución",
+   "anio": "2013",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Congreso de Matemáticas y Estadística Aplicadas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelización de la cinética de secado de arroz en un sistema de coordenadas esferoidales prolatas",
+   "anio": "2013",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Congreso de Matemáticas y Estadística Aplicadas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONTRIBUCIÓN DE METABOLITOS DE NATURALEZA PROTEICA A LA DEFENSA CONTRA HONGOS FITOPATOGENOS EN VARIEDADES DE FRIJOL",
+   "anio": "2013",
+   "medio": "Berlin · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XLVIII CONGRESO NACIONAL DE CIENCIAS BIOLÓGICAS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Avances en la aplicación de luz ultravioleta de onda corta (UVC) en frutas y vegetales enteros y mínimamente procesados: revisión",
+   "anio": "2013",
+   "medio": "Tumbaga",
+   "autores": "Jose Fernando Solanilla Duque, Juan Pablo Quintero Ceron, Claudia Patricia Valenzuela Real",
+   "doi": "10.1145/5014997",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación de métodos de caracterización y estandarización de la calidad en procesos e instalaciones para la obtención de canales bovinas en plantas de sacrificio del departamento del tolima",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · 2013–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "CENTRO DE PRODUCTIVIDAD DEL TOLIMA WWW CPT ORG CO, CAPACITACIÓN EN MANEJO POSTPRODUCCION Y CURTICION DE PIELES DE PESCADO",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Capacitación en el manejo de la carne y curtición de pieles de ovino",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación fisicoquimica y bioactiva del Persea americana var. Lorena",
+   "anio": "2012",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de sensibilidad global en modelos matemáticos aplicados al secado convectivo de materiales agroalimentarios",
+   "anio": "2012",
+   "medio": "Maestría En Ciencias Agroalimentarias · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención y caracterización de aislados de proteína de frijol caupí",
+   "anio": "2012",
+   "medio": "Ingeniría Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Valoración del potencial agrolimentario del almidón de arroz de tres variedades cultivadas en el departamento del Tolima",
+   "anio": "2012",
+   "medio": "Maestría En Ciencias Agroalimentarias · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de propiedades bioactivas, funcionales y termofísicas en cáscara, semilla y parte comestible de feijoa (Acca sellowiana (O. Berg) Burret) en madurez fisiológica",
+   "anio": "2012",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluacion de un recubrimiento compuesto a base de alginato, quitosano y iones calcio como agente entrecruzante y su efecto sobre la senescencia de frutos de mora de castilla",
+   "anio": "2012",
+   "medio": "Ingeniría Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización y Valoración de las Propiedades Fisicoquímicas y Antioxidantes en Cáscara, Semilla y Parte Comestible de Guayaba Agria (Psidium friedrichsthalianum (O. Berg) Niedenzu) y Feijoa (Acca Sellowiana (O. Berg) Burret) en Dos Estados de Madurez",
+   "anio": "2012",
+   "medio": "Ingeniría Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización fisicoquímica y microestructural de soluciones coloidales formadoras de recubrimientos y películas comestibles a partir de matrices biopoliméricas",
+   "anio": "2012",
+   "medio": "Maestría En Ciencias Agroalimentarias · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Caracterización fisicoquímica y nutricional de la harina de frijol caupí Vigna Unguiculata L. cultivado en Colombia",
+   "anio": "2012",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso Internacional en Investigación e Innovación en Ciencia y Tecnología de Alimentos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de parámetros bromatológicos, fitoquímicos y funcionalidad antioxidante de frutos de Bromelia Karatas ( Bromeliaceae)",
+   "anio": "2012",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso Internacional en Investigación e Innovación en Ciencia y Tecnología de Alimentos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Prospectiva de la Agroindustrial en el País",
+   "anio": "2012",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I seminario Internacional de Agroindustria y Biotecnología - VI Foro Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Influencia de las condiciones de operación sobre la cinética del proceso de secado intermitente",
+   "anio": "2012",
+   "medio": "Bogotá, D.c. · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario Internacional Secado de Productos Agrícolas SPA 2012"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto de la velocidad y la temperatura del aire sobre la contracción del mango en el proceso de secado convectivo",
+   "anio": "2012",
+   "medio": "Bogotá, D.c. · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario Internacional Secado de Productos Agrícolas SPA 2012"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto de compuestos inhibidores en el proceso de fermentación para la obtención de bioetanol a partir del bagazo de caña panelera",
+   "anio": "2012",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INTERNACIONAL DE CIENCIA Y TECNOLOGIA DE LOS BIOCOMBUSTIBLES - CIBSCOL 2012"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio comparativo del efecto de pretratamiento aplicados al bagazo de caña panelera como etapa preliminar en la obtención de bioetanol",
+   "anio": "2012",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Atalac-Tecnicaña 2012"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Congreso Nacional de Ingeniería Aplicada ISSN: 2322-9632",
+   "anio": "2012",
+   "medio": "Ibagué · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Nacional de Ingeniería Aplicada - CNIA 2012"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de parámetros bromatológicos, fitoquímicos y funcionalidad antioxidante de frutos de Bromelia Karatas ( Bromeliaceae)",
+   "anio": "2012",
+   "medio": "VITAE",
+   "autores": "Diego Fernando Moyano D, Maria del Mar Villamiel Guerra, Elizabeth Murillo Perea, Walter Murillo Arango, Jose Fernando Solanilla Duque, Maria Natalia Osorio Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Caracterización Fisicoquímica y Nutricional de las Harina de frijol Caupi Vigna ungiculata L. Cultivado en Colombia",
+   "anio": "2012",
+   "medio": "VITAE",
+   "autores": "Yeison Rodrigo Vargas Avila, Oscar Eduardo Villamil Lozano, Elizabeth Murillo Perea, Walter Murillo Arango, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Estudio comparativo del efecto de pretratamientos aplicados al bagazo de caña panelera como etapa preliminar en la obtención de bioetanol",
+   "anio": "2012",
+   "medio": "Memorias Congreso Atalac - Tecnicaña 2012",
+   "autores": "Jose Fernando Solanilla Duque, Jose Aldemar Munoz Hernandez, John Anderson Rincon Moreno, Daniel Jose Bernier Oviedo, Andrea Milena Sanchez Riano, Elizabeth Murillo Perea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Los mataderos, ¡un asunto de cultura y normas!",
+   "anio": "2012",
+   "medio": "El Nuevo Dia",
+   "autores": "Jose Fernando Solanilla Duque, Lina Maria Garcia Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Estudio comparativo del efecto de pretratamientos aplicados al bagazo de caña panelera como etapa preliminar en la obtención de bioetanol",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque, Jose Aldemar Munoz Hernandez, John Anderson Rincon Moreno, Daniel Jose Bernier Oviedo, Andrea Milena Sanchez Riano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Efecto de compuestos inhibidores en el proceso de fermentación para la obtención de bioetanol a partir del bagazo de caña panelera",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque, Andrea Milena Sanchez Riano, Daniel Jose Bernier Oviedo, John Anderson Rincon Moreno, Jose Aldemar Munoz Hernandez, Elizabeth Murillo Perea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Comportamiento de Ecosistemas",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Ingeniería de productos a partir de sistemas nanodispersos para su aplicación en alimentos y residuos agroindustriales",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Caracterización y Valoración de las Propiedades Fisicoquímicas y Antioxidantes en Cáscara, Semilla y Parte Comestible de Guayaba Agria (Psidium friedrichsthalianum (O. Berg) Niedenzu) y Feijoa (Acca Sellowiana (O. Berg) Burret) en Dos Estados de Madurez",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Valoración del efecto de una matriz biopolimerica compuesta, basada en alginato de sodio y quitosano sobre la vida de anaquel de frutos de mora de castilla (rubus glaucus benth)",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Valoración fisicoquímica, funcional y termodinámica del aguacate (Persea americana Mill. var. Lorena)",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CONSTRUCCION DE MODELOS DE NEGOCIO PARA LA INNOVACION SOCIAL",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluacion de parámetros bromatológicos, fitoquímicos y funcionalidad antioxidante de frutos de bromelia karatas (bromeliaceae)",
+   "anio": "2011",
+   "medio": "Ingeniría Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización de péptidos bioactivos con propiedades antioxidante y antihipertensiva, obtenidos de hidrolizados de frijol mungo (vigna radiata)",
+   "anio": "2011",
+   "medio": "Biologia · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización fisicoquímica y nutricional de la harina de frijol caupí (vigna unguiculata l.) Cultivado en el deapartamento del tolima",
+   "anio": "2011",
+   "medio": "Ingeniría Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación y diagnóstico de los factores de riesgo sanitarios, ambientales y de infraestructura asociados al beneficio de bovinos y porcinos en 47 centrales de beneficio de animales de abasto público (cbap) del departamento del tolima en colombia",
+   "anio": "2011",
+   "medio": "Ingeniría Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Interfacial and Foaming Properties of Conjugated glycosylated: b-Lactoglobulin more Dextran",
+   "anio": "2011",
+   "medio": "Puerto Rico · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "43rd IUPAC World Chemistry Congress"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modificación de la funcionalidad técnológica de la β-lactoglobulina mediante vía reacción de Maillard con carbohidratos de alto peso molecular",
+   "anio": "2011",
+   "medio": "Oporto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4th Iberian Meeting colloids and Interfaces"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modificación de la funcionalidad técnológica de la b-lactoglobulina mediante vía reacción de Maillard con carbohidratos de alto peso molecular",
+   "anio": "2011",
+   "medio": "Oporto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4th Iberian Meeting colloids and Interfaces"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Impact of propolis and gelatin-based edible coatings on the quality of fresh Castilla Blackberries under commercial storage conditions",
+   "anio": "2011",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Conferencia Internacional en manejo poscosecha y calidad de productos hortícolas de interés en el trópico"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la actividad fungistática in-vitro del extracto etanólico de propóleos (EEP) frente a hongos fitopatógenos de impacto en postcosecha",
+   "anio": "2011",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Conferencia Internacional en manejo poscosecha y calidad de productos hortícolas de interés en el trópico"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "VALORACIÓN DEL POTENCIAL ANTIOXIDANTE DE LA Mollinedia Racemosa (ROMADIZO)",
+   "anio": "2011",
+   "medio": "REVISTA CUBANA DE PLANTAS MEDICINALES",
+   "autores": "Jose Fernando Solanilla Duque, Elizabeth Murillo Perea, Jonh Jairo Mendez Arteaga, Oscar Lombo Vidal",
+   "doi": "10.2011/cpm112d",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Modificación de la funcionalidad técnológica de la b-lactoglobulina mediante vía reacción de Maillard con carbohidratos de alto peso molecular",
+   "anio": "2011",
+   "medio": "Book Abstracts Of The 4th Iberian Meeting Colloids And Interfaces",
+   "autores": "Jose Fernando Solanilla Duque, Cecilio Carrera Sanchez, Juan Miguel Rodriguez Patino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Apoyo al Proyecto de creación del Programa de Doctorado en Ciencias agrarias y Agroindustriales",
+   "anio": "2011",
+   "medio": "Extensión y responsabilidad social CTI · 2011–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Composición química y bioactividad de mollinedia racemosa (romadizo) una droga analgésica y antigripal",
+   "anio": "2010",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIX Congreso latinoamericano de química"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Impact of Maillard Type Glycation With Dextran on Interfacial and Foaming Properties of Beta-Lactoglobulin.",
+   "anio": "2010",
+   "medio": "Granada · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Food Colloids 2010. on the Road From Interfaces to Consumers."
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Búsqueda de péptidos y proteínas con propiedad fungicida en variedades de frijol colombiano",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Proyecto de creación del Programa de Maestría en Ciencias Agroalimentarias de la Facultad de Ingeniería Agronómica",
+   "anio": "2010",
+   "medio": "Extensión y responsabilidad social CTI · 2010–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Propuesta de desarrollo tecnológico e innovación para la agro-cadena del aguacate en el Tolima",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Propuesta de desarrollo tecnologico e innovacion para la formulacion y estandarizacion de procesos de 6 productos curados y madurados a partir de carnes de cerdo y de ovino en el departamento del Tolima",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Programa Estratégico de Desarrollo Tecnológico, aprovechamiento Integral e innovación para el Sector Piscícola del Tolima",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Valoración fisicoquímica y estudio de las propiedades funcionales y termodinámicas de 5 frutas representativas del eje cafetero",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Los coloides en los alimentos",
+   "anio": "2009",
+   "medio": "Pasto · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer seminario Nacional de actualización en agroindustria"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Ingeniería de productos a base de proteínas e hidrolizados proteicos",
+   "anio": "2009",
+   "medio": "Ibagué · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII encuentro de química y química de alimentos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio y modelación de grano grueso de mezclas de alcanos mediante GC/MS con energía de impacto variable",
+   "anio": "2009",
+   "medio": "Salamanca · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Reunión Ibérica de Coloides e Interfases (Rici). VIII Reunión del Grupo Especializado de Coloides e Interfases (GECI)."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Memorias Seminario de Innovacion Tecnologica Aplicable a la Industria Agroalimentaria - 2009 ISBN: 978-958-9243-56-5",
+   "anio": "2009",
+   "medio": "Ibagué · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Innovación tecnológica aplicable a la industria agroalimentaria"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Memorias iteractivas seminario de innovación tecnológica aplicable a la industria agroalimentaria",
+   "anio": "2009",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Valoración integral del aprovechamiento de los residuos de la producción de cítricos en el departamento del Tolima",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Seminario de innovación tecnológica aplicable a la industria agroalimentaria",
+   "anio": "2009",
+   "medio": "Investigación, desarrollo e Innovación · 2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Propiedades analgésica y antioxidante de un extracto fluido al 70% de hojas de Mollinedia racemosa (Romadizo)",
+   "anio": "2009",
+   "medio": "Investigación y desarrollo · 2009–2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Functionality and bioactivity of sunflower proteins hydrolysates",
+   "anio": "2008",
+   "medio": "Le Mans · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Food Colloids 2008: Creating Structure, Delivering Functionality"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Interfacial, Foaming and Bioactive Characteristics of Sunflower Protein Hydrolysates. International Functional Foods",
+   "anio": "2008",
+   "medio": "Oporto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Eulaff-Cyted International Functional Foods Conference"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Fulones de prueba para curtición de pieles",
+   "anio": "2008",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Actividad del agua",
+   "anio": "2007",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Optimización de las propiedades interfaciales, espumantes y biológicas de proteínas alimentarias a través de la ingeniería del producto y de la formulación",
+   "anio": "2007",
+   "medio": "Buenos Aires · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Jornadas Internacionales de proteínas y coloides alimentarios"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Implementación y adaptación de herramienta para modelacion Dinámica browniana en el software DLPOLY v2 para sistemas dispersos en plataforma",
+   "anio": "2007",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque, Patrick Jacques Merkling",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Efectos químicos, físicos y biológicos: Higiene, inocuidad y nutrición de los alimentos",
+   "anio": "2006",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Modelación de dinámica browniana de proeínas y péptidos con aplicaciones alimentarias",
+   "anio": "2006",
+   "medio": "Investigación y desarrollo · 2006–2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Valorización de subproductos agroalimentarios mediante la aplicación de la ingeniería de producto a dispersiones alimentarias modelos de alimentos específicos",
+   "anio": "2006",
+   "medio": "Investigación y desarrollo · 2006–2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Aplicaciones Coloidales en Productos Agroindustriales",
+   "anio": "2005",
+   "medio": "",
+   "autores": "Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio y modelación de grano grueso de mezclas de alcanos mediante GC/MS con energía de impacto variable",
+   "anio": "2005",
+   "medio": "Salamanca · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI reunión del grupo especializado de coloides e interfaces y Primera reunión ibérica de coloides e interfases"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio y modelación de grano grueso de mezclas de alcanos mediante GC/MS con energía de impacto variable",
+   "anio": "2004",
+   "medio": "Almería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "18th conference of the European colloid and interface society"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Las Curtiembres: Una Agroindustria Más",
+   "anio": "2003",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estudio de factibilidad para implementación de Centrales de Beneficio de Animales de Abasto Público (CBAP) en 47 municipios del Departamento del Tolima",
+   "anio": "2003",
+   "medio": "Investigación, desarrollo e Innovación · 2003",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio socioeconómico para la implementación de agroindustrias rurales en el cañon de Combehima Tolima, e identificando el potencial agroindustrial de la actividad agropecuaria de la región. Ibagué, Tolima",
+   "anio": "2002",
+   "medio": "Ingeniría Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Agroindustrialización de especies nativas de pescado para la obtención de kamaboko en barrancabermeja santander",
+   "anio": "1998",
+   "medio": "Investigación, desarrollo e Innovación · 1998",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminario Sistema de Seguimiento y Evaluación de Proyectos de Inversión.",
+   "anio": "1996",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Primer Simposio Internacional sobre Manejo Poscosecha de Frutas y Hortalizas. SENA-Reino Unido",
+   "anio": "1996",
+   "medio": "Armenia · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

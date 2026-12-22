@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Janner Alberto Vargas Suarez"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Janner Alberto Vargas Suarez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0001-9013-1244",
@@ -28,12 +22,8 @@
    "anio": "2010"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Cursos dictados",
@@ -82,4 +72,3 @@
   }
  ]
 }
-

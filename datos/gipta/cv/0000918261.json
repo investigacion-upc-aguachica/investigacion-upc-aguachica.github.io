@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Julio Cesar Socarras Ballesta"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Julio Cesar Socarras Ballesta"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://udenar.academia.edu/JulioSocarras",
@@ -36,15 +30,8 @@
    "anio": "2000"
   }
  ],
- "lineas": [
-  "DESARROLLO AGROPECUARIA Y AGROINDUSTRIAL",
-  "PRODUCCION SOSTENIBLE Y GESTION AMBIENTAL",
-  "MANEJO AGRO-SOSTENIBLE DE CULTIVOS DE CLIMA CALIDO",
-  "FISIOLOGIA Y TECNOLOGIA POSTCOSECHA DE PRODUCTOS VEGETALES Y PERECEDEROS"
- ],
- "reconocimientos": [
-  "DOCENTE DESTACADO PROGRAMA INGENIERIA AGROINDUSTRIAL,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017"
- ],
+ "lineas": ["DESARROLLO AGROPECUARIA Y AGROINDUSTRIAL", "PRODUCCION SOSTENIBLE Y GESTION AMBIENTAL", "MANEJO AGRO-SOSTENIBLE DE CULTIVOS DE CLIMA CALIDO", "FISIOLOGIA Y TECNOLOGIA POSTCOSECHA DE PRODUCTOS VEGETALES Y PERECEDEROS"],
+ "reconocimientos": ["DOCENTE DESTACADO PROGRAMA INGENIERIA AGROINDUSTRIAL,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017"],
  "productos": [
   {
    "tipo": "Consultorías e informes",
@@ -867,4 +854,3 @@
   }
  ]
 }
-

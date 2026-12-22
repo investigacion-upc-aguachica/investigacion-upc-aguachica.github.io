@@ -1,28 +1,20 @@
 {
- "nombre": [
-  "Rodrigo Rene Cuello Marin"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Rodrigo Rene Cuello Marin"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
-  {
-   "nivel": "Maestría/Magister",
-   "titulo": "MAESTRIA EN GESTION INTEGRADA: MEDIO AMBIENTE, CALIDAD Y PREVENCION",
-   "institucion": "Universidad Iberoamericana",
-   "anio": "2015"
-  },
   {
    "nivel": "Maestría/Magister",
    "titulo": "MAESTRÍA EN GESTIÓN DE LA TECNOLOGÍA EDUCATIVA",
    "institucion": "UNIVERSIDAD DE SANTANDER",
    "anio": "2017"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN GESTION INTEGRADA: MEDIO AMBIENTE, CALIDAD Y PREVENCION",
+   "institucion": "Universidad Iberoamericana",
+   "anio": "2015"
   },
   {
    "nivel": "Especialización",
@@ -37,13 +29,8 @@
    "anio": "2001"
   }
  ],
- "lineas": [
-  "PRODUCCION SOSTENIBLE Y GESTION AMBIENTAL",
-  "DESARROLLO AGROPECUARIO Y AGROINDUSTRIAL Y SUS EJES TEMATICOS"
- ],
- "reconocimientos": [
-
- ],
+ "lineas": ["PRODUCCION SOSTENIBLE Y GESTION AMBIENTAL", "DESARROLLO AGROPECUARIO Y AGROINDUSTRIAL Y SUS EJES TEMATICOS"],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Capítulos de libro",
@@ -362,4 +349,3 @@
   }
  ]
 }
-

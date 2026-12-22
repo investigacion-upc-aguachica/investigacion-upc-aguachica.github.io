@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Jonathan Jose Guerrero Quintero"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Jonathan Jose Guerrero Quintero"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -31,13 +23,8 @@
    "anio": "2010"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-  "I Jornada de Internacionalización: Un universo de Oportunidades,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
-  "POR SU CAPACIDAD DE ENTREGA, DEDICACIÓN Y FORTALECIMIENTO DEL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2017"
- ],
+ "lineas": [],
+ "reconocimientos": ["I Jornada de Internacionalización: Un universo de Oportunidades,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024", "POR SU CAPACIDAD DE ENTREGA, DEDICACIÓN Y FORTALECIMIENTO DEL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2017"],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -122,4 +109,3 @@
   }
  ]
 }
-

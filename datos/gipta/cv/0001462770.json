@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Isaac Dodino Duarte"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Isaac Dodino Duarte"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Doctorado",
@@ -20,15 +12,15 @@
   },
   {
    "nivel": "Maestría/Magister",
-   "titulo": "MAESTRIA EN INGENIERIA QUIMICA",
-   "institucion": "UNIVERSIDAD DE LOS ANDES",
-   "anio": "2020"
-  },
-  {
-   "nivel": "Maestría/Magister",
    "titulo": "MAESTRÍA EN EDUCACIÓN INCLUSIVA E INTERCULTURAL",
    "institucion": "UNIVERSIDAD EL BOSQUE",
    "anio": "2025"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN INGENIERIA QUIMICA",
+   "institucion": "UNIVERSIDAD DE LOS ANDES",
+   "anio": "2020"
   },
   {
    "nivel": "Pregrado/Universitario",
@@ -37,16 +29,8 @@
    "anio": "2015"
   }
  ],
- "lineas": [
-  "Polímeros Biodegradables",
-  "Caracterización de Biopolímeros",
-  "Análisis térmico de Biopolímeros"
- ],
- "reconocimientos": [
-  "Ganador del concurso de matemáticas \"el señor Pitágoras\",UNIVERSIDAD POPULAR DEL CESAR - Marzo de 2013",
-  "Exoneración de matrícula financiera por mejor promedio académico del departamento de Ingeniería Agroindustrial,UNIVERSIDAD POPULAR DEL CESAR - Febrero de 2014",
-  "Exoneración de matrícula financiera por mejor promedio académico del departamento de Ingeniería Agroindustrial,UNIVERSIDAD POPULAR DEL CESAR - Agosto de 2014"
- ],
+ "lineas": ["Polímeros Biodegradables", "Caracterización de Biopolímeros", "Análisis térmico de Biopolímeros"],
+ "reconocimientos": ["Ganador del concurso de matemáticas \"el señor Pitágoras\",UNIVERSIDAD POPULAR DEL CESAR - Marzo de 2013", "Exoneración de matrícula financiera por mejor promedio académico del departamento de Ingeniería Agroindustrial,UNIVERSIDAD POPULAR DEL CESAR - Febrero de 2014", "Exoneración de matrícula financiera por mejor promedio académico del departamento de Ingeniería Agroindustrial,UNIVERSIDAD POPULAR DEL CESAR - Agosto de 2014"],
  "productos": [
   {
    "tipo": "Otros artículos",
@@ -77,15 +61,6 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Effects of Microwave Electromagnetic Radiation on Milk Microbiology and Physicochemical Properties",
-   "anio": "2025",
-   "medio": "Revista Eia",
-   "autores": "Isaac Dodino Duarte, Belkis Xiomara Diaz Basto, Jacqueline Chavez Galvis",
-   "doi": "10.24050/reia.v22i44.1867",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Evaluación Nutricional Y Productiva De La Batata (Ipomoea Batatas) En Alimentación Porcina: Revisión Sistemática",
    "anio": "2025",
    "medio": "@Limentech",
@@ -100,6 +75,15 @@
    "medio": "@Limentech",
    "autores": "Isaac Dodino Duarte, Belkis Xiomara Diaz Basto, Jacqueline Chavez Galvis, Margarita del Rosario Salazar Sanchez",
    "doi": "10.24054/limentech.v23i2.4488",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effects of Microwave Electromagnetic Radiation on Milk Microbiology and Physicochemical Properties",
+   "anio": "2025",
+   "medio": "Revista Eia",
+   "autores": "Isaac Dodino Duarte, Belkis Xiomara Diaz Basto, Jacqueline Chavez Galvis",
+   "doi": "10.24050/reia.v22i44.1867",
    "evento": ""
   },
   {
@@ -158,20 +142,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "EVALUACIÓN DE PRESENCIA DE Aspergillus spp EN PIENSOS PARA GANADO EN ÉPOCA DE SEQUÍA EN AGUACHICA - COLOMBIA",
-   "anio": "2024",
-   "medio": "@Limentech Ciencia y Tecnología Alimentaria",
-   "autores": "Isaac Dodino Duarte, Belkis Xiomara Diaz Basto, Jacqueline Chavez Galvis",
-   "doi": "10.24054/limentech.v22i1.2873",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Development of biodegradable plastic films from cassava starch",
    "anio": "2024",
    "medio": "DYNA",
    "autores": "Isaac Dodino Duarte, Ricardo Andres Garcia Leon, Leonardo Andres Quiroz Ortega, Jose Carlos Arias Benitez",
    "doi": "10.15446/dyna.v91n233.112073",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EVALUACIÓN DE PRESENCIA DE Aspergillus spp EN PIENSOS PARA GANADO EN ÉPOCA DE SEQUÍA EN AGUACHICA - COLOMBIA",
+   "anio": "2024",
+   "medio": "@Limentech Ciencia y Tecnología Alimentaria",
+   "autores": "Isaac Dodino Duarte, Belkis Xiomara Diaz Basto, Jacqueline Chavez Galvis",
+   "doi": "10.24054/limentech.v22i1.2873",
    "evento": ""
   },
   {
@@ -473,4 +457,3 @@
   }
  ]
 }
-

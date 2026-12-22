@@ -1,38 +1,17 @@
 {
- "nombre": [
-  "Jose Camilo Angarita Linero"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Jose Camilo Angarita Linero"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0001-1656-3604",
    "red": "ORCID"
   }
  ],
- "formacion": {
-
- },
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
-  {
-   "tipo": "Artículos científicos",
-   "titulo": "Análisis de la pertinencia de la asignatura residuos sólidos de ingeniería ambiental en dos universidades públicas según la prueba Saber Pro",
-   "anio": "2026",
-   "medio": "Mundo Fesc",
-   "autores": "Jose Camilo Angarita Linero, Lino de Jesus Torregroza Monsalve, Maria del Carmen Jimenez Barriosnuevo",
-   "doi": "10.61799/v16.n35.2026",
-   "evento": ""
-  },
   {
    "tipo": "Artículos científicos",
    "titulo": "Evaluación de yogurt a base de harina de yuca sobre el desempeño productivo de lechones en precebo",
@@ -40,6 +19,15 @@
    "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
    "autores": "Jhon Freddy Picon Campo, Jose Camilo Angarita Linero, Eliel Villegas Corrales, Laura Talia Picon Gonzalez",
    "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis de la pertinencia de la asignatura residuos sólidos de ingeniería ambiental en dos universidades públicas según la prueba Saber Pro",
+   "anio": "2026",
+   "medio": "Mundo Fesc",
+   "autores": "Jose Camilo Angarita Linero, Lino de Jesus Torregroza Monsalve, Maria del Carmen Jimenez Barriosnuevo",
+   "doi": "10.61799/v16.n35.2026",
    "evento": ""
   },
   {
@@ -143,4 +131,3 @@
   }
  ]
 }
-

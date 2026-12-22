@@ -1,25 +1,11 @@
 {
- "nombre": [
-  "Karen Angarita Guzmán"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
- "formacion": {
-
- },
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "nombre": ["Karen Angarita Guzmán"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Consultorías e informes",
@@ -50,4 +36,3 @@
   }
  ]
 }
-

@@ -1,0 +1,227 @@
+{
+ "nombre": ["Catherine Rodríguez Mogollón"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0002-4460-8996",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Microbiología Agrícola e Industrial",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Pedagogía Ambiental",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Diplomado en Docencia Universitaria",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Instituto Tecnico Industrial Laureano Gomez",
+   "anio": "2006"
+  }
+ ],
+ "lineas": ["INNOVACIÓN Y CONTROL TECNOLÓGICO DE ALIMENTOS", "DESARROLLO AGROPECUARIO Y AGROINDUSTRIAL Y SUS EJES TEMATICOS", "PRODUCCIÓN SOSTENIBLE Y GESTIÓN AMBIENTAL"],
+ "reconocimientos": ["PROYECTO DE GRADO MERITORIO EFECTO DE LA HARINA DE YUCA (Manihot esculenta Crantz) Y MORINGA (Moringa oleífera) EN EL VALOR NUTRICIONAL DE UNA PASTA ALIMENTICIA COMPUESTA,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2013", "PROYECTO DE INVESTIGACION GANADOR DE FINANCIAMIENTO: EFECTO DE LA HARINA DE YUCA (Manihot esculenta Crantz) Y MORINGA (Moringa oleífera) EN EL VALOR NUTRICIONAL DE UNA PASTA ALIMENTICIA COMPUESTA,UNIVERSIDAD POPULAR DEL CESAR - Febrero de 2013", "PROYECTO GANADOR DE FINANCIAMIENTO: EFECTO ANTIMICROBIANO DEL ACEITE ESENCIAL DE Mentha spicata L Y Rosmarinus officinalis SOBRE Salmonella spp Y UN PRODUCTO CÁRNICO EMBUTIDO (SALCHICHA COMÚN),UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2013", "MEJOR ICFES 2006,Instituto Tecnico Industrial Laureano Gomez - Diciembre de 2006"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de las condiciones higiénico-sanitarias en bodega de alimentos del programa de adulto mayor en Aguachica-Cesar",
+   "anio": "2022",
+   "medio": "Cúcuta · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "9NA SEMANA INTERNACIONAL DE CIENCIA, TECNOLOGÍA E INNOVACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EXTRACTO DE MORINGA OLEÍFERA: UN NOVEDOSO PROMOTOR DE CRECIMIENTO EN CULTIVO TRANSITORIO DE FRÍJOL CAUPÍ (VIGNA UNGUICULATA L. WALP)",
+   "anio": "2021",
+   "medio": "Medellín · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "7° Congreso Internacional de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA CAPACIDAD DE ALMACENAMIENTO Y LIBERACIÓN DE PRINCIPIOS ACTIVOS BAJO LA TÉCNICA DE ENCAPSULAMIENTO",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PERCEPCIÓN DE ESTUDIANTES DE INGENIERIAS Y TECNOLOGIAS SOBRE PROCESOS ACADÉMICOS EN LA UPC SECCIONAL AGUACHICA 2020-2",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE LA LIBERACIÓN DE PRINCIPIOS ACTIVOS EN MEDIOS ÁCIDOS Y NEUTROS BAJO LA TÉCNICA DE ENCAPSULAMIENTO",
+   "anio": "2021",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Catherine Rodriguez Mogollon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Respuesta agronómica del frijol caupí (Vigna unguiculata) inoculado con rizobios nativos de la región del sur del Cesar",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso básico de manipulación de alimentos",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Catherine Rodriguez Mogollon",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE UN JABÓN DE TOCADOR A PARTIR DE LA GRASA OBTENIDA DE LA PIEL DE POLLO",
+   "anio": "2020",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OBTENCIÓN DE UN COLORANTE NATURAL A PARTIR DEL FRUTO DE LA UVA PLAYERA (Syzygium cumini) PARA SU USO EN YOGURT",
+   "anio": "2020",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTANDARIZACIÓN DEL PROCESO DE ELABORACIÓN DE UN CONFITE DURO (TURRÓN) CON SEMILLA DE AJONJOLÍ",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN FISICOQUÍMICA, MICROBIOLÓGICA Y ORGANOLÉPTICA DE UN REFRESCO A PARTIR DEL FRUTO SILVESTRE Bactris Guineensis",
+   "anio": "2020",
+   "medio": "REVISTA LASIRC",
+   "autores": "Catherine Rodriguez Mogollon, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL EFECTO DE INCLUSIÓN DE FRIJOL Vigna unguiculata EN LAS PROPIEDADES FISICOQUÍMICAS Y SENSORIALES DE UN EMBUTIDO TIPO SALCHICHA VEGETARIANA",
+   "anio": "2019",
+   "medio": "Montería · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI SIMPOSIO INTERNACIONAL AGROALIMENTARIO"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "CALIDAD DE PRODUCCIÓN DE TABACO (Nicotiana tabacum L.), EN LA FINCA LA ALEGRÍA DE AGUACHICA - CESAR",
+   "anio": "2019",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Catherine Rodriguez Mogollon, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valor nutricional de una pasta alimenticia elaborada con harina de Manihot esculenta Crantz y Moringa oleifera",
+   "anio": "2014",
+   "medio": "Medellín · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE INVESTIGACIÓN E INNOVACIÓN EN INGENIERÍA, CIENCIA Y TECNOLOGÍA DE ALIMENTOS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valor Nutricional de una Pasta Alimenticia Elaborada con Harina de Manihot esculenta Crantz y Moringa oleífera",
+   "anio": "2014",
+   "medio": "REVISTA FACULTAD NACIONAL DE AGRONOMIA MEDELLIN",
+   "autores": "Catherine Rodriguez Mogollon, Jose Alejandro Orozco Ochoa, Jacqueline Chavez Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTO DE LA HARINA DE YUCA (Manihot esculenta Crantz) Y MORINGA (Moringa oleífera) EN EL VALOR NUTRICIONAL DE UNA PASTA ALIMENTICIA COMPUESTA",
+   "anio": "2013",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X ENCUENTRO DEPARTAMENTAL DE SEMILLEROS DE INVESTIGACIÓN Y JOVENES EMPRENDEDORES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTO DE LA HARINA DE YUCA (Manihot esculenta Crantz) Y MORINGA (Moringa oleífera) EN EL VALOR NUTRICIONAL DE UNA PASTA ALIMENTICIA COMPUESTA",
+   "anio": "2013",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI ENCUENTRO NACIONAL Y X INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFECTO DE LA HARINA DE YUCA (Manihot esculenta Crantz) Y MORINGA (Moringa oleífera) EN EL VALOR NUTRICIONAL DE UNA PASTA ALIMENTICIA COMPUESTA",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFECTO ANTIMICROBIANO DEL ACEITE ESENCIAL DE Mentha spicata L Y Rosmarinus officinalis SOBRE Salmonella spp Y UN PRODUCTO CÁRNICO EMBUTIDO (SALCHICHA COMÚN)",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMINARO DE \"SALUD OCUPACIONAL Y CLIMA ORGANIZACIONAL\"",
+   "anio": "2010",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

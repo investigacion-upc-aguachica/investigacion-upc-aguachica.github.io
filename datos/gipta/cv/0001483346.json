@@ -1,0 +1,135 @@
+{
+ "nombre": ["Luis Roberto Hernandez Angulo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Ciencias de la tierra y del medio ambiente",
+   "institucion": "UNIVERSIDAD GRENOBLE ALPES",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN INGENIERIA AMBIENTAL",
+   "institucion": "UNIVERSIDAD DE LOS ANDES",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y SANITARIA",
+   "institucion": "UNIVERSIDAD DEL MAGDALENA",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Institución Eduactiva Camilo Torres Restrepo",
+   "anio": "2008"
+  }
+ ],
+ "lineas": ["Incendios Forestales ", "Modelación hidrogeologica", "Recursos hidricos"],
+ "reconocimientos": ["Bachiller estrella,Alcaldía del Municipio de Curumaní, Cesar - Diciembre de 2008", "Credito educativo condonable Doctorado en el Exterior ,Ministerio de Ciencia, Tecnología e Innovación - Minciencias - Septiembre de 2021", "Crédito educativo de Departamento del Cesár,Ministerio de Ciencia, Tecnología e Innovación. - Enero de 2017"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Post-Fire Soil Erosion Assessment Using High Performance Computing: A Case Study of Las Torcas Basin, Spain",
+   "anio": "2026",
+   "medio": "Zaragoza · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "16th International Conference on Hydroinformatics"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SERGHEI-EFHERA: A Physically Based High-Performance Computing Framework for Soil Erosion Modelling in Post-Wildfire Scenarios",
+   "anio": "2026",
+   "medio": "Aveiro · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "8th Euro-mediterranean conference for environmental integration"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effects of climate change and anthropogenic pressure on water resources and ecosystem services in a high-elevation Andean socio-ecosystem (Katari basin, Lake Titicaca, Bolivia): A synthesis",
+   "anio": "2026",
+   "medio": "SCIENCE OF THE TOTAL ENVIRONMENT",
+   "autores": "Luis Roberto Hernandez Angulo",
+   "doi": "10.1016/j.scitotenv.2026.182339",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Numerical modeling of aquifer hydrodynamics in the North Bolivian Altiplano: Application of basin-scale gravitational groundwater flow and groundwater age theories",
+   "anio": "2026",
+   "medio": "HYDROGEOLOGY JOURNAL",
+   "autores": "Luis Roberto Hernandez Angulo",
+   "doi": "10.1007/s10040-026-03042-1",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LA HUMEDAD DEL SUELO EN LA CUENCA DEL KATARI, DEPARTAMENTO DE LA PAZ, BOLIVIA, MEDIANTE DATOS DE CAMPO E IMÁGENES SATELITALES EN EL PERIODO 2021-2024",
+   "anio": "2025",
+   "medio": "Ingeniería Geológica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Environmental Psychology and Mangrove Reforestation in the Ciénaga Grande de Santa Marta, Colombia: An Approach to Ecosystem Restoration",
+   "anio": "2025",
+   "medio": "WORLD",
+   "autores": "Luis Roberto Hernandez Angulo",
+   "doi": "10.3390/world6010024",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Wastewater Treatment by Coupling Adsorption and Photocatalytic Oxidation: A Review of the Removal of Phenolic Compounds in the Oil Industry",
+   "anio": "2024",
+   "medio": "ENG",
+   "autores": "Luis Roberto Hernandez Angulo",
+   "doi": "10.3390/eng5040128",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Water Sustainability & Green Technologies (WSGT 2022) conference",
+   "anio": "2022",
+   "medio": "Ho Chi Minh · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementation d – un modele numerique 3d par elements-finis pour l – evaluation de l – impact des changements globaux sur le fonctionnement d – un aquifère de l – altiplano bolivien.",
+   "anio": "2022",
+   "medio": "Grenoble · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Journées de Modélisation des Surfaces Continentales: JMSC 2022."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Eaux Souterraines, clé des objectifs de développement durable",
+   "anio": "2022",
+   "medio": "Paris · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Toma de decisiones basadas en BigData para el manejo de las finanzas personales",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIX Encuentro Regional de Semilleros de Investigación 2021"
+  }
+ ]
+}

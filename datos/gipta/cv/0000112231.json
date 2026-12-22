@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Ingris Yohana Hernández Martínez"
- ],
- "categoria": [
-  "Investigador Asociado (I)"
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Ingris Yohana Hernández Martínez"],
+ "categoria": ["Investigador Asociado (I)"],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.es/citations?hl=es&pli=1&user=iBFGe0MAAAAJ",
@@ -50,19 +44,8 @@
    "anio": "2013"
   }
  ],
- "lineas": [
-  "Alimentación, metabolismo y nutrición animal ",
-  "Desarrollo rural ",
-  "Producción Agropecuaria Sostenible ",
-  "Biotecnología animal ",
-  "Reprodución y mejoramiento animal "
- ],
- "reconocimientos": [
-  "XXXI Premiação pelo melhor trabalho na área aplicada em reprodução animal,Sociedade Brasileira de Tecnologia de Embriões - Agosto de 2017",
-  "Desarrollo de vitrinas productivas en INPEC ,INSTITUTO NACIONAL PENITENCIARIO Y CARCELARIO INPEC - Octubre de 2026",
-  "Mujeres que transforman la ciencia desde el territorio,UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - Marzo de 2026",
-  "Procesos de gestión docencia, evaluación docente, compromiso y dedicación al programa de Tecnología Agropecuaria 2021-1,UNIVERSIDAD POPULAR DEL CESAR - Agosto de 2021"
- ],
+ "lineas": ["Alimentación, metabolismo y nutrición animal ", "Desarrollo rural ", "Producción Agropecuaria Sostenible ", "Biotecnología animal ", "Reprodución y mejoramiento animal "],
+ "reconocimientos": ["XXXI Premiação pelo melhor trabalho na área aplicada em reprodução animal,Sociedade Brasileira de Tecnologia de Embriões - Agosto de 2017", "Desarrollo de vitrinas productivas en INPEC ,INSTITUTO NACIONAL PENITENCIARIO Y CARCELARIO INPEC - Octubre de 2026", "Mujeres que transforman la ciencia desde el territorio,UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - Marzo de 2026", "Procesos de gestión docencia, evaluación docente, compromiso y dedicación al programa de Tecnología Agropecuaria 2021-1,UNIVERSIDAD POPULAR DEL CESAR - Agosto de 2021"],
  "productos": [
   {
    "tipo": "Trabajos dirigidos",
@@ -152,6 +135,15 @@
    "medio": "",
    "autores": "",
    "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Ciberseguridad en dispositivos médicos conectados y su impacto en la seguridad del paciente",
+   "anio": "2026",
+   "medio": "Publicaciones E Investigación",
+   "autores": "Ingris Yohana Hernandez Martinez, Nayibe Tatiana Sanchez Alvarez, Carlos Alberto Rodriguez Sanchez",
+   "doi": "10.22490/25394088.11980",
    "evento": ""
   },
   {
@@ -291,24 +283,6 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Comparación de la Eficiencia Productiva de Tilapia Roja en Sistemas de Geomembrana con Tecnología Biofloc y Raceways",
-   "anio": "2025",
-   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
-   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Margarita del Rosario Salazar Sanchez",
-   "doi": "10.24054/bistua.v23i1.2936",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
-   "titulo": "Optimización del consumo energético en sistema piscícola con tecnología Biofloc mediante un controlador lógico programable (PLC)",
-   "anio": "2025",
-   "medio": "Revista Colombiana De Tecnologías De Avanzada",
-   "autores": "Luis Francisco Pereira Florez, Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Wilfer Escalante Coronel",
-   "doi": "10.24054/rcta.v2i46.3561",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "MANEJO DE LAS HABILIDADES SOCIO EMOCIONALES EN ADOLESCENTES EN SITUACIÓN DE VULNERABILIDAD",
    "anio": "2025",
    "medio": "Dialéctica",
@@ -323,6 +297,24 @@
    "medio": "@Limentech Ciencia y Tecnología Alimentaria",
    "autores": "Ramon Yesid Reyes Canizares, Ingris Yohana Hernandez Martinez",
    "doi": "10.24054/limentech.v23i2.4415",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comparación de la Eficiencia Productiva de Tilapia Roja en Sistemas de Geomembrana con Tecnología Biofloc y Raceways",
+   "anio": "2025",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.24054/bistua.v23i1.2936",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Optimización del consumo energético en sistema piscícola con tecnología Biofloc mediante un controlador lógico programable (PLC)",
+   "anio": "2025",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Luis Francisco Pereira Florez, Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Wilfer Escalante Coronel",
+   "doi": "10.24054/rcta.v2i46.3561",
    "evento": ""
   },
   {
@@ -444,20 +436,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Evaluación de la producción de tilapia roja (oreochromis sp) criados con tecnología biofloc",
-   "anio": "2024",
-   "medio": "Revista Eia",
-   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Yesly Dayana Quintero Sanchez, Erimar Carolina Bracho Colina, Margarita del Rosario Salazar Sanchez",
-   "doi": "10.24050/reia.v21i42.1761",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Inseminación artificial a tiempo fijo versus inseminación artificial a celo detectado en vacas y novillas",
    "anio": "2024",
    "medio": "Revista de Gestao Social e Ambiental",
    "autores": "Ingris Yohana Hernandez Martinez, Nayibe Tatiana Sanchez Alvarez, Lina Maria Monsalve Castro, Jose Fernando Solanilla Duque, Alvaro Enrique Restrepo Dominguez, Fanny Matilde Pinzon Candelario",
    "doi": "10.24857/rgsa.v18n4-164",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de la producción de tilapia roja (oreochromis sp) criados con tecnología biofloc",
+   "anio": "2024",
+   "medio": "Revista Eia",
+   "autores": "Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez, Yesly Dayana Quintero Sanchez, Erimar Carolina Bracho Colina, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.24050/reia.v21i42.1761",
    "evento": ""
   },
   {
@@ -1353,19 +1345,19 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Presynchronization by induction of a largest follicle using a progesterone device in GnRH-based-ovulation synchronization protocol in crossbred dairy cows",
+   "titulo": "Molecular and endocrine factors involved in future dominant follicle dynamics during the induction of luteolysis in Bos indicus cows",
    "anio": "2018",
    "medio": "THERIOGENOLOGY",
-   "autores": "Ingris Yohana Hernandez Martinez",
+   "autores": "Ingris Yohana Hernandez Martinez, Angela Maria Gonella Diaza",
    "doi": "",
    "evento": ""
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Molecular and endocrine factors involved in future dominant follicle dynamics during the induction of luteolysis in Bos indicus cows",
+   "titulo": "Presynchronization by induction of a largest follicle using a progesterone device in GnRH-based-ovulation synchronization protocol in crossbred dairy cows",
    "anio": "2018",
    "medio": "THERIOGENOLOGY",
-   "autores": "Ingris Yohana Hernandez Martinez, Angela Maria Gonella Diaza",
+   "autores": "Ingris Yohana Hernandez Martinez",
    "doi": "",
    "evento": ""
   },
@@ -1425,11 +1417,11 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Pre-synchronization by persistent dominant follicle induction using a progesterone device in GnRH-based synchronization of ovulation protocols in lactating dairy cows",
+   "titulo": "13 Pre-synchronization by Induction of a Dominant Follicle Using a Progesterone Device in a GnRH-Based-Ovulation Synchronization Protocol in Lactating Dairy Cows",
    "anio": "2017",
-   "medio": "ANIMAL REPRODUCTION",
+   "medio": "REPRODUCTION FERTILITY AND DEVELOPMENT",
    "autores": "Ingris Yohana Hernandez Martinez",
-   "doi": "10.21451/1984-3143-AR988",
+   "doi": "10.1071/RDv30n1Ab13",
    "evento": ""
   },
   {
@@ -1443,11 +1435,11 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "13 Pre-synchronization by Induction of a Dominant Follicle Using a Progesterone Device in a GnRH-Based-Ovulation Synchronization Protocol in Lactating Dairy Cows",
+   "titulo": "Pre-synchronization by persistent dominant follicle induction using a progesterone device in GnRH-based synchronization of ovulation protocols in lactating dairy cows",
    "anio": "2017",
-   "medio": "REPRODUCTION FERTILITY AND DEVELOPMENT",
+   "medio": "ANIMAL REPRODUCTION",
    "autores": "Ingris Yohana Hernandez Martinez",
-   "doi": "10.1071/RDv30n1Ab13",
+   "doi": "10.21451/1984-3143-AR988",
    "evento": ""
   },
   {
@@ -1479,4 +1471,3 @@
   }
  ]
 }
-

@@ -1,28 +1,16 @@
 {
- "nombre": [
-  "Luis Eduardo Galezo Guerra"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Luis Eduardo Galezo Guerra"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://independent.academia.edu/LGALEZOGUERRA",
    "red": "Academia.edu"
   }
  ],
- "formacion": {
-
- },
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -89,4 +77,3 @@
   }
  ]
 }
-

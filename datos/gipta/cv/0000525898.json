@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Jacqueline Chavez Galvis"
- ],
- "categoria": [
-  "Investigador Junior (IJ)"
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Jacqueline Chavez Galvis"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?user=RhfcPWYAAAAJ&hl=es&authuser=1",
@@ -58,16 +52,54 @@
    "anio": "2001"
   }
  ],
- "lineas": [
-  "Beneficio y Tecnología de productos y subproductos con aplicación de procesos agroindustriales (alimentarios y no alimentarios)",
-  "Biotecnología, biocombustibles y Tecnologías limpias",
-  "Sistemas Integrados de Gestión"
- ],
- "reconocimientos": [
-  "Reconocimiento por Docente Investigador Lider del Grupo GIPTA ,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017",
-  "Reconocimiento a los logros obtenidos por los egresados de la facultad de ingeniería y tecnológica de la UPC en el campo académico, investigativo y profesional que enaltecen el Alma Mater upecista,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2009"
- ],
+ "lineas": ["Beneficio y Tecnología de productos y subproductos con aplicación de procesos agroindustriales (alimentarios y no alimentarios)", "Biotecnología, biocombustibles y Tecnologías limpias", "Sistemas Integrados de Gestión"],
+ "reconocimientos": ["Reconocimiento por Docente Investigador Lider del Grupo GIPTA ,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2017", "Reconocimiento a los logros obtenidos por los egresados de la facultad de ingeniería y tecnológica de la UPC en el campo académico, investigativo y profesional que enaltecen el Alma Mater upecista,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2009", "Proyecto de grado meritorio, - Diciembre de 2026", "Proyecto de grado meritorio, - Diciembre de 2026"],
  "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LAS VARIEDADES DE MANGO (MANGIFERA INDICA L.) PRESENTES EN INSTITUCIONES DE EDUCACIÓN OFICIAL DE LA ZONA URBANA DE AGUACHICA COMO POTENCIAL DE APROVECHAMIENTO AGROINDUSTRIAL",
+   "anio": "2026",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto de la temperatura de secado sobre las propiedades fisicoquímicas y nutricionales del mango Hilacha.",
+   "anio": "2026",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentrio Nacional de semilleros y joven investigaor"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Matriz de aptitud agroindustrial a partir de las variedades de mango identificadas de la zona urbana de Aguachica como potencial de aprovechamiento agroindustrial.",
+   "anio": "2026",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentrio Nacional de semilleros y joven investigaor"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aptitud agroindustrial del mango (Mangifera indica L.) para la producción de aperitivos deshidratados tipo Snack: revisión bibliográfica.",
+   "anio": "2026",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentrio Nacional de semilleros y joven investigaor"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTO DE SACAROSA SOBRE EL pH, SÓLIDOS SOLUBLES, Y VISCOSIDAD APARENTE DE MERMELADA DE MANGO HILACHA (Mangifera indica L) Editar Eliminar",
+   "anio": "2026",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX encuentro Internacional de Investigación en Ingenierías \"Ingeniería inteligente para la transformación sostenible de los territorios\""
+  },
   {
    "tipo": "Artículos científicos",
    "titulo": "Evaluación de un sistema de rejillas para la reducción de pérdidas en la producción de quesillo",
@@ -124,11 +156,11 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Microwave Electromagnetic Radiation on Milk Microbiology and Physicochemical Properties",
+   "titulo": "Implementación efectiva de Buenas Prácticas para la inlcuidad de productos lácteos en Tamalamenque, Cesar.\"",
    "anio": "2025",
-   "medio": "Revista Eia",
-   "autores": "Jacqueline Chavez Galvis, Belkis Xiomara Diaz Basto, Isaac Dodino Duarte",
-   "doi": "10.24050/reia.v22i43.1867",
+   "medio": "@Limentech",
+   "autores": "Jacqueline Chavez Galvis, Belkis Xiomara Diaz Basto, Isaac Dodino Duarte, Margarita del Rosario Salazar Sanchez",
+   "doi": "10.24054/4488",
    "evento": ""
   },
   {
@@ -142,11 +174,11 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Implementación efectiva de Buenas Prácticas para la inlcuidad de productos lácteos en Tamalamenque, Cesar.\"",
+   "titulo": "Microwave Electromagnetic Radiation on Milk Microbiology and Physicochemical Properties",
    "anio": "2025",
-   "medio": "@Limentech",
-   "autores": "Jacqueline Chavez Galvis, Belkis Xiomara Diaz Basto, Isaac Dodino Duarte, Margarita del Rosario Salazar Sanchez",
-   "doi": "10.24054/4488",
+   "medio": "Revista Eia",
+   "autores": "Jacqueline Chavez Galvis, Belkis Xiomara Diaz Basto, Isaac Dodino Duarte",
+   "doi": "10.24050/reia.v22i43.1867",
    "evento": ""
   },
   {
@@ -1177,4 +1209,3 @@
   }
  ]
 }
-

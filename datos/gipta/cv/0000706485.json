@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Lorena Sanchez Donado"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Lorena Sanchez Donado"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Doctorado",
@@ -31,25 +23,8 @@
    "anio": "2009"
   }
  ],
- "lineas": [
-  "MANEJO DE RESIDUOS",
-  "INNOVACIÓN Y CONTROL TECNOLOGICO EN ALIMENTOS",
-  "DESARROLLO AGROPECUARIO Y AGROINDUSTRIAL",
-  "PRODUCCIÓN SOSTENIBLE Y GESTION AMBIENTAL",
-  "TECNÒLOGICA Y AGROINDUSTRIAL, AGRARIA Y PECUARIA.",
-  "FISIOLOGIA Y TECNOLOGIA DE POSTCOSECHA DE PRODUCTOS VEGETALES Y PERECEDEROS.",
-  "BIOCOMBUSTIBLES",
-  "ENERGIA",
-  "CATÁLISIS HETEROGENEA"
- ],
- "reconocimientos": [
-  "Estimulo Académico como Estudiante Instructor (Beca),UNIVERSIDAD DE ANTIOQUIA - Enero de 2014",
-  "Becario Convoatoria 757 de 2016, Doctorados Nacionales,Ministerio de Ciencia, Tecnología e Innovación. - Diciembre de 2016",
-  "Beca Joven Investigadora de Colciencias,Ministerio de Ciencia, Tecnología e Innovación. - Octubre de 2011",
-  "Tercer Lugar en la II Jornada Agroindustrial,UNIVERSIDAD POPULAR DEL CESAR - Mayo de 2005",
-  "Joven Investigadora de Colciencias,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2012",
-  "Primer lugar en la I Jornada AgroindustriaL,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2004"
- ],
+ "lineas": ["MANEJO DE RESIDUOS", "INNOVACIÓN Y CONTROL TECNOLOGICO EN ALIMENTOS", "DESARROLLO AGROPECUARIO Y AGROINDUSTRIAL", "PRODUCCIÓN SOSTENIBLE Y GESTION AMBIENTAL", "TECNÒLOGICA Y AGROINDUSTRIAL, AGRARIA Y PECUARIA.", "FISIOLOGIA Y TECNOLOGIA DE POSTCOSECHA DE PRODUCTOS VEGETALES Y PERECEDEROS.", "BIOCOMBUSTIBLES", "ENERGIA", "CATÁLISIS HETEROGENEA"],
+ "reconocimientos": ["Estimulo Académico como Estudiante Instructor (Beca),UNIVERSIDAD DE ANTIOQUIA - Enero de 2014", "Becario Convoatoria 757 de 2016, Doctorados Nacionales,Ministerio de Ciencia, Tecnología e Innovación. - Diciembre de 2016", "Beca Joven Investigadora de Colciencias,Ministerio de Ciencia, Tecnología e Innovación. - Octubre de 2011", "Tercer Lugar en la II Jornada Agroindustrial,UNIVERSIDAD POPULAR DEL CESAR - Mayo de 2005", "Joven Investigadora de Colciencias,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2012", "Primer lugar en la I Jornada AgroindustriaL,UNIVERSIDAD POPULAR DEL CESAR - Junio de 2004"],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -116,20 +91,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Producción de Diésel Renovable a partir de Aceite de Higuerilla mediante Catalizadores de Níquel-Molibdeno Soportados sobre Alúmina",
-   "anio": "2017",
-   "medio": "INFORMACION TECNOLOGICA",
-   "autores": "Lorena Sanchez Donado, Biviana Astrid Llano Agudelo, Luis Alberto Rios .",
-   "doi": "10.4067/S0718-07642017000100003",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Second-generation green diesel from castor oil: Development of a new and efficient continuous-production process",
    "anio": "2017",
    "medio": "CHEMICAL ENGINEERING JOURNAL",
    "autores": "Laura Marcela Orozco Vargas, David Alexander Echeverri Zapata, Lorena Sanchez Donado, Luis Alberto Rios .",
    "doi": "10.1016/j.cej.2017.04.027",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Producción de Diésel Renovable a partir de Aceite de Higuerilla mediante Catalizadores de Níquel-Molibdeno Soportados sobre Alúmina",
+   "anio": "2017",
+   "medio": "INFORMACION TECNOLOGICA",
+   "autores": "Lorena Sanchez Donado, Biviana Astrid Llano Agudelo, Luis Alberto Rios .",
+   "doi": "10.4067/S0718-07642017000100003",
    "evento": ""
   },
   {
@@ -413,4 +388,3 @@
   }
  ]
 }
-

@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Hector Camilo Alvernia Verjel"
- ],
- "categoria": [
-  "Investigador Junior (IJ)"
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Hector Camilo Alvernia Verjel"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0000-0003-2599-6302",
@@ -35,24 +29,65 @@
   },
   {
    "nivel": "Pregrado/Universitario",
-   "titulo": "INGENIERIA AMBIENTAL Y DE SANEAMIENTO",
-   "institucion": "Instituto Universitario De La Paz - Unipaz",
-   "anio": "2009"
-  },
-  {
-   "nivel": "Pregrado/Universitario",
    "titulo": "ADMINISTRACION PUBLICA",
    "institucion": "INSTITUCIÓN UNIVERSITARIA POLITÉCNICO GRANCOLOMBIANO",
    "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y DE SANEAMIENTO",
+   "institucion": "Instituto Universitario De La Paz - Unipaz",
+   "anio": "2009"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Prototipo \"Hábitat El Aguil\": un análisis desde la configuración de negocios verdes en el Barrio El Bosque en Aguachica-Cesar\"",
+   "anio": "2026",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Simposio Internacional de Sostenibilidad Global"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Escenarios prospectivos; análisis del impacto económico y ambiental de un puerto multimodal en Gamarra-Cesar",
+   "anio": "2026",
+   "medio": "Paris · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Congreso Internacional de Investigación \"Tendencias en la investigación Universitaria. Una visión desde Latinoamérica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Bioplásticos a base de almidón para aplicaciones en el embolsado del cultivo de Plátano",
+   "anio": "2026",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional de Investigación e Innovación en Ingeniería, Ciencia y Tecnología de Alimentos-IICTA"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico participativo de prácticas bioeconómicas y biotecnológicas de la cadena de valor agropecuaria del sur del Cesar con URAGROP",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valorización del aprendizaje basado en problemas desde la perspectiva de los docentes de la Educación Media",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Congreso Internacional \"Tendencias en la investigación universitaria, una visión desde Latinoamerica\""
+  },
   {
    "tipo": "Artículos científicos",
    "titulo": "Valoración del aprendizaje basado en problemas desde la perspectiva de los docentes en la media técnica",
@@ -88,6 +123,24 @@
    "autores": "Hector Camilo Alvernia Verjel",
    "doi": "10.61799/2216-0388.1718",
    "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un modelo de bioeconomía para la cadena de valor del sector agropecuario del departamento",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de oportunidades de valorización de residuos orgánicos en la Plaza de Mercado de Aguachica-Cesar, bajo el enfoque de Economía Circular",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Nacional de Semilleros y Joven Investigador"
   },
   {
    "tipo": "Ponencias y eventos",
@@ -226,4 +279,3 @@
   }
  ]
 }
-

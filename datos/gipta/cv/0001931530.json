@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Laura Talia Picón González"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Laura Talia Picón González"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0006-8082-6946",
@@ -34,15 +28,8 @@
    "anio": "2022"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-  "I Jornada Internacionalización: \"Un Universo de Oportunidades\",UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024",
-  "Organizador en el II Coloquio Infantil de Investigación \"Semillas de Investigación Generadores de Futuro\" ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Septiembre de 2024",
-  "Actividad de Clase Espejo en Articulación con el Programa de Ingeniería Agroindustrial, Asignatura Manejo Postcosecha,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Octubre de 2024",
-  "Organizador en el 3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\" ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Septiembre de 2024"
- ],
+ "lineas": [],
+ "reconocimientos": ["I Jornada Internacionalización: \"Un Universo de Oportunidades\",UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Noviembre de 2024", "Organizador en el II Coloquio Infantil de Investigación \"Semillas de Investigación Generadores de Futuro\" ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Septiembre de 2024", "Actividad de Clase Espejo en Articulación con el Programa de Ingeniería Agroindustrial, Asignatura Manejo Postcosecha,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Octubre de 2024", "Organizador en el 3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\" ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Septiembre de 2024"],
  "productos": [
   {
    "tipo": "Consultorías e informes",
@@ -64,20 +51,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Viabilidad técnico-económica para la fabricación de bloques de construcción a base de cascarilla de arroz",
-   "anio": "2026",
-   "medio": "Mundo Fesc",
-   "autores": "Laura Talia Picon Gonzalez, Luisa Fernanda Villalobos Perez, Brandon Abdul Barrero Holguin, Lisbeth Katerine Escalante Rincon",
-   "doi": "10.61799/2216-0388.2002",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Evaluación de yogurt a base de harina de yuca sobre el desempeño productivo de lechones en precebo",
    "anio": "2026",
    "medio": "Revista Multidisciplinaria Voces de América y el Caribe",
    "autores": "Laura Talia Picon Gonzalez, Eliel Villegas Corrales, Jhon Freddy Picon Campo, Jose Camilo Angarita Linero",
    "doi": "10.69821/REMUVAC.v3i1.317",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Viabilidad técnico-económica para la fabricación de bloques de construcción a base de cascarilla de arroz",
+   "anio": "2026",
+   "medio": "Mundo Fesc",
+   "autores": "Laura Talia Picon Gonzalez, Luisa Fernanda Villalobos Perez, Brandon Abdul Barrero Holguin, Lisbeth Katerine Escalante Rincon",
+   "doi": "10.61799/2216-0388.2002",
    "evento": ""
   },
   {
@@ -316,4 +303,3 @@
   }
  ]
 }
-

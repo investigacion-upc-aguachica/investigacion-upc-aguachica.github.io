@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Oliva Yineth Páez Madariaga"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Oliva Yineth Páez Madariaga"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0002-4477-0704",
@@ -28,12 +22,8 @@
    "anio": "2021"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -64,4 +54,3 @@
   }
  ]
 }
-
