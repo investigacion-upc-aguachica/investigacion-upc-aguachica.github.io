@@ -29,6 +29,7 @@ website:
     background: "#0B4A29"
     foreground: "#ffffff"
     left: "Universidad Popular del Cesar, Seccional Aguachica"
+    center: "Diseño y desarrollo © 2026 JAGD"
     right: "Datos públicos de ScienTI, Minciencias"
 
 format:

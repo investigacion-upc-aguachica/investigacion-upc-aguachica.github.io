@@ -11,9 +11,38 @@ oracion <- function(x) {                      # solo cambia los textos escritos 
   k <- x == toupper(x); y <- tolower(x)
   ifelse(k, paste0(toupper(substr(y, 1, 1)), substring(y, 2)), x)
 }
-TIPOS_ORDEN <- c("Artículos", "Libros", "Capítulos de libro", "Otras publicaciones", "Tecnología e innovación",
+TIPOS_ORDEN <- c("Artículos científicos", "Otros artículos", "Libros", "Capítulos de libro", "Otras publicaciones", "Tecnología e innovación",
                  "Consultorías e informes", "Apropiación social", "Eventos científicos", "Formación")
 
+# Productos listos para mostrar: separa los artículos y une los repetidos aprobados en
+# contenido/<id>/repetidos.csv (solo las filas con unir = si). Los datos originales no se tocan.
+clave_t <- function(x) gsub("[^A-Z0-9]", "", toupper(chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", x)))
+productos <- function(id) {
+  p <- leer("datos", id, "productos.csv")
+  if (file.exists(file.path(RAIZ, "contenido", id, "repetidos.csv"))) {
+    r <- leer("contenido", id, "repetidos.csv"); r <- r[r$unir == "si", ]
+    # el texto exacto manda: hay pares que solo difieren en tildes o mayúsculas
+    buscar <- function(t, titulo, a) which(p$tipo == t & p$titulo == titulo & p$anio == a)
+    quitar <- integer(); mostrar <- list()
+    for (i in seq_len(nrow(r))) {
+      a <- buscar(r$tipo[i], r$conservar[i], r$anio_conservar[i]); b <- buscar(r$tipo[i], r$repetido[i], r$anio_repetido[i])
+      if (length(a) != 1 || length(b) != 1) next          # alguno ya se corrigió en el GrupLAC
+      na <- strsplit(p$autores[a], ", ", fixed = TRUE)[[1]]; nb <- strsplit(p$autores[b], ", ", fixed = TRUE)[[1]]
+      if (length(nb) > length(na)) { x <- na; na <- nb; nb <- x }     # manda el orden de la lista más completa
+      nuevos <- nb[!vapply(nb, function(n) any(adist(clave_t(n), clave_t(na)) <= 2), logical(1))]
+      p$autores[a] <- paste(c(na, nuevos), collapse = ", ")
+      if (r$titulo_mostrar[i] != "") mostrar[[as.character(a)]] <- r$titulo_mostrar[i]
+      if (p$doi[a] == "") p$doi[a] <- p$doi[b]
+      quitar <- c(quitar, b)
+    }
+    for (k in names(mostrar)) p$titulo[as.integer(k)] <- mostrar[[k]]
+    if (length(quitar)) p <- p[-quitar, ]
+  }
+  solas <- lengths(regmatches(p$titulo, gregexpr("\"", p$titulo))) == 1        # comilla suelta al inicio o al final
+  p$titulo[solas] <- trimws(gsub("^\"|\"[.,]*$", "", p$titulo[solas]))
+  p$tipo[p$tipo == "Artículos"] <- ifelse(p$seccion[p$tipo == "Artículos"] == "Otros artículos publicados", "Otros artículos", "Artículos científicos")
+  p
+}
 grupo_datos <- function(id) {
   g <- leer("grupos.csv"); d <- leer("datos", id, "grupo.csv")
   c(as.list(g[g$id == id, ]), as.list(d))
@@ -41,11 +70,11 @@ encabezado <- function(id, actual, titulo = NULL, texto = NULL) {
               if (!is.null(texto)) paste0('<p class="lema">', esc(texto), "</p>"), '</div></header>', nav_grupo(id, actual))
 }
 cifras <- function(id) {
-  p <- leer("datos", id, "productos.csv"); i <- leer("datos", id, "integrantes.csv")
+  p <- productos(id); i <- leer("datos", id, "integrantes.csv")
   y <- leer("datos", id, "proyectos.csv"); d <- grupo_datos(id)
-  n <- c(nrow(i), sum(p$tipo == "Artículos"), sum(p$tipo %in% c("Libros", "Capítulos de libro")), nrow(y))
-  e <- c("integrantes actuales", "artículos", "libros y capítulos de libro", "proyectos registrados")
-  a <- c("integrantes.html", "produccion.html?tipo=Art%C3%ADculos", "produccion.html?tipo=Cap%C3%ADtulos%20de%20libro", "proyectos.html")
+  n <- c(nrow(i), sum(p$tipo == "Artículos científicos"), sum(p$tipo %in% c("Libros", "Capítulos de libro")), nrow(y))
+  e <- c("integrantes actuales", "artículos científicos", "libros y capítulos de libro", "proyectos registrados")
+  a <- c("integrantes.html", "produccion.html?tipo=Art%C3%ADculos%20cient%C3%ADficos", "produccion.html?tipo=Cap%C3%ADtulos%20de%20libro", "proyectos.html")
   a[3] <- "produccion.html"
   html('<ul class="cifras">', paste0('<li><a href="', a, '"><strong>', num(n), "</strong><span>", e, "</span></a></li>", collapse = ""), "</ul>")
 }
@@ -58,7 +87,7 @@ fila_producto <- function(p) {
          ifelse(p$doi == "", "", paste0('<a class="doi" href="https://doi.org/', esc(p$doi), '">Ver publicación</a>')), "</div></li>", collapse = "")
 }
 recientes <- function(id, n = 5) {
-  p <- leer("datos", id, "productos.csv"); p <- p[p$tipo %in% c("Artículos", "Libros", "Capítulos de libro"), ]
+  p <- productos(id); p <- p[p$tipo %in% c("Artículos científicos", "Libros", "Capítulos de libro"), ]
   html('<ul class="productos">', fila_producto(head(p[order(-as.integer(p$anio), p$tipo), ], n)), "</ul>")
 }
 contacto <- function(id) {
@@ -80,7 +109,7 @@ integrantes <- function(id) {
 }
 # Una gráfica pequeña de barras por tipo, todas con los mismos años
 graficas <- function(id, anios = 10) {
-  p <- leer("datos", id, "productos.csv"); fin <- as.integer(format(as.Date(grupo_datos(id)$actualizado), "%Y")); a <- (fin - anios + 1):fin
+  p <- productos(id); fin <- as.integer(format(as.Date(grupo_datos(id)$actualizado), "%Y")); a <- (fin - anios + 1):fin
   una <- function(t) {
     n <- vapply(a, function(y) sum(p$tipo == t & p$anio == y), 0L); M <- max(n, 1); W <- 300; H <- 96; paso <- W / anios; b <- paso - 6
     h <- n / M * (H - 18); x <- (seq_along(a) - 1) * paso + 3; r <- pmin(3, h)
@@ -95,7 +124,7 @@ graficas <- function(id, anios = 10) {
   html('<div class="graficas">', paste0(vapply(intersect(TIPOS_ORDEN, p$tipo), una, ""), collapse = ""), '</div><p class="nota">Cada gráfica tiene su propia escala y rotula el año más alto. El último año aún puede crecer.</p>')
 }
 buscador <- function(id) {
-  p <- leer("datos", id, "productos.csv"); an <- sort(unique(p$anio[p$anio != ""]), decreasing = TRUE); t <- intersect(TIPOS_ORDEN, p$tipo)
+  p <- productos(id); an <- sort(unique(p$anio[p$anio != ""]), decreasing = TRUE); t <- intersect(TIPOS_ORDEN, p$tipo)
   html('<form class="filtros" id="buscar" role="search"><label>Buscar<input type="search" id="q" placeholder="Título, autor o revista" autocomplete="off"></label>',
        '<label>Tipo<select id="tipo"><option value="">Todos</option>', paste0("<option>", t, "</option>", collapse = ""), "</select></label>",
        '<label>Año<select id="anio"><option value="">Todos</option>', paste0("<option>", an, "</option>", collapse = ""), "</select></label></form>",
@@ -123,8 +152,8 @@ portada_general <- function() {
   g <- leer("grupos.csv"); on <- g[g$activo == "si", ]; off <- g[g$activo != "si", ]
   html('<header class="portada">', cubos(), '<div class="ancho"><p class="titulo" role="heading" aria-level="1">Investigación en la UPC Aguachica</p><p class="lema">Los grupos de investigación de la Universidad Popular del Cesar, Seccional Aguachica: quiénes son, qué investigan y qué han publicado.</p></div></header>')
   html('<div class="grupos">', paste0(vapply(seq_len(nrow(on)), function(i) {
-    d <- grupo_datos(on$id[i]); p <- leer("datos", on$id[i], "productos.csv")
+    d <- grupo_datos(on$id[i]); p <- productos(on$id[i])
     paste0('<a class="grupo" href="', on$id[i], '/index.html"><h2>', esc(on$sigla[i]), "</h2><p>", esc(on$nombre[i]), '</p><p class="ficha">Categoría ', d$categoria, " · ",
-           nrow(leer("datos", on$id[i], "integrantes.csv")), " integrantes · ", num(sum(p$tipo == "Artículos")), " artículos</p></a>") }, ""), collapse = ""), "</div>")
+           nrow(leer("datos", on$id[i], "integrantes.csv")), " integrantes · ", num(sum(p$tipo == "Artículos científicos")), " artículos científicos</p></a>") }, ""), collapse = ""), "</div>")
   if (nrow(off)) html('<h2 class="prox">Próximamente</h2><ul class="proximos">', paste0("<li><strong>", esc(off$sigla), "</strong>", ifelse(off$nombre == off$sigla, "", paste0("<span>", esc(off$nombre), "</span>")), "</li>", collapse = ""), "</ul>")
 }
