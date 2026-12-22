@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 9 3 * *"      # día 3 de cada mes, 4:17 a. m. en Colombia
+        - cron: "17 8 * * 0"      # domingos, 3:17 a. m. en Colombia
   workflow_dispatch:          # a mano, desde la pestaña Actions
 
 permissions:
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     environment:
       name: github-pages
       url: ${{ steps.pagina.outputs.page_url }}
