@@ -1,0 +1,75 @@
+{
+ "nombre": ["Neftali Mendez Cantillo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN CIENCIAS AMBIENTALES",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GESTION AMBIENTAL",
+   "institucion": "Fundación Universitaria del Área Andina. Sede Valledupar",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y SANITARIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2011"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE CONECTIVIDAD ECOLÓGICA PARA LA CONSERVACIÓN DE LA FAUNA NATIVA ENTRE EL HUMEDAL SICARARE Y LA CUENCA DEL RIO GUATAPURÍ EN EL PERÍMETRO URBANO DE LA CIUDAD DE VALLEDUPAR/CESAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN Y ELABORACIÓN DEL SISTEMA DE GESTIÓN AMBIENTAL MUNICIPAL (S.I.G.A.M.) PARA EL MUNICIPIO DE VALLEDUPAR 2020-2023.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DE UNA ESTRATEGIA DE ECONOMÍA CIRCULAR PARA LA GESTIÓN INTEGRAL DE LOS RESIDUOS SÓLIDOS EN EL MUNICIPIO DE VALLEDUPAR, CESAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DE LOS PUNTOS DE MAYOR AFECTACIÓN AL RECURSO AIRE POR QUEMA DE RESIDUOS SÓLIDOS EN BOTADEROS SATÉLITES EN LA CIUDAD DE VALLEDUPAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IDENTIFICACION DE LOS ÁRBOLES URBANO- PATRIMONIALES CON PROBLEMAS FITOSANITARIOS DEL MUNICIPIO DE VALLEDUPAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

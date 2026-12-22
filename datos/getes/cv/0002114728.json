@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Jose Javier Cabrera Cabrera"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Jose Javier Cabrera Cabrera"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://www.researchgate.net/profile/Jose-Cabrera-Cabrera?ev=hdr_xprf",
@@ -38,12 +32,8 @@
    "anio": "2016"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Trabajos dirigidos",
@@ -119,4 +109,3 @@
   }
  ]
 }
-

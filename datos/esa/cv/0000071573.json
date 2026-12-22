@@ -1,0 +1,165 @@
+{
+ "nombre": ["Oriana Carolina Jurado Fuentes"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN CIENCIAS AMBIENTALES",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN GEOMÁTICA",
+   "institucion": "UNIVERSIDAD MILITAR NUEVA GRANADA",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingeniería Ambiental",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2013"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["RECONOCIMIENTO ESPECIAL EXTENSIÓN MERITORIA,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2023"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LAS ESPECIES Brachiaria humidicola, Decumbes Basilisk y Paspalum notatum PARA RECUPERAR SUELOS DEGRADADOS POR EROSIÓN, EN EL PREDIO VILLA JEHOVÁ, CORREGIMIENTO DE AZÚCAR BUENA, CESAR",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROCESOS FORMATIVOS HACIA LA SOSTENIBILIDAD AMBIENTAL EN LOS PROGRAMAS ACADÉMICOS: UN ENFOQUE BIBLIOMÉTRICO",
+   "anio": "2024",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V SEMINARIO INTERNACIONAL DE CIENCIAS AMBIENTALES SUE-CARIBE"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Strategic Proposals to Diversify Environmental Sustainability Training in Engineering Academic Programs and their Articulation with the Productive Sector of Cesar",
+   "anio": "2024",
+   "medio": "LETTERS IN HIGH ENERGY PHYSICS",
+   "autores": "Oriana Carolina Jurado Fuentes, Yim Rodriguez Diaz, Juan Pablo Rodriguez Miranda",
+   "doi": "10.52783/lhep.2024.1281",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LA GESTIÓN Y SEGUIMIENTO DE LICENCIAS AMBIENTALES EN LOS PROYECTOS DE RELLENOS SANITARIOS, A TRAVÉS DE SISTEMAS DE INFORMACIÓN GEOGRÁFICA EN LA CORPORACIÓN AUTÓNOMA REGIONAL DEL CESAR – CORPOCESAR.\"",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE IMPACTO AMBIENTAL \"INSTALACIÓN DE SOLUCIONES SOLARES FOTOVOLTAICAS INDIVIDUALES PARA BENEFICIAR POBLACIÓN EN ZONAS NO INTERCONECTADAS DEL MUNICIPIO DE SAN JUAN DEL CESAR, DEPARTAMENTO DE LA GUAJIRA.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE RIESGO POR INUNDACIÓN UTILIZANDO SISTEMAS DE INFORMACIÓN GEOGRÁFICA (SIG) APLICADO AL ARROYO CAMARGO DEL MUNICIPIO DE PLATO MAGDALENA.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN AMBIENTAL NTC-ISO 14001:2015 PARA LA EMPRESA DE SERVICIOS PÚBLICOS DE AGUSTÍN CODAZZI – EMCODAZZI E.S.P.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "MITIGACIÓN DE ALTAS SENSACIONES TÉRMICAS DEL MUNICIPIO DE BOSCONIA- CESAR A TRAVÉS DE FORESTACIÓN CON ESPECIES NATIVAS",
+   "anio": "2021",
+   "medio": "Revista Politécnica",
+   "autores": "Oriana Carolina Jurado Fuentes, Angelica Patricia Vanegas Padilla",
+   "doi": "10.33571/rpolitec.v17n34a8",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN ECONÓMICA Y AMBIENTAL DE LA CONTAMINACIÓN ATMOSFÉRICA EN LA LOMA, CESAR MEDIANTE EL USO DEL MÉTODO DE VALORACIÓN CONTINGENTE",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MODELAMIENTO DE EROSIÓN HÍDRICA EN EL BOTADERO COMUNEROS UTILIZANDO EL MODELO DE EVOLUCIÓN DE TERRENO SIBERIA, EN LA MINA DE CERREJÓN DEPARTAMENTO DE LA GUAJIRA",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE ZONAS DEGRADADAS POR LA EXPLOTACIÓN DE MATERIAL DE ARRASTRE MEDIANTE EL USO DE VEHÍCULOS AÉREOS NO TRIPULADOS EN LA PARTE MEDIA Y BAJA DEL RÍO LA MULA, MUNICIPIO DE CHIRIGUANÁ, CESAR.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS MULTITEMPORAL DE LAS UNIDADES GEOMORFOLÓGICAS DEL RÍO CESAR EN EL TRAMO GUACOCHITO A TRAVÉS DEL PROCESAMIENTO DE INFORMACIÓN DE SENSORES REMOTOS.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE ZONAS EN RIESGO POR INCENDIOS FORESTALES A TRAVÉS DE SISTEMA DE INFORMACIÓN GEOGRÁFICA EN EL DEPARTAMENTO DEL CÉSAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA DISTRIBUCIÓN DE LOS CULTIVOS Y SU IMPACTO AMBIENTAL EN EL MUNICIPIO DE VALLEDUPAR A TRAVÉS DE TELEDETECCIÓN",
+   "anio": "2019",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IIICONGRESO DE BIOTECNOLOGIA Y AGROINDUSTRIAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DE LOS PUNTOS DE CALOR EN LOS MESES DE ENERO, FEBRERO Y MARZO DE LOS AÑOS 2017Y 2018 A TRAVÉS DE SISTEMAS DE INFORMACIÓN GEOGRAFICA EN EL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2019",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO Semilleros & Jóvenes Investigadores"
+  }
+ ]
+}

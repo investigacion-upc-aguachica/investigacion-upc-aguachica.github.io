@@ -1,0 +1,575 @@
+{
+ "nombre": ["Clarivel Parra Ditta"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=49745399",
+   "red": "Scopus"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "CIENCIAS AMBIENTALES",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESP. EN INGENIERIA DE PROCESOS EN ALIMENTOS Y BIOM",
+   "institucion": "UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA",
+   "anio": "2004"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA QUIMICA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "1992"
+  }
+ ],
+ "lineas": ["Minero Ambiental", "Minero administrativa", "ciencia y tecnologia"],
+ "reconocimientos": ["PRIMER LUGAR PREMIO A INVESTIGADORES AREANDINOS \" PABLO OLIVEROS MARMOLEJO\" QUINTA VERSIÒN, 2007,FUNDACION UNIVERSITARIA DEL AREA ANDINA - Noviembre de 2007", "Docente distinguido año 2005,FUNDACION UNIVERSITARIA DEL AREA ANDINA - de 2006"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Elaboración de un alimento tipo granola a partir de la mezcla de cáscara de naranja (Citrus sinensis) y marañón (Anacardium occidentale L), (Pseudofruto y nuez)",
+   "anio": "2024",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REVISTA THE EXPO SEMILLEROS Y JOVENES INVESTIGADORES",
+   "anio": "2023",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO SEMILLEROS Y JOVENES EGRESADOS INVESTIGADORES 2023 : \"CONSTRUCCIÓN DE FORMADORES DE PAZ, EN CIENCIA, TECNOLOGÍA E INNOVACIÓN\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La mediación Lúdica en la Enseñanza para internalizar las competencias en estudiantes universitarios.",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I congreso internacional de Investigación, sociedad, ciencia y Tecnología : Una perspectiva axiológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estrategia pedagógica para el rendimiento académico universitario: una reflexión desde la posmodernidad",
+   "anio": "2023",
+   "medio": "Alcalá de Henares · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVII EIDE ENCUENTRO IBEROAMERICANO DE EDUCACION"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII JORNADA DE SOCIALIZACION DE RESULTADOS DE INVESTIGACION",
+   "anio": "2023",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VII JORNADA DE SOCIALIZACION DE RESULTADOS DE INVESTIGACION : \"EXPLORANDO SOLUCIONES SOSTENIBLES A TRAVES DE LA INVESTIGACIÓN\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Mobile applications with argumented reality to promete in a region",
+   "anio": "2023",
+   "medio": "Bacalar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "ICCOTTS 23: INTERNATIONAL CONFERENCE ON TOURISM TECHNOLOGY AND SYSTEMS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EVALUACIÓN DE SUSTRATOS SOBRE LOS PARÁMETROS PRODUCTIVOS DE LA LOMBRIZ ROJA CALIFORNIANA (EISENIA FETIDA)",
+   "anio": "2023",
+   "medio": "INFORMACION TECNOLOGICA",
+   "autores": "Clarivel Parra Ditta, Paola Andrea Rincones Valera, Jose Edgar Zapata Montoya, Omar Alfredo Figueroa Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "WORKING CONDITIONS AND PSYCHOLOGICAL WELL-BEING IN HEALTHCARE WORKERS OF THE CESAR DEPARTMENT",
+   "anio": "2023",
+   "medio": "RUSSIAN LAW JOURNAL",
+   "autores": "Clarivel Parra Ditta, Miladys Paola Redondo Marin, Helmer Munoz Hernandez, Maria Margarita Tirado Vides, Luz Karine Jimenez Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EVALUATION OF A SILAGE PRODUCED BY MIXTURE OF RESIDUES OF CASSAVA (MANIHOT ESCULENTA), A POTATO (SOLANUM TUBEROSUM), EGGPLANT (SOLANUM MELONGENA) AND WATERMELON (CITRULLUS LANATUS), GENERATED IN SUPERMARKETS",
+   "anio": "2023",
+   "medio": "JOURNAL OF NAMIBIAN STUDIES",
+   "autores": "Clarivel Parra Ditta, Adalberto Jose Vides Redondo, Yimy Gordon Hernandez, Carlos Ramon Vidal Tovar, Yimmis Arturo Perez Rojas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "BIOMETRICAL OPTIMIZATION SYSTEM FOR RED TILAPIA (Oreochromis sp.) THROUGH IMAGE PROCESSING IN GROWING ENVIRONMENTS",
+   "anio": "2023",
+   "medio": "MIGRATION LETTERS",
+   "autores": "Clarivel Parra Ditta, Adalberto Jose Vides Redondo, Yimmis Arturo Perez Rojas, Yimy Gordon Hernandez, Carlos Ramon Vidal Tovar",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "SENSORY CONSIDERATIONS GENERATED BY BIOCHEMICALS CHANGES DURING THE FERMENTATIONM OF THE COCOA ALMOND",
+   "anio": "2023",
+   "medio": "MIGRATION LETTERS",
+   "autores": "Clarivel Parra Ditta, Carlos Ramon Vidal Tovar, Yimy Gordon Hernandez, Adalberto Jose Vides Redondo, Yimmis Arturo Perez Rojas, Alejandra Sofia Daza Aranda",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI JORNADA DE SOCIALIZACION DE RESULTADOS DE PROYECTOS DE INVESTIGACION 2022",
+   "anio": "2022",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "JORNADA DE SOCIALIZACION DE RESULTADOS DE PROYECTOS DE INVESTIGACION 2022 :\"CIENCIA E INVESTIGACION EN UN MUNDO POST COVID 19\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "THE EXPO SEMILLEROS Y JOVENES EGRESADOS INVESTIGADORES 2022",
+   "anio": "2022",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO SEMILLEROS Y JOVENES EGRESADOS INVESTIGADORES 2022"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "HERRAMIENTAS TECNOLOGICAS EN EDUCACION",
+   "anio": "2022",
+   "medio": "Ediciones Unicesar",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "FAMILIA: FACTOR CLAVE EN EL RENDIMIENTO ESCOLAR DE ESTUDIANTES DE PRIMARIA EN COLOMBIA",
+   "anio": "2020",
+   "medio": "REVISTA VENEZOLANA DE GERENCIA",
+   "autores": "Martha Guerra Munoz, Clarivel Parra Ditta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tratamientos biológico y fisicoquímico en serie de lixiviados procedentes del relleno sanitario \"Los Corazones\"",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Seminario Nacional Control de la Contaminación Ambiental \"Tecnología para el tratamiento de agua\""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Factores que determinan el deterioro de la ciénaga de “Santa Isabel” ubicada en el corregimiento de Santa Isabel - municipio de Curumani (Cesar",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diagnóstico del impacto ambiental (sequia) en el ecosistema árido de la Alta Guajira .",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un manual didactico y pedagógico como estrategia para la protección y conservación de la avifauna silvestre en los alrededores de la institución educativa Tres Marías del corregimiento de Tres Marias - municipio de Cereté (Córdoba",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aprovechamiento de residuos sólidos orgánicos procedentes de un cultivo de papaya ubicado en el municipio de Valencia para la elaboración de compost",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aprovechamiento de los residuos orgánicos para la elaboración de c o m p o s t c o m o e s t r a t e g i a d e e d u c a c i ó n a m b i e n t a l e n e l c e n t r o educativo culebra arriba del corregimiento de la culebra, municipio de Cotorra – Córdoba (Colombia",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "E v a l u a c i ó n d e l a i n c i d e n c i a d e l a c o n t a m i n a c i ó n d e l a i r e p o r explotación carbonífera en los habitantes del corregimiento de La Loma de Calenturas – El Paso (Cesar",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Voces y ruidos en frecuencia no modulada . Un análisis sobre el ruido generado por la voz humana y sus implicaciones en el contexto medio ambiental de la I.E.D . M arie Poussepin de la ciudad de Barranquilla",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Disposición adecuada e intervención pedagógica de residuos sólidos en la comunida d de Rabolargo municipio de Cerete departamento de Córdoba",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Proyecto educativo institucional con énfasis en educación ambiental para el Centro Educativo Bilingüe San Marcos de Fundación, Magdalena",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diagnóstico de la subcuenca Arroyo Flecha, municipio de San Carlos, departamento de Córdoba, Colombia",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de estrategias pedagógicas para la reutilización y aplicación de la técnica de reciclaje de papel en el colegio la sagrada familia de la ciudad de Valledupar.",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de manejo de residuos sólidos generados en la institución educativa Milcíades Cantillo Costa de Valledupar.",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estrategias Pedagógicas para el manejo y conservación de la vegetación de la quebrada Juí d e l c o r r e g i m i e n t o d e P a l m i r a – Córdoba.",
+   "anio": "2014",
+   "medio": "Pedagogía Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DE LA CASCARA DE NARANJA COMUN (Citrus Sinensis) COMO MATERIA PRIMA PARA LA ELABORACIÓN DE PRODUCTOS CONFITADOS EN EL MUNICIPIO DE VALLEDUPAR- CESAR",
+   "anio": "2013",
+   "medio": "Ingenierìa Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la composición polifenólica del vino de Sysygium Cumini en la Universidad Popular del Cesar",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CARACTERIZACION Y CUANTIFICACION DE LOS RESIDUOS PELIGROSOS EN LA UNIVERSIDAD POPULAR DEL CESAR SEDE SABANAS DEL VALLE",
+   "anio": "2013",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OBTENCION DE BIOETANOL A PARTIR DE LA PULPA DEL CAFE VARIEDAD CATURRA (COFFEA ARABICA), CULTIVADO EN EL CORREGIMIENTO DE SAN JOSE DE ORIENTE, MUNICIPIO DE LA PAZ - CESAR",
+   "anio": "2012",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio del secado por aire caliente de Toronjil(Melissa Officinalis) y Hierba Buena (Menta Sativa) cultivadas en la siuerra nevada del Cesar",
+   "anio": "2012",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DEL FRUTO DE UVITO BRASILERO (Syzygium cumini) MEDIANTE LA OBTENCION DE PRODUCTOS ALIMENTICIOS EN VALLEDUPAR",
+   "anio": "2010",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LA CALIDAD DE LA NARANJA (CITRUS SINNESIS) VARIEDAD VALENCIA Y COMUN PARA POTENCIALES USOS AGROINDUSTRIALES",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OBTENCION Y EVALUACION DE UN TINTE NATURAL APARTIR DE LA JAGUA genipa americana)MEDIANTE LA OPERACION DE LIXIVIACION PARA LA TINCION DE FIBRAS TEXTILES",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de harina rica en proteinas a partir de semilla de auyama cucúrbita moschata cultivada en la región nor-oriental del departamento del Cesar y su implementación en productos panificables",
+   "anio": "2008",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de un tinte natural mediante la operación de lixiviación a partir de la genipa americana para la tinción de fibras textiles",
+   "anio": "2008",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de las mejores condiciones de reacción y de lavado que contribuyan a la producción de oleína de palma epoxidada mediante el método ácido peroxiacético formado insitu",
+   "anio": "2008",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de empaques biodegradables a partir de mezclas de almidón de ñame, plastificante y base nitrogenada en el municipio de Valledupar",
+   "anio": "2008",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio del secado por aire caliente de toronjil (melissa officinalis) y hierba buena (menta sativa) cultivadas en la sierra nevada del Cesar",
+   "anio": "2008",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Alternativa de conservación de tomates frescos rebanados mediante aplicación controlada de aceites de ajo encapsulados en ciclodextrina",
+   "anio": "2008",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de biodiesel por transesterificación de aceites comestibles usados provenientes de frituras elaboradas en el perimetro urbano de la ciudad de Valledupar",
+   "anio": "2007",
+   "medio": "Ingenieria Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio preliminar de calidad de naranja (citrus sinnesis) variedad valencia y comun producido en la zona sur del Cesar",
+   "anio": "2007",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de bioetanol a escala de laboratorio a partir de la remolacha azucarera cultivada en áreas específicas del departamento del Cesar",
+   "anio": "2007",
+   "medio": "Ingenieria Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Optimización de las operaciones para la disminución de materias extrañas en el proceso de elaboración de panela organica en el trapiche panelero la armenia de la región de Atánquez-Cesar",
+   "anio": "2007",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTABLECIMIENTO DE USOS TECNOLÓGICOS A PARTIR DE LA CARACTERIZACIÓN DE CARBONES DEL YACIMIENTO DE LA MINA EL HATILLO – CESAR",
+   "anio": "2007",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII congreso nacional de ciencia y tecnología del carbón y combustibles alternativos"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Caracterización del Alcohol Etilico Carburante obtenido a partir del Almidón de Yuca Tradicional",
+   "anio": "2007",
+   "medio": "Revista Cientifica Documentos De Ingenieria",
+   "autores": "Clarivel Parra Ditta, Henry Javier Quitiaquez Erira, William Arturo Camarillo Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Establecimiento de Usos Tecnológicos a partir de la Caracterización de Carbones del Yacimiento el Hatillo Cesar",
+   "anio": "2007",
+   "medio": "Teorìa Y Praxis Investigativa",
+   "autores": "Clarivel Parra Ditta, Mario Miguel Hinojosa Vega, Cesar Augusto Onate Jimenez, Luis Emilio Rojas Castaneda, Ricardo Duran Baron",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Antocianinas: Estructura, Extracción y Estabilidad",
+   "anio": "2007",
+   "medio": "Revista Cientifica Documentos De Ingenieria",
+   "autores": "Clarivel Parra Ditta, Jorge Martinez Melendez, Yecith Sanguino Puello, Jose Yezith Alvarez Maestre, Luis Carlos Diaz Muegue",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Congreso Mundial de Educación Superior a Distancia: La Megauniversidad un Reto a la Imaginación Historica",
+   "anio": "2006",
+   "medio": "Bogotá, D.c. · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Educacion Superior a Distancia",
+   "anio": "2006",
+   "medio": "Bogotá, D.c. · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Hidrolisis y Fermentación Alcohólica a partir de Almidón de Yuca para la Obtención de Bioetanol",
+   "anio": "2006",
+   "medio": "Revista Cientifica Documentos De Ingenieria",
+   "autores": "Clarivel Parra Ditta, Henry Javier Quitiaquez Erira, Davinson Troconys Castanez, William Arturo Camarillo Torres",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Obtención de bioetanol a partir de almidón de yuca, cultivadas en las zonas norte y centro del departamento del Cesar, como combustible oxigenante de la gasolina",
+   "anio": "2005",
+   "medio": "",
+   "autores": "Clarivel Parra Ditta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "OBTENCION DE BIOETANOL A PARTIR DE ALMIDON DE YUCA CULTIVADAS EN LAS ZONAS NORTE Y CENTRO DEL CESAR, COMO COMBUSTIBLE OXIGENANTE DE LA GASOLINA",
+   "anio": "2005",
+   "medio": "Investigación y desarrollo · 2005–2006",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Extracciòn y evaluaciòn de las antocianinas presentes en el fruto del uvito brasilero (Siziguium Cumini) como colorante natural de alimentos",
+   "anio": "2005",
+   "medio": "Investigación y desarrollo · 2005–2006",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Extracciòn y evaluaciòn de colorantes de plantas nativas , de la zona norte del municipio de Valledupar",
+   "anio": "2002",
+   "medio": "Ingenierìa Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Establecimiento de Usos Tecnológicos a partir de la Caracterización de los Carbones del Yacimiento",
+   "anio": "",
+   "medio": "Extensión y responsabilidad social CTI · Desde",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Distribución de algunas emisiones de elementos traza en el sinclinal La Jagua del Ibirico - Cesar",
+   "anio": "",
+   "medio": "Extensión y responsabilidad social CTI · Desde",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

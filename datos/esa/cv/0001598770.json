@@ -1,0 +1,771 @@
+{
+ "nombre": ["Jose Mauricio Perez Royero"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=1FyzsCQAAAAJ&hl=es&oi=ao",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Jose_Perez265",
+   "red": "ResearchGate"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Gestión Integral de Cuencas Hidrograficas",
+   "institucion": "UNIVERSIDAD SANTO TOMAS",
+   "anio": "2008"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2002"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Ponente, - Noviembre de 2025", "APROVECHAMIENTO DE LOS RESIDUOS SÓLIDOS TIPO PODA A TRAVÉS DE LA TÉCNICA DE COMPOSTAJE EN EL MUNICIPIO DE AGUSTÍN CODAZZI,UNIVERSIDAD POPULAR DEL CESAR - Octubre de 2020"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Assessment of metal pollution in the sediments of the Tucuy, Maracas, and Calenturitas rivers, Cesar department, Colombia",
+   "anio": "2025",
+   "medio": "INTERNATIONAL JOURNAL OF APPLIED MATHEMATICS",
+   "autores": "Luis Hernando Montoya Armenta, Jose Mauricio Perez Royero",
+   "doi": "10.12732/ijam.v38i9s.780",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del riesgo por movimientos en masa mediante zonificación geológica en el municipio de Pueblo Bello, Cesar",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficiencia de un sistema no convencional a escala piloto para el tratamiento de aguas grises generadas en las islas comerciales de la Universidad Popular del Cesar, sede Sabanas",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficiencia del té de hierbas (orégano, menta, albahaca) para el tratamiento de agua cruda en la población del corregimiento Guaymaral, Valledupar, Cesar",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transformación de Ordenamiento Territorial alrededor del agua?",
+   "anio": "2024",
+   "medio": "Bogotá, D.c. · Asistente , Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Diplomado virtual Artífices de Paz con la Naturaleza"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROYECTO PILOTO – BIOFILTRO CON CONCHA DE COCO",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Jose Mauricio Perez Royero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OBTENCIÓN DE FIBRA DE POLIESTER A ESCALA PILOTO USANDO RESIDUOS PET GENERADOS EN LA UNIVERSIDAD POPULAR DEL CESAR, SEDE VALLEDUPAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CONTAMINACIÓN SONORA POR TRÁFICO VIAL ENTRE LA GLORIETA DE HERNANDO DE SANTANA (CALLE 21 CON CARRERA 7) Y LA CARRERA 4 CON CALLE 21 DE LA CIUDAD DE VALLEDUPAR, DEPARTAMENTO DEL CESAR CON BASE A LOS LINEAMIENTOS ESTABLECIDOS POR LA RESOLUCIÓN 0627 DEL 2006",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE REMOCIÓN DE PARÁMETROS FÍSICO, QUÍMICOS Y MICROBIOLÓGICOS DE AGUAS RESIDUALES DOMÉSTICAS CON FIBRA DE SACCHARUM OFFICINARUM",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN ECONÓMICA AMBIENTAL A TRAVÉS DEL MÉTODO CONTINGENTE DE LOS SERVICIOS PÚBLICOS DOMICILIARIOS DE ASEO ACUEDUCTO Y ALCANTARILLADO DE LA CIUDAD DE VALLEDUPARCÉSAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CANTIDAD Y CALIDAD DEL RESIDUO LÍQUIDO GENERADO POR LA CONDENSACIÓN DE AIRES ACONDICIONADOS PARA SU APROVECHAMIENTO DE LA UNIVERSIDAD POPULAR DEL CESAR, EN VALLEDUPAR - CESAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": ": “Obtención de un biocombustible a partir de la lactosa presente en los desechos de la fabricación de queso a escala piloto en una empresa láctea de Valledupar ”",
+   "anio": "2023",
+   "medio": "Bogotá, D.c. · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "66° Congreso Internacional ACODAL"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación de alternativa de abastecimiento de agua mediante sistema atrapanieblas en finca El Descanso, Manaure-Cesar",
+   "anio": "2023",
+   "medio": "Revista Agunkuyâa Areandina",
+   "autores": "Jose Mauricio Perez Royero, Luis Fernando Patino Galvis",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "CONSULTORÍA PARA REALIZAR ESTRATEGIA DE CONSERVACIÓN, USO Y MANEJO DE LA BIODIVERSIDAD EN LA JURISDICCIÓN CDMB - DEPARTAMENTO DE SANTANDER, A PARTIR DE LA ESTRUCTURA ECOLÓGICA PRINCIPAL (EEP)Y LA RESTAURACIÓN ECOLÓGICA (RE)",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Jose Mauricio Perez Royero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DE LA CONTAMINACIÓN SONORA EN EL SECTOR DEL HOSPITAL EDUARDO ARREDONDO DAZA SEDE SAN MARTÍN Y LA NEVADA EN LA CIUDAD DE VALLEDUPAR, CESAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE UN MÉTODO A ESCALA PILOTO COMO ALTERNATIVA PARA LA OPTIMIZACIÓN DE LA CALIDAD DEL AGUA SUMINISTRADA A LA POBLACIÓN DE VALENCIA DE JESUS, CORREGIMIENTO DEL MUNICIPIO VALLEDUPAR CESAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CÁLCULO DE LA HUELLA DE CARBONO EN LAS FUENTES FIJAS DE SEIS ESCENARIOS DEPORTIVOS EN LOS JUEGOS BOLIVARIANOS 2022 EN VALLEDUPAR, CESAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APLICACIÓN DEL PROGRAMA CALPUFF PARA LA CONSTRUCCIÓN DEL MODELO DE DISPERSIÓN DE LOS CONTAMINANTES PM, CO Y NO2 GENERADOS POR FUENTES MÓVILES, EN LA RUTA QUE CONDUCE A LA MEZA, VALLEDUPAR-CESAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RESTAURACIÓN DE LA RONDA HÍDRICA DEL ARROYO MOLINO EN EL NACEDERO DEL SECTOR LA ISLA, MEDIANTE REFORESTACIÓN CON ESPECIES FLORÍSTICAS NATIVAS PROTECTORAS EN EL RESGUARDO INDIGENA DE NABUSIMAKE",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA A TRAVÉS DEL USO DE BIOINDICADORES (MACROINVERTEBRADOS ACUÁTICOS) POR EL MÉTODO BMWP-COL EN EL BALNEARIO “EL RINCÓN” EN VALLEDUPAR-CESAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PROTOTIPO A ESCALA PILOTO DE UN SISTEMA DE CAPTACIÓN DE AGUA MEDIANTE LA CONDENSACIÓN DE LA HUMEDAD DEL AIRE EN EL ÁREA RURAL DEL MUNICIPIO URIBÍA-GUAJIRA",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE PREFACTIBILIDAD PARA EL DISEÑO DE UN SISTEMA DE TRATAMIENTO DE AGUAS RESIDUALES PARA EL CORREGIMIENTO DE EL BURRO, MUNICIPIO DE PAILITAS, DEPARTAMENTO DEL CESAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OBTENCIÓN DE UN BIOCOMBUSTIBLE A PARTIR DE LA LACTOSA PRESENTE EN LOS DESECHOS DE LA FABRICACIÓN DE QUESO A ESCALA PILOTO EN UNA EMPRESA LÁCTEA DE VALLEDUPAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AIRE EN LA AVENIDA LOS MILITARES DE LA CIUDAD DE VALLEDUPAR EMPLEANDO LOS LÍQUENES COMO BIOINDICADORES",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN ESQUEMA DE PAGOS POR SERVICIOS - PSA EN LA RESERVA NATURAL LA HELENITA, UBICADO EN EL MUNICIPIO DE PUEBLO BELLO, CESAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN AMBIENTAL ASOCIADA A LA EXPLOTACIÓN DE MATERIALES DE CONSTRUCCIÓN ESTRELLA AZUL, LOCALIZADA EN EL MUNICIPIO DE BOSCONIA CESAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OPTIMIZACIÓN DEL AGUA PARA CONSUMO HUMANO: MÉTODO NATURAL, PARA ELIMINAR PATÓGENOS, del evento denominado: III FORO REGIONAL DÍA MUNDIAL DEL MEDIO AMBIENTE 2022: \" TERRITORIOS SOSTENIBLES\"",
+   "anio": "2022",
+   "medio": "Valledupar · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Día Mundial del Medio Ambiente 2022: – Territorios Sostenibles, organizado por todas las Universidades de la Región adscritas a la REDDIAM Nodo Caribe & ACOFI"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un sistema de depuración con algas verdes como alternativa de tratamiento de aguas residuales en el Río Chiriaimo",
+   "anio": "2022",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Educación en Ingeniería ACOFI 2022"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Alternativa de tiramiento de aguas residuales con algas verdes",
+   "anio": "2022",
+   "medio": "Cartagena de Indias · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "NUEVAS REALIDADES PARA LA EDUCACIÓN EN IONGENIERIA: CURRICULO, TECNOLOGIA, MEDIO AMBIENTE Y DESARROLLO"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un sistema de depuración con algas verdes como alternativa de tratamiento de aguas residuales en el Río Chiriaimo",
+   "anio": "2022",
+   "medio": "Cartagena de Indias · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "NUEVAS REALIDADES PARA LA EDUCACIÓN EN IONGENIERIA: CURRICULO, TECNOLOGIA, MEDIO AMBIENTE Y DESARROLLO"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "ESTUDIO HIDROLÓGICO DEL ARROYO JOBITO JURISDICCIÓN DEL MUNICIPIO CHIRIGUANA-CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Jose Mauricio Perez Royero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO HIDROLÓGICO DEL ARROYO JOBITO JURISDICCIÓN DEL MUNICIPIO CHIRIGUANA-CESAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Alternativa de tiramiento de aguas residuales con algas verdes",
+   "anio": "2021",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "lV encuentro de egresados del programa de ingeniería ambiental, Universidad Francisco de Paula Santander"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE ALTERNATIVA DE ABASTECIMIENTO DE AGUA MEDIANTE USO DE SISTEMA ATRAPANIEBLAS",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Seminario de Sostenibilidad y Gestión Ambiental: \"Un medio ambiente saludable"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE CONFLICTO SOCIOAMBIENTAL EN EL USO DEL SUELO DE LA VEREDA SAN PEDRO EN EL MUNICIPIO DE ASTREA- DEPARTAMENTO DEL CESAR.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION TÉCNICA Y OPERATIVA DE LA RED DE DISTRIBUCIÓN DEL ACUEDUCTO RURAL DE GUACOCHE (CESAR), PARA DETERMINAR LAS CAUSAS DEL DESABASTECIMIENTO EXISTENTE EN DICHA POBLACIÓN",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REHABILITACIÓN DE SUELOS DEGRADADOS POR MALAS PRÁCTICAS AGROPECUARIAS MEDIANTE LA UTILIZACIÓN DE LEGUMINOSAS (VIGNA UNGUICULATA) COMO FIJADORAS DE NITRÓGENO EN LA FINCA VILLA MELISSA EN EL MUNICIPIO DE AGUSTÍN CODAZZI, CESAR.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE IMPACTO AMBIENTAL DEL SISTEMA DE TRATAMIENTO DE AGUAS RESIDUALES DEL MUNICIPIO DE CHIRIGUANA – CESAR.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE ALTERNATIVAS PARALA CLAUSURA Y RESTAURACIÓN AMBIENTAL DEL BOTADERO A CIELO ABIERTO DEL MUNICIPIO DE BECERRIL.",
+   "anio": "2020",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DE LOS RESIDUOS SÓLIDOS TIPO PODA A TRAVÉS DE LA TÉCNICA DE COMPOSTAJE EN EL MUNICIPIODE AGUSTÍN CODAZZI",
+   "anio": "2020",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OPTIMIZACIÓN DE LA CAPTACIÓN, DISTRIBUCIÓN DEL AGUA Y EVALUACIÓN DE LA INCIDENCIA DE TRES TIPOS DE RIEGO SOBRE LA PRODUCCIÓN DE CEBOLLA ROJA, EL AHORRO Y EL USO EFICIENTE DEL RECURSO HÍDRICO EN LA FINCA LAS MIRADAS DEL MUNICIPIO DE LA JAGUA DEL PILAR, LA GUAJIRA.",
+   "anio": "2020",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS MULTITEMPORAL DEL CAMBIO DE LA COBERTURA DE LA TIERRA UTILIZANDO LA METODOLOGÍA CCI LAND COVER, A TRAVÉS DE SENSORES REMOTOS, EN INMEDIACIONES DEL COMPLEJO CENAGOSO DE ZAPATOZA DEPARTAMENTO DEL CESAR",
+   "anio": "2020",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la contaminación por metales en agua y sedimento de las fuentes hídricas",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de biofiltro de fibra de coco para el tratamiento de aguas grises en el corregimiento de Villa Germania, Valledupar",
+   "anio": "2020",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional CATATUMBARÍ"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Disminución del riesgo Covid 19 mediante el tratamiento sostenible de aguas residuales en zonas rurales",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Foro Regional 2020: Estado el Ambiente en el Caribe - Perspectivas Post-Pandemia"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN MODELO DE PRESTACIÓN DEL SERVICIO DE ASEO PARA EL CONJUNTO CERRADO VILLA LIGIA III EN VALLEDUPAR, CESAR.",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DE LA ESTRATEGIA CERO PAPEL EN LA GOBERNACION DEL DEPARTAMENTO DEL CESAR.",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CONTAMINACIÓN SONORA DEL ÁREA URBANA DEL MUNICIPIO DE BECERRIL, POR INFLUENCIA DEL TRÁFICO VIAL DEL TRAMO SAN ROQUE - LA PAZ, (RUTA NACIONAL 49) DEL DEPARTAMENTO DEL CESAR, COLOMBIA",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE DEPURACIÓN CON ALGAS VERDES COMO ALTERNATIVA DE TRATAMIENTO DE AGUAS RESIDUALES EN EL RÍO CHIRIAIMO",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LOS ASPECTOS AMBIENTALES PARA LA CONCESION DE AGUAS SUPERFICIALES DEL RIO MARACAS Y LA QUEBRADA SOCOMBA COMO FUENTES DE ABASTECIMIENTO DE LA POBLACION DEL MUNICIPIO DE BECERRIL, CESAR",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN INSTITUCIONAL DE GESTIÓN AMBIENTAL DE RESIDUOS DE APARATOS ELÉCTRICOS Y ELECTRÓNICOS DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN PLAN DE REFORESTACIÓN A LAS MICROCUENCAS DEL RÍO CAQUETÁ, SEGURIDAD ALIMENTARIA Y FORTALECIMIENTO EMPRESARIAL EN COMUNIDADES INDÍGENAS Y VÍCTIMAS DEL CONFLICTO ARMADO DEL MUNICIPIO DE SOLANO – CAQUETÁ.",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CONTAMINACIÓN SONORA EN LA ZONA DE INFLUENCIA DIRECTA DEL HOSPITAL ROSARIO PUMAREJO DE LÓPEZ EN VALLEDUPAR – CESAR.",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN AMBIENTAL PARA LA INSTITUCIÓN EDUCATIVA DEPARTAMENTAL DE TALAIGUA NUEVO ·CODELMIX – BAJO EL CRITERIO DE LA NORMA ISO 14001:2015.",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Proyecto de Clausura y restauracion Ambiental del Botadero a cielo Abierto Del Municipio de Becerril.",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Jose Mauricio Perez Royero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de modelos de captación, distribución y de riego para el aprovechamiento y uso eficiente del agua en la finca las Miradas del municipio de la Jagua del Pilar, La Guajira",
+   "anio": "2019",
+   "medio": "Valledupar · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II Foro Regional del Agua - Sustentabilidad del recurso hídrico y seguridad alimentaria en la Zona Norte de Colombia"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de modelos de captación, distribución y de riego para el aprovechamiento y uso eficiente del agua en la finca las Miradas del municipio de la Jagua del Pilar, La Guajira",
+   "anio": "2019",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Convocatoria \"Encuentro de Semilleros de Investigación 2019\" NODO CESAR 2019"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LA CONTAMINACIÓN SONORA EN LA ZONA DE INFLUENCIA DIRECTA DEL HOSPITAL ROSARIO PUMAREJO DE LÓPEZ EN VALLEDUPAR – CESAR.",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORMULACION DE ALTERNATIVAS DE MANEJO INTEGRAL DE LOS RESIDUOS SÓLIDOS ESPECIALES TIPO LLANTAS EN ESTACIONES DE SERVICIO Y SIMILARES EN VALLEDUPAR",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN PLAN DE REFORESTACIÓN A LAS MICROCUENCAS DEL RÍO CAQUETÁ, SEGURIDAD ALIMENTARIA Y FORTALECIMIENTO EMPRESARIAL EN COMUNIDADES INDÍGENAS Y VÍCTIMAS DEL CONFLICTO ARMADO DEL MUNICIPIO DE SOLANO – CAQUETÁ.",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN AMBIENTAL PARA LA INSTITUCIÓN EDUCATIVA DEPARTAMENTAL DE TALAIGUA NUEVO “CODELMIX” BAJO EL CRITERIO DE LA NORMA ISO 14001:2015",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "DIPLOMADO EN DOCENCIA UNIVERSITARIA",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Jose Mauricio Perez Royero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LOS RESIDUOS PELIGROSOS EN LA UNIVERSIDAD POPULAR DEL CÉSAR-SEDE SABANAS Y EL INSTITUTO TÉCNICO COMFACESAR",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN AMBIENTAL Y LEGAL DE ESTABLECIMIENTOS PRESTADORES DE SERVICIO DE SALUD EN EL MUNICIPIO DE VALLEDUPAR – CESAR.",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DE LOS LODOS GENERADOS EN LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES DEL HOSPITAL ROSARIO PUMAREJO DE LÓPEZ COMO ALTERNATIVA PARA LA GENERACIÓN DE ABONO ORGÁNICO.",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE BIOFILTRO DE FIBRA DE COCO PARA EL TRATAMIENTO DE AGUAS GRISES EN EL CORREGIMIENTO DE VILLA GERMANIA, VALLEDUPAR.",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL PLAN DE SANEAMIENTO Y MANEJO DE VERTIMIENTO (PSMV) DEL AREA URBANA DE AGUSTIN CODAZZI – CESAR.",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DE ALTERNATIVAS DE MANEJO INTEGRAL DE LOS RESIDUOS SÓLIDOS ESPECIALES TIPO LLANTAS EN ESTACIONES DE SERVICIO Y SIMILARES EN VALLEDUPAR, CESAR.",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL RIESGO AMBIENTAL ASOCIADO A METALES EN LOS SEDIMENTOS DEL RÍO MARACAS EN EL DEPARTAMENTO DEL CESAR.",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL RIESGO AMBIENTAL ASOCIADO A METALES EN LOS SEDIMENTOS DEL RÍO TUCUY EN EL DEPARTAMENTO DEL CESAR.",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Actualización y ajuste al plan de manejo ambiental para construcción de 50 unidades sanitarias con saneamiento básico para vivienda rural dispersa en el municipio de Rioblanco, Tolima",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de las propiedades edáficas relacionadas con la inclusión de Gliricidia sepium, en la rehabilitación de suelos degradado por la explotación de arcilla, en la vereda Las Casitas, Valledupar – Cesar",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un sistema de gestión para la sostenibilidad ambiental, socio-cultural y económico con base en la Norma Técnica Sectorial NTS-TS004 para el restaurante María Namén C.O. S.A.S.",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PRESTACION DE SERVICIOS PROFESIONALES COMO INGENIERO AMBIENTAL PARA APOYAR EL SEGUIMIENTO Y EJECUCION DE PROYECTOS Y OBRAS CIVILES DEL MUNICIPIO DE BECERRIL-CESAR",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Jose Mauricio Perez Royero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Riesgo ambiental asociado a metales en sedimentos de los ríos Tucuy, Maracas y Calenturitas en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinación de la calidad del agua y metales en sólidos en suspensión en los ríos Tucuy, Maracas y Calenturitas, en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTIÓN PARA LA SOSTENIBILIDAD AMBIENTAL, SOCIO-CULTURAL Y ECONÓMICO CON BASE EN LA NORMA TÉCNICA SECTORIAL NTS-TS004 PARA EL RESTAURANTE MARÍA NAMÉN C.O. S.A.S.",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO DE LAS PROPIEDADES EDÁFICAS RELACIONADAS CON LA INCLUSIÓN DE GLIRICIDIASEPIUM, EN LA REHABILITACIÓN DE SUELOS DEGRADADO POR LA EXPLOTACIÓN DE ARCILLA, EN LA VEREDA LAS CASITAS, VALLEDUPAR – CESAR.",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DEL RIESGO AMBIENTAL ASOCIADO A LA PRESENCIA DE METALES EN LOS SEDIMENTOS DE LOS RÍOS TUCUY, MARACAS Y CALENTURITAS EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACIÓN DE LA CALIDAD DEL AGUA Y METALES EN SÓLIDOS EN SUSPENSIÓN EN LOS RÍOS TUCUY, MARACAS Y CALENTURITAS, EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE BIOFILTRO DE FIBRA DE COCO PARA EL TRATAMIENTO DE AGUAS GRISES EN EL CORREGIMIENTO DE VILLA GERMANIA, VALLEDUPAR.",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "REVISION Y AJUSTE DEL PLAN DE GESTION INTEGRAL DE RESIDUOS SOLIDOS (PGIR) DEL MUNICIPIO DE SAN ALBERTO DEPARTAMENTO DEL CESAR.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Jose Mauricio Perez Royero",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

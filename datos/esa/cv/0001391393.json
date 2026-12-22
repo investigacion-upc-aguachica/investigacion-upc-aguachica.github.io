@@ -1,0 +1,75 @@
+{
+ "nombre": ["Ethel Goreth Tapias de la Cruz"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN CIENCIAS AMBIENTALES",
+   "institucion": "sistema den universidades estatalñes del caribe",
+   "anio": ""
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN DOCENCIA UNIVERSITARIA",
+   "institucion": "UNIVERSIDAD SANTO TOMAS",
+   "anio": "2000"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "BACTERIOLOGIA",
+   "institucion": "UNIVERSIDAD METROPOLITANA",
+   "anio": "1993"
+  }
+ ],
+ "lineas": ["CONTROL BIOLOGICO"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluation Of The Efficacy Of Bacillus Thuringiensis As A Biological Control Agent For Agricultural Pests",
+   "anio": "2025",
+   "medio": "INTERNATIONAL JOURNAL OF ENVIRONMENTAL SCIENCES",
+   "autores": "Ethel Goreth Tapias de la Cruz",
+   "doi": "10.64252/v79w0f16",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I CONGRESO INTERNACIONAL DE INVESTIGACION SOCIEDAD, CIENCIA Y TECNOLOGIA: UNA PERSPECTIVA AXIOLOGICA",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ENEISA XIX CONSTRUYENDO COMUNIDADES SOSTENIBLES",
+   "anio": "2021",
+   "medio": "Santa Marta · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FRECUENCIA DE INFECCIONES URINARIAS EN PACIENTES DIABETICOS QUE ASISTEN AL HOSPITAL ROSARIO PUMAREJO DE LOPEZ DURANTE LOS MESES DE ENERO A JUNIO DE 2011",
+   "anio": "2012",
+   "medio": "Microbiologia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "BIOENSAYOS DE PATOGENESIDAD DE CEPAS NATIVAS PROMISORIAS DE BACILLUS THURINGIENSIS SOBRE LARVAS DE SEGUNDO Y TERCER INSTAR DEL MOSQUITO VECTOR DEL DENGUE, AEDES AEGYPTI",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · Desde 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

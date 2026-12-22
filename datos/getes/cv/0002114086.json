@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Luz Neira Gomez Chogo"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Luz Neira Gomez Chogo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -32,23 +24,19 @@
   },
   {
    "nivel": "Perfeccionamiento",
-   "titulo": "EDUCACIÒN",
-   "institucion": "POLITECNICO SUPERIOR DE COLOMBIA",
-   "anio": "2021"
-  },
-  {
-   "nivel": "Perfeccionamiento",
    "titulo": "Ingenieria ambiental y sanitaria",
    "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
    "anio": "2023"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "EDUCACIÒN",
+   "institucion": "POLITECNICO SUPERIOR DE COLOMBIA",
+   "anio": "2021"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -88,4 +76,3 @@
   }
  ]
 }
-

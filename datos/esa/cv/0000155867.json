@@ -1,0 +1,81 @@
+{
+ "nombre": ["Gloria Patricia Saldana Astorga"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "FACULTAD DE CIENCIAS BÁSICAS Y EDUCACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "FACULTAD DE CIENCIAS BÁSICAS Y EDUCACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Comunicación Social - Periodismo",
+   "institucion": "UNIVERSIDAD AUTONOMA DEL CARIBE",
+   "anio": "1992"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Institución Técnica Educativa Nuestra Señora del Carmen",
+   "anio": "1987"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Otros artículos",
+   "titulo": "El bosque El Agüil: pulmón ecológico al que se le agotan las reservas de oxígeno",
+   "anio": "2020",
+   "medio": "La Academia Upc",
+   "autores": "Gloria Patricia Saldana Astorga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aguachica, de espaldas al Cristo",
+   "anio": "2019",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ANÁLISIS DE PERMANENCIA ESTUDIANTIL EN EL PROGRAMA DE INGENIERÍA AMBIENTAL Y SANITARIA DE LA UPC AGUACHICA",
+   "anio": "2019",
+   "medio": "Upciencia",
+   "autores": "Gloria Patricia Saldana Astorga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Producción de video documental para la construcción de pensamiento ambiental",
+   "anio": "2018",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Jóvenes del Campo al Campus",
+   "anio": "2018",
+   "medio": "Nexo Universitario",
+   "autores": "Gloria Patricia Saldana Astorga",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

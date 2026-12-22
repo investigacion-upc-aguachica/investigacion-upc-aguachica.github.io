@@ -1,0 +1,534 @@
+{
+ "nombre": ["Hernando Carlos Oñate Barraza"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN EDUCACIÓN",
+   "institucion": "Universidad Pedagógica Experimental Libertador",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Ingenieria Ambiental",
+   "institucion": "Universidad Del Zulia",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA SANITARIA Y AMBIENTAL",
+   "institucion": "CORPORACION UNIVERSIDAD DE LA COSTA",
+   "anio": "1999"
+  }
+ ],
+ "lineas": ["Potabilización de aguas", "Quimica Sanitaria", "Tratamiento de Aguas Residuales", "Evaluacion Ambiental"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Tratamiento de aguas residuales cárnicas mediante un sistema de flotación por aire disperso con burbujas de tamaño mediano",
+   "anio": "2025",
+   "medio": "Tecnura",
+   "autores": "Hernando Carlos Onate Barraza",
+   "doi": "10.14483/22487638.23958",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "INDICADORES DE CONTAMINACIÓN EN SISTEMAS LOTICOS: UN ESTUDIO DE CASO EN LA CUENCA MEDIA DEL RÍO CESAR",
+   "anio": "2025",
+   "medio": "Editorial EIDEC",
+   "autores": "Yim James Rodriguez Diaz, Hernando Carlos Onate Barraza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "TRATAMIENTO DE AGUAS RESIDUALES DE INDUSTRIAS DE ALIMENTOS MEDIANTE LA APLICACIÓN DE UN SISTEMA DE FLOTACIÓN DE AIRE DISPERSO CON BURBUJAS VARIABLES",
+   "anio": "2023",
+   "medio": "Maestría En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE UN SISTEMA DE FLOTACIÓN POR AIRE DISPERSO CON BURBUJA VARIABLE PARA LA REMOCIÓN DE ACEITES Y GRASAS EN AGUAS RESIDUALES LÁCTEAS DE LA EMPRESA KLAREN – S",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Índice de calidad y contaminación del agua: una revisión bibliografica",
+   "anio": "2023",
+   "medio": "Tecnura",
+   "autores": "Hernando Carlos Onate Barraza, Yim James Rodriguez Diaz, Jaime Luis Ariza Restrepo",
+   "doi": "10.14483/22487638.20052",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Índice de calidad de agua en un sistema lotico: Estudio de caso río Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria (",
+   "autores": "Hernando Carlos Onate Barraza, Yim James Rodriguez Diaz, Jaime Luis Ariza Restrepo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Polielectrolito catiónico como coagulante empleado para remover aceites y grasas de aguas residuales de una industria láctea",
+   "anio": "2021",
+   "medio": "Tecnura",
+   "autores": "Hernando Carlos Onate Barraza, Maria Alejandra Chinchilla Calderon",
+   "doi": "10.14483/22487638.15767",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFECTIVIDAD DE LA CASCARILLA DE ARROZ Y SEMILLA DE Tamarindus indica COMO TRATAMIENTO FISICOQUÍMICO PARA REMOCIÓN DE ACEITES Y GRASAS EN AGUAS RESIDUALES CÁRNICAS DEL MATADERO MUNICIPAL DE AGUSTÍN CODAZZI",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA REMOCIÓN DE GRASAS Y ACEITES EN UN SISTEMA DE FLOTACIÓN, COMBINADO CON UN PRETRATAMIENTO QUÍMICO PARA AGUAS RESIDUALES DE UNA PLANTA DE BENEFICIO ANIMAL.",
+   "anio": "2020",
+   "medio": "Maestría En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DEL PLAN DE RESTAURACIÓN DEL LAGO LA POPA Y EL HUMEDAL EL ENEAL QUE AFLORAN EN LA DECIMA BRIGADA DE VALLEDUPAR-CESAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PROTOTIPO DE INTERCAMBIO IÓNICO UTILIZANDO ZEOLITA PARA EL ABLANDAMIENTO DE AGUA SUMINISTRADA POR EL POZO Nº2 AL SISTEMA DE ACUEDUCTO DE LA CABECERA MUNICIPAL DE BOSCONIA – CESAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE RESTAURACION DEL BOSQUE SECO TROPICAL DE LA RESERVA ECOLÓGICA DEL CERRO LA POPA JURISDICCIÓN DE LA DÉCIMA BRIGADA EN EL MUNICIPIO DE VALLEDUPAR-CESAR.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estado del agua del río Cesar por vertimientos residuales de la ciudad de Valledupar. Bioindicación por índice BMWP/Col",
+   "anio": "2020",
+   "medio": "Tecnura",
+   "autores": "Hernando Carlos Onate Barraza, Gridis Yulieth Cortes Henao",
+   "doi": "10.14483/22487638.15759",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficacia de un electrocoagulador para remover hierro y turbidez en efluentes de drenajes ácidos producidos en una mina carbonífera de La Jagua",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño y construcción de un biodigestor anaerobio para la generación de energía eléctrica a partir de materia orgánica producida por las excretas de bovinos, porcinos y ovinos en la finca La Arcadia, de propiedad de la empresa Orbe Agropecuaria SAS",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DEL SISTEMA DE AIREACIÓN DE LA PTAR SALGUERO SOBRE LA AUTODEPURACION DEL RÍO CESAR A TRAVÉS DEL MODELO MATEMÁTICO STREETER-PHELPS EN EL MUNICIPIO DE VALLEDUPAR – CESAR",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN DE LOS IMPACTOS AMBIENTALES GENERADOS EN LOS ESTABLECIMIENTOS QUE PRESTAN EL SERVICIO DE LAVADO DE VEHÍCULOS EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN DE LOS GASTOS POR CONSUMO DEL RECURSO HÍDRICO (AGUAS SUBTERRÁNEAS) EN LOS ESTABLECIMIENTOS DE LAVADO DE AUTOMÓVILES EN LA CIUDAD DE VALLEDUPAR Y DISEÑO DE ALTERNATIVAS QUE PERMITAN EL USO EFICIENTE DE ESTE RECURSO.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de la red de alcantarillado sanitario del corregimiento de Nuevo Colón - Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aplicación de modelos matemáticos para evaluar el comportamiento del oxígeno disuelto en el río Cesar entre los vertimientos de La Paz y Salguero y su relación con componentes microbiológicos e índice de calidad BMWP",
+   "anio": "2016",
+   "medio": "Maestría En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinación de las constantes cinéticas de calidad del agua del río Cesar por los vertimientos de aguas residuales del municipio de La Paz Cesar",
+   "anio": "2016",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er. Encuentro Latinoamericano & The Expo 2016: Semilleros, Jóvenes Investigadores"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DEL SISTEMA DE EXPLOTACION POR AIRE DISUELTO (DAF) MEDIANTE LA DETERMINACION DE SUS PARAMETROS DE DISEÑO EN LA FABRICA DAIRY PARTNERS AMERICAS COLOMBIA LTDA, VALLEDUPAR",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DEL SISTEMA DE EXPLOTACION POR AIRE DISUELTO (DAF) MEDIANTE LA DETERMINACION DE SUS PARAMETROS DE DISEÑO EN LA FABRICA DAIRY PARTANNERS AMERICANS COLOMBIA LTDA, VALLEDUPAR",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE ASIMILACIÓN DE CARGA CONTAMINANTE Y CALIDAD MICROBIOLÓGICA DEL RÍO CESAR POR EL EFLUENTE RESIDUAL DEL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2015",
+   "medio": "Riohacha · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Educación, Tecnología y Ciencia"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA REMOCIÓN DE ACEITES Y GRASAS EN AGUAS RESIDUALES DE LA EMPRESA COOLESAR S.A. DE VALLEDUPAR MEDIANTE UN SISTEMA PILOTO DE FLOTACIÓN POR AIRE DISUELTO (DAF) CON AYUDA DE COAGULANTE.",
+   "anio": "2014",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinación de las constantes de oxigenación y desoxigenación del río Cesar en la zona de influencia de las descargas del sistema de tratamiento de aguas residuales del municipio de La Paz - Cesar",
+   "anio": "2014",
+   "medio": "Maracaibo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Jornada Binacional de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de asimilación de carga contaminante y calidad microbiológica del rio Cesar por el efluente residual del municipio de Valledupar",
+   "anio": "2014",
+   "medio": "Villanueva · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Investigación: La Investigación Científica en el Tercer Milenio"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación de asimilación de carga contaminante y calidad microbiológica del rio Cesar por el efluente residual del municipio de Valledupar",
+   "anio": "2014",
+   "medio": "“La Investigación Científica En El Tercer Milenio”:La Investigación Como Proceso De Competitividad, Desarrollo Tecnológico Y Científico De La Sociedad",
+   "autores": "Hernando Carlos Onate Barraza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DETERMINACIÓN DE LAS CONSTANTES DE OXIGENACIÓN Y DESOXIGENACIÓN DEL RIO CESAR EN LA ZONA DE INFLUENCIA DE LAS DESCARGAS DEL SISTEMA DE TRATAMIENTO DE AGUAS RESIDUALES DEL MUNICIPIOS DE LA PAZ-CESAR",
+   "anio": "2014",
+   "medio": "Memorias I Jornada De Investigación De La Urbe (Cihe)",
+   "autores": "Hernando Carlos Onate Barraza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA DE OPTIMIZACIÓN DEL SISTEMA DE TRATAMIENTO DE AGUA POTABLE DEL BATALLÓN DE INGENIEROS GENERAL MANUEL ALBERTO MURILLO GONZÁLEZ DE VALLEDUPAR",
+   "anio": "2013",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA EN LA REMOCIÓN DE ACEITES Y GRASAS EN AGUAS RESIDUALES DE SACRIFICIO DE GANADO DE LA EMPRESA COOLESAR S.A MEDIANTE LA IMPLEMENTACIÓN DE UN SISTEMA DE FLOTACIÓN POR AIRE DISUELTO A ESCALA LABORATORIO.",
+   "anio": "2013",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DE LAS CONSTANTES DE OXIGENACIÓN Y DESOXIGENACIÓN DEL RIO CESAR EN LA ZONA DE INFLUENCIA DE LAS DESCARGAS DEL SISTEMA DE TRATAMIENTO DE AGUAS RESIDUALES DE LOS MUNICIPIOS DE LA PAZ Y VALLEDUPAR.",
+   "anio": "2013",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la capacidad de autopurificación y asimilación de la carga contaminante del río Cesar en la zona de influencia de las descargas del sistema de tratamiento de aguas residuales de los municipios de La Paz y Valledupar a la altura del puente Sa",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DEL PROGRAMA DE MANEJO INTERNO DE RESIDUOS SÓLIDOS EN LA SEDE SABANAS DE LA UNIVERSIDAD POPULAR DEL CESAR, VALLEDUPAR",
+   "anio": "2011",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LA EFICIENCIA DE UN SISTEMA DE FLOTACION POR AIRE DISUELTO CON LA UTILIZACION DE UN PILOTO (DAF) Y COAGULANTE PARA LA REMOCION DE ACEITES Y GRASAS EN EL TRATAMIENTO DE AGUAS RESIDUALES DE LA FABRICA DAIRY PARTNERS AMERICAS - DPA COLOMBIA LTDA, VALLEDUPAR",
+   "anio": "2011",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFICIENCIA DEL POLICLORURO DE ALUMINIO COMO COAGULANTE EN EL TRATAMIENTO DE AGUAS RESIDUALES ASOCIADAS A LA PRODUCCIÓN DE ACEITES DE PALMA.",
+   "anio": "2011",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE POTABILIZACIÓN DE AGUA PARA SATISFACER LAS NECESIDADES DOMESTICAS E INDUSTRIALES EN EL SECTOR AGRÍCOLA.",
+   "anio": "2011",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICIENCIA DEL COAGULANTE POLICLORURO DE ALUMINIO DURANTE EL TRATAMIENTO DE AGUAS RESIDUALES DE UNA INDUSTRIA AVICOLA",
+   "anio": "2011",
+   "medio": "Cabimas · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Jornada del LIANCOL Laboratorio de Investigaciones Ambientales del Núcleo LUZ COL."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICIENCIA DEL POLICLORURO DE ALUMINIO DURANTE EL TRATAMIENTO DE AGUAS DE BAJA TURBUDEZ ASOCIADAS A LA PRODUCCIÓN DE PETRÓLEO",
+   "anio": "2011",
+   "medio": "Cabimas · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Jornada del LIANCOL Laboratorio de Investigaciones Ambientales del Núcleo LUZ COL."
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EFICIENCIA DEL QUITOSANO COMO COAGULANTE DURANTE EL TRATAMIENTO DE AGUAS DE BAJA TURBIDEZ ASOCIADAS A LA PRODUCCION DE PETROLEO",
+   "anio": "2011",
+   "medio": "Revista Tecnocientifica Uru. Universidad Rafael Urdaneta. Facultad De Ingenierias",
+   "autores": "Yaxcelys Antonia Caldera Marin, Yim James Rodriguez Diaz, Hernando Carlos Onate Barraza, Edixon Gutierrez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Eficiencia del sulfato de aluminio durante el tratamiento de aguas residuales de una industria avicola",
+   "anio": "2011",
+   "medio": "Impacto Cientifico",
+   "autores": "Yaxcelys Antonia Caldera Marin, Hernando Carlos Onate Barraza, Yim James Rodriguez Diaz, Edixon Gutierrez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "OPTIMIZACIÓN DEL SISTEMA DE FLOTACIÓN POR AIRE DISUELTO (DAF) MEDIANTE LA ADICIÓN DE UN COAGULANTE Y/O FLOCULANTE EN UN PILOTO (DAF) PARA LA REMOCIÓN DE ACEITE Y GRASAS EN LA FABRICA DAIRY PARTNERS AMERICAS - DPA COLOMBIA LTDA, VALLEDUPAR.",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LA EFICIENCIA DE UN TRATAMIENTO QUIMICO CON COAGULANTE Y/O FLOCULANTE PARA LA REMOCION DE ACEITES Y GRASAS EN EL TRATAMIENTO DE AGUAS RESIDUALES DE LA FABRICA DAIRY PARTNERS AMERICAS - DPA COLOMBIA LTDA, VALLEDUPAR.",
+   "anio": "2010",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DESCRIPCION DEL ESTADO TRÓFICO DE LOS HUMEDALES EL ENEAL Y MARIA CAMILA DE LA CIUDAD DE VALLEDUPAR DEPARTAMENTO DEL CESAR",
+   "anio": "2010",
+   "medio": "Microbiologia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TRATAMIENTO DE AGUAS RESIDUALES DE INDUSTRIA AVÍCOLA CON SULFATO DE ALUMINIO COMO COAGULANTE",
+   "anio": "2010",
+   "medio": "Cabimas · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV JORNADA INTERNACIONAL Y I CONGRESO INTERNACIONAL DE POSTGRADO E INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SISTEMA DE FLOTACIÓN PARA AGUAS RESIDUALES DE UN MATADERO DE AVES",
+   "anio": "2010",
+   "medio": "Punto Fijo · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII JORNADAS DE INVESTIGACION Y POSTGRADO CIENCIA TEGNOLOGIA SOCIEDAD Y DESARROLLO SOSTENIBLE"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Sistema de flotación para aguas residuales de un matadero de aves",
+   "anio": "2010",
+   "medio": "Multiciencias",
+   "autores": "Yaxcelys Antonia Caldera Marin, Edixon Gutierrez, Hernando Carlos Onate Barraza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACION DE LA EFICIENCIA DE UN TRATAMIENTO QUIMICO CON COAGULANTE Y/O FLOCULANTE PARA LA REMOCION DE ACEITES Y GRASAS EN EL TRATAMIENTO DE AGUAS RESIDUALES DE LA FABRICA DAIRY PARTNERS AMERICAS - DPA COLOMBIA LTDA, VALLEDUPAR.",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFICIENCIA DE COAGULANTES DURANTE EL TRATAMIENTO DE AGUAS RESIDUALES DE UNA INDUSTRIA AVÍCOLA",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IDENTIFICACIÓN DE CIANOBACTERIAS CITOTOXICAS EN EL TRAMO DE LA DESCARGA DE AGUAS RESIDUALES DE LA LAGUNA DE OXIDACIÓNESTACIÓN SALGUERO; (DIRECTOR).",
+   "anio": "2008",
+   "medio": "Investigación y desarrollo · 2008",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESCRIPCION DEL ESTADO TRÓFICO DE LOS HUMEDALES “EL ENEAL” Y “MARIA CAMILA” DE LA CIUDAD DE VALLEDUPAR DEPARTAMENTO DEL CESAR. (ASESOR TECNICO Y METODOLOGICO)",
+   "anio": "2008",
+   "medio": "Investigación y desarrollo · 2008–2010",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IDENTIFICACIÓN DE CIANOBACTERIAS CITOTOXICAS EN EL TRAMO DE LA DESCARGA DE AGUAS RESIDUALES DE LA LAGUNA DE OXIDACIÓNESTACIÓN SALGUERO.",
+   "anio": "2007",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE OPTIMIZACION DEL DISEÑO A LAS LAGUNAS DE ESTABILIZACION “SANTANDER” PARA EL TARATMIENTO DE LAS AGUAS RESIDUALES EN LA CABECERA MUNICIPAL DE PUEBLO BELLO-CESAR.",
+   "anio": "2007",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ESTUDIO DE OPTIMIZACION DEL DISEÑO A LAS LAGUNAS DE ESTABILIZACION SANTANDER PARA EL TARATMIENTO DE LAS AGUAS RESIDUALES EN LA CABECERA MUNICIPAL DE PUEBLO BELLO-CESAR; (DIRECTOR).",
+   "anio": "2005",
+   "medio": "Investigación y desarrollo · 2005–2006",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE LA PLANTA PILOTO PARA EL TRATAMIENTO DE AGUAS RESIDUALES TIPO DOMESTICO DEL CAMPUS UNIVERSITARIO DE LA UNIVERSIDAD POPULAR DEL CESAR.",
+   "anio": "2004",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE LA PLANTA PILOTO PARA EL TRATAMIENTO DE AGUAS RESIDUALES TIPO DOMESTICO DEL CAMPUS UNIVERSITARIO DE LA UNIVERSIDAD POPULAR DEL CESAR; (DIRECTOR).",
+   "anio": "2004",
+   "medio": "Investigación y desarrollo · 2004–2005",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

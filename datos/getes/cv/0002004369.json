@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Danilo Alfonso Piña Velásquez"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Danilo Alfonso Piña Velásquez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://www.linkedin.com/in/danilo-velasquez-5a907aab/",
@@ -28,12 +22,8 @@
    "anio": "2016"
   }
  ],
- "lineas": [
-  "Tratamiento de Aguas "
- ],
- "reconocimientos": [
-
- ],
+ "lineas": ["Tratamiento de Aguas "],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Trabajos dirigidos",
@@ -253,4 +243,3 @@
   }
  ]
 }
-

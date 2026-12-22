@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Fernando Gonzalez Mora"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Fernando Gonzalez Mora"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Especialización",
@@ -31,12 +23,8 @@
    "anio": "2011"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Artículos científicos",
@@ -76,4 +64,3 @@
   }
  ]
 }
-

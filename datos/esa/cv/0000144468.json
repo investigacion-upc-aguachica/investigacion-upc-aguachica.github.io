@@ -1,0 +1,212 @@
+{
+ "nombre": ["Sara Milena Garcia Anaya"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0001-9406-0837",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN PEDAGOGÍA AMBIENTAL PARA EL DESARROLLO SOSTENIBLE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2022"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["actividades creciendo saludable y manos limpias salvan vidas,Alcadía Municipal De Valledupar - Mayo de 2019"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Encuentro Internacional de la Red Académico investigativa en Instrumentación Quirúrgica y Salud – RAVIQS",
+   "anio": "2026",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sostenibilidad ambiental asociada al uso de paquetes desechables de ropa quirúrgica en la atención en salud.",
+   "anio": "2026",
+   "medio": "Cali · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "3 congreso Iberoamericano de investigaciones en seguridad del paciente quirurugico"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XXIII Encuentro Nacional de Estudiantes de Instrumentación Quirúrgica y del VII Simposio Nacional e Internacional de Formadores",
+   "anio": "2025",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO SITUACIONAL DEL USO DEL PAPEL EN LA FACULTAD CIENCIAS DE LA SALUD, UNIVERSIDAD POPULAR DEL CESAR 2025",
+   "anio": "2024",
+   "medio": "Instrumentación Quirúrgica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PERCEPCION DE LAS JOVENES EMBARAZADAS SOBRE LAS FORMAS DE PARTO NATURAL Y QUIRURGICO ATENDIDAS EN DOS IPS DE PRIMER NIVEL EN VALLEDUPAR 2025",
+   "anio": "2024",
+   "medio": "Instrumentación Quirúrgica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "The value of the theoretical framework in health research: conceptual foundations, functions and steps for its development",
+   "anio": "2024",
+   "medio": "CONTEMPORARY READINGS IN LAW AND SOCIAL JUSTICE",
+   "autores": "Sara Milena Garcia Anaya",
+   "doi": "10.52783/573",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Software para la solicitud de recursos educativos en el laboratorio de simulación del programa instrumentación quirúrgica, como estrategia medio ambiental en el consumo responsable de papel, valledupar 2023",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I congreso internacional de investigación, sociedad, ciencia y tecnología: una perspectiva axiológica"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Influencia del uso del SUCA (Sistema Único de Créditos Académicos) en la deserción académica de los estudiantes de programa Instrumentación Quirúrgica de la Universidad Popular del Cesar, Valledupar, Cesar 2020",
+   "anio": "2023",
+   "medio": "6. Revista Ciencias Naturales una Mirada a Nuevos Conocimientos",
+   "autores": "Sara Milena Garcia Anaya",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "soflabiq",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Sara Milena Garcia Anaya",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFLUENCIA DE LA EDUCACIÓN VIRTUAL EN EL RENDIMIENTO ACADÉMICO DE LOS ESTUDIANTES DEL PROGRAMA DE INSTRUMENTACIÓN QUIRÚRGICA DE LA UNIVERSIDAD POPULAR DEL CESAR, VALLEDUPAR -2023.",
+   "anio": "2022",
+   "medio": "Instrumentacion Quirurgica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SOFTWARE PARA LA SOLICITUD DE RECURSOS EDUCATIVOS EN EL LABORATORIO DE SIMULACIÓN DEL PROGRAMA INSTRUMENTACIÓN QUIRÚRGICA, COMO ESTRATEGIA MEDIO AMBIENTAL EN EL CONSUMO RESPONSABLE DE PAPEL, VALLEDUPAR 2022",
+   "anio": "2022",
+   "medio": "Instrumentacion Quirurgica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO COMPARATIVO DEL CONOCIMIENTO DE LOS ESTUDIANTES DE UNA INSTITUCIÓN EDUCATIVA PÚBLICA Y UNA PRIVADA SOBRE RESIDUOS SÓLIDOS, VALLEDUPAR 2022",
+   "anio": "2022",
+   "medio": "Instrumentacion Quirurgica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La investigación transformando conocimientos a generaciones actuales y futuras",
+   "anio": "2022",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Influencia del uso del SUCA (Sistema Único de Créditos Académicos) en la deserción académica de los estudiantes de programa Instrumentación Quirúrgica de la Universidad Popular del Cesar, Valledupar, Cesar 2020",
+   "anio": "2022",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XV ENCUENTRO DE CIENCIAS NATURALES"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Implementación de huertas ecológicas como estrategia pedagógica y didáctica ambiental con estudiantes del grado segundo del IE sede Talouluma Ana en Maicao La Guajira",
+   "anio": "2022",
+   "medio": "6. Revista Ciencias Naturales una Mirada a Nuevos Conocimientos",
+   "autores": "Sara Milena Garcia Anaya",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "escuela de padres saludable",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementación de huertas ecológicas como estrategia pedagógica y didáctica ambiental con estudiantes del grado segundo del IE sede Talouluma Ana en Maicao La Guajira",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV ENCUENTRO DE CIENCIAS NATURALES"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "suturapp",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Sara Milena Garcia Anaya",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aplicación educativa para el aprendizaje de suturas y agujas quirúrgicas en los estudiantes del programa Instrumentación Quirúrgica de la Universidad Popular del Cesar. Valledupar 2020",
+   "anio": "2019",
+   "medio": "Instrumentacion Quirurgica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFLUENCIA DEL USO DEL SUCA (SISTEMA ÚNICO DE CRÉDITOS ACADÉMICOS) EN LA DESERCIÓN ACADEMICA DE LOS ESTUDIANTES DE PROGRAMA INSTRUMENTACIÓN QUIRÚRGICA DE LA UNIVERSIDAD POPULAR DEL CESAR. VALLEDUPAR, CESAR 2020",
+   "anio": "2019",
+   "medio": "Instrumentacion Quirurgica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CONOCIMIENTO, PRÁCTICAS Y CONDICIONES DEL ENTORNO ESCOLAR PARA LA PREVENCIÓN DE INFECCIONES RELACIONADAS CON LA FALTA DE HIEGIENE EN LA COMUNA CUATRO DEL ÁREA URBANA DE VALLEDUPAR, 2015",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · Desde 2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

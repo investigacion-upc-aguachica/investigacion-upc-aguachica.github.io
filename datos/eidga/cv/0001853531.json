@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Lenyn Antonio Criado Montagut"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Lenyn Antonio Criado Montagut"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0002-3469-2124",
@@ -34,12 +28,8 @@
    "anio": "2019"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -61,4 +51,3 @@
   }
  ]
 }
-

@@ -1,0 +1,768 @@
+{
+ "nombre": ["Fernando Anaya Payares"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN SALUD OCUPACIONAL",
+   "institucion": "UNIVERSIDAD DE ANTIOQUIA",
+   "anio": "2007"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN SALUD OCUPACIONAL",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "1997"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA SANITARIA",
+   "institucion": "UNIVERSIDAD DE ANTIOQUIA",
+   "anio": "1985"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PROGRAMA DE HIGIENE INDUSTRIAL PARA LA EMPRESA GASAN EN BOSCONIA-CESAR",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO BASADO EN EL DECRETO 1072 DE 2015 PARA LA EMPRESA SOLTAM SAS",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO BASADO EN LOS PARÁMETROS Y DISPOSICIONES DEL DECRETO 1072 DE 2015 EN EL ESTABLECIMIENTO URBANA LICORES, VALLEDUPAR, CESAR",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN INSTRUMENTO PARA SEGUIMIENTO Y EVALUACIÓN DE LOS PROGRAMAS DE SEGURIDAD QUÍMICA DE LAS ENTIDADES INSCRITAS EN LA SECRETARÍA DE SALUD, DIRECCIÓN SALUD-AMBIENTAL, VALLEDUPAR",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE UN SISTEMA NO CONVENCIONAL A ESCALA PILOTO PARA EL TRATAMIENTO DE AGUAS GRISES GENERADAS EN LAS ISLAS COMERCIALES DE LA UNIVERSIDAD POPULAR DEL CESAR, SEDE SABANAS",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO (SG-SST) PARA FORTALECER LA PREVENCIÓN DE RIESGOS LABORALES EN LA EMPRESA DE SERVICIOS PÚBLICOS DE EL BANCO, MAGDALENA",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REVISIÓN SISTEMÁTICA DE LA APLICACIÓN DE LA INTELIGENCIA ARTIFICIAL-IA- EN LA DETECCIÓN TEMPRANA DE DESASTRES NATURALES",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN LA CALIDAD DEL AGUA EN LA CIÉNAGA DE ZAPATOSA EN JURISDICCIÓN DE CHIMICHAGUA-CESAR MEDIANTE LA APLICACIÓN DEL ÍNDICE DE CALIDAD DE AGUA (ICA) DESARROLLADO POR EL IDEAM",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO SOCIOAMBIENTAL SOBRE LA DISPOSICIÓN FINAL DEL ACEITE DE COCINA USADO EN EL SECTOR DE PRODUCCIÓN Y COMERCIALIZACIÓN DE ALIMENTOS DEL ÁREA URBANA DE VALLEDUPAR",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DE PLAN DE GESTIÓN DE RIESGO DE DESASTRES PARA LAS NUEVAS INSTALACIONES DE LA SECRETARÍA LOCAL DE SALUD DE VALLEDUPAR DE ACUERDO CON LA POLÍTICA NACIONAL DE GESTIÓN DE RIESGO DE DESASTRES",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE UN SISTEMA DE FLOTACIÓN POR AIRE DISPERSO CON BURBUJA VARIABLE PARA LA REMOCIÓN DE ACEITES Y GRASAS EN AGUAS RESIDUALES LÁCTEAS DE LA EMPRESA KLAREN – S",
+   "anio": "2025",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la calidad de agua proveniente de la PTAP de EMDUPAR en los puntos de muestreo concertados en la comuna 1 de Valledupar",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN BIODIGESTOR ANAERÓBICO PARA LA GESTIÓN SOSTENIBLE DE DESECHOS ORGÁNICOS EN LA FINCA SANTA BÁRBARA UBICADA EN EL MUNICIPIO DE ARACATACA, DEPARTAMENTO DEL MAGDALENA",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN SISTEMA DE GESTIÓN AMBIENTAL BAJO LA NORMA ISO 14001 DE 2015 EN LA EMPRESA KGP CONSULTORÍAS & LOGÍSTICA S.A.S. COMO ESTRATEGIA PARA LA MEJORA DE SU IMAGEN CORPORATIVA",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN ECONÓMICA DE LOS EFECTOS EN LA SALUD POR CONTAMINACIÓN AMBIENTAL EN LOS RÍOS ARIGUANÍ Y ARIGUANICITO EN EL ÁREA URBANA DEL MUNICIPIO DE PUEBLO BELLO – CÉSAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO (SG-SST) PARA HOTEL Y LA ESTACIÓN DE SERVICIO LA TRONCAL DEL CARIBE S.A.S EN EL CORREGIMIENTO LOMA COLORADA, BOSCONIA - CESAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "*Evaluación de la calidad ecológica del complejo cenagoso de la cuenca del canal de dique sesión de departamento del Bolívar mediante sistema de información geográfico*",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL ESTADO TRÓFICO A TRAVÉS DE LA CUANTIFICACIÓN DE CLOROFILA “A” EN EL HUMEDAL MARÍA CAMILA, VALLEDUPAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LAS DIMENSIONES DE SOSTENIBILIDAD MEDIANTE ANÁLISIS DE COMPONENTES PRINCIPALES PARA CONSERVACIÓN DE LOS SERVICIOS ECOSISTÉMICOS DEL ATRACTIVO TURÍSTICO POZO AZUL - LA JAGUA DEL PILAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA PARA EL DISEÑO DE UN LABORATORIO DE SEGURIDAD Y SALUD EN EL TRABAJO EN LA UNIVERSIDAD POPULAR DEL CÉSAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL PLAN DE MANEJO INTEGRAL DE RESIDUOS SÓLIDOS (PMIRS) PARA EL LABORATORIO DE CONTROL DE CALIDAD DE AGUA EN LA PLANTA DE TRATAMIENTO DE AGUA POTABLE DE VALLEDUPAR, EMDUPAR S.A E.S. P.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DEL ÍNDICE DE VULNERABILIDAD AL DESABASTECIMIENTO HÍDRICO (IVH) EN LA CUENCA MEDIA DEL RÍO MAGIRIAIMO, AGUSTÍN CODAZZI, CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INVENTARIO DE EMISIONES ATMOSFÉRICAS (IEA) POR FUENTES MÓVILES Y FIJAS EN LA COMUNA 1 EN LA CIUDAD DE VALLEDUPAR CESAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL COMPORTAMIENTO DEL ALMIDÓN EXTRAÍDO DE LA YUCA Y DEL PLÁTANO COMO ALTERNATIVA DE COAGULANTES NATURALES EN LA POTABILIZACIÓN DEL AGUA COMPARADO CON COAGULANTES QUÍMICOS (SULFATO DE ALUMINIO Y EL PAC).",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN PARA LA REDUCCIÓN DE IMPACTO POR OLORES OFENSIVOS POR EL SISTEMA DE TRATAMIENTO DE AGUAS RESIDUALES \"EL SALGUERO – MUNICIPIO DE VALLEDUPAR-CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MEDICION DE LA TEMPERATURA AMBIENTE EN LA PANADERÍA TRIGO PAN Y SU INCIDENCIA EN EL DESARROLLO DE ESTRÉS TÉRMICO EN LOS TRABAJADORES DE ESTA MISMA EN LA LOMA, CESAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE LAS SEMILLAS DEL ÁRBOL CASSIA FISTULA COMO COAGULANTE NATURAL EN LA REMOCIÓN DE PARTÍCULAS COLOIDALES EN AGUAS CRUDAS DEL RÍO GUATAPURÍ.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTIMACIÓN DEL ÍNDICE DE VULNERABILIDAD HÍDRICA POR DESABASTECIMIENTO EN EL COMPLEJO CENAGOSO DE ZAPATOSA EN JURISDICCIÓN DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE LAS SEMILLAS DEL ÁRBOL CASSIA FISTULA COMO COAGULANTE NATURAL EN LA REMOCIÓN DE PARTÍCULAS COLOIDALES EN AGUAS CRUDAS DEL RÍO GUATAPURÍ.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFORME DE PRACTICAS ACADEMICAS DISEÑO DEL SISTEMA DE GESTION DE SALUD Y SEGURIDAD EN LA INSTITUCIÓN EDUCATIVA CENTRO INTEGRAL DE DESARROLLO INFANTIL HUELLAS (CIDI HUELLAS) DE VALLEDUPAR/ CESAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DE LA IMPLEMENTACIÓN DEL SISTEMA DE GESTIÓN AMBIENTAL EN EL INSTITUTO COLOMBIANO DE BIENESTAR FAMILIAR REGIONAL MAGDALENA CENTRO ZONAL EL BANCO",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OPTIMIZACION DEL SISTEMA DE ACUEDUCTO DE LA ZONA URBANA DEL MUNICIPIO DE PAILITAS EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL PLAN DE EMERGENCIA Y CONTINGENCIA DE LA EMPRESA INGENIERIA, CONTRUCCIONES Y CONSULTORIAS M&C S.A.S",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL MANEJO INTEGRAL DE LOS RESIDUOS DE CONSTRUCCIÓN Y DEMOLICIÓN (RCD) PRODUCIDOS POR LA EMPRESA \"RSM CIA SAS.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL CATASTRO DE LA RED DE DISTRIBUCIÓN DEL SISTEMA DE ACUEDUCTO DE LA CABECERA DEL MUNICIPIO DE FONSECA, LA GUAJIRA",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE SEGURIDAD Y SALUD EN EL TRABAJO BAJO LOS REQUERIMIENTOS DE LA ISO 45001:2018 EN LA PANADERÍA LA BUMANGUESA. VALLEDUPAR-CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LOS NIVELES POR CONTAMINACIÓN SONORA GENERADO POR EL TRÁFICO VEHICULAR ALREDEDOR DE LA CLÍNICA DEL CÉSAR Y CLÍNICA VALLEDUPAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y ESTUDIO DE ALTERNATIVAS PARA EL MANEJO Y TRATAMIENTO DE RESIDUOS ESPECIALES TIPO ESCOMBROS EN EL MUNICIPIO DE BECERRIL DEPARTAMENTO DEL CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DEL POTENCIAL DE RESTAURACIÓN ECOLÓGICA EN LA JURISDICCIÓN DE LA CIÉNAGA DE ZAPATOSA MEDIANTE ARCGIS",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LOS NÍVELES POR CONTAMINACIÓN SONORA EN LAS GLORIETAS MARÍA MULATA, LOS MÚSICOS Y LOS GALLOS DE LA CIUDAD DE VALLEDUPAR, CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DE LA HUELLA HÍDRICA EN LA UNIVERSIDAD POPULAR DEL CESAR, SEDE SABANAS EN EL AÑO 2020.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CONTAMINACIÓN ACÚSTICA EN EL MERCADO PUBLICO DEL MUNICIPIO DE VALLEDUPAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "NÁLISIS DE LA CALIDAD DEL AIRE EN LA INTERVENCIÓN DEL PROYECTO RUTA DEL SOL, SECTOR III, BOSCONIAVALLEDUPAR, DEPARTAMENTO DEL CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DEL PLAN DE SANEAMIENTO BASICO AMBIENTAL DEL CEMENTERIO DEL MUNICIPIO DE PLATO, DEPARTAMENTO DEL MAGDALENA",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DEL ACEITE VEGETAL USADO PROVENIENTE DEL BARRIO MANANTIAL DE VALLEDUPAR, EN LA OBTENCION DE JABON ANTIBACTERIAL-VIROCIDA",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DEL POTENCIAL DE RESTAURACIÓN ECOLÓGICA EN LA JURISDICCIÓN DE LA CIÉNAGA DE ZAPATOSA MEDIANTE ARCGIS. JHOSERE MANUEL MARTÍNEZ CASTILLO / RUBÉN ALBERTO PERTU",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO BAJO LA NORMA ISO 45001:2018 EN LA EMPRESA DE INGENIEROS Y CONSTRUCCIONES DE OBRAS CIVILES “INCONOC S.A.S” EN LA CIUDAD DE VALLEDUPAR – CESAR.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN ECONÓMICA DE LOS RESIDUOS DE APARATOS ELÉCTRICOS Y ELECTRÓNICOS (RAEE) CLASE VI TIPO CELULAR GENERADOS EN INMEDIACIONES AL PALACIO DE LOS ACCESORIOS, CIUDAD DE VALLEDUPAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LOS PELIGROS BIOLÓGICOS DEL RELLENO SANITARIO MUNICIPAL DE ALBANIA LA GUAJIRA, COMO MEDIDA DE PREVENCIÓN A LAS AFECTACIONES DE SALUD DEL PERSONAL TRABAJO DE LA EMPRESA TRIPLE A DEL CARIBE.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN AMBIENTAL MUNICIPAL – SIGAM, DEL MUNICIPIO FUNDACIÓN, MAGDALENA",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Seguimiento de los programas al plan de saneamiento y manejo de vertimientos del municipio de Becerril - Cesar",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación del plan de saneamiento básico del cementerio central del municipio de Villanueva, departamento de La Guajira",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Actualización del plan de gestión de residuos hospitalarios y similares de la E.S.E Hospital Eduardo Arredondo Daza en la ciudad de Valledupar",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diagnóstico biofísico y socioeconímico a la subcuenca río Mocho, ubicada en Urumita, La Guajira",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia del coagulante natural (Cassia grandis) en la remoción de material orgánico para la clarificación del agua cruda en el río Ranchería",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de mezcla de concreto utilizando la sílice amorfa tierra de diatomeas como aditivo natural y evaluación de su resistencia a la compresión",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Actualización de plan de gestión integral de residuos sólidos (PGIRS) en la central de abastos De Valledupar “Mercabastos” e implementación de programas viables",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación la influencia de las aguas residuales producidas en el cementerio Jardines del Ecce Homo sobre la calidad del agua de la cuenca baja del río Guatapurí",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Reformulación del sistema de gestión ambiental municipal (SIGAM) de Morales, Cauca",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del plan de saneamiento básico del cementerio del municipio de La Paz – Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Actualización del plan de gestión integral de residuos generados en la atención de salud y otras actividades en la Clínica Santa Isabel de la ciudad de Valledupar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de caracterización del ruido en las oficinas y cafeterías de la Universidad Popular del Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del sistema de gestión de seguridad y salud en el trabajo (SG- SST) mediante la norma ISO 45001:2018, de la ladrillera “Las Casitas”, jurisdicción Valledupar – Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Actualización del plan de gestión integral de residuos hospitalarios y similares de la ESE Hospital Local San Fernando, sedes municipio de San Fernando, Regidor y Margarita en el departamento de Bolívar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un modelo educativo para el uso eficiente del agua en la institución Etnoeducativa Cabo de la Vela, La Guajira",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del sistema de gestión ambiental en la Universidad Popular del cesar, Sede Sabanas de Valledupar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de mitigación de riesgos de trabajos en altura de la obra parque la pradera de la empresa Construvid SAS.",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del plan de emergencias y contingencias de la Universidad Popular del Cesar para las sedes ubicadas en los municipios de Codazzi y Aguachica Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de estrategias para el ahorro y uso eficiente del agua y un sistema recolección de aguas lluvias en la institución educativa Francisco De Paula Santander en el municipio de Agustín Codazzi - Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del plan de gestión ambiental para la estación de servicio Codi-Guatapurí ubicada en la ciudad de Valledupar departamento del Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del sistema de gestión de la seguridad y salud en el trabajo para las sedes de la Universidad Popular del Cesar ubicadas en el municipio de Valledupar - Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del sistema de gestión de la seguridad y salud en el trabajo en la empresa de herrajes Metallán SAS",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un sistema de gestión ambiental en la planta de sacrificio Persomar Ltda. de Santa Marta",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de plan de reconversión a tecnologías limpias en gestión de vertimientos (PRTLGV) en la extractora de aceite de palma Alianza Oriental S.A., en Acacias-Meta",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un programa de producción más limpia (PML) en la empresa extractora aceites S.A de Aracataca Magdalena",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del control sanitario sobre el uso de las aguas subterráneas y los vertimientos generados en cinco (5) establecimientos de lavado automotor de la ciudad de Valledupar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación del sistema de gestión en seguridad y salud en el trabajo (SG-SST) en la empresa Ladri Eccehomo Del Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Compostaje como alternativa de aprovechamiento de materia orgánica generada en locales comerciales y su implementación en huertas de hortalizas en el Colegio Álvaro Araujo Noguera de Astrea Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Seguimiento e implementación de las acciones del plan de gestión integral de residuos sólidos del municipio de San Diego - Cesar",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación del sistema de gestión ambiental con base en la norma técnica colombiana ISO 14001 en el Hotel Sicarare en Valledupar",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de los escenarios de riesgo y amenazas en la zona urbana y rural del municipio de El Paso Cesar",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de manejo de agua subterránea para el aprovechamiento en el edificio del Consejo Superior de la Judicatura de Valledupar",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

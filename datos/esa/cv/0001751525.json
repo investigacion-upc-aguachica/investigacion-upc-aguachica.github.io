@@ -1,0 +1,119 @@
+{
+ "nombre": ["Jesús Andrés Oñate Gutiérrez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.researchgate.net/profile/Jesus-Onate-Gutierrez",
+   "red": "ResearchGate"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN QUIMICA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "QUIMICA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2018"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Advances in Molecular-Scale Computational Modeling of Lignin (2020-2026): Molecular Dynamics, Quantum Chemistry, Machine Learning, and the Technical Lignin Frontier",
+   "anio": "2026",
+   "medio": "RSC GREEN CHEMISTRY",
+   "autores": "Jesus Andres Onate Gutierrez",
+   "doi": "10.1039/d6gc03755k",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Optimización del método Organosolv para extracción de lignina desde racimos de fruto vacíos de la palma de aceite",
+   "anio": "2024",
+   "medio": "Quimica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ENHANCING POLYHYDROXYALKANOATE FILMS WITH PALM OIL LIGNIN NANOPARTICLES: CHEMICAL CHARACTERIZATION AND MECHANICAL PROPERTIES",
+   "anio": "2024",
+   "medio": "Cancún · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "32nd International Materials Research Congress"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Atomistic model of lignin extracted from oil palm biomass residues using analytical and computational chemistry techniques",
+   "anio": "2023",
+   "medio": "Ingenieria Agricola · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de un modelo atomístico de almidón para investigar su comportamiento fisicoquímico mediante dinámica molecular",
+   "anio": "2023",
+   "medio": "Ingenieria Agricola · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Exploring the chemical composition and coloring qualities of cacao fruit epicarp extracts",
+   "anio": "2023",
+   "medio": "RSC ADVANCES",
+   "autores": "Jesus Andres Onate Gutierrez",
+   "doi": "10.1039/D3RA01049J",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "COCOA POD HUSK EPICARP: A SOURCE OF NATURAL PIGMENTS",
+   "anio": "2021",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "34 CONGRESO LATIONAMERICANO DE QUIMICA CLAQ2020"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Flavonoids Profiling of Cacao Pod Husk Epicarp using MALDI-TOF Mass Spectrometry",
+   "anio": "2020",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "LatinXChem Twitter Conference 2020"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Asphaltene Structure Modifiers as a Novel Approach for Viscosity Reduction in Heavy Crude Oils",
+   "anio": "2020",
+   "medio": "ENERGY FUELS",
+   "autores": "Jesus Andres Onate Gutierrez",
+   "doi": "10.1021/acs.energyfuels.9b03577",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SÍNTESIS Y APLICACIÓN DE ADITIVOS MEJORADORES DE FLUIDEZ A CRUDOS PESADOS COLOMBIANOS",
+   "anio": "2017",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVII Congreso Colombiano de Química \"Aportes de la Química a los desafíos del siglo XXI\""
+  }
+ ]
+}

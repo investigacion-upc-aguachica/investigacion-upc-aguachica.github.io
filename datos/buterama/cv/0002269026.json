@@ -27,6 +27,24 @@
  "reconocimientos": [],
  "productos": [
   {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X Foro de Desarrollo Económico Agroempresarial del Sur del Cesar",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Diagnóstico participativo de prácticas bioeconómicas y biotecnológicas de la cadena de valor agropecuaria del sur del Cesar con URAGROP",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
    "tipo": "Libros",
    "titulo": "estrategias didacticas para el fortalecimiento de practicas sanitarias ambientales en comunidades de Aguachica cesar colombia",
    "anio": "2026",
@@ -39,7 +57,7 @@
    "tipo": "Ponencias y eventos",
    "titulo": "VIII CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA, UNA VISION DESDE LATINOAMERICA\"",
    "anio": "2025",
-   "medio": "Medellín · Ponente",
+   "medio": "Medellín · Organizador",
    "autores": "",
    "doi": "",
    "evento": ""
@@ -49,6 +67,15 @@
    "titulo": "VI Simposio y VII Seminario Internacional de Educación Ambiental y Desarrollo Sustentable (SIEA2024)",
    "anio": "2024",
    "medio": "Texcoco · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un modelo de bioeconomía para la cadena de valor del sector agropecuario del departamento",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · Desde 2024",
    "autores": "",
    "doi": "",
    "evento": ""

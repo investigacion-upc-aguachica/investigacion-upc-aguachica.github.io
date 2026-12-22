@@ -1,0 +1,174 @@
+{
+ "nombre": ["Arinaldo Pereira Da Silva"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.researchgate.net/profile/Arinaldo-Silva-2",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-8854-3311",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Agronomia/Fitopatologia",
+   "institucion": "Universidade Federale de Lavras",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Pregrado en Fitopatología",
+   "institucion": "Universidade Federal Rural de Pernambuco",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingeniería en Agronomía",
+   "institucion": "Universidade Federal Rural de la Amazonia",
+   "anio": "2009"
+  }
+ ],
+ "lineas": ["Patología Forestal ", "Patología de semillas ", "Nematología", "Bioindicadores "],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Otros artículos",
+   "titulo": "AVALIAÇÃO IN VITRO DA ATIVIDADE BIOLÓGICA DO ÓLEO ESSENCIAL DE CARAPA GUIANENSIS AUBL SOBRE O CRESCIMENTO MICELIAL DE S. SCLEROTIORUM",
+   "anio": "2020",
+   "medio": "Cointer PDV",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "REDUÇÃO DA INCIDÊNCIA DE FUNGOS EM SEMENTES DE SORGO APÓS TRATAMENTO COM FOSFITO DE POTÁSSIO",
+   "anio": "2020",
+   "medio": "Cointer PDV",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "AVALIAÇÃO DA ATIVIDADE ANTIFÚNGICA DO EXTRATO AQUOSO DE CINNAMOMUM VERUM PRESL",
+   "anio": "2020",
+   "medio": "Cointer PDV",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "APLICAÇÃO DE FOSFITO DE POTÁSSIO REDUZ A INCIDÊNCIA DE FUNGOS FITOPATOGÊNICOS EM SEMENTES DE GIRASSOL",
+   "anio": "2020",
+   "medio": "Cointer PDV",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "AVALIAÇÃO DA DISTÂNCIA GENÉTICA ENTRE POPULAÇÕES DE BURSAPHELENCHUS COCOPHILUS",
+   "anio": "2020",
+   "medio": "Cointer PDV",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto, in vitro, del extracto acuoso de agua sangrante sobre el hongo Thielaviopsis paradoxa",
+   "anio": "2019",
+   "medio": "Recife · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "51 Congreso Brasileño de Fitopatología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Bary Sclerotinia sclerotiorum (Lib.) Inhibición del crecimiento micelial por aceite de ricino",
+   "anio": "2019",
+   "medio": "Recife · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "51 Congreso Brasileño de Fitopatología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación in vitro del crecimiento micelial de Fusarium oxysporum f.sp. lycopersici. bajo diferentes concentraciones de aceite de Copaíba.",
+   "anio": "2019",
+   "medio": "Recife · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "51 Congreso Brasileño de Fitopatología"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Efeito da declividade de bancada sobre a produção de alface",
+   "anio": "2018",
+   "medio": "Pubvet",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "10.22256/pubvet.v12n7a125.1-4",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Desenvolvimento de mudas de alface em função de substratos alternativos",
+   "anio": "2018",
+   "medio": "Pubvet",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "10.31533/pubvet.v12n8a150.1-5",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Resposta da mandioca a diferentes tipos de preparo do solo",
+   "anio": "2018",
+   "medio": "Pubvet",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "10.22256/pubvet.v12n7a128.1-4",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Produtividade de mandioca avaliada sobre adubação fosfatada e a adubação de cobertura",
+   "anio": "2018",
+   "medio": "Pubvet",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "10.31533/pubvet.v12n8a151.1-4",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Volatile organic compounds from cottonseed meal are toxic to Meloidogyne incognita",
+   "anio": "2017",
+   "medio": "TROPICAL PLANT PATHOLOGY",
+   "autores": "Arinaldo Pereira Da Silva, Liliana Estupinan Lopez",
+   "doi": "10.1007/s40858-017-0154-4",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis filogenético de la población de Meloidogyne spp. Parásitos de hortalizas y Bursaphelenchus cocophilus con el objetivo de reconocer especies",
+   "anio": "2016",
+   "medio": "Fitopatología",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Genetic diversity of Bursaphelenchus cocophilus in South America",
+   "anio": "2016",
+   "medio": "NEMATOLOGY",
+   "autores": "Arinaldo Pereira Da Silva",
+   "doi": "10.1163/15685411-00002980",
+   "evento": ""
+  }
+ ]
+}

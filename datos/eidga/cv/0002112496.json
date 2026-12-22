@@ -1,28 +1,16 @@
 {
- "nombre": [
-  "Monica Fernanda Paez Martinez"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Monica Fernanda Paez Martinez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://www.linkedin.com/in/monica-fernanda-paez-martinez-a9b40927a/",
    "red": "LinkedIn"
   }
  ],
- "formacion": {
-
- },
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Artículos científicos",
@@ -44,4 +32,3 @@
   }
  ]
 }
-

@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Carlos Andres Jalabe Saldaña"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Carlos Andres Jalabe Saldaña"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0003-1040-4113",
@@ -34,12 +28,8 @@
    "anio": "2011"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -97,4 +87,3 @@
   }
  ]
 }
-

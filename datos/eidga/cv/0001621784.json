@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Brayan Andres Sanchez Coronel"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Brayan Andres Sanchez Coronel"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Especialización",
@@ -25,12 +17,8 @@
    "anio": "2020"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -88,4 +76,3 @@
   }
  ]
 }
-

@@ -1,0 +1,228 @@
+{
+ "nombre": ["Elizabeth Pallares Arevalo"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN EDUCACIÓN",
+   "institucion": "CORPORACIÓN UNIVERSITARIA IBEROAMERICANA",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "PEDAGOGIA Y DOCENCIA",
+   "institucion": "Fundación Universitaria del Área Andina. Sede Valledupar",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ANTROPOLOGÍA",
+   "institucion": "UNIVERSIDAD DEL MAGDALENA",
+   "anio": "2014"
+  }
+ ],
+ "lineas": ["Ciencias sociales"],
+ "reconocimientos": ["MEJOR PONENCIA EN EL CONGRESO INTERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA,ALININ - Octubre de 2023", "DESEMPEÑO ACADEMICO ,UNIVERSIDAD DEL MAGDALENA - Febrero de 2008"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X conversatorio titulado: desafíos del aprendizaje, la enseñanza y la escuela en el marco de los informes de los encuentros pedagógicos del poder popular",
+   "anio": "2025",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Educación inclusiva: la voz de los actores académicos en la Universidad Popular del Cesar, Colombia",
+   "anio": "2025",
+   "medio": "ULEAM Bahía Magazine (UBM)",
+   "autores": "Reisner de Jesus Ravelo Mendez, Elizabeth Pallares Arevalo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTRATEGIAS DE EDUCACIÓN AMBIENTAL PARA LA IMPLEMENTACIÓN DEL COMPARENDO AMBIENTAL EN LAS ZONAS URBANAS Y RURALES DEL MUNICIPIO DE SANTA ROSA DEL SUR BOLIVAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO DE LA CONTAMINACION AUDITIVA SOBRE EL AMBIENT Y LA SALUD",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTRATEGIAS DE SOSTENIBILIDAD EN EL MARCO DELA RESPONSABILIDAD SOCIAL EMPRESARIAL EN EL GRUPO NUTRESA S.A.",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Impacto De La Contaminación Auditiva Sobre El Ambiente Y La Salud Aguachica (Cesar)",
+   "anio": "2023",
+   "medio": "Mundo Fesc",
+   "autores": "Elizabeth Pallares Arevalo, Kelly Viviana Duarte Chaudruc",
+   "doi": "10.61799/2216-0388.1320",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Educación inclusiva: un reto para las prácticas pedagógicas en la educación superior",
+   "anio": "2023",
+   "medio": "Retos socioeconómicos de la actualidad en el contexto global",
+   "autores": "Elizabeth Pallares Arevalo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTRATEGIAS DE SOSTENIBILIDAD EN EL MARCO DE LA RESPONSABILIDAD SOCIAL EMPRESARIAL EN EL GRUPO NUTRESA S.A.",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Elizabeth Pallares Arevalo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Elaboración de una propuesta de educación ambiental para el aprovechamiento de residuos solidos orgánicos en la vereda San Rafael del municipio de Rio de Oro, Cesar",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPACTO DE LA CONTAMINACIÓN AUDITIVA SOBRE EL AMBIENTE Y LA SALUD AGUACHICA (CESAR)",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Encuentro Internacional de Investigación en Ingenierías y Tecnología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EDUCACIÓN AMBIENTAL MEDIOS DE COMUNICACIÓN: ESCENARIOS DE REPRESENACION EN LA SOCIEDAD",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENRO NACIONAL DE SEMILLERO DE INVESIGACION JOVEN INVESIGADOR"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Responsabilidad social empresarial y el desarrollo sostenible: una mirada desde las organizaciones",
+   "anio": "2022",
+   "medio": "Innovaciones y retos emergentes para el cuidado del planeta: II Congreso Internacional de Responsabilidad Social",
+   "autores": "Elizabeth Pallares Arevalo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RESPONSABILIDAD SOCIAL EMPRESARIAL Y SU APORTE COMO MODELO DE GESTIÓN HACIA UN DESARROLLO SOSTENIBLE",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INERNACIONAL DE INVESIGADORES 2021"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ACUALIZACION EN PROCESOS DE ACREDIACION - LINEMAIENOS CURRICULARES",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APORTES DE LA RESPONSABILIDAD SOCIAL EMPRESARIAL AL DESARROLLO SOSTENIBLE: CASO NUTRESA, COLOMBIA",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V CONGRESO INERNACIONAL DE INVESIGADORES 2021"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La inclusión en la Educación Superior: una mirada desde los actores académicos",
+   "anio": "2021",
+   "medio": "Sevilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL SOBRE INVESTIGACIÓN PRAXIS DOCENTE EN LOS OBJETIVOS DE DESARROLLO SOSTENIBLE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Responsabilidad Social Empresarial y el Desarrollo Sostenible: Una mirada desde las Organizaciones",
+   "anio": "2021",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INERNACIONAL DE RESPONSABILIDAD SOCIAL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RESPONSABILIDAD SOCIAL EMPRESARIAL Y SU APORTE COMO MODELO DE GESTIÓN HACIA UN DESARROLLO SOSTENIBLE",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL DE INVESTIGADORES 2021"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "EDUCACIÓN AMBIENTAL Y SOCIEDAD",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Prácticas culturales y pedagógicas para fomentar la inclusión en contextos sociales y escolares - en la Región Caribe y Bogotá",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Aplicación de estrategias eco-pedagógica para el desarrollo de pensamiento ambiental en dos instituciones educativas del municipio de Aguachica, Cesar.",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMINARIO AMBIENAL",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

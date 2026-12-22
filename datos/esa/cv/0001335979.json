@@ -1,0 +1,480 @@
+{
+ "nombre": ["Luis Alberto Romero Benjumea"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.linkedin.com/in/luis-alberto-romero-benjumea-95b62436/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-5467-4807",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "CIENCIAS GERENCIALES",
+   "institucion": "Universidad Dr. Rafael Belloso Chacín",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN PEDAGOGÍA AMBIENTAL PARA EL DESARROLLO SOSTENIBLE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN SALUD OCUPACIONAL",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "especialista en salud ocupacional",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ingenieria ambiental y sanitario",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2007"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "EMPRESARIO DIGITAL EN COMPETENCIAS TIC´S",
+   "institucion": "UNIVERSIDAD ABIERTA Y A DISTANCIA y MINISTERIO DE TECNOLOGÍAS INFORMACIÓN",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "DIPLOMADO EN IDENTIFICACIÓN Y FORMULACIÓN DE PROYECTOS EN LA METODOLOGÍA GENERAL AJUSTADA, MARCO LÓGICO Y COLCIENCIAS",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2010"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "NORMA DE COMPETENCIA LABORAL: Cumplir las prácticas de Seguridad y Salud en el Trabajo atendiendo la normatividad vigente y los procedimientos establecidos.",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "NORMA DE COMPETENCIA LABORAL: Nivel Intermedio - Orientar Procesos Formativos Presenciales con base en los planes de formación concertados.",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "CERTIFICACIÓN INTERNACIONAL EN COMPETENCIAS DIGITALES -SERVIDOR PÚBLICO",
+   "institucion": "UNIVERSIDAD ABIERTA Y A DISTANCIA y MINISTERIO DE TECNOLOGÍAS INFORMACIÓN",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "NORMA DE COMPETENCIA LABORAL: Identificar los Factores de Riesgos que pueden Causar Accidentes de Trabajos y Daños a Bienes, Instalaciones y Medio Ambiente.",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "DIPLOMADO EN METODOLOGÍA DE LA INVESTIGACIÓN",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2006"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "DIPLOMADO ESTRATEGIAS DE INNOVACION EDUCATIVA Y TICS",
+   "institucion": "Universidad De Santander - Campus Valledupar",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "DIPLOMADO EN COMPETENCIAS Y RESULTADOS DE APRENDIZAJE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "NORMA DE COMPETENCIA LABORAL: Estructurar Planes de Formación según los Fines de la Educación y la Filosofía Institucional",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "NORMA DE COMPETENCIA LABORAL: Orientar Procesos Formativos Presenciales con base en los Planes de Formación Concertados.",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "CURSO DE PEDAGOGIA PARA PROFESIONALES NO LICENCIADOS",
+   "institucion": "UNIVERSIDAD PONTIFICIA BOLIVARIANA SECCIONAL MONTERÍA",
+   "anio": "2023"
+  }
+ ],
+ "lineas": ["SOSTENIBILIDAD y GESTIÓN AMBIENTAL", "GERENCIA SOCIAL, CAPITAL SOCIAL Y RESPONSABILIDAD SOCIAL", "EL MERCADO Y ESTUDIOS APLICADOS"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "GERENCIA ESTRATEGICA DE PROYECTOS DE INVERSION PUBLICA",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Luis Alberto Romero Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "GOBERNANZA Y GOBERNABILIDAD PARA LA GESTION DEL RIESGO EN EL AMBITO ESCOLAR",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Luis Alberto Romero Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "NABUSIMAKE: TURISMO COMUNITARIO DESDE LA COSMOVISION ARHUACA",
+   "anio": "2026",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Experiencias Significativa en Torno al Turismo: “Turismo Comunitario: Fortalecimiento Del Territorio y Las Comunidades”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Ecopedagogía con enfoque de turismo sostenible y la gestión de la ecoansiedad como estrategia para la resiliencia ante el cambio climático en territorios",
+   "anio": "2026",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "ENCUENTRO ACADEMICO: TURSIMO 5.0 REDISEÑANDO LA EXPERIENCIA TURISTICA"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EFICIENCIA DEL CARDON GUAJIRO Y QUITOSANO EN REMOCION DE PARAMETROS FISICOQUIMICOS EN AGUAS RESIDUALES DOMESTICAS",
+   "anio": "2022",
+   "medio": "Revista Politécnica",
+   "autores": "Luis Alberto Romero Benjumea",
+   "doi": "10.33571/rpolitec.v18n36a12",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ESTRATEGIA PARA EL FORTALECIMIENTO DE LA EDUCACIÓN AMBIENTAL EN LA COMUNIDAD ACADÉMICA DE UNA INSTITUCIÓN EDUCATIVA DEL MUNICIPIO DE VALLEDUPAR: PRINCIPIOS Y VALORES DE LA ECOPEDAGOGÍA",
+   "anio": "2022",
+   "medio": "REVISTA LASIRC",
+   "autores": "Luis Alberto Romero Benjumea, Yennifer Garcia Murcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Foro Regional 2020 ACOFI: Estado el Ambiente en el Caribe Perspectivas Post-Pandemia",
+   "anio": "2020",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Volumen 10",
+   "anio": "2018",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental “Jesús María Semprúm”,",
+   "autores": "Luis Alberto Romero Benjumea, Carmen Cecilia Galvis Nunez, Victor Hugo Merino Cordoba",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Cultura ética e integridad científica en la generación y gestión del conocimiento",
+   "anio": "2018",
+   "medio": "gestión del conocimiento perspectiva multidisciplinaria volumen 10",
+   "autores": "Luis Alberto Romero Benjumea, Carmen Cecilia Galvis Nunez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Congreso Colombiano de Minería 2016 Contribuyendo al Desarrollo Sostenible de la Minería en Colombia",
+   "anio": "2016",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estilos de Dirección como Estrategia Organizacional en la Gestión de los Salones de Belleza del Municipio de Valledupar",
+   "anio": "2016",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "La Investigación y su Impacto en el Postconflicto - II Jornada Internacional de Socialización de Resultados de Proyectos de Investigación"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "La Tienda Vallenata: Epicentro Cultural y Tradicional en los Barrios",
+   "anio": "2016",
+   "medio": "UNIVERSIDAD POPULAR DELCESAR",
+   "autores": "Luis Alberto Romero Benjumea, Carmen Cecilia Galvis Nunez, Elberto de Jesus Pumarejo Cotes",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN EN SEGURIDAD Y SALUD EN EL TRABAJO – SGSST- PARA EL BATALLÓN DE APOYO Y SERVICIOS PARA EL COMBATE N° 10 CACIQUE UPAR",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Los consumidores del canal tradicional: valores y hábitos en las tiendas de barrios de valledupar.",
+   "anio": "2015",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro de Investigación: Tendencias en Administración y en la Formación de los Administradores."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El Tendero: Su relación cultural y comercial en las Tiendas de Barrios del Municipio de Valledupar",
+   "anio": "2015",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "The Expo 2015: Semilleros y Jovenes Investigadores -Pensamiento Critico Formador de Formadores en CTeI"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Responsabilidad Social Empresarial: Una Estrategia de Competitividad en las Empresas del Sector Manufacturero",
+   "anio": "2015",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Una mirada a la Construcción del Conocimiento Científico - Jornada de Socialización de Resultados de Proyectos de Investigación 2015"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "El Tendero: Su relación cultural y comercial en las Tiendas de Barrios del Municipio de Valledupar",
+   "anio": "2015",
+   "medio": "The Expo 2015",
+   "autores": "Luis Alberto Romero Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Investigación, Innovación y Empresarismo: Clave en el desarrollo económico y social de la Región",
+   "anio": "2015",
+   "medio": "Ediciones Unicesar",
+   "autores": "Carmen Cecilia Galvis Nunez, Luis Alberto Romero Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I FORO INTERNACIONAL SOBRE GESTIÓN Y RESPONSABILIDAD AMBIENTAL DE LAS ORGANIZACIONES - Una Visión Amigable y Sostenible",
+   "anio": "2014",
+   "medio": "Maracaibo · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMINARIO AMBIENTAL Y OCUPACIONAL: Nuevos Desarrollos Tecnológicos en Instrumentación para Monitoreo Ambiental y Ocupacional y sus Respectivas Herramientas de Gestión de Datos",
+   "anio": "2014",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valores y hábitos de los Consumidores del Canal Tradicional Tiendas de Barrios de la Ciudad de Valledupar",
+   "anio": "2014",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "The Expo 2014: Semilleros y Jovenes Investigadores - Forjadores de un Mundo Investigativo"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Responsabilidad Social en las Empresas Lácteas del Municipio de Valledupar",
+   "anio": "2014",
+   "medio": "“La Investigación Científica En El Tercer Milenio”:La Investigación Como Proceso De Competitividad, Desarrollo Tecnológico Y Científico De La Sociedad",
+   "autores": "Luis Alberto Romero Benjumea, Carmen Cecilia Galvis Nunez, Marlene Leonor Mejia Reales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "la responsabilidad social: una estrategia de competitividad",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e Implementación del Sistema de Gestión de Seguridad y Salud en el Trabajo del Aparta-Hotel Villa del Sol, corregimiento de la Loma Municipio del Paso – Cesar",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitario · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII JORNADA DE CAPACITACIÓN EN SEGURIDAD Y SALUD EN EL TRABAJO Y RIESGOS LABORALES, SECTOR SALUD",
+   "anio": "2013",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII CONGRESO DE SEGURIDAD Y SALUD EN EL TRABAJO",
+   "anio": "2013",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II CONGRESO INTERNACIONAL Y DEL CARIBE EN SALUD Y AMBIENTE Y SALUD OCUPACIONAL Y BIENESTAR EN EL TRABAJO",
+   "anio": "2013",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VIII FORO INTERNACIONAL Hacia la Excelencia en la Gestión",
+   "anio": "2013",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "LA TIENDA VALLENATA COMO CANAL TRADICIONAL DE DISTRIBUCCIÓN",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MEJORAMIENTO DEL SISTEMA DE GESTIÓN DE LOS RESIDUOS SÓLIDOS GENERADOS EN LAS ORILLAS DEL RIO GUATAPURI PARA INCREMENTAR EL TURISMO EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2012",
+   "medio": "Administracion de Empresas · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VII CONGRESO DE SEGURIDAD Y SALUD EN EL TRABAJO, RIESGOS LABORALES",
+   "anio": "2012",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INTELIGENCIA EMOCIONAL EN GERENTES EDUCATIVOS DE EDUCACIÓN SUPERIOR EN LAS FACULTADES DE LA UPC VALLEDUPAR",
+   "anio": "2011",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA ESTRATEGIA MIX DE COMUNICACIONES DEL PRODUCTO NATURAL STEVIA EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2011",
+   "medio": "Administracion de Empresas",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e Implementación del Programa Salud Ocupacional en la empresa PLÁSTICOS FORLAN\" de la ciudad de Valledupar.",
+   "anio": "2011",
+   "medio": "Ingenieria Ambiental y Sanitario · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VALLEDUPAR, UNA CIUDAD COMPETITIVA DESDE EL DESARROLLO ECONÓMICO",
+   "anio": "2010",
+   "medio": "Valledupar · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE EXPERIENCIAS EN INVESTIGACIÓN - Facultad de Ciencias Administrativas, Contables y Económicas UNICESAR"
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "PROMOTORIA AMBIENTAL COMUNITARIA",
+   "anio": "2009",
+   "medio": "",
+   "autores": "Luis Alberto Romero Benjumea",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II ENCUENTRO REGIONAL DE ADMINISTRADORES DE EMPRESAS DE LA COSTA CARIBE COLOMBIANA",
+   "anio": "2007",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AGENDA PROSPECTIVA DE CIENCIA, TECNOLOGÍA E INNOVACIÓN DPTO. DEL CESAR 2005-2014",
+   "anio": "2006",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TALLER DE APROXIMACIÓN A LA INVESTIGACIÓN PARA JÓVENES EN SEMILLEROS",
+   "anio": "2006",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

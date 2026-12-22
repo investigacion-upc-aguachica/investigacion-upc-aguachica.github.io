@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Jorge Luis Rangel Acosta"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Jorge Luis Rangel Acosta"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?user=W0oYeNcAAAAJ&hl=es",
@@ -58,21 +52,8 @@
    "anio": "1998"
   }
  ],
- "lineas": [
-  "Entomología",
-  "Ecología Urbana",
-  "Ecología"
- ],
- "reconocimientos": [
-  "Joven Investigador Colciencias-Uniatlantico 2013,UNIVERSIDAD DEL ATLÁNTICO - Enero de 2013",
-  "Joven Investigador e Innovador Colciencias-Uniatlántico 2014.,UNIVERSIDAD DEL ATLÁNTICO - Abril de 2014",
-  "Rendimiento académico II semestre de maestría en biología. Primer periodo 2014 (Exoneración de los costó de matrícula financiera).,UNIVERSIDAD DEL ATLÁNTICO - Febrero de 2014",
-  "Rendimiento académico IV semestre de maestría en biología. Primer periodo 2015 (Exoneración de los costó de matrícula financiera).,UNIVERSIDAD DEL ATLÁNTICO - Enero de 2015",
-  "Estudiante becado para estudios de maestrías en biología nacional en la Universidad del Atlántico,UNIVERSIDAD DEL ATLÁNTICO - Junio de 2014",
-  "Rendimiento académico semestre VIII segundo periodo 2009 (exoneración matricula financiera),UNIVERSIDAD DEL ATLÁNTICO - Agosto de 2009",
-  "Rendimiento académico semestre IX primer periodo 2010 (exoneración matricula financiera),UNIVERSIDAD DEL ATLÁNTICO - Marzo de 2010",
-  "Rendimiento académico semestre X segundo periodo 2010 (exoneración matricula financiera),UNIVERSIDAD DEL ATLÁNTICO - Septiembre de 2010"
- ],
+ "lineas": ["Entomología", "Ecología Urbana", "Ecología"],
+ "reconocimientos": ["Joven Investigador Colciencias-Uniatlantico 2013,UNIVERSIDAD DEL ATLÁNTICO - Enero de 2013", "Joven Investigador e Innovador Colciencias-Uniatlántico 2014.,UNIVERSIDAD DEL ATLÁNTICO - Abril de 2014", "Rendimiento académico II semestre de maestría en biología. Primer periodo 2014 (Exoneración de los costó de matrícula financiera).,UNIVERSIDAD DEL ATLÁNTICO - Febrero de 2014", "Rendimiento académico IV semestre de maestría en biología. Primer periodo 2015 (Exoneración de los costó de matrícula financiera).,UNIVERSIDAD DEL ATLÁNTICO - Enero de 2015", "Estudiante becado para estudios de maestrías en biología nacional en la Universidad del Atlántico,UNIVERSIDAD DEL ATLÁNTICO - Junio de 2014", "Rendimiento académico semestre VIII segundo periodo 2009 (exoneración matricula financiera),UNIVERSIDAD DEL ATLÁNTICO - Agosto de 2009", "Rendimiento académico semestre IX primer periodo 2010 (exoneración matricula financiera),UNIVERSIDAD DEL ATLÁNTICO - Marzo de 2010", "Rendimiento académico semestre X segundo periodo 2010 (exoneración matricula financiera),UNIVERSIDAD DEL ATLÁNTICO - Septiembre de 2010"],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -346,20 +327,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "Efecto del tamaño de la ronda hidráulica sobre las comunidades de escarabajos coprófagos (Scarabaeidae: Scarabaeinae) en la cuenca media y baja del rio Cesar, Colombia.",
-   "anio": "2016",
-   "medio": "ENTOMOTROPICA",
-   "autores": "Jorge Luis Rangel Acosta, Neis Jose Martinez Hernandez, Bleydis Paola Gutierrez Rapalino, Luis Carlos Gutierrez Moreno, Rafael Antonio Borja Acuna",
-   "doi": "",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Escarabajos copro-necrófagos (Scarabaeidae: Scarabaeinae) en diferentes usos del suelo en la reserva campesina La Montaña (RCM) en el departamento del Atlántico, Colombia.",
    "anio": "2016",
    "medio": "BOLETIN CIENTIFICO DEL CENTRO DE MUSEOS",
    "autores": "Jorge Luis Rangel Acosta",
    "doi": "10.17151/bccm.2016.20.1.7",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Efecto del tamaño de la ronda hidráulica sobre las comunidades de escarabajos coprófagos (Scarabaeidae: Scarabaeinae) en la cuenca media y baja del rio Cesar, Colombia.",
+   "anio": "2016",
+   "medio": "ENTOMOTROPICA",
+   "autores": "Jorge Luis Rangel Acosta, Neis Jose Martinez Hernandez, Bleydis Paola Gutierrez Rapalino, Luis Carlos Gutierrez Moreno, Rafael Antonio Borja Acuna",
+   "doi": "",
    "evento": ""
   },
   {
@@ -454,19 +435,19 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "COLEÓPTEROS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN UN FRAGMENTO DE BOSQUE SECO TROPICAL EN EL DEPARTAMENTO DEL ATLÁNTICO, COLOMBIA",
+   "titulo": "COLEÓPTEROS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN LA RESERVA NATURAL LAS DELICIAS (RND), SIERA NEVADA DE SANTA MARTA (SNSM), COLO MBIA",
    "anio": "2010",
-   "medio": "Boletin Del Museo De Entomologia De La Universidad Del Valle",
-   "autores": "Neis Jose Martinez Hernandez, Lidis Maria Canas Mercado, Jorge Luis Rangel Acosta, Jeison Manuel Barraza Mendez, Jenilee Montes Fontalvo, Orlando Ricardo Blanco Rodriguez",
+   "medio": "BOLETIN CIENTIFICO DEL CENTRO DE MUSEOS",
+   "autores": "Neis Jose Martinez Hernandez, Lidis Maria Canas Mercado, Jorge Luis Rangel Acosta, Orlando Ricardo Blanco Rodriguez, Jesus David Mendoza Polo, Sandra Marcela Cohen Ballesteros",
    "doi": "",
    "evento": ""
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "COLEÓPTEROS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN LA RESERVA NATURAL LAS DELICIAS (RND), SIERA NEVADA DE SANTA MARTA (SNSM), COLO MBIA",
+   "titulo": "COLEÓPTEROS COPRÓFAGOS (SCARABAEIDAE: SCARABAEINAE) EN UN FRAGMENTO DE BOSQUE SECO TROPICAL EN EL DEPARTAMENTO DEL ATLÁNTICO, COLOMBIA",
    "anio": "2010",
-   "medio": "BOLETIN CIENTIFICO DEL CENTRO DE MUSEOS",
-   "autores": "Neis Jose Martinez Hernandez, Lidis Maria Canas Mercado, Jorge Luis Rangel Acosta, Orlando Ricardo Blanco Rodriguez, Jesus David Mendoza Polo, Sandra Marcela Cohen Ballesteros",
+   "medio": "Boletin Del Museo De Entomologia De La Universidad Del Valle",
+   "autores": "Neis Jose Martinez Hernandez, Lidis Maria Canas Mercado, Jorge Luis Rangel Acosta, Jeison Manuel Barraza Mendez, Jenilee Montes Fontalvo, Orlando Ricardo Blanco Rodriguez",
    "doi": "",
    "evento": ""
   },
@@ -544,4 +525,3 @@
   }
  ]
 }
-

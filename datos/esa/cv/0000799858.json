@@ -1,0 +1,282 @@
+{
+ "nombre": ["Alcides Torregroza Mozo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Ciencias Ambientales",
+   "institucion": "UNIVERSIDAD DE CARTAGENA",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN QUÍMICA ORGÁNICA",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "2009"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERO QUIMICO",
+   "institucion": "UNIVERSIDAD DEL ATLÁNTICO",
+   "anio": "1993"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Creación de guías y rúbricas de evaluación formativa y pedagógica para química orgánica a nivel de pregrado con IA para implementación en AulaWeb",
+   "anio": "2026",
+   "medio": "Sage Sphere of Technology, Sciences, Discoveries and Society (SSTSDS)",
+   "autores": "Alcides Torregroza Mozo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Creación de guías y rúbricas de evaluación formativa y pedagógica para química orgánica a nivel de pregrado con IA para implementación en AulaWeb",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Alcides Torregroza Mozo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Creación de guías y rúbricas de evaluación formativa y pedagógica para química orgánica a nivel de pregrado con IA para implementación en AulaWeb",
+   "anio": "2026",
+   "medio": "Investigación y desarrollo · 2026",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "REMOCIÓN DE METALES PESADOS PRESENTES EN AGUAS RESIDUALES PROVENIENTES DE POZOS DE PERFORACIÓN DE PETRÓLEO Y GAS A TRAVÉS DE COAGULANTES NATURALES A BASE DE ALMIDÓN DE YUCA Y Opuntia ficus indica EN EL MUNICIPIO DE SAHAGÚN, CÓRDOBA.",
+   "anio": "2024",
+   "medio": "REVISTA LASIRC",
+   "autores": "Alcides Torregroza Mozo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE EFICIENCIA DEL QUITOSANO, COAGULANTE NATURAL EN TRATAMIENTO DE AGUAS RESIDUALES DE LA EMPRESA LACTEOS DEL CESAR SA KLARENS EN VALLEDUPAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFLUENCIA DEL RECUBRIMIENTO DE LA MEZCLA HARINA DE CASCARA DE PLATANO-ACIDO SALICILICO, EN LA CONSERVACIÓN DE LA YUCA (Manihot esculenta)",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Influencia de la temperatura en la conservación de grano de café (castillo) seco y tostado en Valledupar",
+   "anio": "2019",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Eficiencia de la aplicación de policloruro de aluminio en post-tratamiento de aguas industriales en palma de aceite",
+   "anio": "2019",
+   "medio": "TEMAS AGRARIOS",
+   "autores": "Alcides Torregroza Mozo, Yim Rodriguez Diaz",
+   "doi": "10.21897/206810",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DEL STENOCEREUS GRISEUS COMO COAGULANTE NATURAL, EN EL TRATAMIENTO DE AGUAS RESIDUALES DE LA EMPRESA LÁCTEOS DEL CESAR S.A (KLAREN´S), EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio comparativo de las caracteristicas sensoriales y Fisicoquimica del chocolate obtenido por leofilizacion y secado natural de cacao(Theobromacacao la en la ciudad de Valledupar)",
+   "anio": "2018",
+   "medio": "Ingenieria Agro Industrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Influencia de la temperatura en la conservacion de granos de cafe(Castillo) seco y tostado en Valledupar)",
+   "anio": "2018",
+   "medio": "Ingenieria Agro Industrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFLUENCIA DE LA MEZCLA HARINA DE CASCARA DE PLATANO Y ACIDO SALICILICO EN LA CONSERVACION DE LA YUCA (Manihot esculenta)",
+   "anio": "2018",
+   "medio": "Ingenieria Agro Industrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficacia de la Enea en humedales artificiales con lecho de tapas plasticas para remover nutrientes del efluente de la Ptar el Salguero",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INFLUENCIA DE UN RECUBRIMIENTO COMESTIBLE A BASE DE ALMIDON DE PAPA(Salanum tuberosum), gel de aloe de papa y cera carnauba en la conservacion de la guayaba. )",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Optimizacion del programa de separacion en la fuente en la universidad popular del cesar mediante una estrategia de gestion de residuos.",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comportamiento de un polímero natural (Quitosano) durante el post-tratamiento de aguas asociadas a la producción de aceite de palma",
+   "anio": "2016",
+   "medio": "Querétaro · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Seminario Nacional Control de la Contaminación Ambiental \"Tecnología para el tratamiento de agua\""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficiencia del algarrobillo como coagulante natural en el tratamiento de aguas residuales de Lácteos del Cesar S.A.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia del quitosano como coagulante orgánico en el post-tratamiento de aguas residuales industriales de aceite de palma",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia del policloruro de aluminio como coagulante en el post-tratamiento de aguas asociadas a la producción de aceite de palma",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia del quitosano como coagulante en el tratamiento de las aguas asociadas a la produccion de aceite de palma",
+   "anio": "2012",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia de cactus cardon Guajiro (Lemaicereus grisseus) como coagulante en el tratamiento de las agas asociadas a la produccion de aceite de palma",
+   "anio": "2012",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia del Sulfato de Aluminio como coagulante en el tratamiento de las aguas asociadas a la produccion de aceite de palma",
+   "anio": "2012",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluacion del efecto bactericida de un desinfeectante estandarizad a baede semillas cascara y extracto de limon",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Cuantificación de metales pesados en los productos cárnicos procesados en la planta piloto de la Universidad Popular del Cesar",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · Desde 2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACION Y CUANTIFICACION DE METALES PESADOS EN LOS PRODUCTOS CARNICOS PROCESADOS EN LKA PLANTA PILOTO DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2011",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EXTRACION Y CARACTERIZACION FISICOQUIMICA DEL ACEITE DE LA SEMILLA DEL MANGO PARA SU APLICACION EN LA ELABORACION DE COBERTURAS DE CHOCOLATES PARA REPOSTERIA",
+   "anio": "2011",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Extraccion y caracterizacioon fisico quimica del aceite del mango,pr su aplicacion en la alaboracion de coberturas de chaocolates para reposteri",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · Desde 2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Dieño de aprobechamintode la pulpa del mango Vallenato para la obtencion de Bioetanol",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "nombre": ["Diego Carabali Hurtado"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "gestión ambiental",
+   "institucion": "Fundación Universitaria del Área Andina. Sede Valledupar",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GESTION AMBIENTAL",
+   "institucion": "FUNDACION UNIVERSITARIA DEL AREA ANDINA",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y SANITARIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN INSTITUCIONAL DE GESTIÓN AMBIENTAL EN LAS INSTALACIONES DE LA SECRETARIA LOCAL DE SALUD DE VALLEDUPAR",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE UN PLAN INSTITUCIONAL DE GESTIÓN AMBIENTAL EN LAS INSTALACIONES DE LA SECRETARIA LOCAL DE SALUD DE VALLEDUPAR.",
+   "anio": "2024",
+   "medio": "Investigación-Creación · 2024–2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

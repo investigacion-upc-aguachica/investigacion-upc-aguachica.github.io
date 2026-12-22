@@ -1,0 +1,315 @@
+{
+ "nombre": ["Eberto Ortega Sinning"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Ciencias de la Educación",
+   "institucion": "Universidad Pedagógica Experimental Libertador. (UPEL). Caracas",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAGISTER EN GEOTECNIA",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Desarrollo Sostenible y Medio Ambiente",
+   "institucion": "Universidad De Manizales - Umanizales",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALISTA EN VIAS Y TRANSPORTE",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2004"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Análisis y Diseño de Estructuras",
+   "institucion": "Universidad del Norte",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Diseño y Construcción de Pavimentos",
+   "institucion": "UNIVERSIDAD COOPERATIVA DE COLOMBIA - SEDE IBAGUÉ",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA CIVIL",
+   "institucion": "UNIVERSIDAD DE CARTAGENA",
+   "anio": "1998"
+  }
+ ],
+ "lineas": ["GESTION INTEGRAL DEL AGUA"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Reciclaje de llantas: alternativa de materia prima para la construcción sostenible de pavimentos en la ciudad de Valledupar - Cesar.",
+   "anio": "2024",
+   "medio": "Revista Politécnica",
+   "autores": "Eberto Ortega Sinning, Angelica Patricia Vanegas Padilla",
+   "doi": "10.33571/rpolitec.v20n39a1",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Geotechnical Zoning of the Soils of theValledupar City Using a GIS",
+   "anio": "2023",
+   "medio": "Abstract Journal In Earthquake Engineering",
+   "autores": "Eberto Ortega Sinning, Angelica Patricia Vanegas Padilla",
+   "doi": "10.32629/jbt.v5i1.1171",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Geotechnical Zoning for the ConstructionofanIrrigation District in the Department of Atlántico- Colombia",
+   "anio": "2023",
+   "medio": "Abstract Journal In Earthquake Engineering",
+   "autores": "Eberto Ortega Sinning",
+   "doi": "10.32629/jbt.v5i1.1200",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE BIOGAS, A PARTIR DE UN BIODIGESTOR UTILIZANDO RESIDUOS ORGÁNICOS Y AGUAS RESIDUALES GENERADAS EN LA CENTRAL DE ABASTOS DE VALLEDUPAR - CESAR",
+   "anio": "2023",
+   "medio": "Revista Politécnica",
+   "autores": "Eberto Ortega Sinning",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA INCIDENCIA GEOTÉCNICA PARA LA CONSTRUCCIÓN DE UN DISTRITO DE RIEGO EN EL DEPARTAMENTO DEL ATLÁNTICO - COLOMBIA",
+   "anio": "2022",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI JORNADA DE SOCIALIZACIÓN DE RESULTADOS DE PROYECTOS DE INVESTIGACIÓN - THE EXPO SEMILLEROS 2022"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ANÁLISIS DE LA INCIDENCIA GEOTÉCNICA PARA LA CONSTRUCCIÓN DE UN DISTRITO DE RIEGO EN EL DEPARTAMENTO DE ATLÁNTICO – COLOMBIA",
+   "anio": "2022",
+   "medio": "Revista Politécnica",
+   "autores": "Eberto Ortega Sinning",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ZONIFICACIÓN GEOTÉCNICA DE LOS SUELOS DE LA CIUDAD DE VALLEDUPAR MEDIANTE UTILIZACIÓN DE UN SIG.",
+   "anio": "2021",
+   "medio": "Revista Politécnica",
+   "autores": "Eberto Ortega Sinning, Angelica Patricia Vanegas Padilla",
+   "doi": "10.33571/rpolitec.v17n33a9",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Zonificación Geotécnica mediante un SIG en suelos de Valledupar, Col.",
+   "anio": "2021",
+   "medio": "ECSC-EC-EAEC",
+   "autores": "Eberto Ortega Sinning, Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "ANÁLISIS DEL IMPACTO AMBIENTAL Y ECONÓMICO GENERADO POR UN INCENDIO FORESTAL EN EL CARIBE SECO COLOMBIANO",
+   "anio": "2021",
+   "medio": "eidec",
+   "autores": "Eberto Ortega Sinning, Angelica Patricia Vanegas Padilla, Pedro Jose Fragoso Castilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DE CENIZAS VOLANTES MEDIANTE SU RECICLAJE PARA LA ELABORACION CONCRETO.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "USO DE LÁMINAS DE FIBROCEMENTO (ASBESTO) COMO AGREGADO ARTIFICIAL COMPLEMENTARIO PARA ADOQUINES DE CONCRETO EN LA CIUDAD DE VALLEDUPAR.",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ZONIFICACIÓN GEOTÉCNICA DE LOS SUELOS EN LA CIUDAD DE VALLEDUPAR (CESAR) MEDIANTE LA UTILIZACIÓN DE UN SISTEMA DE INFORMACIÓN GEOGRÁFICA.",
+   "anio": "2018",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DEL GRANO DE CAUCHO RECICLADO PARA LA ELABORACION DE ADOQUINES ECOLOGICOS COMO UNA NUEVA ALTERNATIVA A LA INDUSTRIA CONSTRUCTIVA.",
+   "anio": "2018",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un sistema de tratamiento y reutilización de aguas residuales del laboratorio de suelos, concretos y asfaltos de la empresa V&O Ingeniería en la ciudad de Valledupar",
+   "anio": "2018",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de las características físico-mecánicas de ladrillos elaborados con papel y cartón reciclado en el municipio de Valledupar",
+   "anio": "2018",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del estado actual del manejo de los residuos sólidos generados en el barrio 21 de Enero (San Diego - Cesar - Colombia)",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de algoritmos para la delimitación de cuencas en el Cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "USO DE LÁMINAS DE FIBROCEMENTO (ASBESTO) COMO AGREGADO ARTIFICIAL COMPLEMENTARIO PARA ADOQUINES DE CONCRETO EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2017",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE TRATAMIENTO Y REUTILIZACIÓN DE AGUAS RESIDUALES DEL LABORATORIO DE SUELOS, CONCRETOS Y ASFALTOS DE LA EMPRESA V&O INGENIERÍA EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2017",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE LAS CARACTERÍSTICAS FISICOMECÁNICAS DE LADRILLOS ELABORADOS CON PAPEL Y CARTÓN RECICLADO EN EL MUNICIPIO DE VALLEDUPAR.",
+   "anio": "2017",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficiencia de llanta pulverizada como agregado fino en la elaboración de concreto",
+   "anio": "2016",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización geotécnica del subsuelo en la zona norte de la cabecera municipal de Valledupar",
+   "anio": "2016",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Reutilización del vidrio molido como agregado fino para la fabricación del concreto",
+   "anio": "2016",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización del concreto elaborado con agua residual (DPA), agua subterránea y agua potable (control) para el aprovechamiento en estructuras específicas",
+   "anio": "2016",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "COMPARACIÓN DE LOS ESFUERZOS A LA FLEXIÓN Y COMPRESIÓN DE CONCRETOS PRODUCIDOS CON CUATRO TIPOS DE CEMENTO PORTLAND TIPO 1",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO COMPARATIVO DE LAS CARACTERÍSTICAS FÍSICO-MECÁNICAS DE CONCRETO PRODUCIDOS CON CEMENTO PORTLAND 1",
+   "anio": "2015",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DEL PLÁSTICO TEREFTALATO DE POLIETILENO(PET) RECICLADO COMO AGREGADO FINO PARA EL CONCRETO",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REDISEÑO DE LA RED DE ALCANTARILLADO SANITARIO EN EL BARRIO URIBE VELEZ LOCALIZADO EN EL CASCO URBANO DEL MUNICIPIO DE BOSCONIA DEPARTAMENTO DEL CESAR.",
+   "anio": "2015",
+   "medio": "Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE PREFACTIBILIDAD PARA EL DISEÑO DE UN MODELO DE GESTIÓN INTEGRAL PARA EL MANEJO DE ESCOMBROS EN EL MUNICIPIO DE VALLEDUPAR-CESAR",
+   "anio": "2015",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

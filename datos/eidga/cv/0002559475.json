@@ -1,0 +1,1434 @@
+{
+ "nombre": ["Roberto Celaya Figueroa"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Ciencias, área Relaciones Internacionales Transpacíficas",
+   "institucion": "Universidad de Colima",
+   "anio": "2005"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Administración",
+   "institucion": "Instituto Tecnológico de Sonora",
+   "anio": "1998"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Contador Público",
+   "institucion": "Instituto Tecnológico de Sonora",
+   "anio": "1994"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Doctor Honoris Causa, - Enero de 2004", "Premio Nacional de Contaduría Pública, - Enero de 2005", "Magíster en Educación Iberoamericana, - Enero de 2005", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2005", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2006", "Académico Certificado en Contaduría Pública, - Enero de 2006", "Certificación en la Norma de Consultoría General, - Enero de 2006", "Reconocimiento al Perfil PROMEP, - Enero de 2006", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2007", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2008", "Académico Certificado en Contaduría Pública, - Enero de 2009", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2011", "Certificación Academia ANFECA, - Enero de 2013", "Reconocimiento a la Permanencia, - Enero de 2013", "Reconocimiento a la actividad de producción literaria, - Enero de 2014", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2014", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2015", "Programa de Estímulos al Desempeño del Personal Docente,Instituto Tecnológico de Sonora - Enero de 2021", "Reconocimiento al Mérito Académico \"Arturo Elizundia Charles\", - Enero de 2021", "Premio Nacional de Contaduría Pública, - Enero de 2003", "Reconocimiento al Perfil Deseable, - Enero de 2003", "Premio Iberoamericano en Honor a la Excelencia Educativa, - Enero de 2004", "Honorable Educador Iberoamericano, - Enero de 2004", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2004", "Investigador Nacional Nivel I, Sistema Nacional de Investigadores (periodo 2023-2027), - Enero de 2023", "Reconocimiento a Profesor de Tiempo Completo con Perfil Deseable PRODEP (2022-2025), - Enero de 2022", "Académico Certificado en Contaduría Pública, ANFECA (vigencia 2022-2025), - Enero de 2022", "Registro como Consultor del Sistema Nacional de Consultores, Secretaría de Economía (SE-SNC-0644-12), - Enero de 2012", "Expositor Destacado, Cuarto Congreso Internacional de Liderazgo (GROW LATAM), - Enero de 2025", "Reconocimiento como escritor y conferencista, 1er Congreso Mundial Grandeseres del Planeta 2026, - Enero de 2026", "SNI nivel 1 (Sistema Nacional de Investigadores), - Enero de 2020", "Zafiro Consciente, categoría Maestro Consciente (Premios Plenitud 2022, Red Mundial de Consciencia), - Enero de 2023", "Acreditación como miembro activo \"SER\" de la Comunidad Internacional Grandeseres Global, - Enero de 2023", "Mención honorífica, - Enero de 1994", "Mención por desempeño académico, - Enero de 1994", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2001", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2002", "Maestro Distinguido,Instituto Tecnológico de Sonora - Enero de 2003", "Acreditación académica, - Enero de 2003"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El Modelo 'Ser-Hacer-Tener-Trascender': Gestión Universitaria e Investigación para la Apropiación Social del Conocimiento",
+   "anio": "2026",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional de Posgrados \"CONVERGENCIAS 2026\": Inteligencia artificial, Innovación y Sostenibilidad para la Transformación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cuarto Congreso Internacional de Liderazgo, GROW – Asociación Internacional de Liderazgo (GROW LATAM)",
+   "anio": "2026",
+   "medio": "No Informado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Webinar \"El Camino al Bienestar Organizacional\", Instituto de Formación Integral y Estudios Sociales (IFIES)",
+   "anio": "2026",
+   "medio": "No Informado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "1er Congreso Mundial de Grandeseres del Planeta 2026 (GRANDES, Corporación para el Desarrollo Expansivo del Ser)",
+   "anio": "2026",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Inteligencia Artificial y Educación Superior",
+   "anio": "2026",
+   "medio": "Arequipa · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Séptimo Congreso Internacional \"Reimaginando la formación del Relacionador Industrial: Gestor de Recursos Humanos\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La respuesta de China a la nueva Doctrina de Contención de Estados Unidos en América Latina: Entre la defensa del multilateralismo y el pragmatismo estratégico",
+   "anio": "2026",
+   "medio": "Tlalpan · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Seminario Internacional de Investigación \"Los Desafíos de China para el Siglo XXI\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I.A. para análisis multidisciplinario de relaciones comerciales internacionales: Integración de datos heterogéneos, detección de patrones y modelado predictivo aplicado a toma de decisiones en economía política",
+   "anio": "2026",
+   "medio": "Barranca · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Inteligencia Artificial Aplicada a la Investigación Multidisciplinaria - UNAB"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Dominio Geopolítico Rentable: La Nueva Realidad para Entender los Escenarios Mundiales",
+   "anio": "2026",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Conferencia en la Cámara Nacional de la Industria de Transformación (Canacintra) Cd. Obregón"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Joven ¡Construye tu Futuro!",
+   "anio": "2026",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Conferencia en la Universidad CEUNO (Centro de Estudios Universitarios del Noroeste)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "De la Buena Voluntad a la Alta Dirección: Estructura y Control para ONG en Desarrollo",
+   "anio": "2026",
+   "medio": "Boston · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "70° Foro virtual Aprende y Prospera LatAm \"Más allá del Fundraising: Estrategias para el Desarrollo y la Sostenibilidad de las Organizaciones sin Fines de Lucro\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diferencias Culturales en Europa: Los verdaderos retos para la integración comercial",
+   "anio": "2026",
+   "medio": "Irapuato · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "UIW Cardinal Academic Week Spring 2026"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Respuesta de China a la doctrina de contención de EE. UU. en América Latina: Entre la defensa del multilateralismo y el pragmatismo estratégico",
+   "anio": "2026",
+   "medio": "China Global Review",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "10.53897/RevChinaGR.2027.09.02",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Los conflictos geopolíticos sino-mundiales del Mar de China",
+   "anio": "2026",
+   "medio": "China ante los escenarios cambiantes de la geopolítica y economía globales",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Liderazgo Trascendental",
+   "anio": "2025",
+   "medio": "Miami · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "6to Congreso Internacional de la Red Mundial de Consciencia"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Ciclo de Conferencias UNESUR 2025",
+   "anio": "2025",
+   "medio": "Colón · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El aprendizaje en la era del TikTok: estrategias neurodidácticas para mentes conectadas",
+   "anio": "2025",
+   "medio": "Navojoa · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Semana Académica y X Foro de Investigación, Universidad de Navojoa"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diferencias culturales: Los verdaderos retos para la integración",
+   "anio": "2025",
+   "medio": "Irapuato · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Cardinal Academy Week 2025, Universidad Incarnate Word Campus Bajío"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Liderazgo Trascendental en la Era de los Algoritmos: Construyendo Estrategias con Alma y Código",
+   "anio": "2025",
+   "medio": "Barranca · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso Internacional de Inteligencia Artificial Aplicada a la Investigación Multidisciplinaria - UNAB"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Más allá del chip: educar profesionistas, no máquinas",
+   "anio": "2025",
+   "medio": "Navojoa · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Semana Académica y X Foro de Investigación, Universidad de Navojoa"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Liderazgo Emprendedor y Desarrollo de Talento",
+   "anio": "2024",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Módulo de Programas de Emprendimiento, IMEF Universitario (Mesas Directivas Locales BUAP FDC e ITSON)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La resolución de conflictos en Asia Pacífico: ¿pueden la historia y la cultura influir en los procesos de paz en la región?",
+   "anio": "2024",
+   "medio": "Colima · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "24 Seminario Anual de Investigación sobre la Cuenca del Pacífico \"APEC 35 años: logros y desafíos\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desafíos y oportunidades del mercado laboral chino",
+   "anio": "2024",
+   "medio": "Tlalpan · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Seminario de Investigación \"Desafíos de China en el siglo XXI\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Los Cuatro Pilares del Liderazgo Trascendental",
+   "anio": "2024",
+   "medio": "Zamora · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Contador Público 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Tríada Docente de la Sinergia Académica: Relevancia, Pertinencia y Coherencia",
+   "anio": "2024",
+   "medio": "Tepic · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Foro Académico Regional 2024, Instituto Mexicano de Contadores Públicos de Nayarit"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "La larga marcha de China para su liderazgo internacional en el Siglo XX",
+   "anio": "2024",
+   "medio": "China en la esfera mundial. Temas de economía, política, salud y ambiente",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Estrategia Geopolítica de Dominio Marítimo de China",
+   "anio": "2023",
+   "medio": "Zapotlán El Grande · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario de Investigación \"Desafíos de China en el siglo XXI\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Los conflictos geopolíticos sino-mundiales del Mar de China",
+   "anio": "2023",
+   "medio": "Monterrey · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Seminario de Investigación \"Desafíos de China en el siglo XXI\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Triple Hélice al Cubo: Modelo para Dinamizar el Desarrollo Regional",
+   "anio": "2023",
+   "medio": "Zarzal · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Encuentro Internacional de Desarrollo Regional"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "La Estrategia Geopolítica de Dominio Marítimo de China",
+   "anio": "2023",
+   "medio": "China global. Crecimiento económico, cooperación y conflicto",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Impacto de la sociedad organizada en Cajeme para comprobar si los comedores comunitarios aún son autosustentables",
+   "anio": "2022",
+   "medio": "Licenciatura En Economía y Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "La importancia de la estandarización, diseño e implementación de un sistema de costos en una empresa de giro industrial",
+   "anio": "2022",
+   "medio": "Licenciatura En Economía y Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Cambios y resultados de la transición económica en las exrepúblicas soviéticas europeas no bálticas tras la caída de la URSS",
+   "anio": "2022",
+   "medio": "Licenciatura En Economía y Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Necesidad de armonización de la Ley Estatal de Educación para contemplar lo señalado en el Art. 2 de la Ley General de Educación Superior",
+   "anio": "2022",
+   "medio": "Hermosillo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Foro Estatal de Análisis para la Armonización Normativa derivada de la Ley General de Educación Superior"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La perspectiva de la reactivación económica de las industrias ante la contingencia de COVID-19 desde la gestión organizacional",
+   "anio": "2022",
+   "medio": "Administracion Y Organizaciones",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "10.24275/uam/xoc/dcsh/rayo/2022v25n49/Gomez",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Retos de las universidades ante la pandemia por COVID-19 y su análisis a partir de las teorías organizacionales",
+   "anio": "2022",
+   "medio": "Dilemas Contemporáneos: Educación, Política y Valores",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "10.46377/dilemas.v10i1.3260",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Índice de Cohesión Organizacional: propuesta para evaluar la guía corporativa",
+   "anio": "2022",
+   "medio": "Hitos de ciencias económico administrativas",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "10.19136/hitos.a28n80.4883",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Fundamentos de la sustentabilidad en la bioeconomía y su relación con las teorías administrativas",
+   "anio": "2022",
+   "medio": "Revista Iberoamericana de Bioeconomia y Cambio climatico",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "10.5377/ribcc.v8i15.14183",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Measuring sustainable development knowledge, attitudes, and behaviors: evidence from university students in Mexico",
+   "anio": "2022",
+   "medio": "ENVIRONMENT DEVELOPMENT AND SUSTAINABILITY",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "10.1007/s10668-021-01467-0",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Variables de Poder: Propuesta para el diseño de estrategias efectivas",
+   "anio": "2022",
+   "medio": "Administración y Negocios en Latinoamérica 2021",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Gestión del conocimiento, crecimiento económico y crisis económicas",
+   "anio": "2022",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Volumen 42",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estrategia de negocios para la mejora operativa de una empresa agrícola",
+   "anio": "2021",
+   "medio": "Maestría En Gestión Organizacional · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Responsabilidad social y gestión universitaria en instituciones de educación superior en el sur de Sonora",
+   "anio": "2021",
+   "medio": "Maestría En Gestión Organizacional · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Impacto de la pandemia Covid-19 en las Pymes de Ciudad Obregón, Sonora",
+   "anio": "2021",
+   "medio": "Licenciatura En Economía y Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de la planeación financiera y su importancia en el sector agropecuario",
+   "anio": "2021",
+   "medio": "Licenciatura En Economía y Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propuesta de un sistema de costos para una pequeña empresa del sector de alimentos",
+   "anio": "2021",
+   "medio": "Licenciatura En Economía y Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "El comercio electrónico en las MPYMES",
+   "anio": "2021",
+   "medio": "Licenciatura En Economía y Finanzas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La larga marcha de China para el liderazgo internacional en el siglo XXI",
+   "anio": "2021",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Seminario de Investigación \"Análisis Económico de China y su Importancia Internacional\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Variables de Poder: Propuesta para el Diseño de Estrategias Efectivas",
+   "anio": "2021",
+   "medio": "Pachuca de Soto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "6to Congreso Latinoamericano de Investigación en Administración y Negocios (RELAYN 2021)"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Gestión del conocimiento y desarrollo socioeconómico",
+   "anio": "2021",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria. Volumen 31",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis de teorías y la nueva era de las organizaciones: adaptándose al nuevo ser humano",
+   "anio": "2019",
+   "medio": "REVISTA UNIVERSIDAD EMPRESA",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "10.12804/revistas.urosario.edu.co/empresa/a.6447",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Contabilidad básica: un enfoque basado en competencias",
+   "anio": "2019",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Gestión de relación con el cliente y competitividad de pequeñas y medianas empresas de servicio en Ciudad Obregón",
+   "anio": "2018",
+   "medio": "Maestría En Gestión Organizacional · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de negocios para el desarrollo de un proyecto productivo de tomate saladette bajo malla sombra en el Valle del Yaqui de Ciudad Obregón, Sonora",
+   "anio": "2018",
+   "medio": "Maestría En Gestión Financiera de Negocios · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Medición de la satisfacción del servicio brindado por la Coordinación de Transferencia a los alumnos del Tec de Monterrey, campus Guadalajara",
+   "anio": "2018",
+   "medio": "Maestría En Gestión Organizacional · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Este de Asia: hacia una interdependencia regional",
+   "anio": "2018",
+   "medio": "Editorial Fontamara",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Este de Asia: hacia una interdependencia regional",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Oportunidades para productos agropecuarios de México en el Sur y Este de Asia",
+   "anio": "2017",
+   "medio": "Editorial Fontamara",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Oportunidades para productos agropecuarios de México en el sur y este de Asia: un análisis a través de las ventajas comparativas",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Procedimiento metodológico para la gestión de recursos financieros de una empresa de giro restaurante apegado a las reglas de operación de INAES",
+   "anio": "2016",
+   "medio": "Maestría En Gestión Financiera de Negocios · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Cultura organizacional y desempeño en instituciones de educación superior: implicaciones en las funciones sustantivas de formación, investigación y extensión",
+   "anio": "2016",
+   "medio": "REVISTA UNIVERSIDAD EMPRESA",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "10.12804/rev.univ.empresa.30.2016.01",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Procesos de Integración Asia-Pacífico: Retos y Perspectivas ante el TTP",
+   "anio": "2016",
+   "medio": "Tabook",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Competitividad y logística del comercio exterior de México",
+   "anio": "2016",
+   "medio": "Instituto Tecnológico de Sonora",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La (in)viabilidad del modelo económico chino",
+   "anio": "2015",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Seminario Internacional de Investigación sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Puertos en el Noroeste y Sureste Asiático",
+   "anio": "2015",
+   "medio": "Instituto Tecnológico de Sonora",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Índice de Trascendentalidad Organizacional: Propuesta Metodológica para Evaluar la Cohesión y Guía Corporativa",
+   "anio": "2015",
+   "medio": "Gestión y Desempeño en las Organizaciones",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Cono-ciencia",
+   "anio": "2015",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "La (in)viabilidad del modelo económico chino",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El Acuerdo Estratégico Transpacífico de Asociación Económica: competitividad fiscal entre economías",
+   "anio": "2014",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Seminario Internacional de Investigación sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "México ante el Acuerdo Estratégico Transpacífico de Asociación Económica",
+   "anio": "2014",
+   "medio": "Comercio Exterior",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Noroeste Asiático",
+   "anio": "2014",
+   "medio": "Instituto Tecnológico de Sonora",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Competitividad México-Asia",
+   "anio": "2014",
+   "medio": "Instituto Tecnológico de Sonora",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Desafíos Asia-América",
+   "anio": "2014",
+   "medio": "Instituto Tecnológico de Sonora",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Triple hélice al cubo: propuesta de modelo para dinamizar las actividades de vinculación universitarias",
+   "anio": "2014",
+   "medio": "Redpol",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Educación realmente superior 2",
+   "anio": "2014",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Educación realmente superior 3",
+   "anio": "2014",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "El Acuerdo Estratégico Transpacífico de Asociación",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "México ante el Acuerdo Estratégico Transpacífico",
+   "anio": "2013",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Seminario Internacional de Investigación sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Contabilidad básica: un enfoque de competencias",
+   "anio": "2013",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Diseño de Controles Internos",
+   "anio": "2013",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Educación realmente superior",
+   "anio": "2013",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "México ante el Acuerdo Estratégico Transpacífico",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tendencias y perspectivas: Corea del Sur",
+   "anio": "2012",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XII Seminario Internacional de Investigación sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "APEC: más allá del comercio",
+   "anio": "2012",
+   "medio": "Universidad De Colima",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Problemas Estructurales en las Relaciones de México con Corea del Sur, Singapur y Japón",
+   "anio": "2011",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Seminario Internacional de Investigación sobre la Cuenca del Pacífico, Mesa sobre Educación, Ciencia y Tecnología en Asia y Latinoamérica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diferencias estructurales en las relaciones de México con Corea del Sur, Singapur y Japón",
+   "anio": "2011",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Seminario Internacional de Investigación sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Habilitación Organizacional a través de la Vinculación",
+   "anio": "2011",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "14 Congreso Internacional sobre Innovaciones en Docencia e Investigación en Ciencias Económico Administrativas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo y Perspectiva de los Acuerdos Sub-regionales de Libre Comercio en la Cuenca del Pacífico",
+   "anio": "2010",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Encuentro Internacional de Procesos de Integración Económica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Caracterización histórica, cultural, económica y financiera de Guiyang y Guizhou",
+   "anio": "2009",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario de Investigación 2009, Centro de Estudios e Investigaciones sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Telecomunicaciones en Guiyang, Guizhou, China",
+   "anio": "2009",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Negocios"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Integration of the Peninsula of Korea: Three Exercises of Prospective Analysis",
+   "anio": "2009",
+   "medio": "Jung-Gu · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "The World Congress for Korean Politics and Society 2009"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comportamiento de la inversión extranjera en la provincia de Guizhou, China",
+   "anio": "2009",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Negocios"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Las PYMES: impulsoras del desarrollo social y económico en la provincia de Guizhou, China",
+   "anio": "2009",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Negocios"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Oferta académica en educación superior en la ciudad de Guiyang, Guizhou",
+   "anio": "2009",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Negocios"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de los servicios financieros en la provincia de Guizhou, China",
+   "anio": "2009",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Negocios"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cultura en Guiyang, Guizhou, China",
+   "anio": "2009",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Negocios"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Turismo en Guiyang, Guizhou, China",
+   "anio": "2009",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Negocios"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Graduación de empresas: de la formación a la habilitación",
+   "anio": "2009",
+   "medio": "Cuadernos De Contabilidad",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Diagnóstico histórico, cultural, económico y financiero de Guiyang, capital de la provincia de Guizhou, China",
+   "anio": "2009",
+   "medio": "LibrosEnRed",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Corea del Norte: tres ejercicios de análisis prospectivo",
+   "anio": "2008",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario de Investigación 2008, Centro de Estudios e Investigaciones sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Asia del Este y del Sureste: las experiencias concretas de desarrollo económico",
+   "anio": "2008",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario de Investigación 2008, Centro de Estudios e Investigaciones sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Ética docente del contador público: un análisis comparativo internacional",
+   "anio": "2008",
+   "medio": "Cuadernos De Contabilidad",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Desarrollando esquemas de financiamiento para el sector agrícola tecnificado y de alto valor agregado",
+   "anio": "2008",
+   "medio": "Revista Mexicana De Agronegocios",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "10.22004/ag.econ.48821",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Los procesos de desarrollo agrícolas en China y México: estudio comparativo a través de las ventajas comparativas",
+   "anio": "2008",
+   "medio": "Universidad De Colima",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "La tecnología aplicada a la agricultura en el Este de Asia",
+   "anio": "2008",
+   "medio": "El Buzón de Pacioli",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico y perspectivas de desarrollo de proyectos estratégicos institucionales en la provincia de Guizhou, China",
+   "anio": "2008",
+   "medio": "Investigación y desarrollo · 2008–2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estudio de gran visión para avanzar hacia una economía basada en el conocimiento en Sonora (2008-2009)",
+   "anio": "2008",
+   "medio": "Investigación y desarrollo · 2008–2009",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Investigación biotecnológica agrícola en el Este de Asia",
+   "anio": "2007",
+   "medio": "Colima · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario de Investigación 2007, Centro de Estudios e Investigaciones sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La tecnología aplicada a la agricultura en el Este de Asia",
+   "anio": "2007",
+   "medio": "Colima · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario de Investigación 2007, Centro de Estudios e Investigaciones sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comprensión geopolítica de Corea del Sur: desarrollo, tendencias y perspectivas",
+   "anio": "2007",
+   "medio": "PORTES REVISTA MEXICANA DE ESTUDIOS SOBRE LA CUENCA DEL PACIFICO",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Contribución de las Instituciones de Educación Superior a la Generación del Conocimiento",
+   "anio": "2007",
+   "medio": "AuthorHouse",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Nuevas tecnologías en la docencia contable: un enfoque humanista basado en competencias (segunda edición)",
+   "anio": "2007",
+   "medio": "Instituto Mexicano de Contadores Públicos",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Prólogo",
+   "anio": "2007",
+   "medio": "Contribución de las Instituciones de Educación Superior a la Generación del Conocimiento",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estudio de gran visión para avanzar hacia una economía basada en el conocimiento en Sonora (2007-2008)",
+   "anio": "2007",
+   "medio": "Investigación y desarrollo · 2007–2008",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico y perspectivas de desarrollo del sur de Sonora en los procesos de integración de la Cuenca del Pacífico",
+   "anio": "2007",
+   "medio": "Investigación y desarrollo · 2007–2008",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Autoevaluación Empresarial PYME",
+   "anio": "2006",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Simposium Internacional de Contaduría y Finanzas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Articulación Productiva",
+   "anio": "2006",
+   "medio": "Cajeme · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario de Gestión Empresarial"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "¡Autocalifíquese empresarialmente! La mercadotecnia",
+   "anio": "2006",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "¡Autocalifíquese empresarialmente! Su administración",
+   "anio": "2006",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "¡Autocalifíquese empresarialmente! La operación",
+   "anio": "2006",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "¡Autocalifíquese empresarialmente! La producción",
+   "anio": "2006",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "¡Autocalifíquese empresarialmente! Los recursos humanos: la mercadotecnia",
+   "anio": "2006",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Diseño de Controles Internos ¡con creación de valor!",
+   "anio": "2006",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Imagen del Desarrollo Profesional del Contador Público entre los Universitarios de Latinoamérica",
+   "anio": "2005",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Simposium Internacional de Contaduría y Finanzas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Perspectiva del Perfil Profesional del Contador Público entre los Jóvenes Universitarios de Latinoamérica",
+   "anio": "2005",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Foro de Investigación, Congreso Internacional de Contaduría, Administración e Informática"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis comparativo de los Códigos de Ética del Contador Público de IFAC y México, Argentina, Brasil, Costa Rica, Colombia, Perú, Estados Unidos y Paraguay",
+   "anio": "2005",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Foro de Investigación, Congreso Internacional de Contaduría, Administración e Informática"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "El enfoque de competencias en la docencia",
+   "anio": "2005",
+   "medio": "Revista Escuela De Administración De Negocios",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Nuevas tecnologías en la docencia contable: un enfoque humanista basado en competencias",
+   "anio": "2005",
+   "medio": "Instituto Mexicano de Contadores Públicos",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Pagos anticipados e intangibles: autodiagnóstico y control",
+   "anio": "2005",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Capital contable y gastos: ¡autodiagnostíquelos y mejore su control!",
+   "anio": "2005",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Pasivos: autodiagnóstico y mejora en control",
+   "anio": "2005",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Activos fijos: ¡autodiagnostíquelos y mejore su control!",
+   "anio": "2005",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinación del Impacto de la Difusión del Quehacer del Contador Público en las Instituciones de Educación Media Superior",
+   "anio": "2004",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Foro de Investigación, Congreso Internacional de Contaduría, Administración e Informática"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Organización Contable para las Mpymes",
+   "anio": "2004",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XII Congreso Internacional de Dirección Estratégica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de Estrategias en la Mpyme con Variables de Poder",
+   "anio": "2004",
+   "medio": "Cajeme · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XII Congreso Internacional de Dirección Estratégica"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Reflexiones en torno a los nuevos retos en la docencia en contaduría",
+   "anio": "2004",
+   "medio": "CONTADURIA PUBLICA",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "¿Cómo determinar su riesgo empresarial?",
+   "anio": "2004",
+   "medio": "Revista Escuela De Administración De Negocios",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La apertura comercial, la agricultura y la autosuficiencia alimentaria en México y China",
+   "anio": "2004",
+   "medio": "Comercio Exterior",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Asia Pacífico: los flujos económicos intra-regionales y los prospectos de integración",
+   "anio": "2004",
+   "medio": "Comercio Exterior",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Este de Asia: hacia una interdependencia regional",
+   "anio": "2004",
+   "medio": "Para entender el Pacífico Asiático",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Autodiagnostique y mejore el grado del control del efectivo y las inversiones en su empresa",
+   "anio": "2004",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Autodiagnostique y mejore el control de su empresa",
+   "anio": "2004",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Autodiagnostique y mejore el grado del control de los inventarios y el costo relativo en su empresa",
+   "anio": "2004",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Autodiagnostique y mejore el grado del control de las cuentas por cobrar y sus ingresos relativos",
+   "anio": "2004",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Consultoría y vinculación en planes de negocios de exportación para MPYMES",
+   "anio": "2004",
+   "medio": "Extensión y responsabilidad social CTI · 2004",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Ética docente del contador público: un análisis comparativo a nivel internacional",
+   "anio": "2004",
+   "medio": "Investigación y desarrollo · 2004–2005",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Impacto en el desarrollo agrícola y la autosuficiencia alimentaria de los procesos de apertura iniciados por México y China",
+   "anio": "2003",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario de Estudios de la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Validación Interna y Externa: Piedra Angular de la Formación Basada en Competencias",
+   "anio": "2003",
+   "medio": "Toluca · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congreso Internacional sobre Innovaciones Educativas en Ciencias Económico Administrativas"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "¡Cómo diseñar controles internos eficientes!",
+   "anio": "2003",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Consultoría y vinculación con el sector productivo (MPYMES) en negocios internacionales",
+   "anio": "2003",
+   "medio": "Extensión y responsabilidad social CTI · 2003",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Trabajos de investigación: finanzas internacionales",
+   "anio": "2003",
+   "medio": "Investigación y desarrollo · 2003",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Los acuerdos subregionales de libre comercio Asia Pacífico: desarrollo y perspectivas",
+   "anio": "2002",
+   "medio": "Colima · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario de Investigación, Políticas y Estrategias sobre la Cuenca del Pacífico"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Diseño de estrategias de operación y ventas ¡con variables de poder!",
+   "anio": "2002",
+   "medio": "Administrate Hoy",
+   "autores": "Roberto Celaya Figueroa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Indicadores financieros de micro, pequeñas y medianas empresas (MPYMES)",
+   "anio": "2002",
+   "medio": "Investigación y desarrollo · 2002–2003",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Nuevas tecnologías en la docencia contable: un enfoque humanista basado en competencias",
+   "anio": "2002",
+   "medio": "Investigación y desarrollo · 2002–2003",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Los procesos de desarrollo agrícola en China y México: estudio comparativo a través de las ventajas comparativas",
+   "anio": "2002",
+   "medio": "Investigación y desarrollo · 2002–2005",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Contabilidad financiera, boletines serie C y B12, aplicación de sus reglas",
+   "anio": "2001",
+   "medio": "Prentice-Hall",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

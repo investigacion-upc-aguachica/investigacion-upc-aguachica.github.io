@@ -1,0 +1,29 @@
+{
+ "nombre": ["Aimer Jeiddy Rivera Centeno"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "\"De los datos a la inteligencia: evolución de la ciencia de datos hacia sistemas inteligentes basados en la IA generativa\"",
+   "anio": "2026",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "2do Encuentro \"Conectados por los Datos\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sistemas de información y análisis estadístico para la optimización de procesos agrícolas",
+   "anio": "2024",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "La convergencia entre la microbiología y la agroindustria"
+  }
+ ]
+}

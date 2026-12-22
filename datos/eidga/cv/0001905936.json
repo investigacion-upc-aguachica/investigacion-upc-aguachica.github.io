@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Maria del Mar Prieto Manosalva"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Maria del Mar Prieto Manosalva"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?hl=es&user=7603XVUAAAAJ",
@@ -46,12 +40,8 @@
    "anio": "2017"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Libros",
@@ -262,4 +252,3 @@
   }
  ]
 }
-

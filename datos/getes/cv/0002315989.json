@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Roque Sanchez Casallas"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Roque Sanchez Casallas"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://www.researchgate.net/profile/Roque-Sanchez-2?ev=hdr_xprf",
@@ -38,12 +32,8 @@
    "anio": "2019"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -56,4 +46,3 @@
   }
  ]
 }
-

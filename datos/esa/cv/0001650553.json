@@ -1,0 +1,29 @@
+{
+ "nombre": ["Manuel Marimon Angulo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cafeína y Triclosán Contaminantes Emergentes Presentes en la Cuenca Media del Rio Cesar",
+   "anio": "2023",
+   "medio": "Asunción · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Encuentro Latinoamericano de Grupos,Semilleros y Lideres de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cafeína y Triclosán Contaminantes Emergentes Presentes en la Cuenca Media del Rio Cesar",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Encuentro Latinoamericano de Grupos,Semilleros y Lideres de Investigación"
+  }
+ ]
+}

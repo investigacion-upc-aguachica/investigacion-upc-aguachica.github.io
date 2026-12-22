@@ -1,0 +1,411 @@
+{
+ "nombre": ["Hector Helí Segura Orozco"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "INGENIERIA AMBIENTAL",
+   "institucion": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERO FORESTAL",
+   "institucion": "UNIVERSIDAD DEL TOLIMA",
+   "anio": "1990"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estimación de la huella de carbono y captura de CO2 en el BST de la granja de la Universidad Popular del Cesar",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Cálculo de la cantidad de CO2 capturado por las especies nativas del bosque seco tropical ubicado en el resguardo arhuaco Jimaín del municipio Pueblo Bello, Cesar",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estimación del CO2 capturado por el remanente de bosque seco tropical de El Cerro DPA, en el municipio de Valledupar utilizando I-Tree Eco",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Restauración de suelos degradados por monocultivo y soprepastoreo, por medio de plantación de Guandú (Cajanus cajan) y Ajonjolí (Sesamum alatum). Granja Piloto-Universidad Popular del Cesar",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Restauración pasiva de las áreas ecológicas pilotos, en la población del complejo cenagoso de la Zapatosa como estrategia de adaptación al cambio climático en el departamento del Cesar",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización ambiental de la flora y determinación de la capacidad de captura de CO2 del bosque seco tropical en la hacienda Las Piedras en el corregimiento de Último Caso, municipio de Chimichagua, Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Recuperación de bosque seco tropical (BST) a través de procesos de lombricultura y compost en la vereda Mina El Cielo corregimiento de Valencia de Jesús - Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del plan de reforestación con especies nativas en la franja protectora de la microcuenca Güengüé, ubicada en la vereda La Munda del municipio de Miranda Cauca",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Restauración de la ronda hídrica mediante especies nativas en la cuenca media del río La Mula en el corregimiento de Rincón Hondo – Cesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estabilización de taludes y control de erosión mediante el uso del pasto vetiver (Chrysopogon zizanioides) en el Resguardo Indígena Jimain",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Efecto de Trichoderma harzianum para el fortalecimiento de guayacán amarillo y ceiba roja como alternativa de preservación del bosque seco",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Producción de biofertilizante a partir de estiércol bovino generado en el Centro Biotecnológico del Caribe Regional Cesar",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de crecimiento en plántulas de tomate con la aplicación de abono obtenido utilizando el método de compostaje Takakura en la vereda Riecito, jurisdiccion del municipio de Manaure – Cesar",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de manejo ambiental utilizando estrategias de producción más limpia (P+L) para Aramark Colombia S.A.S. Contrato Drummond",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Mejoramiento de suelos en proceso de desertificación con compost a partir de bora (Eichhornia crassipes) y estiércol de ganado para su utilización en los cultivos de maíz y arroz en el corregimiento de El Vallito, El Paso (Cesar)",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación de estrategias de restauración y conservación del bosque seco tropical en la granja de la Universidad Popular del Cesar",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de estrategias para la recuperación y conservación del humedal el eneal en la ciudad de Valledupar - Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación comparativa de dos métodos para la transformación de los subproductos del beneficio del café (pulpa y agua miel) en abono orgánico, en Cenicafé sede Pueblo Bello – Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Especies vegetales nativas adecuadas para la restauración ecológica de la biodiversidad del valle de la cuenca del rio Cesar en los municipios de Valledupar, La Paz y San Diego",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un programa para el uso eficiente y ahorro del agua de la institución educativa \"Sagrado Corazón De Jesús\" en el municipio de Agustín Codazzi",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de saneamiento básico de la quebrada “El Chorro” en el Resguardo Indígena Kankuamo corregimiento de Atanquez del municipio de Valledupar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Producción de compost a partir de residuos orgánicos como abono para un cultivo de hortaliza ají (Capsicum annuum) en la institución educativa Francisco Molina Sánchez del municipio de Valledupar – Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño e implementación del plan de gestión integral de residuos sólidos en el colegio Personitas de Valledupar – Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis y reforestación con plantas nativas del pasivo ambiental ubicado en el relleno sanitario del municipio de Bosconia - Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de la biodiversidad florística del bosque seco tropical del cerro La Popa en la ciudad de Valledupar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Elaboración de un plan de seguimiento y control ambiental a las acciones establecidas en el PMA de la construcción de la planta de tratamiento de aguas residuales del municipio La Jagua de Ibirico - Cesar",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "El Hábitat Del Cesar",
+   "anio": "2015",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Pánel Foro: El Hábitat Del Cesar"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Recolección Posconsumo",
+   "anio": "2015",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Jornada De Recolección Posconsumo 2015"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Contaminación Atmosférica Y Cambio Climático",
+   "anio": "2015",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Conversatorio: Contaminación Atmosférica Y Cambio Climático"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Río Guatapurí - Alma Y Vida Nuestra",
+   "anio": "2015",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Conversatorio \"Río Guatapurí - Alma Y Vida Nuestra\""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diversidad florística e identificación de especies arbóreas en peligro del bosque seco tropical en el municipio de Aguachica – Cesar",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación del plan institucional de gestión ambiental - PIGA - para el colegio Gimnasio del Saber de la ciudad de Valledupar",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Establecimiento de parcelas permanentes de crecimiento en bosque seco tropical y captura de carbono, como estrategia de adaptación al cambio climático en el Resguardo Indígena Gimai",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación e implementación de un plan de manejo de residuos sólidos en la comunidad educativa del colegio José Agustín Solano en el departamento de La Guajira",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diagnóstico y diseño de estrategia de gestión integral de residuos sólidos en Cañaverales (Guajira), área influenciada por proyecto minero CCX",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estimación del CO2 capturado por la cobertura arbórea presente en las sedes Sabanas y Campus Deportivo de la Universidad Popular del Cesar",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diagnóstico de la situación actual del uso de agroquímicos en el corregimiento de San Roque Curumaní Cesar",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Producción de un fertilizante orgánico a partir de los residuos de poda de árbol de mango por medio de la utilización de microorganismos eficientes (EM) como acelerantes del proceso",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis sobre la situación actual del arbolado de la ciudad de Valledupar, con principal interés en la reivindicación de especies nativas",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · Desde 2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Modelo técnico ambiental de recuperación de un área impactada por la disposición inadecuada de los residuos sólidos urbanos en el municipio de Valledupar",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Alternativas para minimizar la erosión hídrica sobre los suelos afectados por actividades mineras y formulación de medidas para su rehabilitación: Mina Pribbenow Drummond Ltda",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación de la diversidad de la familia rubiaceae de tres sitios del bosque seco tropical del resguardo Arhuaco Gimain",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diagnóstico ambiental y sanitario de aguas y suelos, aportando al saber propio de la comunidad Arhuaca sobre el adecuado manejo y uso de los mismos en el resguardo Gimain municipio de Pueblo Bello",
+   "anio": "2012",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

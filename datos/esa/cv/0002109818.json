@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Andrés Alfonso Álvarez Galezo"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Andrés Alfonso Álvarez Galezo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -37,13 +29,27 @@
    "anio": "2013"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Factor psicológico y eficiencia operativa en la filtración de aceite crudo de palmiste",
+   "anio": "2026",
+   "medio": "Barranca · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "XII Congreso Internacional de Ingeniería Agroindustrial"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "X Foro de Desarrollo Económico Agroempresarial del Sur del Cesar",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
   {
    "tipo": "Ponencias y eventos",
    "titulo": "PLAN DE INTERVENCIÓN PEDAGÓGICA PARA ESTUDIANTES DE ECONOMÍA EN LA UPC, SECCIONAL AGUACHICA",
@@ -73,4 +79,3 @@
   }
  ]
 }
-

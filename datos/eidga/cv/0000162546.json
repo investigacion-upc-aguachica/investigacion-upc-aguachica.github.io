@@ -1,0 +1,63 @@
+{
+ "nombre": ["Emir Geancarlos Quintero Solano"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN TIC PARA LA EDUCACIÓN",
+   "institucion": "Universidad de Investigación y Desarrollo UDI",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ADMINISTRACION DE LA INFORMATICA EDUCATIVA",
+   "institucion": "Fundación Tecnológica Autónoma de Bogotá - FABA y Universidad de Santander -UDES- Sede Bogotá",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Técnico - nivel medio",
+   "titulo": "INSPECCION Y CONTROL DE CALIDAD DE FRUVER",
+   "institucion": "CENTRO BIOTECNOLOGICO DEL CARIBE - SENA - REGIONAL CESAR",
+   "anio": "2005"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación sistemática de la Viabilidad del fique (Furcraea andina) como material sostenible para la fabricación de bolsas de té.",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "II CONGRESO INTERNACIONAL DE POSGRADO"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aprovechamiento sostenible de residuos de Citrus sinensis en el marco de la economía circular: una revisión sistemática.",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII ENCUENTRO INTERNACIONAL DE INVESTIGACION EN INGENIERIAS"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DE PLATOS COMPOSTABLES PARA USO ALIMENTARIO A BASE DE LA FIBRA DERIVADA DE LA HOJA (Mangifera indica) DESCARTADA DEL ÁRBOL DE MANGO.",
+   "anio": "2021",
+   "medio": "Iingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

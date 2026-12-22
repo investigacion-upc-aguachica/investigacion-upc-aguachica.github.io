@@ -1,0 +1,339 @@
+{
+ "nombre": ["Jaime Luis Ariza Restrepo"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "CIENCIAS AMBIENTALES",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": ""
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y SANITARIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2016"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["MENCIÓN DE HONOR ,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2015", "MENCIÓN DE HONOR ,UNIVERSIDAD POPULAR DEL CESAR - Abril de 2015"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DETERMINACION NDE LA PRESENCIA DE MICROPLASTICOS EN NEL AGUA Y EN NUNA ESPECIE DE PEZ DE LA CIENEGA DE ZAPATOZA",
+   "anio": "2026",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO"
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "INDICADORES DE CONTAMINACIÓN EN SISTEMAS LOTICOS: UN ESTUDIO DE CASO EN LA CUENCA MEDIA DEL RÍO CESAR",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DE UN SISTEMA INTEGRAL DE COMPOSTAJE A BASE DE RESIDUOS ORGANICOS Y DESECHOS DE PODAS EN LA UNIVERSIDAD POPULAR DEL CESAR EN LA CIUDAD DE VALLEDUPAR.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORTALECIMIENTO DE LA GESTIÓN DEL RIESGO EN COMUNIDADES CON VULNERABILIDAD ALTA Y MODERADA: ESTRATEGIAS DE CAPACITACIÓN Y PARTICIPACIÓN ACTIVA EN EL MUNICIPIO DE AGUSTÍN CODAZZI, CESAR.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO DEL SISTEMA DE GESTIÓN AMBIENTAL-SGA- BASADO EN LA NORMA INTERNACIONAL ISO 14001: 2015 EN EMDUPAR, VALLEDUPAR, CESAR.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LOS FACTORES ANTROPOGENICOS Y NATURALES QUE INCIDEN EN EL RÍO BADILLO, EN EL CORREGIMIENTO DE LA VEGA ARRIBA, JURISDICCIÓN DEL MUNICIPIO DE VALLEDUPAR.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Macrophytes in Natural and Artificial Wetlands: A Review of Their Adaptability and Resilience",
+   "anio": "2024",
+   "medio": "LETTERS IN HIGH ENERGY PHYSICS",
+   "autores": "Jaime Luis Ariza Restrepo, Eliana Margarita Moscote Vides, Yim Rodriguez Diaz",
+   "doi": "10.52783/lhep.2024.1546",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LA VULNERABILIDAD ANTE AMENAZAS DE INUNDACIÓN EN LAS POBLACIONES RIBEREÑAS (Saloa, Santo Domingo, Sempegua) DE LA CIÉNAGA DE LA ZAPATOSA.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL MAPA DE RIESGO DE CALIDAD DE AGUA PARA CONSUMO HUMANO PARA LA DIMENSIÓN SALUD AMBIENTAL DE LA SECRETARÍA DE SALUD MUNICIPAL DE VALLEDUPAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN ESQUEMA DE PAGOS POR SERVICIO AMBIENTAL DE REGULACIÓN Y CALIDAD HÍDRICA EN LA RESERVA NATURAL EL LUCERO JURÍDICO DE COPEY, CESAR CONFORME EL DECRETO-LEY 870 DE 2017.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE LA SOLUCIÓN NUTRITIVA ORGÁNICA (ORNUSO) EN LA PRODUCCIÓN DE BATAVIA LETTUCE EN CULTIVO HIDROPÓNICO CON SISTEMA RAÍZ FLOTANTE",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO PARA LA PRODUCCIÓN EFICIENTE DE Colossoma macropomum Y Solanum lycopersicum USANDO LA ACUAPONÍA NFT (NUTRIENT FILM TECHNIQUE) COMO ESTRATEGIA DE USO EFICIENTE DEL AGUA EN EL RIEGO DEL PREDIO GALPÓN EN VALLEDUPAR-CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LOS IMPACTOS AMBIENTALES GENERADOS EN EL BOTADERO SATÉLITE DE RESIDUOS SÓLIDOS UBICADO SOBRE LA CARRERA 42 EN CERCANÍA A LA INVASIÓN BRISAS DE LA POPA EN LA CIUDAD DE VALLEDUPAR.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO DEL SISTEMA DE GESTIÓN AMBIENTAL-SGA- BASADO EN LA NORMA INTERNACIONAL ISO 14001: 2015 EN EMDUPAR, VALLEDUPAR, CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORTALECIMIENTO DE LA GESTIÓN DEL RIESGO EN COMUNIDADES CON VULNERABILIDAD ALTA Y MODERADA: ESTRATEGIAS DE CAPACITACIÓN Y PARTICIPACIÓN ACTIVA EN EL MUNICIPIO DE AGUSTÍN CODAZZI, CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Condiciones Laborales de los Profesionales de la Salud que Trabajan con Pacientes Afectados por la Covid-19",
+   "anio": "2023",
+   "medio": "Revista Electrónica Actividad Física Y Ciencias",
+   "autores": "Jaime Luis Ariza Restrepo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Índices de Calidad de Agua en un sistema lótico: estudio de caso río Cesar - Colombia",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria (",
+   "autores": "Jaime Luis Ariza Restrepo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LOS IMPACTOS AMBIENTALES GENERADOS EN EL BOTADERO SATÉLITE DE RESIDUOS SÓLIDOS UBICADO SOBRE LA CARRERA 42 EN CERCANÍA A LA INVASIÓN BRISAS DE LA POPA EN LA CIUDAD DE VALLEDUPAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN DE LOS PRECIOS HEDÓNICOS DE LOS BIENES INMUEBLES IMPACTADOS POR EL PUNTO TRANSITORIO DE BASURA EN EL BARRIO 450 AÑOS DE VALLEDUPAR-CESAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CONTROL Y SEGUIMIENTO DE LOS VERTIMIENTOS DE AGUAS RESIDUALES NO DOMÉSTICAS DE LOS ESTABLECIMIENTOS COMERCIALES, INDUSTRIALES, SERVICIOS Y ESPECIALES USUARIOS DE EMDUPAR S.A.E.S.P",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GESTIÓN AMBIENTAL E INTEGRAL DE RESIDUOS HOSPITALARIOS Y SIMILARES CLÍNICA ERASMO LTDA.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTRATEGIA COMUNITARIA DE EDUCACIÓN AMBIENTAL PARA LA CONSERVACIÓN DE LA ESPECIE Trachemys callirostris (HICOTEA) EN LA VEREDA SABANAS DE AGUAFRIA EN ZONA RURAL DE EL BANCO MAGDALENA.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA SEMILLA DE TAMARINDO Y EL ALMIDÓN DE PAPA COMO COAGULANTES NATURALES PARA LA REMOCIÓN DE TURBIDEZ EN EL RÍO SIMITÍ EN EL CORREGIMIENTO DE SAN ROQUE CESAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GESTIÓN DE ESTRATEGIAS TÉCNICO-AMBIENTALES DE LOS PROCESOS FORESTALES DE LA SEDE TERRITORIAL SUR EN LA CORPORACIÓN AUTÓNOMA REGIONAL DE LA GUAJIRA",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN ESQUEMA DE PAGOS POR SERVICIO AMBIENTAL DE REGULACIÓN Y CALIDAD HÍDRICA EN LA RESERVA NATURAL EL LUCERO JURÍDICO DE COPEY, CESAR CONFORME EL DECRETO-LEY 870 DE 2017",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XI Foro Nacional del Agua: \"Agua y biodiversidad: un asunto del desarrollo sostenible\"",
+   "anio": "2022",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Jornadas Internacionales de Juventudes Científicas 2022",
+   "anio": "2022",
+   "medio": "Tonalá · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Water quality indices (WQI) and contamination indices (WPI) a bibliographic review",
+   "anio": "2022",
+   "medio": "Tecnura",
+   "autores": "Jaime Luis Ariza Restrepo",
+   "doi": "10.14483/22487638.20052",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "La Sostenibilidad del Transporte Urbano para la Promoción del Turismo",
+   "anio": "2022",
+   "medio": "Revista Electrónica Actividad Física Y Ciencias",
+   "autores": "Jaime Luis Ariza Restrepo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA DE LA CUENCA MEDIA DEL RÍO CESAR MEDIANTE ÍNDICES DE CONTAMINACIÓN AMBIENTAL (ICOs).",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA USANDO EL ÍNDICE DE CALIDAD DEL AGUA (ICA) EN LA CUENCA MEDIA DEL RÍO CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN MODELO DE FORTALECIMIENTO PARA LA SEGURIDAD ALIMENTARIA A TRAVÉS DEL APROVECHAMIENTO AGROECOLÓGICO EN CASCO URBANO DEL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN HIDRÁULICA DEL SISTEMA DE ALCANTARILLADO SANITARIO DEL CORREGIMIENTO DE LA MATA DEL MUNICIPIO DE LA GLORIA, CESAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LAS AGUAS SUPERFICIALES EN LA SUBCUENCA MEDIA DEL RÍO CESAR EMPLEANDO LOS ÍNDICES DE CALIDAD DE AGUA (ICA) E ÍNDICES DE CONTAMINACIÓN (ICO)",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICIENCIA DEL QUITOSANO COMO COAGULANTE ORGANICO EN EL POST-TRATAMIENTO DE AGUAS RESIDUALES INDUSTRIALES DE ACEITE DE PALMA",
+   "anio": "2015",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XII ENCUENTRO DEPARTAMENTAL DE SEMILLEROS DE INVESTIGACIÓN Y JOVENES EMPRENDEDORES \"Ciencia, Tecnología e Innovación con Visión Futurista\""
+  }
+ ]
+}

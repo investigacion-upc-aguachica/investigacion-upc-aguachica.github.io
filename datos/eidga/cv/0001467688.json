@@ -1,25 +1,11 @@
 {
- "nombre": [
-  "Victor Manuel Trigos Buendia"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
- "formacion": {
-
- },
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "nombre": ["Victor Manuel Trigos Buendia"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Artículos científicos",
@@ -104,4 +90,3 @@
   }
  ]
 }
-

@@ -1,0 +1,521 @@
+{
+ "nombre": ["Adriana Carolina Royero Ibarra"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "http://www.linkedin.com/in/adriana-royero-763746189",
+   "red": "LinkedIn"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "CIENCIAS DE LA EDUCACION",
+   "institucion": "Universidad Pedagógica Experimental Libertador. (UPEL). Caracas",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "SISTEMAS DE GESTION",
+   "institucion": "UNIVERSIDAD AUTONOMA DEL CARIBE",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingenieria Ambiental y Sanitario",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2004"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["PROFESOR DISTINGUIDO POR DOCENCIA,UNIVERSIDAD POPULAR DEL CESAR - Abril de 2026"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "THE CONTRIBUTION OF THE TROPICAL DRY FOREST TO THE QUANTIFICATION OF FOREST BIOMASS AND CARBON IN THE SICARARE WETLAND: A PATH TOWARD ENVIRONMENTAL SUSTAINABILITY",
+   "anio": "2026",
+   "medio": "ADVANCES IN AGRICULTURE, SCIENCES AND ENGINEERING RESEARCH",
+   "autores": "Adriana Carolina Royero Ibarra",
+   "doi": "10.22533/at.ed.0973622601044",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTION DE SGURIDAD Y SALUD EN EL TRABAJO BASADO EN LAS DISPOSICIONES DEL DECRETO 1072 DE 2015 PARA LA EMPRESA SOLTAM SAS.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE PREDICCIÓN DE RIESGOS AMBIENTALES BASADO EN INTELIGENCIA ARTIFICIAL Y LA ISO 14001: 2015 EN EL ESTABLECIMIENTOS DE EXPENDIO Y ALMACENAMIENTO DE CARNE Y PRODUCTOS CÁRNICOS EL REY, DE VALLEDUPAR, CESAR.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PROGRAMA HIGIENE INDUSTRIAL PARA LA PREVENCIÓN DE INCIDENTES, ACCIDENTES Y ENFERMEDADES LABORALES EN LA EMPRESA GASAN S.A.S DE BOSCONIA, CESAR.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULAR ESTRATEGIAS PARA IDENTIFICAR OPORTUNIDADES DE MEJORA EN EL SISTEMA DE GESTIÓN DE CALIDAD PARA EL PROCEDIMIENTO DE LICENCIAS AMBIENTALES EN CORPOCESAR, VALLEDUPAR, CESAR.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "GESTION DEL CONOCIMIENTO PARA LA ADPATACION CURRICULAR DE NIÑOS CON NECESIDADES ESPECIALES EN INSTITUCIONES PUBLICAS DE VALLEDUPAR",
+   "anio": "2024",
+   "medio": "Revista Venezolana De Investigación Educativa",
+   "autores": "Adriana Carolina Royero Ibarra",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EFFICIENCY OF NATURAL COAGULANTS FOR THE REMOVAL OF HEAVY METALS IN WASTEWATER FROM OIL AND GAS DRILLING WELLS",
+   "anio": "2024",
+   "medio": "JOURNAL OF ENGINEERING RESEARCH",
+   "autores": "Adriana Carolina Royero Ibarra",
+   "doi": "10.22533/at.ed.3174112412047",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN PLAN DE REFORESTACIÓN EN LOS BARRIOS LA PADILLA, POLIDEPORTIVO, LA MARIANELA Y 3 DE MAYO DE LA ZONA URBANA DEL MUNICIPIO DE CHIMICHAGUA, CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL MANUAL DE MANTENIMIENTO Y OPERACIÓN DE LA PLANTA DE TRATAMIENTO DE AGUA POTABLE DE EMDUPAR UBICADA EN EL KILOMETRO 4 VIA EL RINCON VALLEDUPAR CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SEGUIMIENTO Y ACTUALIZACIÓN DEL PLAN DE PREVENCIÓN, PREPARACIÓN Y RESPUESTA ANTE EMERGENCIAS EN LA EMPRESA EMDUPAR SA E.S.P DE VALLEDUPAR CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN DE LA CALIDAD Y FRAGILIDAD DEL PAISAJE DEL PARQUE NACIONAL SIERRA DEL PERIJÁ MEDIANTE EVALUACIÓN MULTICRITERIO EN SISTEMA DE INFORMACIÓN GEOGRÁFICO.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DEL PLAN DE SANEAMIENTO BÁSICO PARA EL CRIADERO DE GALLINAS DE ENGORDE Y COMERCIALIZACIÓN EN EL CORREGIMIENTO DE CANDELARIA, MUNICIPIO DE CHIMICHAGUA, CESAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA GLOBALMENTE ARMONIZADO DE LA EMPRESA ÉTICOS SERRANO GÓMEZ LTDA. SEDE VALLEDUPAR CONFORME AL DECRETO 1496 DE 2018 Y LA RESOLUCIÓN 773 DE 2021.",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aproximación teórica y su aplicabilidad acerca de la educación inclusiva desde la diversidad en la práctica pedagógica en la Universidad Popular del Cesar",
+   "anio": "2023",
+   "medio": "Caracas · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "JORNADA DE INVESTIGACION PARA LA TRANSFORMACION SOCIAL"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Eficiencia del uso de las especies como (Gramineas y Fabaceas) en suelos disturbados por mineria de arcilla en la mina “El cielo” corregimiento de Valencia de Jesus-Cesar",
+   "anio": "2023",
+   "medio": "Revista Politécnica",
+   "autores": "Adriana Carolina Royero Ibarra",
+   "doi": "10.33571/rpolitec.v19n38a3",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EFICIENCIA DEL USO DE LAS ESPECIES COMO (GRAMINEASY FABACEAS) EN SUELOS DISTURBADOS POR MINERIA DE ARCILLA EN LA MINA EL CIELO CORREGIMIENTO DE VALECIAS DE JESUS-CESAR",
+   "anio": "2023",
+   "medio": "JOURNAL OF ENGINEERING RESEARCH",
+   "autores": "Adriana Carolina Royero Ibarra, Karina Paola Torres Cervera",
+   "doi": "10.22533/at.ed.3173272314083",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Removal of heavy metals present in wastewater from oil and gas drilling wells through natural coagulants based on yuca almidon and Opuntia ficus indica in the municipality of Sahagún, Córdoba",
+   "anio": "2023",
+   "medio": "medcraveonline.com/JACCOA/",
+   "autores": "Adriana Carolina Royero Ibarra",
+   "doi": "10.15406/mseij.2023.07.00225",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN DE CALIDAD FUNDAMENTADO EN LA NORMA ISO 9001:2015 EN EL ÁREA DE ASESORÍAS Y CAPACITACIONES AMBIENTALES DE LA EMPRESA SOLTAM S.A.S.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN DE LA CALIDAD Y FRAGILIDAD DEL PAISAJE DEL PARQUE NACIONAL SIERRA DEL PERIJÁ MEDIANTE EVALUACIÓN MULTICRITERIO EN SISTEMA DE INFORMACIÓN GEOGRÁFICO",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE ESTRATEGIAS PEDAGOGICAS AMBINETALES PARA EL ABORDAJE DE LAS ACCIONES ANTROPOGENICAS QUE AFECTAN LAS FUENTES HIDRICAS DEL MINUCIPIO DE URUMITA LA GUAJIRA",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LA VULNERABILIDAD AL DESABASTECIMIENTO HÍDRICO DE LA CUENCA DEL RIO MANAURE Y CHIRIAIMO, EN JURISDICCIÓN DEL MUNICIPIO DE MANAURE BALCÓN DEL CESAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACION DE UN PLAN DE EMERGENCIA AMBIENTAL PARA LA EMPRESA ASOINCE",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL SISTEMA DE GESTIÓN AMBIENTAL DE LA ALCALDÍA DE LA JAGUA DE IBIRICO, CESAR, BASADO EN LA NORMA INTERNACIONAL ISO 14001:2015.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LOS PERMISOS AMBIENTALES OTORGADOS POR CORPOCESAR A PARTIR DEL SISTEMA DE INFORMACION GEOGRAFICA",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DSIEÑO DE UN PLAN DE GESTION AMBIENTAL PARA EL AREA DE DIMENSION AMBIENTAL DE LA SECRETARIA DE SALUD LOCAL DE VALLEDUPAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE SISTEMA DE GESTIÓN AMBIENTAL BASADO EN LA NORMA ISO 14001:2015 COMO RÉGIMEN DOCUMENTAL EN LA EMPRESA SOLTAM S.A.S.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ORMULACIÓN DEL PLAN INSTITUCIONAL DE GESTIÓN AMBIENTAL (PIGA) DE LA SEDE PRINCIPAL DE LA ALCALDÍA DEL MUNICIPIO DE SINCELEJO-SUCRE",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN ESTRATÉGICO DE GESTIÓN DEL RIESGO DE DESASTRES PARA POBLACIONES RIBEREÑAS (SALOA, SANTO DOMINGO, SEMPEGUA) DE LA CIÉNAGA DE LA ZAPATOSA BASADO EN LA GUÍA PARA LA FORMULACIÓN DEL PDGRD, 2018.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE MODELO DE ECONOMÍA CIRCULAR EN EL RECICLAJE DE RESIDUOS SÓLIDOS APROVECHABLES EN EL CORREGIMIENTO DE VALENCIA DE JESÚS-VALLEDUPAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION Y SEGUIMIENTO A BOTADEROS A CIELO ABIERTO DEFINIDOS EN EL PLAN DE GESTION INTEGRAL DE RESIDUOS SOLIDOS DEL MUNICIPIO DE VALLEDUPAR PGIRS",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTIÓN DE RIESGOS EN EL LABORATORIO CLÍNICO AHB SANFORD S.A.S BASADA EN LA NTC-ISO 31000:2018 EN LA CIUDAD DE VALLEDUPAR-CESAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DETERMINACIÓN DE LOS ÍNDICES BMWP/COL, (QBR), (IHF) E ICO EN VALLEDUPAR, COLOMBIA.",
+   "anio": "2022",
+   "medio": "Revista Politécnica",
+   "autores": "Adriana Carolina Royero Ibarra",
+   "doi": "10.33571/rpolitec.v18n35a8",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UNA ALTERNATIVA DE OPTIMIZACIÓN DEL SISTEMA DE RIEGO DE CULTIVOS DE PALMA DE ACEITE EN LA FINCA “CANTA CLARO” DEL MUNICIPIO DE BECERRIL, CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE GESTIÓN DEL RIESGO DE DESASTRE EN EL CORREGIMIENTO ATÁNQUEZ, VALLEDUPAR, CESAR, BASADO EN LA GUÍA METODOLÓGICA PARA LA ELABORACIÓN DE PLANES MUNICIPALES PARA LA GESTIÓN DEL RIESGO-PMGRD-, 2021.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN ESQUEMA DE PAGOS POR SERVICIOS AMBIENTALES-PSA- PARA LA RESERVA FORESTAL PROTECTORA LOS CEIBOTES JURISDICCIÓN DEL MUNICIPIO DE VALLEDUPAR - VEREDA NUEVO MUNDO - DEPARTAMENTO DEL CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE LA NTS-TS 002 “ESTABLECIMIENTOS DE ALOJAMIENTO Y HOSPEDAJE. REQUISITOS DE SOSTENIBILIDAD” EN EL HOTEL LA PILONERA, VALLEDUPAR, CESAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "NIVELES DE RUIDO GENERADOS POR LA FLOTA AÉREA DEL AEROPUERTO ALFONSO LÓPEZ EN CINCO BARRIOS DE LA COMUNA 3 DE VALLEDUPAR.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "NIVELES DE RUIDO GENERADOS POR LA FLOTA AEREA DEL AEREOPUERTO ALFONSO LOPEZ EN CINCO BARRIOS DE LA COMUNA 3 DE VALLEDUPAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DE LA AGENDA GLOBAL PARA HOSPITALES VERDE Y SALUDABLES DENTRO DE LAS INSTALACIONES DEL HOSPITAL ROSARIO PUMAREJO DE LOPEZ",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACION DE LA NTS 002 ESTABLECIMEINTOS DE ALOJAMINETO Y HOSPEDAJE REQUISITOS DE SOSTENIBILIDAD EN EL HOTEL LA PILONERA EN VALLEDUPAR, CESAR",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTION AMBIENTAL BASADO EN LA NORMA TEDCNICA COLOMBIANA TIC ISO 14001 EN EL GRUPO EMPRESARIAL OLEOFLORES SEDE AGUSTIN CODAZZI-CESAR",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN SISTEMA DE GESTIÓN AMBIENTAL BASADO EN LA NORMA TÉCNICA COLOMBIANA NTC – ISO 14001 VERSION 2015 EN EL GRUPO EMPRESARIAL OLEOFLORES SEDE AGUSTÍN CODAZZI - CESAR",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DE LA AGENDA GLOBAL PARA HOSPITALES VERDES Y SALUDABLES EN EL HOSPITAL ROSARIO PUMAREJO",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION Y SEGUIMIENTO AL PLAN DE REFORESTACION CON ESPECIES NATIVAS ALREDEDOR DE LA PRESA SANALONA DEL ESTADO DE SINALOA , MEXICO",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTION AMBIENTAL CON BASE EN LA NORMA ISO 14001:2015 PARA LA HACIENDA LAS GAVIOTAS, BAJO RIO NEGRO-SANTANDER",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN AMBIENTAL CONFORME A LOS REQUERIMIENTOS DE LA NTC ISO 14001:2015 EN EL TALLER TITO",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE UN SISTEMA INTEGRADO DE GESTIÓN EN LA ORGANIZACIÓN ORTOPEDIA INTEGRAL ISA S.A CON BASE A LA NTC ISO 14001 DE 2015 Y OHSAS 18001 DE 2007 EN LA CIUDAD DE VALLEDUPAR.",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y REALIZACION DEL PLAN DE EMERGENCIA Y CONTINGENCIA DE INCENDIOS FORESTALES DEL MUNICIPIO DE VALLEDUPAR DEPARTAMENTO DEL CESAR",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE GESTIÓN AMBIENTAL \"PGA\", EN UNA EMPRESA DEL SECTOR LÁCTEO EN EL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño un sistema de gestión ambiental basado en la norma ISO 14001:2004 para la Institución Educativa Francisco Molina Sánchez",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitario · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO DE DISTRIBUCIONES ATRATO.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DE UN PLAN DE GESTION AMBIENTAL BASADO EN ISO 14001:2004 EN EL INSTITUTO EDUCATIVO OVIDIO RINCON",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "LORENA SIERRA, ESTUDIO PRELIMINAR PAR ALA FORMULACION DEL PLAN DE GESTION INTEGRAL DE RESIDUOS SOLIDOS ENLA CUIDAD DE VALLEDUPAR",
+   "anio": "2004",
+   "medio": "",
+   "autores": "Adriana Carolina Royero Ibarra, Alvaro Enrique Ramirez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "FORMULACION DEL PLAN DE GESTION INTEGRAL DE LOS RESIDUOS HOSPITALRIO DE LOS RESIDUOS HOSPITALARIOS Y SIMILARES",
+   "anio": "2003",
+   "medio": "Extensión y responsabilidad social CTI · Desde 2003",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

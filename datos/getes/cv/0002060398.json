@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Yisseth Mariotte Sanchez Ojeda"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Yisseth Mariotte Sanchez Ojeda"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://www.researchgate.net/profile/Yisseth-Sanchez",
@@ -32,12 +26,8 @@
    "anio": "2015"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Libros",
@@ -122,4 +112,3 @@
   }
  ]
 }
-

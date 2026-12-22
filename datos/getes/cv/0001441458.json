@@ -1,0 +1,745 @@
+{
+ "nombre": ["Nayibe Tatiana Sanchez Alvarez"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.researchgate.net/profile/Nayibe-Sanchez/research",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/tatiana-sanchez-alvarez-754618112/detail/contact-info/",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0001-8517-8331",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN CIENCIAS BIOMEDICAS",
+   "institucion": "UNIVERSIDAD DEL VALLE",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Investigación en Enfermedades Infecciosas",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Bacteriología y Laboratorio Clinco",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Economia",
+   "institucion": "Universidad Autónoma Del Estado De México",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Instituto De Enesñanza Media Diversificada-Inem",
+   "anio": "2007"
+  },
+  {
+   "nivel": "No informado",
+   "titulo": "",
+   "institucion": "POLITÉCNICO COLOMBIANO JAIME ISAZA CADAVID",
+   "anio": "2014"
+  },
+  {
+   "nivel": "No informado",
+   "titulo": "",
+   "institucion": "UNIVERSIDAD DEL VALLE - SEDE CALI",
+   "anio": "2020"
+  },
+  {
+   "nivel": "No informado",
+   "titulo": "",
+   "institucion": "Inst Politecnico",
+   "anio": "2017"
+  },
+  {
+   "nivel": "No informado",
+   "titulo": "",
+   "institucion": "Instituto Politécnico Nacional",
+   "anio": "2017"
+  }
+ ],
+ "lineas": ["Enfermedades Infecciosas ", "Bioquimica", "Parasitologia", "Filogenia ", "Biología Molecular ", "Microbiologia", "Salud publica ambiental ", "Salud publica"],
+ "reconocimientos": ["Mejor docente semestre A-2021,UNIVERSIDAD DE SANTANDER - Agosto de 2021", "Por su participación en la implementación y funcionamiento del Laboratorio diagnóstico de SARSCoV2 en el año 2021,UNIVERSIDAD DE SANTANDER - Agosto de 2021"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Gestión Administrativa y Barreras de Acceso a Los Servicios de Prevención del Virus del Papiloma Humano (VPH)",
+   "anio": "2026",
+   "medio": "Administración En Salud · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Monografia - Gestión administrativa y barreras de acceso a los servicios de prevención del Virus del Papiloma Humano (VPH)",
+   "anio": "2026",
+   "medio": "Administración En Salud · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "GESTIÓN SEGURA DE DATOS EPIDEMIOLÓGICOS DEL VPH MEDIANTE BLOCKCHAIN EN AGUACHICA, CESAR",
+   "anio": "2026",
+   "medio": "Sogamoso · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Quinto congreso internacional Cybertech Women UNAD 2026"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cybersecurity in Connected Medical Devices and Its Impact on Patient Safety",
+   "anio": "2026",
+   "medio": "Pereira · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional en Ciencias, Tecnología, Innovación y Educación en Ingenieria EXPOTECH UNAD 2026"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Seminario en “Transformación Digital y Gobernanza en Salud Pública y Servicios de Salud”",
+   "anio": "2026",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "UNAD Vital # 145- VPH conocer para prevenir",
+   "anio": "2026",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Implementación de sistemas de gestión de calidad en instituciones prestadoras de salud colombianas: análisis crítico de su impacto en la seguridad del paciente (2015-2024)",
+   "anio": "2026",
+   "medio": "INTERNATIONAL JOURNAL OF HEALTH SCIENCE",
+   "autores": "Nayibe Tatiana Sanchez Alvarez",
+   "doi": "10.22533/at.ed.015961526041215",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Ciberseguridad en dispositivos médicos conectados y su impacto en la seguridad del paciente",
+   "anio": "2026",
+   "medio": "Publicaciones E Investigación",
+   "autores": "Carlos Alberto Rodriguez Sanchez, Nayibe Tatiana Sanchez Alvarez, Ingris Yohana Hernandez Martinez, Betsy Josefina Rodriguez Rivera, Carlos Andres del Valle Pallares",
+   "doi": "10.22490/25394088.11980",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de los Efectos de las Comunidades Bacterianas y Planctónicas en la Calidad del Agua en Cultivos de Tilapia Roja (Oreochromis Sp) en Tecnología Biofloc",
+   "anio": "2026",
+   "medio": "Revista Eia",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Juanita Trejos Suarez, Ingris Yohana Hernandez Martinez, Rossember Saldana Escorcia",
+   "doi": "10.24050/reia.v23i45.1919",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "¿Del dicho al hecho? Discrepancia entre el conocimiento y la práctica de la higiene de manos en el servicio de urgencias del Hospital de Baranoa",
+   "anio": "2026",
+   "medio": "Horizontes de resiliencia y sostenibilidad regenerativa",
+   "autores": "Andry Milena Acosta Padilla, Nayibe Tatiana Sanchez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "La comunicación asertiva del personal médico como estrategia para fortalecer la seguridad del paciente en el sector salud",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Tirza Maria Caballero Olivares, Lauren Johana Rico Gutierrez, Sugey Patricia Salas Barrera, Juan David Orozco Cermeno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Seguridad sanitaria en establecimientos informales de alimentos en Aguachica, Cesar: diagnóstico higiénico-sanitario y microbiológico",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Nayibe Tatiana Sanchez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Uso racional de medicamentos y seguridad del paciente en las instituciones de salud",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Nayibe Tatiana Sanchez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "FITORREMEDIACIÓN, UNA HERRAMIENTA BIOTECNOLÓGICA PARA LA PROTECCIÓN Y RECUPERACIÓN DEL RECURSO HÍDRICO - REVISIÓN DE TEMA",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Ingris Yohana Hernandez Martinez, Maria Katherine Covilla Pedrozo, Melissa Lorena Villarreal Aldana",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "CYBERTECH WOMEN UNAD 2026 CONECTANDO TALENTO FEMENINO PARA INNOVAR CON ÉTICA EN CIBERSEGURIDAD, POTENCIAR TECNOLOGÍAS Y TRANSFORMAR TERRITORIOS EN ECOSISTEMAS DIGITALES SEGUROS.",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Maria Katherine Covilla Pedrozo, Liseth Paola Bautista Ospina, Carlos Alberto Rodriguez Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL IMPACTO SANITARIO ASOCIADO A DEFICIENCIA EN EL SISTEMA DE ALCANTARILLADO DEL BARRIO LOS HALCONES, ANALIZANDO ESTRATEGIAS DE INTERVENCIÓN PARA SU MITIGACIÓN.",
+   "anio": "2025",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diagnóstico del grado de adherencia del personal de salud del Hospital de Baranoa a las directrices de control y prevención de IAAS emitidas por el Ministerio de Salud.",
+   "anio": "2025",
+   "medio": "Administración En Salud · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis epidemiológicos del VPH",
+   "anio": "2025",
+   "medio": "Medellín · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Encuentro internacional de profesionales de la investigación y el desarrollo tecnológicos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL COMPORTAMIENTO EPIDEMIOLÓGICO Y FACTORES ASOCIADOS AL VIRUS DEL PAPILOMA HUMANO (VPH) EN AGUACHICA, CESAR",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador , Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "4ER ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR “LA PROYECCIÓN Y LA INVESTIGACIÓN FORMATIVA COMO PUENTE ENTRE LA ACADEMIA Y LA INDUSTRIA EN LA ERA DE LA TRANSFORMACIÓN DIGITAL”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Monitoreo de resistencia a quinolonas en bacterias presentes en el agua de sistemas de cultivo Biofloc para tilapia roja (Oreochromis sp.) en el nororiente de Colombia.",
+   "anio": "2025",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Institucional de Semilleros de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XI Simposio Internacional de actualización en Bacteriología",
+   "anio": "2025",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL EFECTO SINÉRGICO DEL ACEITE DE (CYMBOPOGON SPP) Y EL EXTRACTO DE (MORINDA CITRIFOLIA) COMO CONTROL LARVICIDA DEL AEDES AEGYPTI",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador , Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "4ER ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR “LA PROYECCIÓN Y LA INVESTIGACIÓN FORMATIVA COMO PUENTE ENTRE LA ACADEMIA Y LA INDUSTRIA EN LA ERA DE LA TRANSFORMACIÓN DIGITAL”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL PROCESO DE BIOCREMACIÓN COMO ALTERNATIVA SOSTENIBLE PARA LA GESTIÓN DE RESIDUOS ANATOMOPATOLOGICOS EN LAS CLÍNICAS VETERINARIAS DE AGUACHICA",
+   "anio": "2025",
+   "medio": "Aguachica · Organizador , Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "4ER ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR “LA PROYECCIÓN Y LA INVESTIGACIÓN FORMATIVA COMO PUENTE ENTRE LA ACADEMIA Y LA INDUSTRIA EN LA ERA DE LA TRANSFORMACIÓN DIGITAL”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis del comportamiento epidemiológico y factores asociados al virus del papiloma humano (VPH) en Aguachica, cesar y cumplir el ODS 3 en el territorio",
+   "anio": "2025",
+   "medio": "Miami · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Coloquio Internacional: ODS e Innovación Institucional: Consolidando Universidades de Alto Desempeño para el Siglo XXI desde la Interdisciplinariedad\" (CIII4)"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "ANÁLISIS DEL COMPORTAMIENTO EPIDEMIOLÓGICO Y FACTORES ASOCIADOS AL VIRUS DEL PAPILOMA HUMANO (VPH) EN AGUACHICA, CESAR",
+   "anio": "2025",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DEL ÍNDICE DE RIESGO DE LA CALIDAD DEL AGUA PARA CONSUMO HUMANO EN EL CORREGIMIENTO CUATRO BOCAS DEL MUNICIPIO DE SAN MARTÍN, CESAR",
+   "anio": "2025",
+   "medio": "Revista de Investigaciones UNAD",
+   "autores": "Nayibe Tatiana Sanchez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANÁLISIS DEL COMPORTAMIENTO EPIDEMIOLÓGICO Y FACTORES ASOCIADOS AL VIRUS DEL PAPILOMA HUMANO (VPH) EN AGUACHICA, CESAR",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALISIS DE LOS DETERMINANTES AMBIENTALES, SOCIODEMOGRAFICOS Y ESPACIALES QUE PROMUEVEN LA PREVALENCIA DEL DENGUE EN AGUACHICA-CESAR",
+   "anio": "2024",
+   "medio": "Bucaramanga · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "V SIMPOSIO REGIONAL DE ENFERMEDADES INFECCIOSAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "3ER ENCUENTRO NACIONAL DE SEMILLEROS Y JOVEN INVESTIGADOR “INVESTIGACIÓN E INNOVACIÓN, PILAR DEL DESARROLLO SOSTENIBLE”",
+   "anio": "2024",
+   "medio": "Aguachica · Asistente , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto Larvicida del Extracto de Cymbopogon spp. (limonaria) Para Larvas de Aedes aegypti",
+   "anio": "2024",
+   "medio": "Aguachica · Asistente , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Zonal de Semilleros de Investigación y II Encuentro de Investigación, Innovación y Proyección Social UNAD"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DETERMIACIÓN DE FACTORES SOCIOAMBIENTALES QUE INFLUYEN EN EL ABANDONO DEL TRATAMIENTO DE TUBERCULOSIS EN AGUACHICA, CESAR 2024-2023",
+   "anio": "2024",
+   "medio": "Bogotá, D.c. · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE REGENTE DE FARMACIA UNADIASTA 2024"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "FIXED-TIME ARTIFICIAL INSEMINATION VERSUS ARTIFICIAL INSEMINATION AT STALK DETECTED IN COWS AND HEIFERS",
+   "anio": "2024",
+   "medio": "Revista de Gestao Social e Ambiental",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Ingris Yohana Hernandez Martinez, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Luis Francisco Pereira Florez",
+   "doi": "10.24857/rgsa.v18n4-164",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DEL TRATAMIENTO ALCALINO CON CAL VIVA (CaO) PARA LA REDUCCIÓN DE MICROORGANISMOS EN LODOS RESID-UALES GENERADOS EN LA PLANTA DE TRATAMIENTO DE AGUAS RE-SIDUALES (PTAR) VÍA PUERTO MOSQUITO, AGUACHICA, CESAR",
+   "anio": "2024",
+   "medio": "Agricolae & Habitar",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Rossember Saldana Escorcia, Ingris Yohana Hernandez Martinez, Pablo Alberto Herrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "EVALUACIÓN DEL ÍNDICE DE RIESGO DE LA CALIDAD DEL AGUA PARA CONSUMO HUMANO EN EL CORREGIMIENTO CUATRO BOCAS DEL MUNICIPIO DE SAN MARTÍN, CESAR",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Kelly Jhoana Rodelo Soto, Anggie Lizeth Blanco Porto, Ingris Yohana Hernandez Martinez, Maria Katherine Covilla Pedrozo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diversidad de escarabajos coprófagos (Scarabaeidae: Scarabaeinae) y funciones ecosistémicas en un fragmento de bosque urbano y potreros adyacentes en Aguachica-Cesar, Colombia",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efecto larvicida de los extractos de ajo, limonaria y lavanda sobre larvas en IV estadio de Aedes Aedgypti",
+   "anio": "2023",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO NACIONAL DE SEMILLEROS DE INVESTIGACIÓN Y JOVEN INVESTIGADOR “RETOS ACTUALES DE LA INVESTIGACIÓN FORMATIVA”."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Cuarto Coloquio Unadista En Educación a Distancia y Virtual \"Praxis de las Redes para el Fortalecimiento de la vida Académica y Universitaria\"",
+   "anio": "2023",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Enfermedades Raras en dos regiones de Colombia: Analisis Sociodemografico y geoespacial en Aguachica y Cartagena",
+   "anio": "2023",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO NACIONAL DE SEMILLEROS DE INVESTIGACIÓN Y JOVEN INVESTIGADOR “RETOS ACTUALES DE LA INVESTIGACIÓN FORMATIVA”."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II ENCUENTRO NACIONAL DE SEMILLEROS DE INVESTIGACIÓN Y JOVEN INVESTIGADOR “RETOS ACTUALES DE LA INVESTIGACIÓN FORMATIVA”.",
+   "anio": "2023",
+   "medio": "Aguachica · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "curso “Teórico práctico en piscicultura con enfoque en tecnología biofloc”",
+   "anio": "2023",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Análisis de los efectos de las comunidades bacterianas y plantónicas en la calidad del agua en cultivos de tilapia roja con tecnología Biofloc",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Juanita Trejos Suarez, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMIACIÓN DE FACTORES SOCIOAMBIENTALES QUE INFLUYEN EN EL ABANDONO DEL TRATAMIENTO DE TUBERCULOSI",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL ÍNDICE DE RIESGO DE LA CALIDAD DEL AGUA PARA CONSUMO HUMANO EN EL CORREGIMIENTO CUATRO BOCAS DEL MUNICIPIO DE SAN MARTÍN, CESAR",
+   "anio": "2022",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Detección del virus de la hepatitis B oculta en pacientes donantes en bancos de sangre de las ciudades de Bucaramanga Medellín, Colombia.",
+   "anio": "2022",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII SIMPOSIO INTERNACIONAL DE ACTUALIZACIÓN EN BACTERIOLOGÍA"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "Semillero Salud Publica y Medio Ambiente (SAPMA)",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "A model of metformin mitochondrial metabolism in metachromatic leukodystrophy: first description of human Schwann cells transfected with CRISPR-Cas9",
+   "anio": "2022",
+   "medio": "BIOLOGY OPEN",
+   "autores": "Nayibe Tatiana Sanchez Alvarez",
+   "doi": "10.1098/rsob.210371",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Calidad del agua para el cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología biofloc",
+   "anio": "2022",
+   "medio": "Buenas prácticas de manufactura y su contribución al sector panelero",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Luis Carlos Rodriguez Barbosa, Margarita del Rosario Salazar Sanchez, Ingris Yohana Hernandez Martinez, Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EVALUACIÓN DE LOS EFECTOS DE LAS COMUNIDADES BACTERIANAS Y PLANCTÓNICAS EN LA CALIDAD DEL AGUA EN CULTIVOS DE TILAPIA ROJA (Oreochromis sp) EN TECNOLOGÍA BIOFLOC",
+   "anio": "2022",
+   "medio": "MEMORIAS CATATUMBARÍ",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Juanita Trejos Suarez, Ingris Yohana Hernandez Martinez, Rossember Saldana Escorcia",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluation of the effects of bacterial and planktonic communities on water quality in cultures of red tilapia (oreochromis sp) in biofloc technology\"",
+   "anio": "2022",
+   "medio": "Revista Semiciebb Ufpso",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Ingris Yohana Hernandez Martinez, Rossember Saldana Escorcia, Juanita Trejos Suarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LOS EFECTOS DE LAS COMUNIDADES BACTERIANAS Y PLANCTÓNICAS EN LA CALIDAD DEL AGUA EN CULTIVOS DE TILAPIA ROJA (OREOCHROMIS SP) EN TECNOLOGÍA BIOFLOC",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINANTES GENÉTICOS RELACIONADOS CON RESISTENCIA A TETRACICLINA Y COLISTINA Y FACTORES DE VIRULENCIA EN CEPAS DE Escherichia coli AISLADAS DE POLLOS BROILER DE GRANJAS DE PRODUCCIÓN EN SANTANDER.",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PREVALENCIA DE COINFECCIÓN DE VIRUS DE INFLUENZA A, B Y VIRUS SINCITIAL RESPIRATORIO CON SARS-COV-2 EN PACIENTES ADULTOS HOSPITALIZADOS EN LA REGIÓN SANTANDEREANA, COLOMBIA.",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la calidad del agua para consumo humano en el corregimiento Cuatro Bocas - Cesar",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso internacional en informática y ciencias de la computación; IV encuentro Internacional de investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aislamiento bacteriano en cultivos de tilapia roja (oreochromis sp) en tecnología biofloc",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso internacional en informática y ciencias de la computación; IV encuentro Internacional de investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calidad del agua para el cultivo de tilapia roja (Oreochromis sp.) en etapa de alevinaje con tecnología biofloc",
+   "anio": "2021",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Ciencias Económicas y Sociales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación del tratamiento alcalino para la reducción de microorganismos en los lodos residuales generados en la PTAR vía Puerto Mosquito, Aguachica, Cesar",
+   "anio": "2021",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso internacional en informática y ciencias de la computación; IV encuentro Internacional de investigación en Ingenierías"
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "SEMILLERO VIROCEM",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Metachromatic Leukodystrophy: Diagnosis and Treatment Challenges",
+   "anio": "2021",
+   "medio": "BIONATURA",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Juanita Trejos Suarez",
+   "doi": "10.21931/RB/2021.06.03.32",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Agentes bacterianos y víricos presentes en agua de consumo humano que representan un riesgo para la salud",
+   "anio": "2020",
+   "medio": "Bacteriología y Laboratorio Clinco · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Etiology of acute gastroenteritis among children less than 5 years of age in Bucaramanga, Colombia: A case-control study",
+   "anio": "2020",
+   "medio": "PLOS NEGLECTED TROPICAL DISEASES",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Ana Elvira Farfan Garcia",
+   "doi": "10.1371/journal.pntd.0008375",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Etiology of acute gastroenteritis among children less than 5 years of age in Bucaramanga, Colombia: A case-control study",
+   "anio": "2020",
+   "medio": "PLOS NEGLECTED TROPICAL DISEASES",
+   "autores": "Nayibe Tatiana Sanchez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "7° encuentro de BacteArte",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Nayibe Tatiana Sanchez Alvarez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Gráficos de Control",
+   "anio": "2019",
+   "medio": "Bacteriología y Laboratorio Clínico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "7° Encuentro de BacteArte - Universidad de Santander",
+   "anio": "2019",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Caracterización serológica y molecular del virus de la hepatitis B (VHB) en donantes de bancos de sangre de la región nororiental de Colombia positivos para anticuerpos contra el core del VHB (anti-HBc)",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Case-Control Pilot Study on Acute Diarrheal Disease in a Geographically Defined Pediatric Population in a Middle Income Country",
+   "anio": "2017",
+   "medio": "International Journal of Pediatrics",
+   "autores": "Nayibe Tatiana Sanchez Alvarez, Ana Elvira Farfan Garcia, Monica Yurley Arias Guerrero",
+   "doi": "10.1155/2017/6357597",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Metabolismo de las sulfatidas, la glicólisis y la función mitocondrial en leucodistrofia metacromática",
+   "anio": "2017",
+   "medio": "Investigación-Creación · 2017–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Identificación y caracterización genética de agentes virales diarreagénicos en niños menores de cinco años de edad con o sin diarrea en Bucaramanga.",
+   "anio": "2016",
+   "medio": "Portoviejo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Simposio internacional de Actualización en Bacteriología"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Simposio de Actualización en Bacteriología",
+   "anio": "2014",
+   "medio": "Bucaramanga · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Resistencia y susceptibilidad a los antimicrobianos",
+   "anio": "2014",
+   "medio": "Bucaramanga · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Protecting Human Research Participants",
+   "anio": "2014",
+   "medio": "Bucaramanga · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Detección de agentes virales diarreagénicos en niños menores de cinco años en Bucaramanga y su área metropolitana",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IDENTIFICACION DE LACTONASAS Y ACILASAS A PARTIR DE AISLAMIENTOS DE MICROORGANISMOS DE SUELO COLOMBIANO",
+   "anio": "2012",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "3 CONGRESO COLOMBIANO DE MICROBIOLOGIA"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IDENTIFICACIÓN DE GENES aiiA Y quiP A PARTIR DE MICROORGANISMOS DE SUELO COLOMBIANO PARA EL CONTROL Pectobacterium carotovorum EN Solanum tuberosum.",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

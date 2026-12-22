@@ -1,0 +1,572 @@
+{
+ "nombre": ["Juan David Herrera Galviz"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?user=uzH7pZcAAAAJ&hl=es",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Juan-Herrera-Galviz",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.linkedin.com/in/juan-david-herrera-galviz-800475b0",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-7636-5853",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Ingeniería",
+   "institucion": "UNIVERSIDAD AUTONOMA DE MANIZALES",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Tecnologías de la Información Geográfica",
+   "institucion": "Universidad De Manizales - Umanizales",
+   "anio": ""
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "III Diplomado virtual en Gestión Integrada del Recurso Hídrico",
+   "institucion": "UNIVERSIDAD DEL VALLE",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Diplomado en Desarrollo con Enfoque Territorial, Aporte a la Construcción de Paz",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "Tecnología en Gestión Catastral y Agrimensura",
+   "institucion": "INSTITUCIÓN UNIVERSITARIA DIGITAL DE ANTIOQUIA",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Escuela Normal Superior Río de Oro",
+   "anio": "2010"
+  },
+  {
+   "nivel": "Primaria",
+   "titulo": "",
+   "institucion": "Escuela Normal Superior Río de Oro",
+   "anio": "2004"
+  }
+ ],
+ "lineas": ["Biodiversidad ", "Tecnologías Limpias ", "Sistemas de Información Geográfica", "Teledetección", "Gestión Integral de Cuencas Hidrográficas", "Restauración Ecológica"],
+ "reconocimientos": ["Premio Investigar 2015 Estudiantes,Universidad Francisco De Paula Santander Ocaña - Marzo de 2016", "Mejor ICFES,Escuela Normal Superior Río de Oro - Diciembre de 2010", "Mejor Bachiller ,Escuela Normal Superior Río de Oro - Diciembre de 2010", "Reconocimiento por participar y ser Seleccionado en la Convocatoria 775 de Jóvenes Investigadores e Innovadores para la Paz,Universidad Francisco De Paula Santander Ocaña - Noviembre de 2018"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conservación y restauración del bosque seco en Colombia como aporte a la gestión del cambio climático",
+   "anio": "2023",
+   "medio": "Acapulco de Juárez · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "5º Congreso Internacional de Tecnología, Innovación, Competitividad y Sostenibilidad"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la anomalía ponderada de lluvia en la cuenca Catatumbo - Colombia entre los meses de febrero a agosto de 2023",
+   "anio": "2023",
+   "medio": "Coyoacán · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Segundo Congreso Estudiantil Instituto de Ciencias de la Atmósfera y Cambio Climático (ICAYCC)"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de las áreas afectadas por inundaciones en la cuenca Catatumbo - Colombia, durante el fenómeno de la niña en los años 1998, 2000, 2011 y 2012",
+   "anio": "2023",
+   "medio": "Ocaña · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Internacional CATATUMBARÍ"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL MONITOREO DE LAS SEQUÍAS EN LA CUENCA CATATUMBO, COLOMBIA, COMO APORTE A LA GESTIÓN DEL CAMBIO CLIMÁTICO",
+   "anio": "2023",
+   "medio": "Riohacha · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Gestión Integral frente al Cambio Climático"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Susceptibility of the vegetation to forest fires in the dry forest of Ocaña - Colombia",
+   "anio": "2023",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Tercer Congreso Internacional en Ciencias de Información Geoespacial iGISc 2023"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Oferta hídrica superficial del humedal el Gallinazo, ubicado en Aguachica-Colombia",
+   "anio": "2023",
+   "medio": "Revista De Investigación Agraria Y Ambiental",
+   "autores": "Rossember Saldana Escorcia, Rosana Otalvarez Herrera, Juan David Herrera Galviz",
+   "doi": "10.22490/21456453.5959",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "ESTUDIO DE PERTINENCIA EDUCATIVA PARA LA REGIÓN DEL CATATUMBO: UNA APUESTA POR LA TRANSFORMACIÓN DEL TERRITORIO",
+   "anio": "2023",
+   "medio": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER SECCIONAL OCAÑA",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Informe Técnico Final del Convenio 149 de 2023",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Juan David Herrera Galviz, Juan Carlos Hernandez Criado, Jelsy Millena Jacome Suarez, Miguel Angel Garcia Parra, Edgar Antonio Sanchez Ortiz, Rocio Andrea Miranda Sanguino",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaborar el estudio de pertinencia educativa para la región del Catatumbo, que permita identificar el contexto actual de la educación de manera integral en el territorio, en aras de garantizar el derecho a la educación superior",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Incidencia del Conflicto Armado en el Monitoreo del Cambio Climático en la Cuenca Catatumbo – Colombia",
+   "anio": "2022",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congreso Latinoamericano sobre Conflictos Ambientales y el III Congreso de la Sociedad Andina de Economía Ecológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de los instrumentos de planificación del recurso hídrico en las subzonas hidrográficas del Catatumbo colombiano",
+   "anio": "2022",
+   "medio": "Foz Do Iguaçu · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXX Congreso Latinoamericano de Hidráulica 2022"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Experiencia de la instalación de la Mesa Técnica Agroclimática de Norte de Santander, como aporte a la gestión del cambio climático",
+   "anio": "2022",
+   "medio": "Manizales · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "9° Congreso Internacional por el Desarrollo Sostenible y el Medio Ambiente"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RECARGA HÍDRICA, CAPACIDAD DE RETENCIÓN Y ALMACENAMIENTO DE AGUA: HUMEDAL EL GALLINAZO EN AGUACHICA, CESAR",
+   "anio": "2022",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congreso Internacional CATATUMBARÍ"
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Informe Técnico Final del Convenio Interadministrativo No. co1.pccntr.3443174",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Juan David Herrera Galviz, Juan Carlos Hernandez Criado, Jelsy Millena Jacome Suarez, Miguel Angel Garcia Parra, Edgar Antonio Sanchez Ortiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento de la estrategia de regionalización y el fomento de la educación superior rural, en el Catatumbo, con sede en Ocaña, a través del desarrollo de acciones para el avance de nodos dinamizadores.",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la recarga hídrica en relación a la capacidad de retención y almacenamiento de agua del humedal El Gallinazo en Aguachica - Cesar",
+   "anio": "2021",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis multitemporal del cambio de cobertura vegetal en la subzona hidrográfica del río Algodonal, Colombia",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DE LA CALIDAD AMBIENTAL DE LAS AREAS VERDES URBANAS DE LAS COMUNAS 2 Y 4 DEL MUNICIPIO DE OCAÑA, NORTE DE SANTANDER, COMO INSUMO PARA PROCESOS DE ORDENAMIENTO TERRITORIAL",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ZONIFICACIÓN ESPACIAL DE LA AMENAZA POR FRECUENCIA DE INCENDIOS FORESTALES EN BOSQUE SECO: CASO OCAÑA – NORTE DE SANTANDER",
+   "anio": "2020",
+   "medio": "Ocaña · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional CATATUMBARÍ"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "USO DE DRONES EN SISTEMAS DE PASTOREO Y PRADERA",
+   "anio": "2020",
+   "medio": "Ocaña · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional CATATUMBARÍ"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ANÁLISIS DE SANIDAD VEGETAL DE CULTIVOS PRÓXIMOS AL DISTRITO DE RIEGO ASUDRA DEL MUNICIPIO DE ÁBREGO – NORTE DE SANTANDER, A PARTIR DE IMÁGENES DE DRONE",
+   "anio": "2020",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Juan David Herrera Galviz, Juan Carlos Hernandez Criado",
+   "doi": "10.24054/16927257.v35.n35.2020.3912",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Ingeniería Ambiental - Aplicaciones de coagulantes en el tratamiento del agua para consumo humano: un enfoque en el uso sostenible de coagulantes naturales",
+   "anio": "2020",
+   "medio": "Eco e ediciones",
+   "autores": "Juan David Herrera Galviz, Yim Rodriguez Diaz, Juan Pablo Rodriguez Miranda, Juan Carlos Hernandez Criado",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Inventario Forestal para la caracterización agroecológica de 15 predios del municipio de La Esperanza, Norte de Santander, Colombia",
+   "anio": "2020",
+   "medio": "Aportes al desarrollo sostenible desde el enfoque de las ciencias agrarias y del ambiente para el Nororiente colombiano",
+   "autores": "Juan David Herrera Galviz, Juan Carlos Hernandez Criado, Alfonso Eugenio Capacho Mogollon, Jelsy Millena Jacome Suarez, Juan Pablo Rodriguez Miranda",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DEL RIESGO AMBIENTAL QUE GENERAN LOS VEHICULOS TRANSPORTADORES DE SUSTANCIAS PELIGROSAS EN LAS CARRERAS 5a Y 6a DEL CASCO URBANO DEL MUNICIPIO DE ABREGO, NORTE DE SANTANDER",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE LOS CONFLICTOS SOCIOAMBIENTALES POR INVASIÓN DE ASENTAMIENTOS HUMANOS EN OCAÑA NORTE DE SANTANDER Y SU IMPACTO EN EL MEDIO NATURAL Y EN LOS PROCESOS URBANÍSTICOS DE LA CIUDAD.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIVERSIDAD Y COMPOSICIÓN FLORÍSTICA EN PAISAJES RURALES DEL MUNICIPIO ARBOLEDAS, NORTE DE SANTANDER, COLOMBIA,",
+   "anio": "2019",
+   "medio": "Cúcuta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Semana Internacional de Ciencia, Tecnología e Innovación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análisis de la frecuencia de incendios forestales en el ecosistema de Bosque Seco de Ocaña – Norte de Santander",
+   "anio": "2019",
+   "medio": "Yopal · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ingeniería IES 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPORTANCIA DEL INVENTARIO FORESTAL EN LA CARACTERIZACIÓN AGROECOLÓGICA DE 15 PREDIOS DEL MUNICIPIO DE LA ESPERANZA, NORTE DE SANTANDER COLOMBIA",
+   "anio": "2019",
+   "medio": "Ocaña · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Seminario Internacional CATATUMBARÍ"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE SANIDAD VEGETAL DE CULTIVOS PRÓXIMOS AL DISTRITO DE RIEGO ASUDRA DEL MUNICIPIO DE ÁBREGO – NORTE DE SANTANDER, A PARTIR DE IMÁGENES DE DRONE",
+   "anio": "2019",
+   "medio": "Ocaña · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Innovación Tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Vulnerabilidad Económica ante de los incendios forestales, de la zona del Bosque Seco Tropical en Ocaña",
+   "anio": "2019",
+   "medio": "Manizales · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "8 Congreso Internacional para el Desarrollo Sostenible y el Medio Ambiente"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Uso de RPAS (drones), para la elaboración de modelos digitales de elevación en el distrito de riego Asudra de Ábrego – Norte de Santander, como insumo para agricultura de precisión",
+   "anio": "2019",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIII Congreso Colombiano de Geografía (XXIII-CCG)"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "RIESGO DE INCENDIOS A PARTIR DEL ANÁLISIS ESPACIAL DE PENDIENTES Y DE COMBUSTIBILIDAD POR USO DEL SUELO, EN LAS VEREDAS COLINDANTES CON LA ZONA URBANA DE AGUACHICA, CESAR",
+   "anio": "2019",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Juan David Herrera Galviz, Juan Carlos Hernandez Criado",
+   "doi": "10.24054/16927257.v33.n33.2019.3326",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Zonificación del riesgo territorial de incendios forestales en los municipios de Ocaña, Abrego y La Playa, Norte de Santander, como insumo para la planificación e implementación de la segunda fase del Sistema de Alertas Tempranas",
+   "anio": "2019",
+   "medio": "Investigación, desarrollo e Innovación · 2019–2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso Básico de Sistemas de Información Geográfica Aplicado al Ordenamiento Territorial",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Juan David Herrera Galviz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACION DE UN PLAN DE AHORRO Y USO EFICIENTE DE ENERGIA EN EL PALACIO MUNICIPAL Y EL EDIFICIO DE DERECHOS HUMANOS EN OCAÑA NORTE DE SANTANDER",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN Y SEGUIMIENTO DEL PROGRAMA DE MANEJO DE LOS RESIDUOS SÓLIDOS HOSPITALARIOS EN LOS PUESTOS DE SALUD PROMESA DE DIOS, CRISTO REY, LA TORCOROMA Y CIUDADELA NORTE PERTENECIENTES A LA ESE HOSPITAL EMIRO QUINTERO CAÑIZARES EN LA CIUDAD DE OCAÑA",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DE UN PLAN ESTRATÉGICO DE PREVENCIÓN, PROMOCIÓN Y PROTECCIÓN DE RIESGOS POR EL USO INADECUADO DE SUSTANCIAS AGROQUÍMICAS Y SU AFECTACIÓN A LA SALUD Y AL MEDIO AMBIENTE, EN LAS VEREDAS LLANO SUAREZ Y CASA DE TEJA DEL MUNICIPIO DE ABREGO, NORTE DE SANTANDER",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO EN LA ESTRUCTURACIÓN DE LOS NUMERALES 5.3, 6.1.4. Y 6.2 COMO INSUMO PARA LA PLANIFICACIÓN DEL SISTEMA DE GESTIÓN AMBIENTAL DEL HOSPITAL UNIVERSITARIO ERASMO MEOZ CÚCUTA, BASADO EN LA NORMA TECNICA COLOMBIANA NTC ISO 14001 DE 2015",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DEL REGLAMENTO OPERATIVO DEL RELLENO SANITARIO LAS BATEAS EN EL MUNICIPIO DE AGUACHICA, CESAR, DE ACUERDO A LOS LINEAMIENTO ESTABLECIDOS EN EL RAS",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLANIFICACION DEL SISTEMA DE GESTION AMBIENTAL PARA LA EMPRESA TRANSPORTADORES DE NORTE DE SANTANDER S.A.S, BASADO EN LOS ESTANDARES DE LA NORMA ISO 14001:2015",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "The Catatumbo geographical information system",
+   "anio": "2018",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Juan David Herrera Galviz, Juan Carlos Hernandez Criado",
+   "doi": "10.1088/1742-6596/1126/1/012015",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "AGRICULTURA DE PRECISIÓN MEDIANTE ÍNDICES DE VEGETACIÓN EN EL DISTRITO DE RIEGO ASUDRA, A PARTIR DE IMÁGENES SENTINEL",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Juan David Herrera Galviz, Juan Carlos Hernandez Criado",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Informe Técnico 2018 del Predio La Montaña",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Juan David Herrera Galviz, Jose Arnoldo Granadillo Cuello, Juan Carlos Hernandez Criado",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "AGRICULTURA DE PRECISIÓN EN EL DISTRITO DE RIEGO ASUDRA DEL MUNICIPIO DE ABREGO NORTE DE SANTANDER, A PARTIR DEL USO DE VEHÍCULOS AÉREOS NO TRIPULADOS",
+   "anio": "2018",
+   "medio": "Investigación, desarrollo e Innovación · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DE LAS ZONAS INUNDABLES EN LA ZONA URBANA DEL MUNICIPIO DE ABREGO POR MEDIO DEL CALCULO DE PERIODOS DE RETORNO SEGÚN LO ESTABLECIDO EN EL RAS 2000",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DEL PLAN DE GESTIÓN INTEGRAL DE RESIDUOS DE LA EMPRESA AGUAS KAPITAL CUCUTA S.A E.S.P.",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IDENTIFICACIÓN DE ÁREAS PRIORITARIAS PARA LA GESTIÓN INTEGRAL DEL RECURSO HÍDRICO EN LA MICROCUENCA RÍO DE ORO, QUE ABASTECE EL ACUEDUCTO DEL CASCO URBANO DEL MUNICIPIO DE RÍO DE ORO – CESAR",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO A LA CONSOLIDACIÓN DE LA FASE DE RECOLECCIÓN Y ANÁLISIS DE INFORMACIÓN PARA EL PROYECTO DE SISTEMAS DE INFORMACIÓN DEL CATATUMBO (Convenio UFPSO - IGAC), EN LOS MUNICIPIOS RIO DE ORO, OCAÑA Y ABREGO",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO A LA CONSOLIDACIÓN DE LA FASE DE RECOLECCIÓN Y ANÁLISIS DE INFORMACIÓN PARA EL SISTEMA DE INFORMACIÓN GEOGRÁFICA DEL CATATUMBO ( CONVENIO UFPSO-IGAC) EN LOS MUNICIPIOS DE EL CARMEN, CONVENCIÓN Y GONZALEZ",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "HERRAMIENTAS DE PRODUCCIÓN MÁS LIMPIA, PARA EL PROYECTO BOVINO PIE DE CRÍA DE LA UFPSO",
+   "anio": "2017",
+   "medio": "Revista Colombiana De Tecnologías De Avanzada",
+   "autores": "Juan David Herrera Galviz, Juan Carlos Hernandez Criado, Luis Augusto Jacome Gomez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IDENTIFICACIÓN DE ÁREAS PRIORITARIAS PARA RESTAURACIÓN ECOLÓGICA, ASOCIADAS A ECOSISTEMAS ACUÁTICOS Y BOSQUES DE GALERÍA, A TRAVÉS DE TECNOLOGÍAS DE LA INFORMACIÓN GEOGRÁFICA, EN EL PÁRAMO DE JURISDICCIONES, EN ÁBREGO, NORTE DE SANTANDER",
+   "anio": "2017",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Establecimiento de la cobertura vegetal en suelos degradados del bosque seco tropical de la UFPSO",
+   "anio": "2016",
+   "medio": "Tecnura",
+   "autores": "Juan David Herrera Galviz, Juan Carlos Hernandez Criado, Jose Arnoldo Granadillo Cuello",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DIAGNÓSTICO SITUACIONAL DEL HATO LECHERO UFPSO CON RESPECTO A LOS LINEAMIENTOS DE PRODUCCIÓN MÁS LIMPIA",
+   "anio": "2016",
+   "medio": "Revista Ingenio Ufpso",
+   "autores": "Juan David Herrera Galviz, Jose Arnoldo Granadillo Cuello, Juan Carlos Hernandez Criado",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONTROL DE EROSIÓN Y ESTABLECIMIENTO DE COBERTURA VEGETAL EN 49 M2 DE SUELO DEGRADADO EN EL EFECTO DE BORDE DEL BOSQUE SECO TROPICAL DE LA UFPS OCAÑA",
+   "anio": "2015",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional del Medio Ambiente"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diversidad de mariposas presentes en la Universidad Francisco de Paula Santander Ocaña, Norte de Santander",
+   "anio": "2014",
+   "medio": "Cali · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "41 Congreso Sociedad Colombiana de Entomología"
+  }
+ ]
+}

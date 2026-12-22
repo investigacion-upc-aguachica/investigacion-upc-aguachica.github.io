@@ -1,0 +1,84 @@
+{
+ "nombre": ["Carlos Adrian Trigos Cervera"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Técnico - nivel medio",
+   "titulo": "Tecnico en Asistencia Administrativa",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA CENTRO DE COMERCIO",
+   "anio": "2020"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "COLEGIO GUILLERMO LEON VALENCIA DE AGUACHICA",
+   "anio": "2020"
+  },
+  {
+   "nivel": "No informado",
+   "titulo": "",
+   "institucion": "ICONTEC INTERNACIONAL",
+   "anio": "2025"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["Primer lugar en el 4 encuentro nacional de semilleros y joven investigador,universidadpopular del cesar seccional aguachica - Mayo de 2025"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Factores que impiden la formalización de empresas en el sector de comida rápida en Aguachica-Cesar, Colombia",
+   "anio": "2026",
+   "medio": "REVISTA DE CIENCIAS SOCIALES",
+   "autores": "Dagoberto Lozano Rivera, Carlos Adrian Trigos Cervera",
+   "doi": "10.31876/rcs.v32i2.45562",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Optimización administrativa y sostenible en la gestión de residuos orgánicos: estrategias para la plaza de mercado de publico de Aguachica, Cesar",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII CONGRESO INERNACIONAL TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION DESDE LATINOAMERICA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FACTORES QUE PROVOCAN ESTRÉS LABORAL EN INSTITUCIONES EDUCATIVAS EN AGUACHICA CESAR",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Congreso Internacional de Posgrado \"Tendencias Emergentes en la Gestión Académica y la Investigación Científica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CONSECUENCIAS DEL MANEJO INADECUADO DE RESIDUOS EN LA COMERCIALIZACIÓN DE ESPECIES PISCÍCOLAS EN GAMARRA, CESAR.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Congreso Internacional de Posgrado \"Tendencias Emergentes en la Gestión Académica y la Investigación Científica\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FACTORES CLAVE PARA IMPLEMENTAR EL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO EN EMPRESAS PÚBLICAS DE AGUACHICA.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LOS TRATADOS DE LIBRE COMERCIO COLOMBIA-ESTADOS UNIDOS EN EL COMERCIO BILATERAL Y EL DESARROLLO ECONÓMICO: EVALUACIÓN Y RECOMENDACIONES.",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3er Encuentro Nacional de Semilleros y Joven Investigador \"Investigación e Innovación, Pilar del Desarrollo Sostenible\""
+  }
+ ]
+}

@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Luis Hernando Montoya Armenta"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Luis Hernando Montoya Armenta"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://www.scopus.com/authid/detail.uri?authorId=55345630600",
@@ -50,22 +44,8 @@
    "anio": "1999"
   }
  ],
- "lineas": [
-  "Química de Aguas",
-  "Gestión Integral del Recurso Hídrico",
-  "Contaminación Ambiental",
-  "Quimica Analitica Ambiental",
-  "Recursos hídricos y suelos",
-  "Manejo de residuos",
-  "Gestión y control ambiental"
- ],
- "reconocimientos": [
-  "Tesis Meritoria,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2015",
-  "Mejor Proyecto en Modalidad Póster en el X Encuentro Nacional y IV Internacional de Semilleros de Investigación,Fundacion Red Colombiana de Semilleros de Investigacion RedColsi - Nodo Bucaramanga - Octubre de 2007",
-  "Tesis Mención Cum Laude, Doctorado en Ingeniería Ambiental,Universidad del País Vasco/Euskal Herriko Unibertsitatea - Noviembre de 2013",
-  "Reconocimiento por generar proyectos que destacan la labor investigativa del programa de Ingeniería Agroindustrial de la Universidad Popular del Cesar - Seccional Aguachica,UNIVERSIDAD POPULAR DEL CESAR - Marzo de 2008",
-  "Distinción Andrés Bello,Instituto Colombiano para la Evaluación de la Educación - de 1991"
- ],
+ "lineas": ["Química de Aguas", "Gestión Integral del Recurso Hídrico", "Contaminación Ambiental", "Quimica Analitica Ambiental", "Recursos hídricos y suelos", "Manejo de residuos", "Gestión y control ambiental"],
+ "reconocimientos": ["Tesis Meritoria,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2015", "Mejor Proyecto en Modalidad Póster en el X Encuentro Nacional y IV Internacional de Semilleros de Investigación,Fundacion Red Colombiana de Semilleros de Investigacion RedColsi - Nodo Bucaramanga - Octubre de 2007", "Tesis Mención Cum Laude, Doctorado en Ingeniería Ambiental,Universidad del País Vasco/Euskal Herriko Unibertsitatea - Noviembre de 2013", "Reconocimiento por generar proyectos que destacan la labor investigativa del programa de Ingeniería Agroindustrial de la Universidad Popular del Cesar - Seccional Aguachica,UNIVERSIDAD POPULAR DEL CESAR - Marzo de 2008", "Distinción Andrés Bello,Instituto Colombiano para la Evaluación de la Educación - de 1991"],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -1536,4 +1516,3 @@
   }
  ]
 }
-

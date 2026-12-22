@@ -1,0 +1,252 @@
+{
+ "nombre": ["Erlin Carpio Vega"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Ciencias Ambientales",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización Tecnológica en Procesos Pedagógicos de la Formación Profesional",
+   "institucion": "Servicio Nacional De Aprendizaje Atlantico",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y SANITARIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2007"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "instituto tecnico industrial pedro castron monsalvo",
+   "anio": "2000"
+  }
+ ],
+ "lineas": ["Indicadores, Índices y Perfiles Ambientales", "Planificación Ambiental Estratégica", "Valoración Económica Ambiental", "Sistema de Gestión Ambiental y Aseguramiento de la Calidad"],
+ "reconocimientos": ["MENCIÓN DE HONOR POR EXCELENCIA ACADÉMICA,INSTITUTO TÉCNICO INDUSTRIAL PEDRO CASTRO MONSALVO (VALLEDUPAR, CESAR) - de 2000", "5º PUESTO EXÁMENES DE CALIDAD DE LA EDUACIÓN SUPERIOR PARA INGENIERÍA AMBIENTAL,Instituto Colombiano para la Evaluación de la Educación - de 2005", "Tesis Meritoria (4.80 de 5.00),UNIVERSIDAD POPULAR DEL CESAR - de 2007"],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Inventario de gases de efecto invernadero en la ciudad de Valledupar. Limitaciones y desafíos",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Planeación prospectiva empleando Mic Mac en la formulación del PGIRS de doce comunidades Kankuamas del municipio de Valledupar",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Jornada Internacional de Socialización de Resultados de Proyectos de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración económica de los bienes y servicios ambientales del Parque Natural Regional Los Besotes, jurisdicción de Valledupar - Cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Jornada Internacional de Socialización de Resultados de Proyectos de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementación de un modelo etnoeducativo que involucra el uso eficiente del agua en la Institución Etnoeducativa Cabo de la Vela, La Guajira",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Jornada Internacional de Socialización de Resultados de Proyectos de Investigación"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "DIAGNOSTICO DEL COMPONENTE AMBIENTAL Y DE GESTIÓN DE RIESGO ESTABLECIDO EN LOS PLANES DE ORDENAMIENTO TERRITORIAL DE LOS MUNICIPIOS QUE CONFORMAN EL ÁREA METROPOLITANA DE VALLEDUPAR",
+   "anio": "2018",
+   "medio": "The Expo 2015",
+   "autores": "Erlin Carpio Vega, Karina Paola Torres Cervera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "HACIA UNA GUÍA DE DISEÑO DE INDICADORES AMBIENTALES",
+   "anio": "2017",
+   "medio": "Carpio Vega, Erlin David",
+   "autores": "Erlin Carpio Vega, Loris Jatsiyanis Rosado Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de una Metodología de Investigación en el Aula para el Abordaje de Problemas Socioambientales Territoriales de Valledupar (Colombia)",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un Sistema de Indicadores de Desarrollo Sostenible para el Municipio de La Jagua de Ibirico, Cesar",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un Observatorio de Desarrollo Humano Sostenible de La Jagua de Ibirico (Cesar, Colombia)",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación del estado de cumplimiento legal-ambiental de los proyectos de material de arrastre del corredor minero, Departamento del Cesar",
+   "anio": "2016",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Encuentro Internacional de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño e implementación de un observatorio de desarrollo sostenible y ciudad resiliente para el municipio de La Jagua de Ibirico - Cesar",
+   "anio": "2016",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Educación en Ingeniería ACOFI"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño de una Metodología de Investigación en el Aula para el Abordaje de Problemas Socioambientales Territoriales de Valledupar (Colombia)",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Erlin Carpio Vega, Loris Jatsiyanis Rosado Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación del estado de cumplimiento legal-ambiental de los proyectos de material de arrastre del corredor minero, Departamento del Cesar",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Erlin Carpio Vega, Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño de un Sistema de Indicadores de Desarrollo Sostenible para el Municipio de La Jagua de Ibirico, Cesar",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Erlin Carpio Vega, Loris Jatsiyanis Rosado Quintero, Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diseño de un Observatorio de Desarrollo Humano Sostenible de La Jagua de Ibirico (Cesar, Colombia)",
+   "anio": "2016",
+   "medio": "INVESTIGACIÓN, CIENCIA Y TECNOLOGÍA COMO EJES TRANSVERSALES PARA EL DESARROLLO DE LA PAZ EN COLOMBIA",
+   "autores": "Erlin Carpio Vega",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "El método Delphi como herramienta de construcción y validación social de indicadores ambientales",
+   "anio": "2015",
+   "medio": "Agunkuya",
+   "autores": "Erlin Carpio Vega, Loris Jatsiyanis Rosado Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE GESTION INTEGRAL DE RESIDUOS HOSPITALARIOS Y SIMILARES DE LA IPS VISION CARIBE VALLEDUPAR – CESAR",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II Seminario de Geología, Minería y Medio Ambiente",
+   "anio": "2007",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Guía de Diseño de Indicadores Ambientales: Principios Básicos",
+   "anio": "2007",
+   "medio": "",
+   "autores": "Erlin Carpio Vega",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Sistema de Indicadores Ambientales para Proyectos Carboníferos Colombianos: Una Propuesta",
+   "anio": "2007",
+   "medio": "",
+   "autores": "Erlin Carpio Vega",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SIGEBA Minería de Carbón 1.0",
+   "anio": "2007",
+   "medio": "",
+   "autores": "Erlin Carpio Vega",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI Encuentro de Estudiantes de Ingeniería Ambiental y Sanitaria",
+   "anio": "2006",
+   "medio": "Pereira · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La Vida de Jeremías",
+   "anio": "2005",
+   "medio": "Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminario-Taller Bombas, Diseño y Modelación de Acueductos",
+   "anio": "2005",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

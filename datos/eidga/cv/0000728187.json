@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Fabian Armando Barbosa Páez"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Fabian Armando Barbosa Páez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0000-0003-3227-423",
@@ -34,12 +28,8 @@
    "anio": "2010"
   }
  ],
- "lineas": [
-  "Energías Renovables"
- ],
- "reconocimientos": [
-  "Mención de Honor ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Octubre de 2022"
- ],
+ "lineas": ["Energías Renovables"],
+ "reconocimientos": ["Mención de Honor ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Octubre de 2022"],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -295,4 +285,3 @@
   }
  ]
 }
-

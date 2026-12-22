@@ -1,0 +1,72 @@
+{
+ "nombre": ["Caleb Mariano Posada Alvarez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Dirección de Proyectos",
+   "institucion": "Universidad Benito Juárez",
+   "anio": ""
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Master Universitario en Sistemas Integrados de Gestión de la Prevención de Riesgos Laborales, la Calidad, el Medio Ambiente y la Responsabilidad Social Corporativa",
+   "institucion": "UNIR",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GERENCIA DE PROYECTOS DE INGENIERIA",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2000"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA DE MINAS",
+   "institucion": "Universidad Pedagógica Y Tecnológica De Colombia - Uptc - Sede Sogamoso",
+   "anio": "1998"
+  }
+ ],
+ "lineas": ["SOSTENIBILIDAD Y GESTION AMBIENTAL"],
+ "reconocimientos": ["Liderazgo ,Carbones de Cerrejon Limited - Mayo de 2013"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACION DEL PLAN DE MANEJO AMBIENTAL DE LAS ACTIVIDADES DE EXPLOTACIÓN DENTRO DEL AREA DE CONCESION N°0311-20 SANTA LUCIA DEL VALLE S.A.S. EN LA VIA AL CORREGIMIENTO DE RIO SECO EN EL MUNICIPIO DE VALLEDUPAR EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria, · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INSPECCION SEGUIMIENTO Y RECOMENDACIONES EN LA OPTIMIZACIÓN DEL SISTEMA DE ACUEDUCTO DEL MUNICIPIO DE SAN DIEGO – CESAR",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria, · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE SISTEMA DE GESTIÓN AMBIENTAL BASADO EN NTC-ISO 14001-2015, PARA INDUSTRIAS PANADERÍA GALÁN S.A.S. DE VALLEDUPAR.",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria, · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE SISTEMA DE GESTIÓN AMBIENTAL BASADO EN NTC-ISO 14001-2015, PARA INDUSTRIAS PANADERÍA GALÁN S.A.S. DE VALLEDUPAR",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria, · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

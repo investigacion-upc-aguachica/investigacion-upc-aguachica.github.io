@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Carlos Andrés Sánchez Arias"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Carlos Andrés Sánchez Arias"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0004-0681-5611",
@@ -17,15 +11,15 @@
  "formacion": [
   {
    "nivel": "Especialización",
-   "titulo": "ESPECIALIZACIÓN EN GERENCIA DE LA SEGURIDAD Y SALUD EN EL TRABAJO",
-   "institucion": "UNIVERSIDAD ECCI",
-   "anio": "2018"
-  },
-  {
-   "nivel": "Especialización",
    "titulo": "ESPECIALIZACION EN GESTION PUBLICA",
    "institucion": "Escuela Superior De Administración Pública",
    "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN GERENCIA DE LA SEGURIDAD Y SALUD EN EL TRABAJO",
+   "institucion": "UNIVERSIDAD ECCI",
+   "anio": "2018"
   },
   {
    "nivel": "Pregrado/Universitario",
@@ -34,12 +28,8 @@
    "anio": "2016"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -70,4 +60,3 @@
   }
  ]
 }
-

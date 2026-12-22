@@ -1,0 +1,51 @@
+{
+ "nombre": ["Gridis Yulieth Cortes Henao"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Ciencias Ambientales",
+   "institucion": "UNIVERSIDAD DE CORDOBA",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "MICROBIOLOGIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2006"
+  }
+ ],
+ "lineas": ["EVALUACION AMBIENTAL Y TRATAMIENTO DE AGUAS RESIDUALES"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estado del agua del río cesar por vertimientos residuales de la ciudad de Valledupar. Bioindicación por índice BMWP/Col",
+   "anio": "2019",
+   "medio": "Tecnura",
+   "autores": "Gridis Yulieth Cortes Henao",
+   "doi": "10.14483/22487638",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APLICACIÓN DE MODELOS MATEMÁTICOS PARA EVALUAR EL COMPORTAMIENTO DEL OXÍGENO DISUELTO EN EL RÍO CESAR ENTRE LOS VERTIMIENTOS DE LA PAZ Y SALGUERO Y SU RELACIÓN CON COMPONENTES MICROBIOLÓGICOS E INDICE DE CALIDAD BMWP.",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "AISLAMIENTO Y CARACTERIZACIÓN DE BACTERIAS CON CAPACIDAD DE TOLERAR DDT Y METIL PARATION A PARTI DE SUELO CONTAMINADO EN EL MUNICIPIO DE CODAZZI (CESAR)",
+   "anio": "2005",
+   "medio": "Investigación y desarrollo · 2005–2006",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

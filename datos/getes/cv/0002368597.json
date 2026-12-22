@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Victor Benjamin Herrera Casadiegos"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Victor Benjamin Herrera Casadiegos"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0009-0003-3590-904",
@@ -22,12 +16,8 @@
    "anio": "2005"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -40,4 +30,3 @@
   }
  ]
 }
-

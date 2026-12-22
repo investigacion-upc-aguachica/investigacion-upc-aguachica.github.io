@@ -1,0 +1,101 @@
+{
+ "nombre": ["Santander Duran Escalona"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Valoración económica de los bienes y servicios turísticos y ambientales del balneario \"Azucarbuena\" del corregimiento de La Mesa jurisdicción de Valledupar",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estrategias para la recuperación y conservación del balneario hurtado de la ciudad de Valledupar, Cesar",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Impacto del poliestireno expandido en la prestación del servicio de recolección, transporte y disposición final de residuos en Valledupar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de los residuos peligrosos en la Universidad Popular del César-sede Sabanas y el Instituto Técnico Comfacesar",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Fortalecimiento institucional a la asociación Asopizanda mediante el aprovechamiento de abonos orgánicos y lombricultura para mejorar las condiciones sanitarias y de producción del galpón de gallinas ponedoras en el corregimiento de Pizanda – Nariño",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "La Parranda Vallenata",
+   "anio": "2016",
+   "medio": "Cámara de Comercio de Valledupar",
+   "autores": "Santander Duran Escalona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un programa para el uso eficiente y ahorro del agua de la institución educativa \"Sagrado Corazón De Jesús\" en el municipio de Agustín Codazzi",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Pánel Foro: El Hábitat Del Cesar",
+   "anio": "2015",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Concierto Ambiental \"Un Canto Por La Vida\"",
+   "anio": "2015",
+   "medio": "Bogotá, D.c. · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conversatorio: Contaminación Atmosférica Y Cambio Climático",
+   "anio": "2015",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

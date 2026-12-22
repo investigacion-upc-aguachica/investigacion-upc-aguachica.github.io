@@ -1,0 +1,1700 @@
+{
+ "nombre": ["Angelica Patricia Vanegas Padilla"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&user=O15ORbkAAAAJ&view_op=list_works&gmla=AMpAcmT_c-PX5MHOHq5kbEcMAsPfp_3x6N7MmmVGcb5Wz8HTaH8LNQvPSOw4MD2szOfftOeeIzB7Nw",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Angelica-Patricia-Vanegas-Padilla-2",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://co.linkedin.com/in/ang%C3%A9lica-patricia-vanegas-padilla-1214a51a2",
+   "red": "LinkedIn"
+  },
+  {
+   "url": "https://orcid.org/0000-0001-5087-6172",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Ciencias de la Educación",
+   "institucion": "Universidad Pedagógica Experimental Libertador. (UPEL). Caracas",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "DESARROLLO SOSTENIBLE Y MEDIO AMBIENTE",
+   "institucion": "Universidad De Manizales - Umanizales",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "GESTIÓN AMBIENTAL",
+   "institucion": "FUNDACION UNIVERSITARIA DEL AREA ANDINA",
+   "anio": "2012"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERÌA AMBIENTAL Y SANITARIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2008"
+  }
+ ],
+ "lineas": ["SOSTENIBILIDAD Y GESTIÓN AMBIENTAL", "DESARROLLO SOCIAL Y HUMANO - DSH"],
+ "reconocimientos": ["Docencia Meritoria Programa de Ingeniería Ambiental y Sanitaria,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2023"],
+ "productos": [
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MÓDULO RESPONSABILIDAD SOCIAL PARA EL DESARROLLO SOSTENIBLE-",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO DE PLAN DE GESTIÓN INTEGRAL DE RESIDUOS DE CONSTRUCCIÓN Y DEMOLICIÓN (RCD) EN LA EMPRESA VYO INGENIERÍA S.A.S UBICADA EN VALLEDUPAR, CESAR",
+   "anio": "2024",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Jornada de Socialización de Resultados de Investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICIENCIA DEL LADRILLO UTILIZANDO MEZCLA DE ARCILLA Y RESIDUOS DE VIDRIO COMO AGREGADO FINO EN LOS PROCESOS CONSTRUCTIVOS DEL MUNICIPIO DE VALLEDUPAR – CESAR",
+   "anio": "2024",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "The Expo Semilleros y Jóvenes Investigadores 2024"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AISLAMIENTO DE MICROORGANISMOS EN SUELOS CULTIVADOS CON PLANTAS DE AJÍ (CAPSICUM SP) PARA CONTROL BIOLÓGICO DE HONGOS FITOPATÓGENOS QUE ATACAN LOS CULTIVOS EN SAN DIEGO - CÉSAR",
+   "anio": "2024",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ciencias Ambientales - SUE CARIBE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO DE UN SISTEMA SOLAR FOTOVOLTAICO PARA LA GRANJA UBICADA EN LA INSTITUCIÓN EDUCATIVA TÉCNICA AGROPECUARIA BENJAMÍN HERRERA DEL MUNICIPIO DE ARIGUANI – MAGDALENA",
+   "anio": "2024",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CITER – Congreso Internacional de Energías Renovables\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación en el Plan de Gestión Integral de Residuos Sólidos PGIRS en el municipio de La Paz, Cesar",
+   "anio": "2024",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "The Expo Semilleros y Jóvenes Investigadores 2024"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Eficiencia del ladrillo utilizando mezcla de arcilla y residuos de vidrio como agregado fino en los procesos constructivos del municipio de Valledupar – Cesar.",
+   "anio": "2024",
+   "medio": "Revista Politécnica",
+   "autores": "Angelica Patricia Vanegas Padilla, Carmen Julia Pedroza Padilla, Eberto Ortega Sinning",
+   "doi": "10.33571/rpolitec.v20n40a8",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "RECICLAJE DE LLANTAS: ALTERNATIVA DE MATERIA PRIMA PARA LA CONSTRUCCIÓN SOSTENIBLE DE PAVIMENTOS EN LA CIUDAD DE VALLEDUPAR - CESAR",
+   "anio": "2024",
+   "medio": "Revista Politécnica",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "10.33571/rpolitec.v20n39a1",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Valoración Económica Ambiental de Relicto de Bosque Seco Tropical (BST) en Inmediaciones a la Granja Experimental de la Universidad Popular Del Cesar – Valledupar, Colombia.",
+   "anio": "2024",
+   "medio": "Revista Investigación E Innovación En Ingenieria",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "10.47185/27113760",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DEL PLAN INSTITUCIONAL DE GESTIÓN AMBIENTAL (PIGA PARA EL CENTRO DE PROTECCIÓN Y BIENESTAR ANIMAL DE VALLEDUPAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CREACIÓN DE UNA HERRAMIENTA TÉCNICA PARA LA EVALUACIÓN DEL MANEJO INTEGRAL DE LOS RESIDUOS HOSPITALARIOS Y SIMILARES GENERADOS EN EL HOSPITAL SANTO TOMAS DE VILLANUEVA, LA GUAJIRA",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE PLAN DE GESTIÓN INTEGRAL DE RESIDUOS DE CONSTRUCCIÓN Y DEMOLICIÓN RCD EN LA EMPRESA V&O INGENIERÍA SAS UBICADA EN VALLEDUPAR, CÉSAR",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN GEOTÉCNICA AMBIENTAL DE LA CALIDAD DE LOS SUELOS EXPLORADOS POR VYO INGENIERÍA S.A.S, PARA LA RELOCALIZACIÓN DEL ARROYO SAN ANTONIO UBICADO EN LA MINA PRIBBENOW\"",
+   "anio": "2023",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "REALIZAR UNA CAMPAÑA GEOTÉCNICA EN LA MINA PRIBBENOW DE LA DRUMMOND LTD, CON LA REALIZACIÓN DE ENSAYOS DE CAMPO, MUESTREO EN CAMPO Y ENVÍO DE MUESTRAS A LA PONTIFICIA UNIVERSIDAD JAVERIANA EN BOGOTÁ.",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Congreso Internacional de Ingeniería Ambiental y Sanitaria - Tecnologías para la Sustentabilidad en tiempos de Emergencia Ambiental",
+   "anio": "2023",
+   "medio": "Cúcuta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Ingeniería Ambiental y Sanitaria - Tecnologías para la Sustentabilidad en tiempos de Emergencia Ambiental"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RECICLAJE DE LLANTAS PARA LA FABRICACIÓN DE ARENA PLÁSTICA PARA LA PRODUCCIÓN DE PAVIMENTO",
+   "anio": "2023",
+   "medio": "Cúcuta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congreso Internacional de Ingeniería Ambiental y Sanitaria - Tecnologías para la Sustentabilidad en tiempos de Emergencia Ambiental"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Obtención de Bioplástico Usando Almidón de la semilla de mango y aceites comestibles generados en Restaurantes de la zona centro de Valledupar Cesar",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Foro Regional Día Mundial Del Ambiente 2023, “Soluciones Para La Contaminación Por Plásticos”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SICEL - \" Simposio Internacional en Calidad de la Energía Eléctrica 2023\"",
+   "anio": "2023",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DISEÑO DE UN SISTEMA SOLAR FOTOVOLTAICO PARA LA GRANJA UBICADA EN LA INSTITUCIÓN EDUCATIVA TÉCNICA AGROPECUARIA BENJAMÍN HERRERA DEL MUNICIPIO DE ARIGUANI MAGDALENA",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Jornada de socialización de resultados de investigación, titulada: EXPLORANDO SOLUCIONES SOSTENIBLES A TRAVÉS DE LA INVESTIGACIÓN - ISBN 978-628-7654-06-8"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LOS MERCADOS VERDES BASADOS EN LA UTILIZACIÓN DE LA HOJA DE PALMA ESTERA PARA ARTESANÍAS EN EL MUNICIPIO DE CHIMICHAGUA – CESAR",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Jornada de socialización de resultados de investigación, titulada: EXPLORANDO SOLUCIONES SOSTENIBLES A TRAVÉS DE LA INVESTIGACIÓN - ISBN 978-628-7654-06-8"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA EFECTIVIDAD DE LA CENIZA DEL BAGAZO DE CAÑA DE AZÚCAR EN LA RESISTENCIA A LA COMPRESIÓN DEL CONCRETO",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Encuentro THE EXPO - Semilleros y Jóvenes Investigadores - Construcción de formadores de paz en ciencia, tecnología e innovación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "OBTENCIÓN DE BIOPLÁSTICO USANDO ALMIDÓN DE LA SEMILLA DE MANGO Y ACEITES COMESTIBLES GENERADOS EN LOS RESTAURANTES DE LA ZONA CENTRO DE VALLEDUPAR-CESAR",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Jornada de socialización de resultados de investigación, titulada: EXPLORANDO SOLUCIONES SOSTENIBLES A TRAVÉS DE LA INVESTIGACIÓN - ISBN 978-628-7654-06-8"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Modelo curricular para la mitigación de la contaminación auditiva en la Universidad Popular del Cesar sede campus universitario.",
+   "anio": "2023",
+   "medio": "Barranquilla · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Jornada de Investigación para la Transformación Social"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Geotechnical Zoning for the ConstructionofanIrrigation District in the Department of Atlántico- Colombia",
+   "anio": "2023",
+   "medio": "Abstract Journal In Earthquake Engineering",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "10.32629/jbt.v5i1.1200",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Geotechnical Zoning of the Soils of theValledupar City Using a GIS",
+   "anio": "2023",
+   "medio": "Abstract Journal In Earthquake Engineering",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "10.32629/jbt.v5i1.1171",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE BIOGAS, A PARTIR DE UN BIODIGESTOR UTILIZANDO RESIDUOS ORGÁNICOS Y AGUAS RESIDUALES GENERADAS EN LA CENTRAL DE ABASTOS DE VALLEDUPAR - CESAR",
+   "anio": "2023",
+   "medio": "Revista Politécnica",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning, Ingris Johanna Morales Miranda, Maria Alejandra Vega Ochoa, Diana Lucia Vanegas Padilla",
+   "doi": "10.33571/rpolitec.v19n37a",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFECTO DE LA QUÍMICA DE CARBONATOS Y LA ACIDIFICACIÓN OCEÁNICA EN LA CALCIFICACIÓN Y FECUNDIDAD DE ALGAS CORALINÁCEAS COSTROSAS DE AMBIENTES CON SURGENCIA ESTACIONAL EN EL CARIBE COLOMBIANO",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "GESTIÓN PARA LA CONSERVACIÓN DE LAS ESPECIES DE ACROPORA BASADA EN SU IMPORTANCIA COMO HÁBITAT PARA LA PESCA, EN EL TRABAJO COMUNITARIO Y LA EDUCACIÓN",
+   "anio": "2023",
+   "medio": "Investigación y desarrollo · Desde 2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LOS MERCADOS VERDES BASADOS EN LA UTILIZACIÓN DE LA HOJA DE PALMA ESTERA PARA ARTESANÍAS EN EL MUNICIPIO DE CHIMICHAGUA CESAR",
+   "anio": "2022",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "INTEGRACIÓN DE DATOS INSTITUCIONALES ASOCIADOS A PROYECTOS DE RESIDUOS PELIGROSOS «RESPEL» OTORGADOS POR CORPOCESAR A PARTIR DE SISTEMAS DE INFORMACIÓN",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DE ESTRATEGIAS DE PRODUCCIÓN MÁS LIMPIA PARA MEJORAR EL DESEMPEÑO AMBIENTAL DE LA EMPRESA VYO INGENIERÍA EN VALLEDUPAR, CESAR",
+   "anio": "2022",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN EN EL DESARROLLO DEL PLAN DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS “PGIRS” DEL MUNICIPIO DE LA PAZ CESAR",
+   "anio": "2022",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO DE LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES DE LA EMPRESA SAUBER COLOMBIA SAS EN SANTA MARTA MAGDALENA",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RECUPERACIÓN DEL PAISAJE URBANO MEDIANTE EL MANEJO Y APROVECHAMIENTO DE LOS RESIDUOS SÓLIDOS EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO Y FORTALECIMIENTO AL PROYECTO AMBIENTAL ESCOLAR - PRAE - DE LAS INSTITUCIONES EDUCATIVAS OFICIALES Y AL PROGRAMA DE EDUCACION AMBIENTAL DEL MUNUCIPIO DE SAN DIEGO - CESAR.",
+   "anio": "2022",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA ELÉCTRICO FOTOVOLTAICO PARA LA GRANJA UBICADA EN LA INSTITUCIÓN EDUCATIVA TÉCNICA AGROPECUARIA BENJAMIN HERRERA DEL MUNICIPIO DE ARIGUANI MAGDALENA.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "CONSULTORÍA PARA LA ELABORACIÓN DE ESTUDIOS Y DISEÑOS PARA REALIZAR LA AUTOCONSTRUCCIÓN DE DE TRAMOS VIALES DEL ÁREA URBANA DEL MUNICIPIO DE PAILITAS - CESAR",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA INCIDENCIA GEOTÉCNICA PARA LA CONSTRUCCIÓN DE UN DISTRITO DE RIEGO EN EL DEPARTAMENTO DEL ATLÁNTICO - COLOMBIA",
+   "anio": "2022",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI JORNADA DE SOCIALIZACIÓN DE RESULTADOS DE PROYECTOS DE INVESTIGACIÓN - THE EXPO SEMILLEROS 2022"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTABILIZACIÒN DE TALUDES UTILIZANDO EL PASTO VETIVER (CHRYSPOGON ZIZANOIDES) ENTRE LA VÌA DE LA VEREDA MONTE GRANDE Y LA CABECERA MUNICIPAL DE PUEBLO BELLO - CESAR",
+   "anio": "2022",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI JORNADA DE SOCIALIZACIÓN DE RESULTADOS DE PROYECTOS DE INVESTIGACIÓN - THE EXPO SEMILLEROS 2022"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE LA INCIDENCIA GEOTÉCNICA PARA LA CONSTRUCCIÓN DE UN DISTRITO DE RIEGO EN EL DEPARTAMENTO DEL ATLÁNTICO - COLOMBIA",
+   "anio": "2022",
+   "medio": "Valledupar · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Foro Regional 2022: Día Mundial del Medio Ambiente 2022: – Territorios Sostenibles, organizado por todas las Universidades de la Región adscritas a la REDDIAM Nodo Caribe & ACOFI"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL ESTADO ACTUAL DEL MANEJO DE LOS RESIDUOS SÓLIDOS GENERADOS EN EL BARRIO 21 DE ENERO (SAN DIEGO-CESAR-COLOMBIA",
+   "anio": "2022",
+   "medio": "Agustín Codazzi · Compilador de memorias , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI CONGRESO NACIONAL DE SEMILLEROS DE INVESTIGACIÓN E INNOVACION 2022"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "LA EDUCACIÓN EN EL CURRÍCULO: FACTORES AUDITIVOS COMO DESAFÍO AMBIENTAL EN LA UNIVERSIDAD POPULAR DEL CESAR.",
+   "anio": "2022",
+   "medio": "Revista Venezolana De Investigación Educativa",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ANÁLISIS DE LA INCIDENCIA GEOTÉCNICA PARA LA CONSTRUCCIÓN DE UN DISTRITO DE RIEGO EN EL DEPARTAMENTO DE ATLÁNTICO – COLOMBIA",
+   "anio": "2022",
+   "medio": "Revista Politécnica",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "10.33571/rpolitec.v18n36a2",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ANÁLISIS DEL ESTADO ACTUAL DEL MANEJO DE LOS RESIDUOS SÓLIDOS GENERADOS EN EL BARRIO 21 DE ENERO (SAN DIEGO-CESAR-COLOMBIA)1",
+   "anio": "2022",
+   "medio": "REVISTA LASIRC",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MÓDULO PEDAGOGÍA CONTEMPORANEA PARA LA PADS",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO A LA IMPLEMENTACIÓN DEL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO SGSST DE LA ENTIDAD: A&G EMPRESA UNIPERSONAL, UBICADA EN EL MUNICIPIO DE CURUMANÍ CESAR E IMPLEMENTACIÓN DEL PLAN DE MANEJO AMBIENTAL CORRESPONDIENTE A LA CONCESIÓN N° KBN-11451",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "OBTENCIÓN DE BIOPLÁSTICO USANDO ALMIDÓN DE LA SEMILLA DE MANGO Y ACEITES COMESTIBLES GENERADOS EN LOS RESTAURANTES DE LA ZONA CENTRO DE VALLEDUPAR-CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTABILIZACIÓN DE TALUDES UTILIZANDO EL PASTO VETIVER (CHRYSOPOGON ZIZANIOIDES) ENTRE LA VÍA DE LA VEREDA MONTE GRANDE Y LA CABECERA MUNICIPAL DE PUEBLO BELLO, CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFECTIVIDAD DE LA CENIZA DEL BAGAZO DE CAÑA DE AZÚCAR EN LA RESISTENCIA A LA COMPRESIÓN DEL CONCRETO.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la capacidad biocontroladora de Bacillus thuringiensis aislados de cultivos de Capsicum sp., sobre Fusarium oxysporum",
+   "anio": "2021",
+   "medio": "Maestría En Ciencias Ambientales · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA MANTENIMIENTO Y MEJORAMIENTO DE VÍAS RURALES EN EL MUNICIPIO DE TAMALAMEQUE, DEPARTAMENTO DEL CESAR DEL PROGRAMA “COLOMBIA RURAL”",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "CONSULTORÍA PARA LOS AJUSTES A LOS ESTUDIOS Y DISEÑOS DEL ESTADIO DE BALONCESTO DE LA SEDE DE LA PAZ DE LA UNIVERSIDAD NACIONAL DE COLOMBIA EN EL MARCO DEL PROYECTO \"DISEÑO E IMPLEMENTACIÓN DEL PROYECTO FASE II DE LA SEDE DE LA PAZ - CAMPUS UNIVERSITARIO SUSTENTABLE (LA PAZ).",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DE ESTADO ACTUAL DEL MANEJO DE RESIDUOS SÓLIDOS GENERADOS EN EL BARRIO 21 DE ENERO UBICADO EN EL MUNICIPIO DE SAN DIEGO - CESAR.",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III SEMINARIO DE SOSTENIBILIDAD Y GESTIÓN AMBIENTAL \"UN MEDIO AMBIENTE SALUDABLE\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ZONIFICACIÓN GEOTÉCNICA DE LOS SUELOS DE LA CIUDAD DE VALLEDUPAR - CESAR MEDIANTE LA UTILIZACIÓN DE UN SIG",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III SEMINARIO DE SOSTENIBILIDAD Y GESTIÓN AMBIENTAL \"UN MEDIO AMBIENTE SALUDABLE\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MITIGACIÒN DE LAS ALTAS SENSACIONES TÈRMICAS DEL MUNICIPIO DE BOSCONIA-CESAR A TRAVÈS DE FORESTACIÒN CON ESPECIES NATIVAS.",
+   "anio": "2021",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso de Ingeniería Ambiental CIAMB 2021"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "COMPARACIÓN DEL ACV DE 2 ESTIBAS CONSTRUIDAS CON MADERA NATURAL Y MADERA PLÁSTICA EN SIMAPRO 8.4.0",
+   "anio": "2021",
+   "medio": "Revista Politécnica",
+   "autores": "Angelica Patricia Vanegas Padilla, Karem Dayana Fuentes Fuentes, Karina Paola Torres Cervera",
+   "doi": "10.33571/rpolitec.v17n34a1",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "MITIGACIÓN DE ALTAS SENSACIONES TÉRMICAS DEL MUNICIPIO DE BOSCONIA- CESAR A TRAVÉS DE FORESTACIÓN CON ESPECIES NATIVAS.",
+   "anio": "2021",
+   "medio": "Revista Politécnica",
+   "autores": "Angelica Patricia Vanegas Padilla, Oriana Carolina Jurado Fuentes, Ronny Javier Lopez Hernandez, Jorge Eduardo Gomez Gonzalez",
+   "doi": "10.33571/rpolitec.v17n34a8",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ZONIFICACIÓN GEOTÉCNICA DE LOS SUELOS DE LA CIUDAD DE VALLEDUPAR MEDIANTE UTILIZACIÓN DE UN SIG.",
+   "anio": "2021",
+   "medio": "Revista Politécnica",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "10.33571/rpolitec.v17n33a9",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Zonificación Geotécnica mediante un SIG en suelos de Valledupar, Col.",
+   "anio": "2021",
+   "medio": "Editorial Académica Española",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "ANÁLISIS DEL IMPACTO AMBIENTAL Y ECONÓMICO GENERADO POR UN INCENDIO FORESTAL EN EL CARIBE SECO COLOMBIANO",
+   "anio": "2021",
+   "medio": "eidec",
+   "autores": "Angelica Patricia Vanegas Padilla, Eberto Ortega Sinning, Pedro Jose Fragoso Castilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Reciclaje de llantas para fabricación de Arena Plástica",
+   "anio": "2021",
+   "medio": "La Academia Upc",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "MITIGACIÒN DE LAS ALTAS SENSACIONES TÈRMICAS DEL MUNICIPIO DE BOSCONIA-CESAR A TRAVÈS DE FORESTACIÒN CON ESPECIES NATIVAS.",
+   "anio": "2021",
+   "medio": "La Academia Upc",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MÓDULO GESTIÓN AMBIENTAL INTEGRAL PARA LA PAZ SOSTENIBLE",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MÓDULO INTERVENCIÓN PARA LA SOLUCIÓN DE PROBLEMAS AMBIENTALES",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MÓDULO POLITICAS AMBIENTALES Y LEGISLACIÓN DESARROLLO SOSTENIBLE",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MÓDULO PRAES - PARA GESTIÓN EDUCATIVA AMBIENTAL",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Módulo de Pedagogía Ambiental y Desarrollo Sostenible",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Módulo Estrategias Pedagógicas para el Empoderamiento y Comunicación Efectiva.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Módulo de Didáctica para la Educación Ambiental.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Módulo Grupos Principales y Desarrollo Sostenible",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN DE LA GOBERNANZA AMBIENTAL EN EL MUNICIPIO DE LA PAZ, CESAR.",
+   "anio": "2020",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APOYO A LA IMPLEMENTACIÓN DEL SISTEMA DE GESTIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO SG-SST DE LA ENTIDAD: A&G EMPRESA UNIPERSONAL, UBICADA EN EL MUNICIPIO DE CURUMANÍ CESAR E IMPLEMENTACIÓN DEL PLAN DE MANEJO AMBIENTAL CORRESPONDIENTE A LA CONCESIÓN N° KBN-11451",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTIÓN AMBIENTAL BAJO LA NORMA ISO 14001:2015 EN EL HOTEL WAYA, GUAJIRA.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN AMBIENTAL CON ENFOQUE EN LA GAMIFICACIÓN EN EL LAVADERO DE AUTOMOTORES BIBLOS CAR WASH DEL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL SISTEMA DE GESTIÓN AMBIENTAL EN EL MUNICIPIO DE LA PAZ -CESAR -SIGAM.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN AMBIENTAL NTCISO 14001:2015 PARA LA EMPRESA DE SERVICIOS PÚBLICOS DE AGUSTÍN CODAZZI – EMCODAZZI E.S.P.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL RIESGO DOCUMENTAL DE LAS TESIS DE PREGRADO SOBRE SISTEMAS DE GESTIÓN AMBIENTAL PRESENTADOS EN EL PROGRAMA DE INGENIERÍA AMBIENTAL Y SANITARIA EN LA UNIVERSIDAD POPULAR DEL CESAR.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO, MANTENIMIENTO, REHABILITACIÓN Y ATENCIÓN DE SITIOS CRÍTICOS DE LA CARRETERA PASTO – EL ENCANO – EL PEPINO RUTA 10 TRAMO 1003, SECTOR LA PISCICULTURA - EL PEPINO, EN EL DEPARTAMENTO DEL PUTUMAYO",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LA PAVIMENTACIÓN EN CONCRETO RÍGIDO BARRIO BELLO HORIZONTE Y TRANSVERSAL 1H EN EL MUNICIPIO DE LA JAGUA DE IBIRICO DEPARTAMENTO DEL CESAR",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II SEMINARIO DE SOSTENIBILIDAD Y GESTIÓN AMBIENTAL \"EL MUNDO DE LA CIENCIA\"",
+   "anio": "2020",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "RECICLAJE DE LLANTAS PARA LA FABRICACIÓN DE ARENA PLÁSTICA PARA LA PRODUCCIÓN DE PAVIMENTO",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SEMINARIO DE SOSTENIBILIDAD Y GESTIÓN AMBIENTAL \"EL MUNDO DE LA CIENCIA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MITIGACIÒN DE LAS ALTAS SENSACIONES TÈRMICAS DEL MUNICIPIO DE BOSCONIA-CESAR A TRAVÈS DE FORESTACIÒN CON ESPECIES NATIVAS.",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SEMINARIO DE SOSTENIBILIDAD Y GESTIÓN AMBIENTAL \"EL MUNDO DE LA CIENCIA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VALORACIÓN ECONÓMICA AMBIENTAL DE RELICTO DE BOSQUE SECO TROPICAL (BST) EN INMEDIACIONES A LA GRANJA EXPERIMENTAL DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Jornada de Socialización de Resultados de Investigación THE EXPO"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“El medio ambiente y la biodiversidad en tiempo de pandemia por Covid-19”",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Foro Regional 2020: Estado el Ambiente en el Caribe Colombiano – Perspectivas Post-Pandemia, organizado por todas las Universidades de la Región adscritas a la REDDIAM Nodo Caribe & ACOFI."
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Módulo Ecología Social",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Módulo Estrategias Pedagógicas y Didácticas para la Educación Ambiental",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Módulo Ética, Valores y Conciencia Ecológica en la Relación Sociedad y Ambiente",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL RIESGO DOCUMENTAL DE LAS TESIS DE PREGRADO SOBRE SISTEMAS DE GESTIÓN AMBIENTAL PRESENTADOS EN EL PROGRAMA DE INGENIERÍA AMBIENTAL Y SANITARIA EN LA UNIVERSIDAD POPULAR DEL CESAR.",
+   "anio": "2019",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE ZONAS EN RIESGO POR INCENDIOS FORESTALES A TRAVÉS DE SISTEMA DE INFORMACIÓN GEOGRÁFICA EN EL DEPARTAMENTO DEL CESAR.",
+   "anio": "2019",
+   "medio": "Ingenierìa Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PROGRAMA DE PRODUCCIÓNMÁS LIMPIA PARA LA EMPRESA V&O INGENIERÍA S.A.S, VALLEDUPAR, CESAR.",
+   "anio": "2019",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MITIGACIÓN DE LAS ALTASSENSACIONES TÉRMICAS DEL MUNICIPIO DE BOSCONIA-CESAR A TRAVÉS DE FORESTACIÓNCON ESPECIES NATIVAS.",
+   "anio": "2019",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RECICLAJE DE LLANTAS Y HULESCOMO MATERIA PRIMA PARA LA FABRICACIÓN DE ARENA PLÁSTICA COMO ALTERNATIVA PARALA PRODUCCIÓN DE PAVIMENTO EN VALLEDUPAR, CESAR",
+   "anio": "2019",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACIÓN ECONÓMICA AMBIENTAL DE RELICTO DE BOSQUE SECO TROPICAL (BST) EN INMEDIACIONES A LA GRANJA EXPERIMENTAL DE LA UNIVERSIDAD POPULAR DEL CESAR.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE IMPACTO AMBIENTAL DE LA REHABILITACIÓN Y CONSTRUCCIÓN DEL TRAMO VIAL LAS RAÍCES - ALTO DE LA VUELTA – BADILLO EN EL MUNICIPIO DE VALLEDUPAR, CESAR.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN HIDRÁULICA Y PLAN DE CONTINGENCIA DE LA PLANTA DE TRATAMIENTO DE AGUA POTABLE DEL MUNICIPIO DE BECERRIL CESAR.",
+   "anio": "2019",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORTALECIMIENTO DEL COMITÉ INTERINSTITUCIONAL DE EDUCACIÓN AMBIENTAL – CIDEA- A TRAVES DE LA IMPLEMENTACIÓN DE CAMPAÑAS DE EDUCACIÓN AMBIENTAL EN EL MUNICIPIO DE ORITO, PUTUMAYO.",
+   "anio": "2019",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DEL ACEITE RESIDUAL COMESTIBLE PARA LA OBTENCIÓN DE BIODIESEL GENERADO EN LA EMPRESA “TÍPICOS ELOY” UBICADO EN EL MUNICIPIO DE VALLEDUPAR, CESAR.",
+   "anio": "2019",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNOSTICO DE LA MINERÍA TRADICIONAL DECLARADAS Y DELIMITADAS COMO ÁREAS DE RESERVA ESPECIAL EN EL DISTRITO DE RIOHACHA, LA GUAJIRA.",
+   "anio": "2019",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PAGA PARA EL SUMINISTRO DE AFIRMADO VÍA 2702, SECTOR REMOLINO SITIONUEVO PR 29+000 - PR38+000, DEPARTAMENTO DEL MAGDALENA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN AMBIENTAL DE CIERRE Y CLAUSURA DE CELDA DE OPERACIÓN DEL RELLENO SANITARIO MUNICIPAL DE ALBANIA, DEPARTAMENTO DE LA GUAJIRA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LA CARRETERA LORICA – SAN ONOFRE (RUTA 9004) SECTOR COVEÑAS – TOLÚ (PR30+0000 – PR41+0000, PR46+0100 – PR93+0683) EN EL DEPARTAMENTO DE SUCRE",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MANTENIMIENTO DE LA CARRETERA CHAPARRAL-ORTEGA. RUTA 3602. PR1+0000 AL PR47+0540 Y CARRETERA ORTEGA GUAMO. RUTA 3603. ENTRE EL PR0+0000 AL PR36+0253, DEPARTAMENTO DEL TOLIMA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE HABILITACIÓN DE LA NUEVA CELDA DE DISPOSICIÓN DE RESIDUOS SÓLIDOS DEL RELLENO SANITARIO MUNICIPAL DE ALBANIA, DEPARTAMENTO DE LA GUAJIRA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APROVECHAMIENTO DEL ACEITE RESIDUAL COMESTIBLE PARA LA OBTENCIÓN DE BIODIESEL GENERADO EN LA EMPRESA “TÍPICOS ELOY” UBICADO EN EL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2019",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO SEMILLEROS Y JÓVENES INVESTIGADORES 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE IMPACTO AMBIENTAL DE LA REHABILITACIÓN Y CONSTRUCCIÓN DEL TRAMO VIAL LAS RAÍCES - ALTO DE LA VUELTA – BADILLO EN EL MUNICIPIO DE VALLEDUPAR, CESAR",
+   "anio": "2019",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO SEMILLEROS Y JÓVENES INVESTIGADORES 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la Producción de Biogas a partir de un Biodigestor Anaerobio utilizando Residuos Orgánicos y Aguas Residuales generadas en la central de Abastos Mercabastos, en la ciudad de Valledupar - Cesar",
+   "anio": "2019",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro de Semillero de Investigación del II Foro Regional del Agua - \"Sustentabilidad del Recurso Hídrico y Seguridad Alimentaria en la Zona Norte de Colombia\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FORTALECIMIENTO DEL COMITÉ INTERISTITUCIONAL DE EDUCACIÓN AMBIENTAL - CIDEA - A TRAVÉS DE LA IMPLEMENTACIÓN DE CAMPAÑAS DE EDUCACIÓN AMBIENTAL EN EL MUNICIPIO DE ORITO, PUTUMAYO",
+   "anio": "2019",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V JORNADA DE SOCIALIZACIÓN DE RESULTADOS DE PROYECTOS DE INVESTIGACIÓN 2019"
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Módulo Biodiversidad Nacional y Global",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Módulo Adaptaciones Curriculares para el Desarrollo Sostenible",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN Y ACTUALIZACIÓN DEL SISTEMA DE GESTION AMBIENTAL PARA RECERTIFICACIÓN EN LA NTC ISO 14001:2015 DE LA EMPRESA MEXICHEM COLOMBIA S.A.S. – GEOSISTEMAS PAVCO.",
+   "anio": "2018",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE BIOGAS, A PARTIR DE UN BIODIGESTOR ANAEROBIO UTILIZANDO RESIDUOS ORGÁNICOS Y AGUAS RESIDUALES GENERADAS EN LA CENTRAL DE ABASTOS - MERCABASTOS DE LA CIUDAD DE VALLEDUPAR.",
+   "anio": "2018",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MANTENIMIENTO DE LA CARRETERA CHAPARRAL-ORTEGA. RUTA 3602. PR1+0000 AL PR47+0540 Y CARRETERA ORTEGA GUAMO. RUTA 3603. ENTRE EL PR0+0000 AL PR36+0253, DEPARTAMENTO DEL TOLIMA",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO, MANTENIMIENTO Y CONSERVACION DE VIAS PARA LA CONECTIVIDAD REGIONAL, FINANCIADOS CON RECURSOS DE LA ENAJENACION DE ISAGEN EN EL DEPARTAMENTO DE CALDAS, VIA FLORENCIA-CRUCE 45 (DORADA)-5603 EN EL TRAMO PUENTE HIERRO-NORCASIA",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUIÁ AMBIENTAL PARA EL MEJORAMIENTO Y MANTENIMIENTO DE CARRETERAS NACIONALES A CARGO DT CESAR, RUTA 4901 SAN ROQUE - LA PAZ PR0 AL PR140; 4902 TRAMO PAZ-RIO PEREIRA PR0-PR6+0119, 8004 TRAMO VALLEDUPAR-LAPAZ TRAMO VALLEDUPAR - RIO SECO DEPARTAMENTO DEL CESAR",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MANTENIMIENTO DE LA CARRETERA BUENAVISTA-PARADERO, RUTA 8801, ENTRE LOS PRs 17+000 BARRANCAS Y 52+0615 CUESTECITAS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL DRAGADO DE MANTENIMIENTO DE LA CONEXIÒN MARITIMA FLUVIAL GOLFO DE URABÁ RÍO ATRATO BOCA COQUITO",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO DE LA VÍA LOMA DEL BÁLSAMO ALGARROBO – SI DIOS QUIERE (CRUCE RUTA 45 PUEBLO NUEVO COD 4314) EN PAVIMENTO FLEXIBLE ETAPA IV ENTRE K7+800 AL K11+600 EN EL DEPARTAMENTO DEL MAGDALENA.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE ALGORITMOS PARA LA DELIMITACIÓN DE CUENCAS EN EL CESAR",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANÁLISIS DEL ESTADO ACTUAL DEL MANEJO DE LOS RESIDUOS SÓLIDOS GENERADOS EN EL BARRIO 21 DE ENERO (SAN DIEGO – CESAR “COLOMBIA)”.",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE BIOGAS A PARTIR DE UN BIODIGESTOR ANAEROBIO UTILIZANDO RESIDUOS ORGÁNICOS Y AGUAS RESIDUALES GENERADAS EN LA CENTRAL DE ABASTOS-MERCABASTOS DE LA CIUDAD DE VALLEDUPAR",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO Semilleros & Jóvenes Investigadores Construcción de formadores de paz en ciencia, tecnología e innovación 2018"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE BIOGAS A PARTIR DE UN BIODIGESTOR ANAEROBIO UTILIZANDO RESIDUOS ORGÁNICOS Y AGUAS RESIDUALES GENERADAS EN LA CENTRAL DE ABASTOS-MERCABASTOS DE LA CIUDAD DE VALLEDUPAR.",
+   "anio": "2018",
+   "medio": "The Expo 2015",
+   "autores": "Angelica Patricia Vanegas Padilla, Ingris Johanna Morales Miranda, Maria Alejandra Vega Ochoa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DEL PLAN DE GESTIÓN INTEGRAL DE RESIDUOS HOSPITALARIOS Y SIMILARES DE LA CLÍNICA ARENAS VALLEDUPAR S.A.S, VALLEDUPAR CESAR.",
+   "anio": "2017",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MEDICIÓN DE LA CONTAMINACIÓN AUDITIVA GENERADA EN LOS BLOQUES (A, B, C, D) EN LA UNIVERSIDAD POPULAR DEL CESAR SEDE CAMPUS SABANAS.",
+   "anio": "2017",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN AMBIENTAL EN LA EMPRESA ESPUMA DE MANAURE-CESAR, BASADO EN LA NTC ISO 14001:2015.",
+   "anio": "2017",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DEL PLAN DE MANEJO AMBIENTAL PARA EL ESTABLECIMIENTO DE UN CULTIVO DE MANGO KEITT, ASOCIADO A MAÍZ DE LA ASOCIACIÓN ASOMANGO MUNICIPIO DE SAN SEBASTIAN - MAGDALENA, COLOMBIA",
+   "anio": "2017",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "COMPARACIÓN DE LA MADERA NATURAL CON LA MADERA PLÁSTICA OBTENIDA DE LOS R.S.I. DE MERCAUPAR LTDA PARA LA CONSTRUCCIÓN DE ESTIBAS.",
+   "anio": "2017",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ZONIFICACIÓN GEOTÉCNICA DE LOS SUELOS EN LA CIUDAD DE VALLEDUPAR (CESAR) MEDIANTE LA UTILIZACIÓN DE UN SISTEMA DE INFORMACIÓN GEOGRÁFICA.",
+   "anio": "2017",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LA ADECUACIÓN, MEJORAMIENTO Y PAVIMENTACIÓN ASFÁLTICA DE LA VÍA QUE COMUNICA DESDE LA TRONCAL CARIBE HASTA LAS COMUNIDADES INDÍGENAS DEL MUNICIPIO DE MANAURE Y COMUNIDAD INDÍGENA CUCURUMANA EN EL MUNICIPIO DE RIOHACHA, LA GUAJIRA",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LAS CARRETERAS YE DE ARJONA - CUATROVIENTOS, (RUTA 43CS02) Y CUATROVIENTOS - CODAZZI (RUTA 45C509) EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LA CONSTRUCCION DE VIAS URBANAS (CALLE 8 ENTRE CARRERAS 13 Y 14, CARRERA 13 ENTRE CARRETERA TRONCAL Y CALLE 8) EN EL MUNICIPIO DE PAILITAS, CESAR.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LA ADECUACION Y AMPLIACION DE UN RESERVORIO EN LA COMUNIDAD MAJAGUITO - MUNICIPIO DE HATONUEVO DEPARTAMENTO DE LA GUAJIRA - COLOMBIA",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LAS CARRETERAS YE DE ARJONA - CUATROVIENTOS, (RUTA 43CS02) Y CUATROVIENTOS - CODAZZI (RUTA 45C509) EN EL DEPARTAMENTO DEL CESAR.",
+   "anio": "2017",
+   "medio": "Investigación-Creación · Desde 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LA ADECUACIÓN, MEJORAMIENTO Y PAVIMENTACIÓN ASFÁLTICA DE LA VÍA QUE COMUNICA DESDE LA TRONCAL CARIBE HASTA LAS COMUNIDADES INDÍGENAS DEL MUNICIPIO DE MANAURE Y COMUNIDAD INDÍGENA CUCURUMANA EN EL MUNICIPIO DE RIOHACHA, LA GUA",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · Desde 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTIÓN AMBIENTAL BASADO EN LA NTC-ISO 14001:2015 EN LA EMPRESA V&O INGENIERÍA S.A.S. LOCALIZADA EN EL MUNICIPIO DE VALLEDUPAR, CESAR.",
+   "anio": "2016",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTIÓN AMBIENTAL CON BASE EN LA NORMA ISO 14001:2015 PARA EL CONSEJO SECCIONAL DE LA JUDICATURA DEL CESAR.",
+   "anio": "2016",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DEL PLAN INSTITUCIONAL DE GESTIÓN AMBIENTAL DEL BATALLÓN DE INGENIEROS N° 10 “GENERAL MANUEL ALBERTO MURILLO GONZALEZ” (BIMUR) DE LA CIUDAD DE VALLEDUPAR-CESAR, COLOMBIA.",
+   "anio": "2016",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE GESTIÓN INTEGRAL DE OBRA PGIO PARA LA CONSTRUCCIÓN EN PAVIMENTO RÍGIDO DE 3000 PSI EN LAS PRINCIPALES CALLES DE LA CABECERA MUNICIPAL EN EL MUNICIPIO DE PIVIJAY DEPARTAMENTO DEL MAGDALENA",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO, MANTENIMIENTO Y CONSERVACIÓN DE LA VÍA MINCA – EL CAMPANO – LA TAGUA EN EL DISTRITO DE SANTA MARTA DEPARTAMENTO DEL MAGDALENA.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACION DE LA GUIA AMBIENTAL PARA LA REHABILITACION Y CONSERVACION DE PUENTES EN LA CARRETERA LA URIBE YE DE GRANADA EN EL DEPARTAMENTO DE META",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE GESTION INTEGRAL DE OBRA PGIO PARA LA OPTIMIZACION DEL ACUEDUCTO EN EL CORREGIMIENTO DE LOS HATICOS Y VEREDAS ALEDAÑAS RESGUARDO KANKUAMO, DEPARTAMENTO DEL CESAR",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE GESTIÓN INTEGRAL DE OBRA PGIO CONSTRUCCIÓN DE PAVIMENTO EN CONCRETO RIGIDO DE LAS CALLES DEL MOLINO, LAS FLORES Y BRISAS DEL CESAR EN EL CORREGIMIENTO DE LOS VENADOS, MUNICIPIO DE VALLEDUPAR - CESAR.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE GESTIÓN INTEGRAL DE OBRA PARA LA ELABORACIÓN DE ESTUDIOS, DISEÑOS Y CONSTRUCCIÓN DE PAVIMENTO HIDRÁULICO DE LA CARRERA 23 ENTRE CALLES 14A Y 12, CARRERA 22 ENTRE CALLES 12 Y 10, CALLE 12 ENTRE CARRERA 22 Y 24 EN EL MUNICIPIO DE PLATO DEPARTAMENTO DEL MAGDALENA",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS EN EL BATALLÓN DE APOYO Y SERVICIO PARA EL COMBATE N° 10 “CACIQUE UPAR” EN LA CIUDAD DE VALLEDUPAR, CESAR.",
+   "anio": "2015",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO COMPARATIVO DE LAS CARACTERISTICAS FISICO-MECANICAS DE CONCRETOS PRODUCIDOS CON CEMENTOS PORTLAND TIPO I",
+   "anio": "2015",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DEL PLÁSTICO TEREFTALATO DE POLIETILENO (PET) RECICLADO COMO AGREGADO FINO PARA EL CONCRETO.",
+   "anio": "2015",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DEL SISTEMA DE GESTION AMBIENTAL EN LA EMPRESA AMERICAN´S PAN CON BASE EN LA NORMA TECNICA COLOMBIANA ISO 14001:2004.",
+   "anio": "2015",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DEL SISTEMA DE GESTION AMBIENTAL BASADO EN LA NORMA TÉCNICA ISO 14001:2015 DE LA ALCALDIA MUNICIPAL DE ALBANIA – LA GUAJIRA .",
+   "anio": "2015",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y FORMULACIÒN DEL SISTEMA DE GESTIÒN, SEGURIDAD Y SALUD EN EL TRABAJO EN LA EMPRESA VYO INGENIERÌA SAS LOCALIZADA EN EL MUNICIPIO DE VALLEDUPAR - CESAR.",
+   "anio": "2015",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN Y ACTUALIZACIÓN DEL SISTEMA DE GESTION AMBIENTAL PARA RECERTIFICACIÓN EN LA NTC ISO 14001:2015 DE LA EMPRESA MEXICHEM COLOMBIA S.A.S. – GEOSISTEMAS PAVCO.",
+   "anio": "2015",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DEL SISTEMA INSTITUCIONAL DE GESTION AMBIENTAL DE LA UNIVERSIDAD POPULAR DEL CESAR SEDE HURTADO EN LA CIUDAD DE VALLEDUPAR CON BASE A LA NORMA ISO 14001:2015.",
+   "anio": "2015",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE GESTION INTEGRAL DE OBRA PGIO PARA LA OPTIMIZACION DEL ACUEDUCTO EN EL CORREGIMIENTO DE LOS HATICOS Y VEREDAS ALEDAÑAS RESGUARDO KANKUAMO, DEPARTAMENTO DEL CESAR",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA REHABILITACIÓN Y CONSERVACIÓN DEL PUENTE MINGUEO EN LA CARRETERA RIO PALOMINO – RIOHACHA, RUTA 9009, DIRECCION TERRITORIAL GUAJIRA.",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE GESTIÓN INTEGRAL DE OBRA PARA LA ELABORACIÓN DE ESTUDIOS, DISEÑOS Y CONSTRUCCIÓN DE PAVIMENTO HIDRÁULICO DE LA CARRERA 23 ENTRE CALLES 14A Y 12, CARRERA 22 ENTRE CALLES 12 Y 10, CALLE 12 ENTRE CARRERA 22 Y 24 EN EL MUNICIPIO DE PLATO, DEPARTAMENTO DEL MAGDALENA.",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO, MANTENIMIENTO Y CONSERVACION DE LA VIA MINCA – EL CAMPANO, LA TAGUA, EN EL DISTRITO DE SANTA MARTA, DEPARTAMENTO DEL MAGDALENA",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE GESTIÓN INTEGRAL DE OBRA PGIO CONSTRUCCIÓN DE PAVIMENTO EN CONCRETO RÍGIDO DE LAS CALLES DEL MOLINO, LAS FLORES Y BRISAS DEL CESAR EN EL CORREGIMIENTO DE LOS VENADOS, MUNICIPIO DE VALLEDUPAR - CESAR.",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA REHABILITACION Y CONSERVACION DEL PUENTE JEREZ EN LA PR37+0766 CARRETERA RIO PALOMINO – RIOHACHA, RUTA 9009, DIRECCION TERRITORIAL GUAJIRA.",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Responsabilidad Social Universitaria para el cuidado de la salud de los habitantes área urbana de Valledupar-Cesar",
+   "anio": "2015",
+   "medio": "Ediciones Unicesar",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LOS ESTUDIOS Y DISEÑOS DE LA CONSTRUCCIÓN DEL PUENTE QUE COMUNICA A LA VEREDA BOCAS DEL RONCON CON LA VEREDA SOKORPA EN EL MUNICIPIO DE BECERRIL – CESAR.",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LOS ESTUDIOS Y DISEÑOS DE LA VIA QUE COMUNICA LA VEREDA BOCAS DEL RONCON CON LA VEREDA SOKORPA ENTRE LOS TRAMOS DE VIA BOCAS DEL RONCON- LA YEE- SANTA RITA- SAN GENARO- LAS PAMPAS- LA MISION SANTA TERESITA EN EL RESGUARDO SOKORPA EN EL MUNICIPIO DE BECERRIL, DEPARTAMENT",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LA PARA LA AMPLIACION Y ADECUACIÓN DEL RESERVORIO DE AGUA CON CAPACIDAD DE 25000 M3 EN EL RESGUARDO INDIGENA DE SAN FRANCISCO Y EL RESERVORIO DE AGUA CON CAPACIDAD DE 30000 M3 EN EL RESGUARDO INDIGENA PROVINCIAL, MUNICIPIO DE BARRANCAS, LA GUAJIRA, COLOMBIA.",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LA CONSTRUCCIÓN DE VIVIENDAS EN LA URBANIZACIÓN SAN JORGE ETAPA I UBICADA EN EL MUNICIPIO DE BOSCONIA – CESAR.",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTION AMBIENTAL CON BASE EN LA NORMA ISO 14001:2004 PARA EL INSTITUTO GEOGRÁFICO AGUSTÍN CODAZZI (IGAC) TERRITORIAL CESAR.",
+   "anio": "2014",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN E IMPLEMENTACIÓN DEL PLAN DE GESTIÓN AMBIENTAL DEL CENTRO MILITAR DE RECLUSIÓN EJUPA UBICADO EN EL MUNICIPIO DE VALLEDUPAR.",
+   "anio": "2014",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LOS ESTUDIOS Y DISEÑOS DE LA VIA QUE COMUNICA LA VEREDA BOCAS DEL RONCON CON LA VEREDA SOKORPA ENTRE LOS TRAMOS DE VIA BOCAS DEL RONCON- LA YEE- SANTA RITA- SAN GENARO- LAS PAMPAS- LA MISION SANTA TERESITA EN EL RESGUARDO SOKORPA EN EL MUNICIPIO DE BECERRIL, DEPARTAMENT",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE MANEJO AMBIENTAL PARA LOS ESTUDIOS Y DISEÑOS DE LA CONSTRUCCIÓN DE UN PUENTE QUE COMUNICA A LA VEREDA BOCAS DEL RONCON CON LA VEREDA SOKORPA EN BECERRIL, CESAR.",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PAGA PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LA CARRETERA RIO ARIGUANI – YE DE CIÉNAGA, SECTOR INTERSECCIÓN ARACATACA RUTA 4518, EN EL DEPARTAMENTO DEL MAGDALENA.",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO, MANTENIMIENTO Y CONSERVACIÓN DE LA VÍA PUERTO ESTRELLA-BUENOS AIRES MUNICIPIO DE URIBIA DEPARTAMENTO DE LA GUAJIRA.",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LA CARRETERA EL BANCO – SAN JOSÉ, EN EL DEPARTAMENTO DEL MAGDALENA.",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACION DEL PLAN DE GESTION INTEGRAL DE RESIDUOS SOLIDOS EN EL COLEGIO COOPERATIVO “EL BUEN PASTOR” DEL MUNICIPIO DE AGUSTÍN CODAZZI.",
+   "anio": "2013",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "TRATAMIENTO PRIMARIO QUÍMICAMENTE ASISTIDO PARA LA OBTENCIÓN DE UNA CONCENTRACIÓN DE SST MENOR O IGUAL A 160 Y A 140 MG/L DE DBO5 EN LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES SAN FERNANDO, LOCALIZADA EN EL MUNICIPIO DE ITAGUI, DEPARTAMENTO DE ANTIOQUIA.",
+   "anio": "2013",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL PLAN DE MANEJO AMBIENTAL PARA LA PLANTA DE BENEFICIO ANIMAL PUERTA DEL SOL, UBICADA EN EL MUNICIPIO DE SAN ALBERTO, DEPARTAMENTO DEL CESAR.",
+   "anio": "2013",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO HIDROLÓGICO E HIDRÁULICO PARA LA PAVIMENTACIÓN EN CONCRETO RÍGIDO EN EL MUNICIPIO DE PAILITAS - CESAR.",
+   "anio": "2013",
+   "medio": "Ingenierìa Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACION DE LA GUIA AMBIENTAL PAGA PARA EL MANTENIMIENTO Y MEJORAMIENTO DE LA VIA BOSCONIA-BOCA DEL TIGRE-NUEVA IDEA, EN EL MUNICIPIO DE BOSCONIA DEPARTAMENTO DEL CESARI",
+   "anio": "2013",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LA CARRETERA CÚCUTA - SAN CAYETANO - CORNEJO, 55NS08 Y SARDINATA - CORNEJO - EL ZULIA, 7009A. DEPARTAMENTO NORTE DE SANTANDER",
+   "anio": "2013",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PAGA PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LA CARRETERA LA MANSA- PRIMAVERA, SECTOR PR81+000 AL PR95+000 (TRAMO 6003) EN EL DEPARTAMENTO DE ANTIOQUIA.",
+   "anio": "2013",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN DE GESTIÒN INTEGRAL DE RESIDUOS SÒLIDOS EN LA INSTITUCIÒN EDUCATIVA MINAS DE IRACAL JURISDICCIÒN DEL MUNICIPIO DE PUEBLO BELLO - CESAR.",
+   "anio": "2012",
+   "medio": "Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA LA REHABILITACION Y CONSERVACION DEL PUENTE SORORIA PR 42+0214 DE LA CARRETERA SAN ROQUE – LA PAZ RUTA 4901, DIRECCIÓN TERRITORIAL CESAR",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PAGA PARA LA CONSTRUCCIÓN DE OBRAS COMPLEMENTARIAS PARA SEGURIDAD VIAL EN EL ACCESO SUR AL MUNICIPIO DE VILLANUEVA – LA GUAJIRA DE LA CARRETERA LA PAZ – SAN JUAN DEL CESAR – BUENAVISTA – TOMARRAZON RUTA 4902.",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA LA CONSERVACIÓN Y MANTENIMIENTO DE LA CARRETERA VALLEDUPAR – RIO SECO – SAN JUAN DEL CESAR. DEPARTAMENTO DEL CESAR.",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LA CARRETERA CUATROVIENTOS - CODAZZI, RUTA 45CS09, SECTOR CUATROVIENTOS - CODAZZI, DEPARTAMENTO DEL CESAR",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL (PAGA) PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LA CARRETERA BOSCONIA-VALLEDUPAR, SECTOR PR 63+000 - PR 116+0000, RUTA 80 TRAMO 8003 DIRECCION TERRITORIAL CESAR.",
+   "anio": "2011",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL (PAGA) PARA EL MEJORAMIENTO Y MANTENIMIENTO DE LA CARRETERA PLANETA RICA - MONTERIA PR 34+0000 AL PR 35+0900 (2310) DIRECCIÓN TERRITORIAL CÓRDOBA.",
+   "anio": "2010",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "PLAN DE ADAPTACIÓN DE LA GUÍA AMBIENTAL (PAGA) PARA LA CONSTRUCCIÓN DEL PUENTE SALGUERO DE LA CARRETERA BOSCONIA-VALLEDUPAR-MAICAO RUTA 8004.",
+   "anio": "2008",
+   "medio": "",
+   "autores": "Angelica Patricia Vanegas Padilla",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

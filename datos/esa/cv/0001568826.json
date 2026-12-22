@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Guillermo Eduardo Sinning Guerrero"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Guillermo Eduardo Sinning Guerrero"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Doctorado",
@@ -31,12 +23,8 @@
    "anio": "1999"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-  "Reconocimiento a la labor y meritos profesionales a un maestro cesarense,Gobernación del departamento del César - Mayo de 2013"
- ],
+ "lineas": [],
+ "reconocimientos": ["Reconocimiento a la labor y meritos profesionales a un maestro cesarense,Gobernación del departamento del César - Mayo de 2013"],
  "productos": [
   {
    "tipo": "Libros",
@@ -130,4 +118,3 @@
   }
  ]
 }
-

@@ -1,0 +1,1535 @@
+{
+ "nombre": ["Miguel David Fuentes Guevara"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0002-8735-8499",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Manejo y Conservación del Suelo y del Agua",
+   "institucion": "Universidad Federal de Pelotas",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Maestría en Manejo y Conservación del Suelo y del Agua",
+   "institucion": "Universidad Federal de Pelotas",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Pós-Graduação em Meio Ambiente",
+   "institucion": "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais Campus São João Evangelista",
+   "anio": "2025"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Agronomia",
+   "institucion": "UNIVERSIDADE ESTADUAL DO CENTRO-OESTE SETOR DE CIÊNCIAS AGRÁRIAS E AMBIENTAIS CAMPUS CEDETEG, GUARAPUAVA, PR",
+   "anio": ""
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y SANITARIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "intercambio academico BRACOL",
+   "institucion": "Universidade Federal De Pelotas",
+   "anio": "2015"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "PPG Agronomia",
+   "institucion": "Universidade Estadual do Centro-Oeste (UNICENTRO)",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Perfeccionamiento",
+   "titulo": "Diplomado en investigación",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2014"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "Institución Educativa Técnico Industria Pedro Castro Monsalvo",
+   "anio": "2010"
+  },
+  {
+   "nivel": "Primaria",
+   "titulo": "",
+   "institucion": "Colegio Mi Edad de Oro",
+   "anio": "2004"
+  }
+ ],
+ "lineas": ["Inteligencia Artificial para ciencias agrarias ", "Manejo de Cuencas Hidrogáficas", "Educación Ambiental", "Ecotoxicologia", "Gestión de Residuos Hospitalarios", "Análisis de Residuos Sólidos y líquidos", "Geoestadística", "Gases de efecto invernadero", "Física del suelo", "Manejo y conservación del suelo y del agua", "quimica del suelo", "tratamiento de residuos solidos"],
+ "reconocimientos": ["EXCELENCIA ACADÉMICA,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2015", "Destaque del trabajo FUNÇÕES DE PEDOTRANSFERÊNCIA NA ESTIMATIVA DA CURVA DE RETENÇÃO DE ÁGUA NO SOLO EM ESCALA DE BACIA HIDROGRÁFICA,Universidade Federal de Pelotas - Octubre de 2018", "Destaque por el trabajo POTENCIAL DE AQUECIMENTO GLOBAL PARCIAL DE SISTEMAS DE PRODUÇÃO EM TERRAS BAIXAS,Universidade Federal de Pelotas - Octubre de 2018", "Destaque al trabajo ISOLAMENTO DE BACTÉRIAS HALOFÍLICAS COM POTENCIAL PARA APLICAÇÃO EM RESÍDUOS E EFLUENTES SALINOS,Universidade Federal de Pelotas - Septiembre de 2016", "Destaque del trabajo A educação ambiental na escola de educação infantil, percepções e práticas: um estudo de caso,Universidade Federal de Pelotas - Octubre de 2018", "Destaque por el trabajo UM OLHAR SOBRE A ABORDAGEM AMBIENTAL NOS CURSOS DE GRADUAÇÃO DA ÁREA DA SAÚDE DA UNIVERSIDADE FEDERAL DE PELOTAS,Universidade Federal de Pelotas - Octubre de 2018", "Mención Honrosa al trabajo Potencial de aquecimento global parcial de sistemas de produção e área natural em terras baixas do Rio Grande do Sul,Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense - Noviembre de 2019", "3 Lugar por el trabajo ISOLAMENTO DE BACTÉRIAS HALOFÍLICAS COM POTENCIAL PARA APLICAÇÃO EM RESÍDUOS E EFLUENTES SALINOS,Universidade Federal de Pelotas - Septiembre de 2016", "Mencion de honor por rendimiento academico en la Institución Educativa Técnica Industrial Pedro Castro Monsalvo, - Diciembre de 2010", "Destaque del trabajo Potencial de aquecimento global parcial de sistemas de produção e área natural em terras baixas do Rio Grande do Sul,Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense - Noviembre de 2019"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Assessing Soil and Management Quality Indexes in A Rural Watershed Under Long-Term No-Tillage in Southern Brazil",
+   "anio": "2026",
+   "medio": "LAND DEGRADATION DEVELOPMENT",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1002/ldr.70766",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Nitrogen and Phosphorus Losses in a Rural Watershed Under no Tillage System in Southern Brazil",
+   "anio": "2026",
+   "medio": "LAND DEGRADATION DEVELOPMENT",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1002/ldr.70953",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Wheat Sowing Practices in No-Tillage Systems Modify the Microrelief and Hydrosedimentological Attributes: RPAS-Based Photogrammetry",
+   "anio": "2026",
+   "medio": "LAND DEGRADATION DEVELOPMENT",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1002/ldr.70806",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Soil physical properties and root system dynamics in the Micaela sub-watershed, in Southern Brazil",
+   "anio": "2026",
+   "medio": "REVISTA BRASILEIRA DE ENGENHARIA AGRICOLA E AMBIENTAL",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1590/1807-1929/agriambi.v30n2e295495",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Soil compaction limits maize and bean yields in precision agriculture zones under no-tillage system",
+   "anio": "2026",
+   "medio": "SOIL TILLAGE RESEARCH",
+   "autores": "Cristiano Andre Pott, Leandro Taubinger, Vitor Hugo Outeiro, Leandro Rampim, Miguel David Fuentes Guevara, Aline Marques Genu, Marcelo Marques Lopes Muller",
+   "doi": "10.1016/j.still.2025.107036",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Fixed shanks in the seeder and cover crops improve soil properties and soybean yield in no-tillage system subjected to heavy traffic",
+   "anio": "2025",
+   "medio": "SOIL TILLAGE RESEARCH",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1016/j.still.2025.106769",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Land-use effects on soil physical quality: A watershed-scale hierarchical assessment",
+   "anio": "2025",
+   "medio": "CATENA",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1016/j.catena.2025.109552",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Drought Resistance of Cover Crops and Grain Crops in Oxisols in Southern Brazil",
+   "anio": "2024",
+   "medio": "JOURNAL OF SOIL SCIENCE AND PLANT NUTRITION",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1007/s42729-024-02097-x",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Mixture of winter cover crops reduces surface runoff and sediment production under no-tillage system for Oxisols",
+   "anio": "2024",
+   "medio": "LAND DEGRADATION DEVELOPMENT",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1002/ldr.5050",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Exploring the Soil Structure Analysis of a Subtropical Watershed by Introducing a Blanket Physico-Hydraulic Health Index",
+   "anio": "2024",
+   "medio": "LAND DEGRADATION DEVELOPMENT",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1002/ldr.5326",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Ajuste de hiperparâmetros de uma rede neural mediante algoritmo genético na geração de funções de pedotransferência que estimam a retenção de água no solo",
+   "anio": "2022",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXXI Congresso de Iniciação Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Clusterização de funções e atributos físico-hidráulicos do solo em uma bacia hidrográfica de cabeceira",
+   "anio": "2022",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIV Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Funções hidráulico-energéticas na análise da qualidade física de Neossolos sob diferentes usos em escala de bacia hidrográfica",
+   "anio": "2022",
+   "medio": "Florianópolis · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Reunião Sul Brasileira de Ciências do Solo"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Examining the land leveling impacts on the physical quality of lowland soils in Southern Brazil",
+   "anio": "2022",
+   "medio": "SOIL TILLAGE RESEARCH",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1016/j.still.2021.105217",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Data correlation structure controls pedotransfer function performance",
+   "anio": "2022",
+   "medio": "JOURNAL OF HYDROLOGY",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1016/j.jhydrol.2022.128540",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Mobile mandala garden as a tool of environmental education in an early childhood school in Southern Brazil",
+   "anio": "2022",
+   "medio": "JOURNAL OF CLEANER PRODUCTION",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1016/j.jclepro.2021.129913",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Educação ambiental no município",
+   "anio": "2022",
+   "medio": "Planejamento e Gestão Ambiental em Municípios",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Projeto de educação ambiental e a relação da inserção no cotidiano das escolas públicas",
+   "anio": "2022",
+   "medio": "Revista Ibero-Americana de Ciências Ambientais",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análise de Componentes Principais em funções de energia hidráulico-energéticas sob diferentes usos de solo em escala de bacia hidrográfica",
+   "anio": "2021",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIII Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estimativa da densidade do solo e o efeito do número de estruturas na distribuição espacial em uma bacia hidrográfica",
+   "anio": "2021",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIII Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Projeto de extensão universitária: experiências de educação ambiental e saneamento no ambiente escolar do município de Pelotas",
+   "anio": "2021",
+   "medio": "Expressa Extensão",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.15210/ee.v26i2.21040",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Panorama do Projeto Adote uma Escola: estudo de caso nas escolas do município de Pelotas-RS",
+   "anio": "2021",
+   "medio": "URBE",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.1590/2175-3369.013.20210003",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Photodegradation of tebuconazole in aqueous solution and phytotoxic effects",
+   "anio": "2021",
+   "medio": "ENVIRONMENTAL ENGINEERING AND MANAGEMENT JOURNAL",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Electrocoagulación como alternativa de tratamiento de aguas residuales mixtas originadas en la industria del procesamiento de lácteos y cárnicos",
+   "anio": "2021",
+   "medio": "Tecnura",
+   "autores": "Miguel David Fuentes Guevara, Yim Rodriguez Diaz, Luis Hernando Montoya Armenta",
+   "doi": "10.14483/22487638.15769",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Full-Scale Composting of Different Mixtures with Meal from Dead Pigs: Process Monitoring, Compost Quality and Toxicity",
+   "anio": "2021",
+   "medio": "WASTE AND BIOMASS VALORIZATION",
+   "autores": "Lucas Lourenco Castiglioni Guidoni, Miguel David Fuentes Guevara, Luciara Bilhalva Correa, Erico Kunde Correa",
+   "doi": "10.1007/s12649-021-01422-0",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Phytotoxicity test in check: Proposition of methodology for comparison of different method adaptations usually used worldwide",
+   "anio": "2021",
+   "medio": "JOURNAL OF ENVIRONMENTAL MANAGEMENT",
+   "autores": "Pablo Machado Mendes, Miguel David Fuentes Guevara, Luciara Bilhalva Correa, Erico Kunde Correa",
+   "doi": "10.1016/j.jenvman.2021.112698",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Educação Ambiental no Municipio",
+   "anio": "2021",
+   "medio": "Planejamento e Gestão Ambiental em Municípios",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Gestão de resíduos sólidos gerados por embarcações de um porto no Sul do Brasil",
+   "anio": "2021",
+   "medio": "Revista Ibero-Americana de Ciências Ambientais",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Projeto de extensão universitária: experiências de educação ambiental e saneamento no ambiente escolar do município de Pelotas",
+   "anio": "2021",
+   "medio": "Expressa Extensão",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Experiencias de Internacionalización e Intercambio Académico",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Receita sustentável como ferramenta de educação ambiental: estudo de caso em uma escola de educação infantil",
+   "anio": "2020",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congresso de Extensão e Cultura"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análise temporal do projeto caixa do conhecimento: Compartilhando o saber e a cultura",
+   "anio": "2020",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congresso de Extensão e Cultura"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Segregação de resíduos orgânicos e manejo de composteira em um condomínio residencial localizado em área de vulnerabilidade social",
+   "anio": "2020",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Congresso de Extensão e Cultura"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estimação de indicadores de qualidade física do solo usando funções de pedotransferência",
+   "anio": "2020",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXII Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Redes neurais na geração de funções de pedotransferências pseudocontinuas para estimação da umidade do solo",
+   "anio": "2020",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIX Congresso de Iniciação Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Relações entre a distribuição espacial do carbono orgânico e o uso e manejo do solo em uma bacia hidrográfica",
+   "anio": "2020",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIX Congresso de Iniciação Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Exploração de passivos ambientais ocasionados por resíduos sólidos nas encostas de um corpo hídrico no município de Pelotas",
+   "anio": "2020",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIX Congresso de Iniciação Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Vermicompostagem em pequena escala como alternativa de tratamento dos resíduos orgânicos de origem doméstica",
+   "anio": "2020",
+   "medio": "Porto Alegre · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Congresso Internacional de Engenharia Ambiental"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Como fazer uma revisão bibliográfica ampla e completa, com base na produção científica nas Engenharias?",
+   "anio": "2020",
+   "medio": "Brasilia · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Como fazer uma revisão bibliográfica ampla e completa (Engenharia) (Compendex)",
+   "anio": "2020",
+   "medio": "Pelotas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Foro Regional 2020: Estado el Ambiente en el Caribe – Perspectivas Post-Pandemia",
+   "anio": "2020",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "W O R K S H O P PATENTE NA PRÁTICA",
+   "anio": "2020",
+   "medio": "Brasilia · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Webinar Mendeley para a UFPel",
+   "anio": "2020",
+   "medio": "Pelotas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Webinar ScienceDirect para a UFPel",
+   "anio": "2020",
+   "medio": "Pelotas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Análise temporal do projeto caixa do conhecimento: Compartilhando o saber e a cultura",
+   "anio": "2020",
+   "medio": "Anais do VII Congresso de Extensão e Cultura da UFPEL",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Segregação de resíduos orgânicos e manejo de composteira em um condomínio residencial localizado em área de vulnerabilidade social",
+   "anio": "2020",
+   "medio": "Anais do VII Congresso de Extensão e Cultura da UFPEL",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Receita sustentável como ferramenta de educação ambiental: Estudo de caso em uma escola de educação infantil",
+   "anio": "2020",
+   "medio": "Anais do VII Congresso de Extensão e Cultura da UFPEL",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Caracterización y cuantificación de la variabilidad espacial de los atributos físico-hídricos del suelo y de los atributos topográficos en escala de cuenca hidrográfica visando la modelación hidrologica",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · Desde 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Educação ambiental na escola: construção de horta mandala",
+   "anio": "2019",
+   "medio": "Engenharia Ambiental E Sanitária · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Avaliação da influência das mudanças de cobertura vegetal do solo no microclima de áreas urbanas mediante SIG no município de Villavicencio/Meta - Colômbia",
+   "anio": "2019",
+   "medio": "Engenharia Ambiental E Sanitária · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "GESTÃO AMBIENTAL APLICADA EM UMA EMPRESA NO SETOR CALÇADISTA EM BOM RETIRO DO SUL/RS",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "EFEITO DO NÚMERO DE OPERAÇÕES MECANIZADAS DE NIVELAMENTO DE SOLO SOBRE OS COMPONENTES DE RENDIMENTO E ALTURA DA LÂMINA DE ÁGUA NA CULTURA DO ARROZ IRRIGADO",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "MONITORAMENTO DA QUALIDADE HÍDRICA DA LAGOA MIRIM ATRAVÉS DO USO DE UMA MATRIZ DE CORRELAÇÃO",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Geoestatística e análise multivariada para avaliação da condutividade hidráulica do solo saturado em diferentes padrões de uso do solo em uma bacia hidrográfica",
+   "anio": "2019",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXI Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Potencial das funções de pedotransferência em capturar a estructura de dependência espacial do conteúdo de água no solo",
+   "anio": "2019",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXI Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desempenho de funções de pedotransferência paramétricas para estimar a curva de retenção de água no solo a escala de bacia hidrográfica",
+   "anio": "2019",
+   "medio": "Montevideo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXII Congreso Latinoamericano de la Ciencia del Suelo"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicação de atividades lúdicas e pedagógicas como ferramentas de educação ambiental: estudo de caso em uma instituição infantil",
+   "anio": "2019",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congresso de Extensão e Cultura"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Atividades lúdicas como potenciais práticas pedagógicas de educação ambiental no ensino infantil",
+   "anio": "2019",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Congresso de Extensão e Cultura"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Parasitismo de Hambletonia pseudococcina e Leptomatix dactilopii em Cochinilhas farinhentas (Hemiptera: pseudococcidae) no equador",
+   "anio": "2019",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congresso de Inovação Tecnológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Pedotransfer functions performance to predict soil hydraulic properties and to capture their spatial variability structure at a watershed scale",
+   "anio": "2019",
+   "medio": "Lavras · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "5th Brazilian Soil physics Meeting"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Potencial de aquecimento global parcial de sistemas de produção e área natural em terras baixas do rio grande do sul",
+   "anio": "2019",
+   "medio": "Bagé · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "5º Encontro de Ciência e Tecnologia do IFSul Câmpus Bagé"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Importância do conhecimento sobre gerenciamento de resíduos de serviço de saúde para alunos de cursos da área da saúde: uma roda de conversa",
+   "anio": "2019",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congresso de Ensino de Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Percepção dos estudantes de graduação da área da saúde da UFPEL em relação à abordagem ambiental nos projetos pedagógicos curriculares",
+   "anio": "2019",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congresso de Ensino de Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "7º Seminário: Apresentado pelo Prof. Dr. Arlan da Silva Ferreira",
+   "anio": "2019",
+   "medio": "Pelotas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desempenho de funções de pedotransferência paramétricas para estimar a curva de retenção de água no solo em escala de bacia hidrográfica",
+   "anio": "2019",
+   "medio": "Montevideo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXII Congreso Latinoamericano de la Ciencia del Suelo, 2do Congreso Uruguayo de Suelos y X Encuentro de la SUCS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Fitotoxicidade em águas residuárias domésticas utilizando sementes como bioindicadores",
+   "anio": "2019",
+   "medio": "Revista Daena (International Journal Of Good Conscience)",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.4322/dae.2019.014",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Fitotoxicidade em águas residuárias domésticas utilizando sementes como bioindicadores",
+   "anio": "2019",
+   "medio": "Revista DAE",
+   "autores": "Miguel David Fuentes Guevara, Antonio Guimaraes de Mello, Erico Kunde Correa, Hugo Alexandre Soares Guedes, Luciara Bilhalva Correa, Mateus Torres Nazari",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUATION OF A NEW AVIAN BED CONDITIONER USED IN THE PERIOD BETWEEN THE CREATIONS OF DIFFERENT BATCHES OF CHICKEN",
+   "anio": "2019",
+   "medio": "International Journal of Development Research",
+   "autores": "Pablo Machado Mendes, Taiani Dos Santos Toledo, Juliana Forgiarini, David Banner Cruz, Miguel David Fuentes Guevara, Rosane Maria Morales Guidotti, Victor Fernando Buttow Roll, Thayli Ramires Araujo, Luciara Bilhalva Correa, Erico Kunde Correa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Pedotransfer functions performance to predict soil hydraulic properties and to capture their spatial variability structure at a watershed scale",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara, Luis Carlos Timm, Mauricio Fornalski Soares, Luciana Marini Kopp, Tonismar Dos Santos Pereira",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Desempenho de funções de pedotransferência paramétricas para estimar a curva de retenção de água no solo a escala de bacia hidrográfica",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara, Luis Carlos Timm, Luciana Marini Kopp, Tonismar Dos Santos Pereira, Luana Nunes Centeno, Luciana Montebello de Oliveira",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "POTENCIAL DE AQUECIMENTO GLOBAL PARCIAL DE SISTEMAS DE PRODUÇÃO E ÁREA NATURAL EM TERRAS BAIXAS DO RIO GRANDE DO SUL",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "APLICAÇÃO DE ATIVIDADES LÚDICAS E PEDAGÓGICAS COMO FERRAMENTAS DE EDUCAÇÃO AMBIENTAL: ESTUDO DE CASO EM UMA INSTITUIÇÃO INFANTIL",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "PERCEPÇÃO DOS ESTUDANTES DE GRADUAÇÃO DA ÁREA DA SAÚDE DA UFPEL EM RELAÇÃO À ABORDAGEM AMBIENTAL NOS PROJETOS PEDAGÓGICOS CURRICULARES",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "IMPORTÂNCIA DO CONHECIMENTO SOBRE GERENCIAMENTO DE RESÍDUOS DE SERVIÇO DE SAÚDE PARA ALUNOS DE CURSOS DA ÁREA DA SAÚDE: UMA RODA DE CONVERSA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "PARASITISMO DE Hambletonia pseudococcina e Leptomatix dactilopii EM COCHINILHAS FARINHENTAS (HEMIPTERA: PSEUDOCOCCIDAE) NO EQUADOR",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "GEOESTATÍSTICA E ANÁLISE MULTIVARIADA PARA AVALIAÇÃO DA CONDUTIVIDADE HIDRÁULICA DO SOLO SATURADO EM DIFERENTES PADRÕES DE USO DO SOLO EM UMA BACIA HIDROGRÁFICA",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "POTENCIAL DAS FUNÇÕES DE PEDOTRANSFERÊNCIA EM CAPTURAR A ESTRUCTURA DE DEPENDÊNCIA ESPACIAL DO CONTEÚDO DE ÁGUA NO SOLO",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara, Luciana Marini Kopp, Tonismar Dos Santos Pereira, Thiago Rodrigues Da Rosa, Luciana Montebello de Oliveira, Luis Carlos Timm",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "4ª Semana Integrada de Inovação, Ensino, Pesquisa e Extensão",
+   "anio": "2018",
+   "medio": "Pelotas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMINÁRIO DE MONOGRAFIAS DOS CURSOS DE GEOGRAFIA",
+   "anio": "2018",
+   "medio": "Pelotas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Annual methane emissions of production systems in lowlands of Rio Grande do Sul",
+   "anio": "2018",
+   "medio": "Río de Janeiro · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "21 World Congress of Soil Science"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Dynamics of methane and nitrous oxide emissions in lowland production systems",
+   "anio": "2018",
+   "medio": "Río de Janeiro · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "21 World Congress of Soil Science"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Nitrous oxide emissions of production systems in lowlands of Rio Grande do Sul",
+   "anio": "2018",
+   "medio": "Río de Janeiro · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "21 World Congress of Soil Science"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Análise da segregação e descarte de resíduos sólidos de serviço de saúde em um hospital no município de Pelotas-RS",
+   "anio": "2018",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXVII Congresso de Iniciação Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Potencial de aquecimento global parcial de sistemas de produção em terras baixas",
+   "anio": "2018",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXVII Congresso de Iniciação Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Um olhar sobre a abordagem ambiental nos cursos de graduação da área da saúde da Universidade Federal de Pelotas",
+   "anio": "2018",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXVII Congresso de Iniciação Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CLUSTERIZAÇÃO PARA REDUÇÃO DO NÚMERO DE VARIÁVEIS DE QUALIDADE DA ÁGUA",
+   "anio": "2018",
+   "medio": "Porto Alegre · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "11 Simposio Internacional de Qualidade Ambiental"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Percepção crítica sobre a educação ambiental nos cursos de graduação da Universidade Federal de Pelotas",
+   "anio": "2018",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congresso de Ensino de Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Relação entre emissão de gases de efeito estufa e produtividade de grãos em arroz irrigado: efeito de fertilizantes nitrogenados estabilizados",
+   "anio": "2018",
+   "medio": "Piura · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII Conferencia Internacional de Arroz para América Latina y el Caribe"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Funções de pedotransferência na estimativa da curva de retenção de água no solo em escala de bacia hidrográfica",
+   "anio": "2018",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XX Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Passivos ambientais no ambiente rural: alternativas e obstáculos",
+   "anio": "2018",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congresso de Extensão e Cultura da UFPEL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "A educação ambiental na escola de educação infantil, percepções e práticas: um estudo de caso",
+   "anio": "2018",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Congresso de Extensão e Cultura da UFPEL"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análises químicas de residuos e compostos orgánicos",
+   "anio": "2018",
+   "medio": "Residuos: análises físicas, químicas, microbiológicas, parasitológicas e toxicológicas",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "A educação ambiental na escola de educação infantil, percepções e práticas: Um estudo de caso",
+   "anio": "2018",
+   "medio": "Anais do VII Congresso de Extensão e Cultura da UFPEL",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Passivos ambientais no ambiente rural: Alternativas e obstáculos",
+   "anio": "2018",
+   "medio": "Anais do VII Congresso de Extensão e Cultura da UFPEL",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Relação entre emissão de gases de efeito estufa e produtividade de grãos em arroz irrigado: efeito de fertilizantes nitrogenados estabiizados",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "DYNAMICS OF METHANE AND NITROUS OXIDE EMISSIONS IN LOWLAND PRODUCTION SYSTEMS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara, Thais Murias Jardim, Walkyria Bueno Scivittaro, Lillian Medeiros Barros, Renata Rodrigues, Cristiano Weitner, Thais Antolini Vecozzi, Anderson Dias Silveira, Rogerio Oliveira de Souza, Jaqueline Trombetta Da Silva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "PERCEPÇÃO CRÍTICA SOBRE A EDUCAÇÃO AMBIENTAL NOS CURSOS DE GRADUAÇÃO DA UNIVERSIDADE FEDERAL DE PELOTAS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "ANÁLISE DA SEGREGAÇÃO E DESCARTE DE RESÍDUOS SÓLIDOS DE SERVIÇO DE SAÚDE EM UM HOSPITAL NO MUNICÍPIO DE PELOTAS-RS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "CLUSTERIZAÇÃO PARA REDUÇÃO DO NÚMERO DE VARIÁVEIS DE QUALIDADE DA ÁGUA",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "FUNÇÕES DE PEDOTRANSFERÊNCIA NA ESTIMATIVA DA CURVA DE RETENÇÃO DE ÁGUA NO SOLO EM ESCALA DE BACIA HIDROGRÁFICA",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara, Luciana Marini Kopp, Tonismar Dos Santos Pereira, Luciana Montebello de Oliveira, Luana Nunes Centeno, Luis Carlos Timm",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "ANNUAL METHANE EMISSIONS OF PRODUCTION SYSTEMS IN LOWLANDS OF RIO GRANDE DO SUL",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "PASSIVOS AMBIENTAIS NO AMBIENTE RURAL: ALTERNATIVAS E OBSTÁCULOS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "NITROUS OXIDE EMISSIONS OF PRODUCTION SYSTEMS IN LOWLANDS OF RIO GRANDE DO SUL",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "UM OLHAR SOBRE A ABORDAGEM AMBIENTAL NOS CURSOS DE GRADUAÇÃO DA ÁREA DA SAÚDE DA UNIVERSIDADE FEDERAL DE PELOTAS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "POTENCIAL DE AQUECIMENTO GLOBAL PARCIAL DE SISTEMAS DE PRODUÇÃO EM TERRAS BAIXAS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Parceria entre NEPERS e Cooperativa de Reciclagem - Coopiratini de Reciclagem Solidária",
+   "anio": "2018",
+   "medio": "Extensión y responsabilidad social CTI · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Parceria NEPERS em ações educativas junto ao NEAS/SANEP no Município de Pelotas",
+   "anio": "2018",
+   "medio": "Extensión y responsabilidad social CTI · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "I Curso teórico y práctico laboratorial de compostaje",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estimativa de la perdida anual de suelo distribuída en la cuenca hidrográfica de la represa Santa Bárbara y asoriamento del reservatorio Santa Bárbara",
+   "anio": "2017",
+   "medio": "Engenharia Ambiental E Sanitária · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Emissões de CH4 e N2O em planossolo sob sistema de rotação de culturas de sequeiro em camalhões de base larga",
+   "anio": "2017",
+   "medio": "Gramado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congresso Brasileiro de Arroz Irrigado Intensificação Sustentável"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Emissões de gases de efeito estufa em terras baixas cultivadas e sob condição natural",
+   "anio": "2017",
+   "medio": "Gramado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congresso Brasileiro de Arroz Irrigado Intensificação Sustentável"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Emissões de óxido nitroso e metano no arroz irrigado adubado com fertilizantes nitrogenados estabilizados",
+   "anio": "2017",
+   "medio": "Gramado · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congresso Brasileiro de Arroz Irrigado Intensificação Sustentável"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Efeito de doses crescentes de fósforo na produção de fitomassa seca da parte aérea do tomate e do milho",
+   "anio": "2017",
+   "medio": "Maringá · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X EPCC - Encontro Internacional de Produção Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicação do sistema de informação geográfica (sig) em trabalhos desenvolvidos por discentes do curso de engenharia ambiental e sanitária – UFPel",
+   "anio": "2017",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CEG - Congresso de Ensino de Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sistema de Informações Geográficas na Escolha de Áreas Potenciais para Implantação de um Aterro Sanitário no Município de Pelotas/RS",
+   "anio": "2017",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "26º Congresso de Iniciação Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estimativas das áreas de arroz cultivadas em zonas de várzea no município de Pelotas/RS mediante SIG",
+   "anio": "2017",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIX Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Parâmetros morfológicos e cinéticos da absorção de fósforo pelas culturas de milho, repolho e tomate",
+   "anio": "2017",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIX Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Correlação entre agregação e teor de carbono orgânico em um transecto na sub-bacia micaela, RS",
+   "anio": "2017",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIX Encontro de Pós-Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Situação das cooperativas de reciclagem em relação ao recebimento de resíduos inadequados",
+   "anio": "2017",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congresso de Extensão e Cultura"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Percepção dos técnicos administrativos do campus anglo/ufpel sobre mudanças climáticas",
+   "anio": "2017",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Congresso de Extensão e Cultura"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Escolha de áreas potenciais para para localização de um aterro sanitário no municipio de Pelotas/RS utilizando sistema de informações geográficas",
+   "anio": "2017",
+   "medio": "Tecno-Lógica",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "10.17058/2127837",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Dinâmica de Carbono e Fluxos de Gases de Efeito Estufa em Sistemas de Produção em Terras Baixas",
+   "anio": "2017",
+   "medio": "Circular Técnica",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Reduction of phytotoxicity of organic compost",
+   "anio": "2017",
+   "medio": "International Journal of Development Research",
+   "autores": "Miguel David Fuentes Guevara, Matheus Francisco Da Paz, Paula Paiva Hofmeister, Rosane Maria Morales Guidotti, Thayli Ramires Araujo, William Terra Neves, Luciara Bilhalva Correa, Erico Kunde Correa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Textura do solo: conceitos e aplicações em solos arenosos",
+   "anio": "2017",
+   "medio": "Revista Brasileira de Engenharia e Sustentabilidade",
+   "autores": "Luana Nunes Centeno, Miguel David Fuentes Guevara, Samanta Tolentino Cecconello, Rogerio Oliveira de Souza, Luis Carlos Timm",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "PARÂMETROS MORFOLÓGICOS E CINÉTICOS DA ABSORÇÃO DE FÓSFORO PELAS CULTURAS DE MILHO, REPOLHO E TOMATE",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Emissões de gases de efeito estufa em terras baixas cultivada e sob condição natural",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "PERCEPÇÃO DOS TÉCNICOS ADMINISTRATIVOS DO CAMPUS ANGLO/UFPel SOBRE MUDANÇAS CLIMÁTICAS",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "APLICAÇÃO DO SISTEMA DE INFORMAÇÃO GEOGRÁFICA (SIG) EM TRABALHOS DESENVOLVIDOS POR DISCENTES DO CURSO DE ENGENHARIA AMBIENTAL E SANITÁRIA – UFPel",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "ESTIMATIVAS DAS ÁREAS DE ARROZ CULTIVADAS EM ZONAS DE VÁRZEA NO MUNICÍPIO DE PELOTAS/RS MEDIANTE SIG",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Emissões de CH4 e N2O em planossolo sob sistema de rotação de culturas de sequeiro em camalhões de base larga",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "SITUAÇÃO DAS COOPERATIVAS DE RECICLAGEM EM RELAÇÃO AO RECEBIMENTO DE RESÍDUOS INADEQUADOS",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Emissões de óxido nitroso e metano em arroz irrigado adubado com fertilizantes nitrogenados estabilizados",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "EFEITO DE DOSES CRESCENTES DE FÓSFORO NA PRODUÇÃO DE FITOMASSA SECA DA PARTE AÉREA DO TOMATE E DO MILHO",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "CORRELAÇÃO ENTRE AGREGAÇÃO E TEOR DE CARBONO ORGÂNICO EM UM TRANSECTO NA SUB-BACIA MICAELA, RS",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "SISTEMA DE INFORMAÇÕES GEOGRÁFICAS NA ESCOLHA DE ÁREAS POTENCIAIS PARA IMPLANTAÇÃO DE UM ATERRO SANITÁRIO NO MUNICÍPIO DE PELOTAS/RS",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Projeto Amigo Universitário",
+   "anio": "2017",
+   "medio": "Extensión y responsabilidad social CTI · 2017–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Saúde do catador de resíduos sólidos: Rodas de conversa como recurso de elucidação",
+   "anio": "2016",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso de Extensao e Cultura: II Semana Integrada de Ensino, Pesquisa e Extensao"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinação de fósforo em compostos orgânicos aplicado ao ensino de engenharia ambiental e sanitária",
+   "anio": "2016",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso de Extensao e Cultura: II Semana Integrada de Ensino, Pesquisa e Extensao"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Isolamento de bactérias halofílicas com potencial para aplicação em resíduos e efluentes salinos",
+   "anio": "2016",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso de Extensao e Cultura: II Semana Integrada de Ensino, Pesquisa e Extensao"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conferência estadual de conservação de solo e água",
+   "anio": "2016",
+   "medio": "Porto Alegre · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Visita Técnica as ações de campo resultantes das atividades do programa cultivando água boa",
+   "anio": "2016",
+   "medio": "Foz Do Iguaçu · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estimativa da acidez trocável em composto maturado proveniente de lodo de estação de agroindústria aplicado a secador contínuo",
+   "anio": "2016",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congresso de Ensino de Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinação de fósforo em compostos orgânicos aplicado ao ensino de engenharia ambiental e sanitária",
+   "anio": "2016",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congresso de Ensino de Graduação"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Calagem e a relação de cátions divalentes na solução do solo e a absorção de ferro pelo arroz",
+   "anio": "2016",
+   "medio": "Foz Do Iguaçu · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XX Reunião Brasileira de Manejo e Conservação do Solo e da Água"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aplicação de secador contínuo em composto maturado e seu efeito nas características físico-químicas e fitotoxicológicas",
+   "anio": "2016",
+   "medio": "Porto Alegre · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "10º Simpósio Internacional de Qualidade Ambiental"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Isolamento de bactérias halofílicas com potencial para aplicação em resíduos e efluentes salinos",
+   "anio": "2016",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXV Congresso de Iniciação Científica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Saúde do catador de resíduos sólidos: rodas de conversa como recurso de elucidação",
+   "anio": "2016",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congresso de Extensão e Cultura"
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Aplicação de secador contínuo em composto maturado e seu efeito nas características físico-químicas e fitotoxicológicas",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Hartur Xavier Pinheiro, Miguel David Fuentes Guevara, Matheus Francisco Da Paz, Luciara Bilhalva Correa, Erico Kunde Correa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "DETERMINAÇÃO DE FÓSFORO EM COMPOSTOS ORGÂNICOS APLICADO AO ENSINO DE ENGENHARIA AMBIENTAL E SANITÁRIA",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "SAÚDE DO CATADOR DE RESÍDUOS SÓLIDOS: RODAS DE CONVERSA COMO RECURSO DE ELUCIDAÇÃO",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "ESTIMATIVA DA ACIDEZ TROCÃ – VEL EM COMPOSTO MATURADO PROVENIENTE DE LODO DE ESTAÃ – Ã – O DE AGROINDÃ – STRIAS APLICADO A SECADOR CONTÃ – NUO",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "ISOLAMENTO DE BACTÉRIAS HALOFÍLICAS COM POTENCIAL PARA APLICAÇÃO EM RESÍDUOS E EFLUENTES SALINOS",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "CALAGEM E A RELAÇÃO DE CÁTIONS DIVALENTES NA SOLUÇÃO DO SOLO E A ABSORÇÃO DE FERRO PELO ARROZ",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara, Thais Antolini Vecozzi, Vairton Radmann, Rogerio Oliveira de Souza, Rodrigo Leiton",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Estimativas de las Emisiones de Metano y Óxido Nitroso en Sistemas de Rotación de Cultivos y Modelos Conservacionistas",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Uso de critérios de qualidade microbiologica para determinar o tipo de biosólidos em uma estação de tratamento de aguas residuais",
+   "anio": "2015",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIV Congresso de Iniciacao Cientifica"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación del proceso de compostaje como estrategia de disposición segura de biosólidos producidos en la planta de tratamiento de aguas residuales (PTAR) del municipio de Valledupar",
+   "anio": "2015",
+   "medio": "The Expo 2015",
+   "autores": "Miguel David Fuentes Guevara, Ivan Jose Lopez Salas, Luz Anays Ballesteros Galvis, Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "USO DE CRITÉRIOS DE QUALIDADE MICROBIOLÓGICA PARA DETERMINAR O TIPO DE BIOSSÓLIDO EM UMA ESTAÇÃO DE TRATAMENTO DE AGUAS RESIDUAIS",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Miguel David Fuentes Guevara, Ivan Jose Lopez Salas, Yim Rodriguez Diaz, Luz Anays Ballesteros Galvis, Roger Vasques, Erico Kunde Correa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Disposición de biosólidos generados por la Planta de Tratamientos de Aguas Residuales (PTAR) del municipio de Valledupar usando el proceso de compostaje.",
+   "anio": "2014",
+   "medio": "Tunja · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVII ENCUENTRO NACIONAL Y XI INTERNACIONAL DE SEMILLEROS DE INVESTIGACIÓN REDCOLSI"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "XI ENCUENTRO DEPARTAMENTAL DE SEMILLEROS Y JOVENES EMPRENDEDORES",
+   "anio": "2014",
+   "medio": "La Paz · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SEMINARIO – AVANCES DEL MODELO AGROINDUSTRIAL DE BRASIL BASADO EN LA INVESTIGACIÓN CIENTIFICA",
+   "anio": "2014",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISPOSICIÓN DE BIOSÓLIDOS GENERADOS POR LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES (PTAR) DEL MUNICIPIO DE VALLEDUPAR USANDO EL PROCESO DE COMPOSTAJE",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · 2014–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminário - Taller \"Sistemas de Información Geográfica (SIG) y Manejo de Equipos de Medición Satelital de Ultima Tecnologia\" - Leica TS06 - Hiper Plus",
+   "anio": "2013",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

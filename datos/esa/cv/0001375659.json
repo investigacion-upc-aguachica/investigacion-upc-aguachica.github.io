@@ -1,0 +1,3797 @@
+{
+ "nombre": ["Arly Dario Rincón Quintero"],
+ "categoria": ["Investigador Senior (IS)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&view_op=list_works&gmla=AJsN-F4WjcM5uw7z2C5QdZzBIGVJ2zc3UIfUffPf3025VdBUnd2eLSd82hfJLIt2AUX5rUZg4_RKvuh18CrOZr3Tii1VQZXk_VbnAOrQPfQUipn_y3tgnkk&user=ZMh-pVQAAAAJ",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Arly-Rincon-Quintero?ev=hdr_xprf&_sg=8QUkWUE6o7sBT0KI6d-bEujcxpMzi09e5IvXbRdMfEuZM8g0EbLJHJW3AwtmArxIrf4LGDfN3G2syCeaO6G9_zHR",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=57218171857",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-4479-5613",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "Doctorado en Eficiencia Energética y Sostenibilidad en Ingeniería y Arquitectura",
+   "institucion": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+   "anio": "2026"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Máster en Investigación en Eficiencia Energética y Sostenibilidad en Industria, Transporte, Edificación y Urbanismo",
+   "institucion": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN ADMINISTRACIÓN DE LA INFORMÁTICA EDUCATIVA",
+   "institucion": "UNIVERSIDAD DE SANTANDER",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA MECANICA",
+   "institucion": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+   "anio": "2005"
+  }
+ ],
+ "lineas": ["Innovación en diseño y construcción de equipos", "Diseño, modelamiento, simulación e implementación de estructuras, máquinas y equipos electromecánicos, termo-fluidos y de aplicación con nuevas formas de energía utilizados en el sector productivo."],
+ "reconocimientos": ["PROYECTO DE INVESTIGACIÓN MERITORIO,Unidades Tecnologicas de Santander - Febrero de 2016", "PROYECTO DE INVESTIGACIÓN MERITORIO,Unidades Tecnologicas de Santander - Agosto de 2015", "MEDALLA DE ORO EN TAEKWONDO DEPARTAMENTAL,Federacion Colombiana de Taekwon-do - Noviembre de 2000", "PRIMER PUESTO EN LA JORNADA DE INGENIERIAS 2011 DE LA UNIVERSIDAD POPULAR DEL CESAR MODALIDAD POSTER,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2011"],
+ "productos": [
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "dhgjhrj",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Characteristics in the Fourier spectrum of images associated with discontinuities such as cracks and fissures in concrete structures.",
+   "anio": "2024",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Omar Lengerke Perez, Arly Dario Rincon Quintero, Karen Tatiana Jaimes Quintero",
+   "doi": "10.1088/1757-899X/1299/1/012005",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Theoretical review based on the technologies developed in solar desalination.",
+   "anio": "2024",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Karen Tatiana Jaimes Quintero, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento",
+   "doi": "10.1088/1757-899X/1299/1/012013",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "FMECA and FTA analysis applied to the manufacturing process of pulsating heat pipes",
+   "anio": "2024",
+   "medio": "HERITAGE AND SUSTAINABLE DEVELOPMENT",
+   "autores": "Pamela Mara Hulse, Luis Alonso Betancur Arboleda, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero",
+   "doi": "10.37868/hsd.v6i1.319",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISPOSITIVO DE SECADO HÍBRIDO PARA GRANOS Y ALIMENTOS",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Omar Lengerke Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un atemperador de licor de cacao automatizado para la producción de chocolatería fina, aplicando control de variables termodinámicas.",
+   "anio": "2023",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de hidrógeno, cómo fuente de energía renovable, utilizando él método de hidrólisis alcalina del agua con electrodos de superficies porosas",
+   "anio": "2023",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de exergía en quemadores de biomasa: Una revisión sistemática del estado del arte",
+   "anio": "2023",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis bibliométrico de procesos de simulación computacional del secado de alimentos, mediante la exploración de la base documental WoS Clarivate y procesamiento de datos con VOSviewer",
+   "anio": "2023",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Automatización de extrusor horizontal para reciclaje de plásticos, aplicando software y hardware especializados, basados en diferentes temperaturas de fusión, velocidad y presión de inyección",
+   "anio": "2023",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo de prácticas y plan de mantenimiento en equipos mecánicos para obtener el intercambio de masa y energía en laboratorio de térmicas de las UTS.",
+   "anio": "2023",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Apoyo operacional en el Mantenimiento Preventivo y Correctivo de los Equipos Prácticos en el Laboratorio de Térmicas de las Unidades Tecnológicas de Santander",
+   "anio": "2023",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Cálculo y diseño de una fuente de poder variable Ac para bobinas de Magnetización empleada en los ensayos no destructivos de tubulares",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Carlos Gerardo Cardenas Arias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Cálculo y diseño de un horno de inducción para calentar una varilla de 5/8 en el proceso de forja",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Carlos Gerardo Cardenas Arias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Un banco de verificación de medidores de presión manométrica, mediante un sistema de adquisición de datos, un transmisor de presión y el software LabVIEW",
+   "anio": "2023",
+   "medio": "León · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "CONGRESO INTERNACIONAL INGENIERÍAS SIN FRONTERAS PARA SOLUCIONES GLOBALES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio de Factibilidad Basado en Energía Solar Fotovoltaica On Grid y Off Grid: Un Caso De Estudio En Colombia",
+   "anio": "2023",
+   "medio": "Bahía Blanca · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "4to Congreso de Energías Sustentables"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "SURFACE FINISH IMPACT ON FATIGUE RESISTANCE FOR LOW CARBON STEEL",
+   "anio": "2023",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "EXPOTECNOLOGÍA 2023"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaliación de la eficiencia de una descascarrilladora de granos de cacao",
+   "anio": "2023",
+   "medio": "Departamento de Guaymallén · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er. CONGRESO INTERNACIONAL DE INVESTIGACIÓN, CIENCIA Y UNIVERSIDAD 1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Force signal superficial electromyographic signals associated to hand movements: A General Mixed effects model",
+   "anio": "2023",
+   "medio": "Santa Cruz de Tenerife · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "5th International Conference on Advances in Signal Processing and Artificial Intelligence (ASPAI 2023) 2"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Exergetic evaluation of hybrid combined cycle (HCC) of direct waste incineration (MSWI) with electricity generation",
+   "anio": "2023",
+   "medio": "Santa Cruz de Tenerife · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "3rd International Conference on Electrical, Computer, Communications and Mechatronics Engineering"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Flame stability evaluation through digital image processing during drying Cocoa beans",
+   "anio": "2023",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII International Congress on Physics Engineering 2"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN ENERGÉTICA, EXERGÉTICA Y ECONÓMICA (3E) EN PLANTA DE INCINERACIÓN DIRECTA DE RESIDUOS URBANOS CON GENERACIÓN ELÉCTRICA",
+   "anio": "2023",
+   "medio": "Santa Clara · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONFERENCIA INTERNACIONAL DE DESARROLLO ENERGÉTICO SOSTENIBLE"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Trends in associated techniques for pattern Recognition for the Classification of Hand Movements with Electromyography signals",
+   "anio": "2023",
+   "medio": "Uberlândia · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Simpósio de Engenharia Biomédica 1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Extraction of characteristic ranges for unbalance and misalignment conditions in rotating machines from cepstrum coefficients",
+   "anio": "2023",
+   "medio": "Santa Cruz de Tenerife · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "5th International Conference on Advances in Signal Processing and Artificial Intelligence (ASPAI 2023) 1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Valoración del potencial energético producido por las actividades diarias en las Unidades Tecnológicas de Santander-UTS, Bucaramanga, Colombia",
+   "anio": "2023",
+   "medio": "Departamento de Guaymallén · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er. CONGRESO INTERNACIONAL DE INVESTIGACIÓN, CIENCIA Y UNIVERSIDAD 2"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Numerical simulation of a hybrid solar/biomass dryer based on experimental cocoa bean dry results",
+   "anio": "2023",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIII International Congress on Physics Engineering 1"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "A parabolic solar collector for harnessing solar energy in Bucaramanga, Colombia",
+   "anio": "2023",
+   "medio": "SUSTAINABLE ENGINEERING AND INNOVATION",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Carlos Andres Angulo Julio, Omar Lengerke Perez, Alvaro Javier Rodriguez Nieves, Nilson Yulian Castillo Leon",
+   "doi": "10.37868/sei.v5i2.id228",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Exergetic evaluation of hybrid combined cycle (HCC) of direct waste incineration (MSWI) with electricity generation",
+   "anio": "2023",
+   "medio": "IEEE CONFERENCE RECORD OF ANNUAL PULP AND PAPER INDUSTRY TECHNICAL CONFERENCE",
+   "autores": "Nilson Yulian Castillo Leon, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero",
+   "doi": "10.1109/ICECCME57830.2023.10252686",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Diseño y construcción de un sistema de seguimiento solar para un prototipo de colector cilindro-parabólico",
+   "anio": "2023",
+   "medio": "Scientia Et Technica",
+   "autores": "Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "10.22517/23447214.24792",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Analysis of the research trend in nZEB buildings",
+   "anio": "2023",
+   "medio": "Scientia Et Technica",
+   "autores": "Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Jessica Gissella Maradey Lazaro",
+   "doi": "10.22517/23447214.24795",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design and construction of a solar tracking system for parabolic-trough collector prototype",
+   "anio": "2023",
+   "medio": "Scientia Et Technica",
+   "autores": "Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "10.22517/23447214.24792",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluation of a cocoa dryer prototype using LabVIEW software and Arduino hardware",
+   "anio": "2023",
+   "medio": "HERITAGE AND SUSTAINABLE DEVELOPMENT",
+   "autores": "Arly Dario Rincon Quintero, Luis Alfonso del Portillo Valdes, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "10.37868/hsd.v5i2.318",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Energy exergetic and economic analysis (3E) in a flat solar collector with thermal storage for air heating",
+   "anio": "2023",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Nilson Yulian Castillo Leon, Nicole Daniela Zanabria Ortigoza, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Luis Alfonso del Portillo Valdes",
+   "doi": "10.21533/pen.v11i6.1346",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Simulation of a flat solar collector with thermal storage for drying food",
+   "anio": "2023",
+   "medio": "Scientia Et Technica",
+   "autores": "Arly Dario Rincon Quintero, Luis Alfonso del Portillo Valdes, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Wilmar Leonardo Rondon Romero",
+   "doi": "10.22517/23447214.24835",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Relationship between force signal and superficial electromyographic signals associated to hand movements",
+   "anio": "2023",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Rodolfo Villamizar Mejia, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Alvaro Javier Rodriguez Nieves",
+   "doi": "10.21533/pen.v11i1.3173",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Artificial extension for a canine with partial forelimb amputation",
+   "anio": "2023",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Gianina Garrido Silva, Edwin Francisco Forero Garcia, Jessica Gissella Maradey Lazaro, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Omar Lengerke Perez",
+   "doi": "10.21533/pen.v11i1.3178.g1237",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Development of a monitoring system for COVID-19 monitoring in early stages",
+   "anio": "2023",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Jessica Gissella Maradey Lazaro, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "10.21533/pen.v11i2.3171",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Analysis of a piezoelectric energy harvester system from footsteps of passersby",
+   "anio": "2023",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Carlos Andres Angulo Julio, Arly Dario Rincon Quintero, Omar Lengerke Perez, Nilson Yulian Castillo Leon",
+   "doi": "10.21533/pen.v11i1.3179.g1238",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design of an AS/RS machine for storage and extraction of items in a warehouse using Finite Element Analysis (FEA)",
+   "anio": "2023",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Jessica Gissella Maradey Lazaro, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "10.21533/pen.v11i2.3172",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Identification of energetically critical processes for cocoa production in Santander, Colombia",
+   "anio": "2023",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Carlos Andres Angulo Julio, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Omar Lengerke Perez",
+   "doi": "10.21533/pen.v11i1.3180.g1239",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Experimental Study of a Flat Solar Collector with Thermal Energy Storage, Applying Improvements Based on Bibliometric Review and CAD Simulation.",
+   "anio": "2023",
+   "medio": "Communications in Computer and Information Science",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Jessica Gissella Maradey Lazaro, Omar Lengerke Perez, Camilo Leonardo Sandoval Rodriguez, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Exergetic Analysis of Reheating and Regeneration Alternatives in Steam Cycles for the Generation of Electricity from Municipal Solid Waste",
+   "anio": "2023",
+   "medio": "Communications in Computer and Information Science",
+   "autores": "Nilson Yulian Castillo Leon, Brayan Eduardo Tarazona Romero, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Appropriate Technology for Solar Thermal Desalination by Concentration Applied the Humidification-Dehumidification Method.",
+   "anio": "2023",
+   "medio": "Communications in Computer and Information Science",
+   "autores": "Brayan Eduardo Tarazona Romero, Omar Lengerke Perez, Nilson Yulian Castillo Leon, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Control Techniques Applied to Two Degrees of Freedom Planar Robotic Arm",
+   "anio": "2023",
+   "medio": "Science and Technology Publications",
+   "autores": "Jessica Gissella Maradey Lazaro, Arly Dario Rincon Quintero, Kevin Sebastian Caceres Mojica, Camilo Leonardo Sandoval Rodriguez, Omar Lengerke Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Does hand movement speed have a linear relationship with the tone of the surface electromyography (SEMG) signal?",
+   "anio": "2023",
+   "medio": "Anais do XV Simpósio de Engenharia Biomédica",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Omar Lengerke Perez, Andres Felipe Jimenez Quezada, Nicole Andrea Castillo Zambrano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Trends in associated techniques for Pattern Recognition for the Classification of Hand Movements with Electromyography signals",
+   "anio": "2023",
+   "medio": "Anais do XV Simpósio de Engenharia Biomédica",
+   "autores": "Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Nicole Andrea Castillo Zambrano, Andres Felipe Jimenez Quezada, Omar Lengerke Perez, Carlos Andres Angulo Julio",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo descascarilladora de granos de cacao",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Alba Rossi Rocha Vasquez, Cristian Orlando Martin Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "CONSTRUCCIÓN DE UN PROTOTIPO DE CALDERA A VAPOR PARA EL LABORATORIO DE TÉRMICAS DE LAS UNIDADES TECNOLOGICAS DE SANTANDER",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Luis Alonso Betancur Arboleda, Pamela Mara Hulse, Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MEJORAMIENTO DE UN PROTOTIPO DE UNA TURBINA A VAPOR ADIABÁTICA PARA LA IMPLEMENTACIÓN EN EL LABORATORIO DE TÉRMICAS DE LAS UNIDADES TECNOLÓGIAS DE SANTANDER",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Luis Alonso Betancur Arboleda, Pamela Mara Hulse, Arly Dario Rincon Quintero, Daniel Alejandro Sanchez Botia, Alvaro Javier Rodriguez Nieves",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO Y CONSTRUCCIÓN DE UN PROTOTIPO DE UNA TURBINA A VAPOR ADIABÁTICA PARA LA IMPLEMENTACIÓN EN EL LABORATORIO DE TÉRMICAS DE LAS UNIDADES TECNOLÓGIAS DE SANTANDER",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Luis Alonso Betancur Arboleda, Pamela Mara Hulse, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño del sistema de drenado en la máquina de extracción en fase solida del laboratorio de aguas y suelos del Instituto Colombiano del Petróleo ICP",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Diego Fernando Olarte Mateus",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Gestión para la acreditación en alta calidad del programa de Tecnología en Operación y Mantenimiento Electromecánico",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Oscar Arnulfo Acosta Cardenas, Milton Reyes Jimenez, Arly Dario Rincon Quintero, Jairo Gomez Tapias, Luis Alberto Laguado Villamizar, Cristian Orlando Martin Moreno, Diana Carolina Dulcey Diaz, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Carlos Andres Angulo Julio, Paula Andrea Ramirez Perez, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero, Jairo Ivan Florez Barrera, Obdulio Solano Ruiz, Adriana Carolina Godoy Rojas, Cielo Gomez Bustos, Richard Alexander Caicedo Rico, Javier Mauricio Mendoza Paredes, Maria Smaya Gonzalez Delgado, Adriana Leal Guarin, Alberto Jose Angarita Cuellar, Efren David Montes Vera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Gestión para la acreditación en alta calidad del programa de Ingeniería Electromecánica",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Oscar Arnulfo Acosta Cardenas, Milton Reyes Jimenez, Arly Dario Rincon Quintero, Jairo Gomez Tapias, Luis Alberto Laguado Villamizar, Diana Carolina Dulcey Diaz, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Carlos Andres Angulo Julio, Paula Andrea Ramirez Perez, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero, Jairo Ivan Florez Barrera, Obdulio Solano Ruiz, Adriana Carolina Godoy Rojas, Cielo Gomez Bustos, Richard Alexander Caicedo Rico, Javier Mauricio Mendoza Paredes, Maria Smaya Gonzalez Delgado, Adriana Leal Guarin, Alberto Jose Angarita Cuellar, Efren David Montes Vera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño de un sistema de extracción de líquidos para acoplar a un manifold de vacío usado en extracción en fase solida Implementación NTC ISO/IEC 17025:2017 numeral 6.4",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Brayan Leonardo Velasco Ortiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Apoyo técnico en planos de estructuras y fabricación de productos metálicos para uso estructural en la empresa Tekne Ingeniería Sas en el año 2022",
+   "anio": "2022",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de una descascarrilladora de granos tostados de cacao, basados en un sistema dual de separación por diferencia de densidades, determinando la eficiencia en términos de producción en Kg/min.",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plan de mantenimiento para los equipos electromecánicos de un cultivo hidropónico tecnificado orgánico",
+   "anio": "2022",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de las variables termodinámicas en un tostador de granos de cacao, controlando el proceso mediante Software y Hardware especializados.",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de la transición energética en el sector automotriz, basados en los vehículos eléctricos respecto a los de combustión interna, con un enfoque global y nacional.",
+   "anio": "2022",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del sistema de drenado en la máquina de extracción en fase solida del laboratorio de aguas y suelos del Instituto Colombiano del Petróleo ICP (2).",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis convencional de exergía en un secador de semillas de cacao, utilizando aire proveniente de un sistema hibrido solar-biomasa.",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio experimental y análisis de exergía en un colector solar plano de 3 m² con almacenamiento térmico destinado al calentamiento de aire.",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño y automatización de un sistema de homogeneización (rastrillado) para mejorar el secado aprovechando la radiación solar mediante el hardware Arduino.",
+   "anio": "2022",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Mantenimiento de maquinaria electromecánica para la producción de productos chocolateros.",
+   "anio": "2022",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un equipo de lavado de escamas de plástico reciclado, aplicando diferencial de densidades y movimiento rotativo controlado del fluido de trabajo.",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia energética en intercambiadores de calor: una revisión.",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Protocolo de implementación del plan de mantenimiento en cultivos hidropónicos tecnificados, para la empresa santandereana Princess Gourmet.",
+   "anio": "2022",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis y control de variables termodinámicas en una cámara de combustión para biomasa densificada (pellets), usando software y hardware especializados.",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Apoyo operativo en el mantenimiento predictivo, preventivo y correctivo de los equipos experimentales en el laboratorio de térmicas de las Unidades Tecnológicas de Santander.",
+   "anio": "2022",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Cálculo técnico de un sistema de aire acondicionado de bajo costo de operación para un bloque de oficinas administrativas.",
+   "anio": "2022",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de la eficiencia de una cámara de combustión para biomasa densificada (pellets), aplicando control en la alimentación del combustible y extracción de ceniza, comparando el poder calorífico experimental con el obtenido en equipo especializado",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de una cámara de tostado para granos con mecanismo de homogenización, mediante convección forzada con aire caliente, controlando variables térmicas y tiempos de operación.",
+   "anio": "2022",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Analizar las cargas fijas de los 4 casos de estudio por medio de un análisis numérico para obtener el consumo de la red para el Análisis de viabilidad para la implementación de un sistema fotovoltaico en la empresa minera RESAGRA S.A.S",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diseño del sistema de separación de componentes de plástico reciclado aplicando densidades y dimensionamiento",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Anny Vanessa Zambrano Luna, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Efren David Montes Vera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Realizar el diagnostico e inspección de las presiones de inyección según el tipo de plástico reciclado para determinar las necesidades de la extrusora horizontal",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento, Karen Tatiana Jaimes Quintero, Brayan Eduardo Tarazona Romero, Efren David Montes Vera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Implementar una interfaz por medio de software y hardware especializados, para el control y visualización de variables tiempo, temperatura de fusión y presión de inyección de la extrusora horizontal",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Diana Carolina Dulcey Diaz, Camilo Leonardo Sandoval Rodriguez, Karen Tatiana Jaimes Quintero, Javier Ascanio Villabona, Efren David Montes Vera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Caracterizar la zona de estudio por medio de un análisis de campo y datos meteorológicos para determinar el recurso solar disponible Análisis de viabilidad para la implementación de un sistema fotovoltaico en la empresa minera RESAGRA S.A.S",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diseñar el sistema fotovoltaico en los diferentes porcentajes por medio de un software computacional para analizar el costo - beneficio y el retorno de la inversión el Análisis de viabilidad para la implementación de un sistema fotovoltaico en la empresa minera RESAGRA S.A.S",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Caracterización de las necesidades para la construcción del prototipo de lavado de escamas de plástico reciclado",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento, Diana Carolina Dulcey Diaz, Karen Tatiana Jaimes Quintero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Construcción e implementación del prototipo de lavado de escamas de plástico reciclado aplicando diferentes densidades y movimientos rotativos controlado por el fluido de trabajo",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Anny Vanessa Zambrano Luna, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Karen Tatiana Jaimes Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Desarrollo de un algoritmo para la adquisición de datos y automatización de la extrusora horizontal, basado en el diagnostico e inspección de las presiones de inyección según el tipo de plástico reciclado",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Karen Tatiana Jaimes Quintero, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Jairo Gomez Tapias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Quadrupe robot Controlled by mobile application",
+   "anio": "2022",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXI Congreso Nacional de ingenieria electromecanica y de sistemas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación De La Eficiencia En Un Quemador De Biomasa Densificada (Pellets) Con Almacenamiento Y Amortiguación Térmica, Empleado En El Calentamiento De Aire",
+   "anio": "2022",
+   "medio": "Madrid · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Iberoamericano Ingeniería Mecánica 1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Automatic off-line acquisition of volumetric capnograms",
+   "anio": "2022",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXI Congreso Nacional de ingenieria electromecanica y de sistemas 2"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTUDIO DE LA VELOCIDAD DE LOS MOVIMIENTOS BÁSICOS DE LA MANO A PARTIR DEL ANÁLISIS DE SEÑALES ELECTROMIOGRÁFICAS SEMG TOMADAS EN EL TERCIO PROXIMAL DEL ANTEBRAZO",
+   "anio": "2022",
+   "medio": "Madrid · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Iberoamericano Ingeniería Mecánica 2"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Study on the gasification process of the biomass obtained from agricultural waste with the purpose of estimating the energy potential in the Santander region and its surroundings.",
+   "anio": "2022",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Miguel Arlenzo Duran Sarmiento, Luis Alfonso del Portillo Valdes, Yesid Javier Rueda Ordonez, Juan Sebastian Florez Rivera, Arly Dario Rincon Quintero",
+   "doi": "10.1088/1757-899X/1253/1/012001",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Data Collector Design for Vibration Analysis by Raspberry pi 3B Embedded System Means for Industrial Applications.",
+   "anio": "2022",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero",
+   "doi": "10.1088/1742-6596/2224/1/012032",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Exergy analysis and development of flat plate solar collectors: A Review",
+   "anio": "2022",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Arly Dario Rincon Quintero, Luis Alfonso del Portillo Valdes, Nicole Daniela Zanabria Ortigoza, Camilo Leonardo Sandoval Rodriguez, Jessica Gissella Maradey Lazaro, Nilson Yulian Castillo Leon",
+   "doi": "10.1088/1757-899x/1253/1/012009",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluation of the incidence of optical and physical characteristics onthe performance of a Fresnel Linear Collector prototype",
+   "anio": "2022",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Brayan Eduardo Tarazona Romero, Rafael Eduardo Paez Castro, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Arly Dario Rincon Quintero",
+   "doi": "10.21533/pen.v11i1.3105.g1232",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Research methodology to pineapple fiber reinforcement effect in polylactic material",
+   "anio": "2022",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Carlos Gerardo Cardenas Arias, Jabid Eduardo Quiroga Mendez, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Nilson Yulian Castillo Leon",
+   "doi": "10.1088/1757-899x/1253/1/012015",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Technical-economic evaluation of a portable solar machine of potential use in pumping systems and water purification, through the use of photovoltaic solar technology for non-interconnected areas in Colombia",
+   "anio": "2022",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Diego Armando Cartagena Calderon, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Omar Lengerke Perez, Gianina Garrido Silva",
+   "doi": "10.21533/pen.v11i1.3070.g1236",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Analysis of Envelopes Applied To Bioclimatic Architectures.",
+   "anio": "2022",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Carlos Gerardo Cardenas Arias, Alexander Quintero Ruiz, Karen Tatiana Jaimes Quintero",
+   "doi": "10.1088/1757-899x/1154/1/012038",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluation of solar tracking systems applied to small-scale photovoltaic systems: a review",
+   "anio": "2022",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Omar Lengerke Perez",
+   "doi": "10.1088/1757-899x/1253/1/012002",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Theoretical study of validation methodologies for energy simulation in nZEB buildings.",
+   "anio": "2022",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Javier Ascanio Villabona, Omar Lengerke Perez, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Karen Tatiana Jaimes Quintero",
+   "doi": "10.1088/1757-899x/1253/1/012008",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design of a passive optical network test scenario",
+   "anio": "2022",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Ricardo Alvarado Jaimes, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona",
+   "doi": "10.1088/1757-899x/1253/1/012016",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluation and Control of Psychrometric Variables Present in an Automated Greenhouse for the Production of Organic Tomato.",
+   "anio": "2022",
+   "medio": "Recent Advances in Electrical Engineering, Electronics and Energy",
+   "autores": "Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Omar Lengerke Perez, Marlon Ferney Rueda Osma, Jerson Alonso Mateus Ariza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Flow Control Strategies Using Classical Regulatory Technique and Advanced H2 Technique in an Irrigation Emulation Pilot Plant.",
+   "anio": "2022",
+   "medio": "Recent Advances in Electrical Engineering, Electronics and Energy",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Arly Dario Rincon Quintero, Jessica Gissella Maradey Lazaro",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Avances en la implementación y métodos de producción de nanofluidos y la relación con la transferencia de calor: una revisión",
+   "anio": "2022",
+   "medio": "Practicas de Ingeniería e Innovación aplicado al desarrollo sostenible",
+   "autores": "Nayibe Caballero Barrera, Arly Dario Rincon Quintero, Jairo Gomez Tapias, Alexander Quintero Ruiz, Carlos Andres Angulo Julio, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Diagnóstico automático de mantenimiento de transformadores de potencia eléctrica",
+   "anio": "2022",
+   "medio": "Practicas de Ingeniería e Innovación aplicado al desarrollo sostenible",
+   "autores": "Jairo Gomez Tapias, Carlos Andres Angulo Julio, Arly Dario Rincon Quintero, Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Un análisis bibliométrico del uso de gránulos de caucho reciclado",
+   "anio": "2022",
+   "medio": "Practicas de Ingeniería e Innovación aplicado al desarrollo sostenible",
+   "autores": "Nayibe Caballero Barrera, Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento, Ricardo Alvarado Jaimes, Camilo Leonardo Sandoval Rodriguez, Wilmar Leonardo Rondon Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación energética en ciclo combinado hibrido CCH para la generación eléctrica por medio de incineración directa de residuos MSWI. caso de estudio Bucaramanga, Colombia",
+   "anio": "2022",
+   "medio": "Practicas de Ingeniería e Innovación aplicado al desarrollo sostenible",
+   "autores": "Nilson Yulian Castillo Leon, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Diseño de un sistema automático de embotellado y sellado de botellas para jugos de 250 mm3",
+   "anio": "2022",
+   "medio": "CIENTÍFICA ESIMEZ IPN",
+   "autores": "Jessica Gissella Maradey Lazaro, Arly Dario Rincon Quintero, Jhon Alexander Caballero Moreno, Gustavo Andres Castellanos Gomez, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación de la Incidencia de la geometría del área de reflexión en el rendimiento óptico de un prototipo artesanal de concentrador cilindro-parabólico",
+   "anio": "2022",
+   "medio": "CIENTÍFICA ESIMEZ IPN",
+   "autores": "Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Design of an Automatic Palletizer",
+   "anio": "2022",
+   "medio": "JOURNAL OF PHYSICS CONFERENCE SERIES",
+   "autores": "Karen Daritza Mendoza Calderon, Jessica Gissella Maradey Lazaro, Arly Dario Rincon Quintero, Carlos Gerardo Cardenas Arias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Investigación científica sobre tecnologías empleadas en quemadores de biomasa tipo pellets a pequeña escala, como potencial energético alternativo: una revisión bibliométrica",
+   "anio": "2022",
+   "medio": "CIENTÍFICA ESIMEZ IPN",
+   "autores": "Arly Dario Rincon Quintero, Luis Alfonso del Portillo Valdes, Omar Lengerke Perez, Wilmar Leonardo Rondon Romero, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Estudio de la velocidad de los movimientos básicos de la mano a partir del análisis de señales electromiográficas SEMG tomadas en el tercio proximal del antebrazo",
+   "anio": "2022",
+   "medio": "Revista Espacios",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Omar Lengerke Perez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Evaluación de la eficiencia en un quemador de biomasa densificada (pellets) con almacenamiento y amortiguación térmica, empleado en el calentamiento de aire",
+   "anio": "2022",
+   "medio": "Revista Espacios",
+   "autores": "Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Wilmar Leonardo Rondon Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "IMPLEMENTACIÓN DE UN PROTOTIPO DE PRODUCCIÓN DE BIOCARBÓN ACTIVADO A PARTIR DE LA BIOMASA DEL CULTIVO SACHA INCHI CON EL FIN DE ACONDICIONAR EL SUELO EN LOS SECTORES AGRÍCOLAS",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Miguel Arlenzo Duran Sarmiento, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Luis Alonso Betancur Arboleda, Pamela Mara Hulse",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de tostadora de granos de cacao",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Alba Rossi Rocha Vasquez, Cristian Orlando Martin Moreno",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DESPULPADOR DE FRUTOS",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROTOTIPO PARA LA ESTIMACION DE PODER CALORÍFICO DE LA BIOMASA RESIDUAL DE SACHA INCHI MEDIANTE PROCESOS DE COMBUSTIÓN",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Miguel Arlenzo Duran Sarmiento, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Luis Alonso Betancur Arboleda, Pamela Mara Hulse",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "ESTUDIO DEL PODER CALORÍFICO DE LA BIOMASA RESIDUAL DE SACHA INCHI MEDIANTE PROCESOS DE COMBUSTIÓN",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Miguel Arlenzo Duran Sarmiento, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero, Luis Alonso Betancur Arboleda, Pamela Mara Hulse",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación de una tecnología hibrida sostenible para el secado del cacao que mejore la relación exergo/ambiental y la competitividad de familias productoras en el departamento de Santander",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · Desde 2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño del sistema de drenado en la máquina de extracción en fase solida del laboratorio de aguas y suelos del Instituto Colombiano del Petróleo ICP.",
+   "anio": "2021",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio del comportamiento de las variables termodinámicas del aire, aplicando almacenamiento de energía dentro de un colector solar plano.",
+   "anio": "2021",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficiencia alcanzada por un colector solar plano con almacenamiento de energía térmica, monitoreando variables a través de Software LabView y Hardware Arduino.",
+   "anio": "2021",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de historial y gráficas de temperatura vs tiempo en pruebas de calentamiento de fluidos líquidos, aplicando un microcontrolador programado, destinado al estudio de las leyes termodinámicas.",
+   "anio": "2021",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Construcción de un prototipo de una máquina recuperadora e hiladora de bolsas de copolímero PE/PP, destinada a la elaboración de piezas artesanales.",
+   "anio": "2021",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización de un material compuesto a base de yeso y residuos agroindustriales para la fabricación de paneles drywall para la industria de la construcción.",
+   "anio": "2021",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo e implementación de un módulo tecnificado de germinación sin tierra de semillas de hortalizas para una empresa agrícola santandereana.",
+   "anio": "2021",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Implementar inspecciones de mantenimiento preventivo, predictivo y correctivo de lubricación, ordenadas y programadas sobre los equipos rotatorios de la planta de extracción de la empresa Extractora Monterrey",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Miguel Arlenzo Duran Sarmiento, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Diana Carolina Dulcey Diaz, Arly Dario Rincon Quintero, Jonathan Smith Garcia Miel",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN ENERGÉTICA EN CICLO COMBINADO HIBRIDO CCH PARA LA GENERACIÓN ELÉCTRICA POR MEDIO DE INCINERACIÓN DIRECTA DE RESIDUOS MSWI. CASO DE ESTUDIO BUCARAMANGA, COLOMBIA",
+   "anio": "2021",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "EXPOTECNOLOGÍA 2021 5"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Avances en la implementación y métodos de producción de nanofluidos y la relación con la transferencia de calor: una revisión",
+   "anio": "2021",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "EXPOTECNOLOGÍA 2021 3"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la Incidencia de la Geometria del Área de Reflexión en el Rendimiento Óptico De Un Prototipo Artesanal De Concentrador Cilindro-Parabolico",
+   "anio": "2021",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XX Congreso Nacional de Ingeniería Electromecánica y de Sistemas 2021 3"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Simulación comparativa diseño convencional y rehabilitacion nZEB: un estudio de caso en clima calido templado",
+   "anio": "2021",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XX Congreso Nacional de Ingeniería Electromecánica y de Sistemas 2021 4"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Characterization of mechanical vibrations in a metal structure using the transform Cepstrum",
+   "anio": "2021",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Congreso Internacional Multidisciplinario de Ciencia y Tecnología (CIT) 4"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Flow control strategies using classical regulatory technique and advanced H2 technique in an irrigation emulation pilot plant",
+   "anio": "2021",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Congreso Internacional Multidisciplinario de Ciencia y Tecnología (CIT) 5"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Theoretical study of validation methodologies for energy simulation in nZEB buildings",
+   "anio": "2021",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "EXPOTECNOLOGÍA 2021 4"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Design of a passive optical network test scenario",
+   "anio": "2021",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "EXPOTECNOLOGÍA 2021 6"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Design and construction of a solar tracking system for Linear Fresnel Concentrator",
+   "anio": "2021",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Congreso Internacional Multidisciplinario de Ciencia y Tecnología (CIT) 2"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluation and control of psychrometric variables present in an automated greenhouse for the production of organic tomato.",
+   "anio": "2021",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Congreso Internacional Multidisciplinario de Ciencia y Tecnología (CIT) 1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Design and set up of a pulverized panela machine",
+   "anio": "2021",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Congreso Internacional Multidisciplinario de Ciencia y Tecnología (CIT) 3"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Exergy analysis and development of flat plate solar collectors: A Review",
+   "anio": "2021",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "EXPOTECNOLOGÍA 2021 1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Un análisis bibliométrico del uso de gránulos de caucho reciclado.",
+   "anio": "2021",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "EXPOTECNOLOGÍA 2021 2"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Investigación científica sobre tecnologías empleadas en quemadores de pellets, aplicando bibliometría especializada que permita plantear un prototipo a escala real.",
+   "anio": "2021",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XX Congreso Nacional de Ingeniería Electromecánica y de Sistemas 2021 1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un Sistema Automatico de Embotellado y Sellado de Botellas para Jugos de 250𝑚𝑚3",
+   "anio": "2021",
+   "medio": "Ciudad de México · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XX Congreso Nacional de Ingeniería Electromecánica y de Sistemas 2021 2"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Development of A Station for The Measurement of Environmental Conditions in The Unidades Tecnologicas De Santander (UTS), Using Telemetry and Database Management with Raspberry Pi.",
+   "anio": "2021",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Carlos Gerardo Cardenas Arias, Javier Ascanio Villabona",
+   "doi": "10.1088/1757-899x/1154/1/012036",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Generation and Capture of Electric Energy Using Piezoelectric Materials: A Review.",
+   "anio": "2021",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Nicole Daniela Zanabria Ortigoza, Carlos Gerardo Cardenas Arias, Javier Ascanio Villabona, Miguel Arlenzo Duran Sarmiento",
+   "doi": "10.1088/1757-899x/1154/1/012031",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Characterization of mechanical vibrations in a metal structure using the transform Cepstrum.",
+   "anio": "2021",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Edgar Alfonso Correa Quintana, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Jessica Gissella Maradey Lazaro",
+   "doi": "10.21533/pen.v9i4.1994",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "AISI SAE 1045 steel tenacity variation evaluation subjected to corrosion process by chloride using the Charpy pendulum machine.",
+   "anio": "2021",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Jonathan Steven Munoz Gutierrez, Oscar Arnulfo Acosta Cardenas",
+   "doi": "10.1088/1757-899x/1154/1/012033",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Sizing of a sustainable condensation system for the production of sweet water through the use of photovoltaic panels in La Mesa de los Santos, Santander, Colombia.",
+   "anio": "2021",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Brayan Eduardo Tarazona Romero, Alvaro Javier Rodriguez Nieves, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Miguel Arlenzo Duran Sarmiento, Arly Dario Rincon Quintero",
+   "doi": "10.1088/1757-899x/1154/1/012040",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design and construction of a solar tracking system for Linear Fresnel Concentrator.",
+   "anio": "2021",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Brayan Eduardo Tarazona Romero, Alvaro Campos Celador, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Arly Dario Rincon Quintero",
+   "doi": "10.21533/pen.v9i4.1988",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Design and set up of a pulverized panela machine.",
+   "anio": "2021",
+   "medio": "PERIODICALS OF ENGINEERING AND NATURAL SCIENCES",
+   "autores": "Jessica Gissella Maradey Lazaro, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Omar Lengerke Perez, Jonatan Fernando Castellanos Hernandez",
+   "doi": "10.21533/pen.v9i4.1989",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "A bibliometric analysis of the uses of the cocoa pod shell.",
+   "anio": "2021",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Arly Dario Rincon Quintero, Luis Alfonso del Portillo Valdes, Carlos Gerardo Cardenas Arias, Brayan Eduardo Tarazona Romero, Wilmar Leonardo Rondon Romero, Miguel Arlenzo Duran Sarmiento",
+   "doi": "10.1088/1757-899x/1154/1/012032",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Evaluación del rendimiento de un prototipo de colector de concentración solar lineal cilíndrico parabólico, aplicando el método de trazado de rayos",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SECADOR DE CACAO",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Coordinación de prácticas como auxiliar en mantenimiento preventivo y correctivo en el laboratorio de térmicas de las unidades tecnológicas de Santander.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Realizar mantenimiento preventivo y correctivo a los equipos del laboratorio de térmicas de las unidades tecnológicas de Santander mediante la ejecución de las practicas.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio sobre avances en la implementación y métodos de producción de nano-fluidos, para aplicaciones de transferencia de calor.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de factibilidad en la implementación de energía solar fotovoltaica tipo On Grid y Off Grid, enfocado a la granja avícola Santa Rosa en el municipio de Simacota, Santander",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del poder calorífico de pellets fabricados con biomasa residual del sector cacaotero, aprovechando la energía liberada en un horno quemador, para el calentamiento de aire usado en el secado de almendras de cacao, aplicando mecanismos de transferencia de calor.",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del comportamiento de las variables psicrométricas presentes en el ambiente controlado de un invernadero y su incidencia en la producción agrícola",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio especializado del potencial energético de pequeñas centrales hídricas para la generación de energía en las zonas no interconectadas del país.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de planta e implementación de los equipos para la sección de palmisteria en una Planta Extractora de Aceite.",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Simulación del funcionamiento de un molino de martillo para el reciclaje de adoquines y bloques, mediante software CAD SolidWorks.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la eficiencia energética en un horno secador de productos, aprovechando el calor residual de una condensadora de 18000 BTU, monitoreando variables termodinámicas mediante software LabView y hardware Arduino.",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la producción de una despulpadora de cacao incorporando un motor eléctrico alimentado por un sistema fotovoltaico.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un sistema de homogeneización para el secado de cacao, mediante el flujo de aire seco-caliente y con sistema mecánico para el mezclado de las almendras.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Investigación científica sobre tecnologías empleadas en quemadores de pellets, aplicando bibliometría especializada que permita plantear un prototipo a escala real.",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de los avances tecnológicos referentes a deshidratación de alimentos, aplicando bibliometría especializada, identificando el potencial extrapolable al secado del cacao.",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de las variables termodinámicas para el diseño de un prototipo destinado al secado del cacao, mediante un sistema sostenible que aproveche la biomasa residual del sector cacaotero y el potencial energético solar.",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de las variables termodinámicas monitoreadas y controladas del grano de cacao, mediante la implementación de un secador de cacao híbrido Solar/Biomasa con bandejas circulares rotativas y mecanismo de aire distribuido.",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación energético-ambiental del proceso de secado de biomasa, mediante un sistema prototipo solar para producción a pequeña escala.",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de las metodologías empleadas para el aprovechamiento del caucho en los neumáticos desechados, como aditivo en las mezclas asfálticas, mediante un análisis de la literatura especializada.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación y construcción de un sistema de control para resistencias de calentadores de agua por medio de dispositivos eléctricos y electrónicos.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aprovechamiento del calor residual en la condensadora de un sistema de refrigeración de 12.000 BTU, para el secado de cacao aplicando leyes termodinámicas.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la capacidad de producción de un molino de martillo destinado al reciclaje de adoquines y bloques, con respecto al consumo energético.",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de la transferencia de calor y consumo energético asociado al proceso de termoformado, aplicando las leyes de Fourier, Joule y Ohm, en la obtención de piezas geométricas",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio técnico-científico de la literatura referente a la innovación y desarrollo tecnológico como marco de trabajo para la generación y recolección de energía eléctrica utilizando materiales piezoeléctricos",
+   "anio": "2020",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio especializado de los avances tecnológicos en las metodologías de aprovechamiento del material vegetal residual del cacao, mediante bibliometría científica",
+   "anio": "2020",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Diseño de planta e implementación de los equipos para la sección de palmisteria en una Planta Extractora de Aceite",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Análisis de las frecuencias de falla mediante la implementación de un banco de Diagnóstico e identificación de las frecuencias de Falla para los equipos UDC-1 & PP-300R",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Diana Carolina Dulcey Diaz, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Characterization of Mechanical Properties of Materials Composed of Epoxy Resin Reinforced with Carbon Fiber and Polyurethane Foam, Epoxy Resin Reinforced with Carbon Fiber and Aluminum Honey-Comb and Polyester Resin Reinforced with Glass Fiber with Polyurethane Foam for an Electric Sports Vehicle for Academic Purposes",
+   "anio": "2020",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Internacional Multidisciplinario de Ciencia y Tecnología 1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Performance Evaluation and Effectiveness of a Solar-Biomass Hybrid Dryer for Drying Homogeneous of Cocoa Beans Using LabView Software and Arduino Hardware",
+   "anio": "2020",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Internacional Multidisciplinario de Ciencia y Tecnología 3"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ANALYSIS OF RENEWABLE ENERGY CONSUMPTION IN COLOMBIA",
+   "anio": "2020",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Congreso Internacional \"Electrónica y Tecnologías de Avanzada 1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DIMENSIONING OF A THERMOSOLAR POWER SUPPLY SYSTEM FOR THE WATER DESTILLATION PROCCES IN THE ENVIRONMENTAL LABORATORY FO THE UNIDADES TECNOLOGICAS",
+   "anio": "2020",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Congreso Internacional \"Electrónica y Tecnologías de Avanzada 4"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Analysis of the Energy Potential of a Tangential Microturbine for Application in a Passivhaus Environment",
+   "anio": "2020",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Internacional Multidisciplinario de Ciencia y Tecnología 5"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "THEORETICAL ANALYSIS OF THE INFLUENCING FACTORS IN THE TEMPERATURE VARIATION OF ARCHITECTURES AND BUILDINGS",
+   "anio": "2020",
+   "medio": "Pamplona · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Congreso Internacional \"Electrónica y Tecnologías de Avanzada 6"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estimation of the Energy Consumption of an Electric Utility Vehicle: A Case Study",
+   "anio": "2020",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Internacional Multidisciplinario de Ciencia y Tecnología 7"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AISI SAE 1045 steel tenacity variation evaluation subjected to corrosion process by chloride using the Charpy pendulum machine",
+   "anio": "2020",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL DE PETROQUÍMICA Y CONTROL DE PROCESOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Trends in Technological Advances in Food Dehydration, Identifying the Potential Extrapolated to Cocoa Drying: A Bibliometric Study",
+   "anio": "2020",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Internacional Multidisciplinario de Ciencia y Tecnología 4"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "DEVELOPMENT OF A STATION FOR THE MEASUREMENT OF ENVIRONMENTAL CONDITIONS IN THE UNIDADES TECNOLOGICAS DE SANTANDER (UTS), USING TELEMETRY AND DATABASE MANAGEMENT WITH RASPBERRY PI",
+   "anio": "2020",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL DE ELECTRICIDAD, ELECTRÓNICA Y TELECOMUNICACIONES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determination of Heat Transfer Coefficients in Natural and Forced Convection for Different Geometric Configurations, Using a Prototype Controlled by LabView Software and Arduino Hardware",
+   "anio": "2020",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Internacional Multidisciplinario de Ciencia y Tecnología 2"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "A bibliometric analysis of the uses of the cocoa pod shell",
+   "anio": "2020",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X CONGRESO INTERNACIONAL DE NUEVAS TECNOLOGÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Analysis of envelopes applied to bioclimatic architectures",
+   "anio": "2020",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V SUMMIT INTERNACIONAL DE LA CONSTRUCCIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Generation and Capture of Electric Energy Using Piezoelectric Materials: A Review",
+   "anio": "2020",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL DE ELECTRICIDAD, ELECTRÓNICA Y TELECOMUNICACIONES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sizing of a sustainable condensation system for the production of sweet water through the use of photovoltaic panels in La Mesa de los Santos, Santander, Colombia.",
+   "anio": "2020",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X CONGRESO INTERNACIONAL DE NUEVAS TECNOLOGÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Development of a Fresnel Artisanal System for the Production of Hot Water or Steam",
+   "anio": "2020",
+   "medio": "Quito · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Internacional Multidisciplinario de Ciencia y Tecnología 6"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Automatización de un horno de compresión mediante software LabView y modulo integrado con hardware Arduino, destinado a la obtención de placas compuestas de R-PET (Tereftalato de Polietileno reciclado) y PET original, controlando límites de temperatura y presión.",
+   "anio": "2020",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Encuentro de Ciencia de la Ingeniería"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Implementation of a cooling system to develop experimental fatigue tests below zero grades Celsius.",
+   "anio": "2020",
+   "medio": "Scientia Et Technica",
+   "autores": "Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero",
+   "doi": "10.22517/23447214.23641",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Manufacture of hybrid pieces using recycled R-PET, polypropylene PP and cocoa pod husks ash CPHA, by pneumatic injection controlled with LabVIEW Software and Arduino Hardware",
+   "anio": "2020",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Arly Dario Rincon Quintero, Luis Alfonso del Portillo Valdes, Alexander Meneses Jacome, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero",
+   "doi": "10.1088/1757-899X/844/1/012054",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Development of an artificial vision system that allows nondestructive testing on flat concrete slabs for surface crack detection by processing of digital images in MATLAB",
+   "anio": "2020",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Brayan Eduardo Tarazona Romero, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Arly Dario Rincon Quintero",
+   "doi": "10.1088/1757-899X/844/1/012058",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Characterization of the mechanical vibration signals associated with unbalance and misalignment in rotating machines, using the cepstrum transformation and the principal component analysis",
+   "anio": "2020",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero",
+   "doi": "10.1088/1757-899X/844/1/012057",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Elasticity modulus variation of the AISI SAE 1045 steel subjected to corrosion process by chloride using tension test destructive",
+   "anio": "2020",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Alfonso Santos Jaimes, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "10.1088/1757-899X/844/1/012059",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Building a prototype for functional analysis of the energy potential of the water flow in pipe ½ \"using microturbines applied to Unidades Tecnológicas de Santander",
+   "anio": "2020",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero",
+   "doi": "10.1088/1757-899X/844/1/012056",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Incidence of corrosion in low voltage electrical conductor",
+   "anio": "2020",
+   "medio": "IOP CONFERENCE SERIES MATERIALS SCIENCE AND ENGINEERING",
+   "autores": "Javier Ascanio Villabona, Arly Dario Rincon Quintero, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "10.1088/1757-899X/844/1/012055",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Determination of Heat Transfer Coefficients in Natural and Forced Convection for Different Geometric Configurations, Using a Prototype Controlled by LabView Software and Arduino Hardware",
+   "anio": "2020",
+   "medio": "Recent Advances in Electrical Engineering, Electronics and Energy",
+   "autores": "Arly Dario Rincon Quintero, Omar Lengerke Perez, Jessica Gissella Maradey Lazaro, Camilo Leonardo Sandoval Rodriguez, Gianina Garrido Silva",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Performance Evaluation and Effectiveness of a Solar-Biomass Hybrid Dryer for Drying Homogeneous of Cocoa Beans Using LabView Software and Arduino Hardware",
+   "anio": "2020",
+   "medio": "Recent Advances in Electrical Engineering, Electronics and Energy",
+   "autores": "Arly Dario Rincon Quintero, Luis Alfonso del Portillo Valdes, Alexander Meneses Jacome, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Estimation of the Energy Consumption of an Electric Utility Vehicle: A Case Study",
+   "anio": "2020",
+   "medio": "Recent Advances in Electrical Engineering, Electronics and Energy",
+   "autores": "Gianina Garrido Silva, Jessica Gissella Maradey Lazaro, Arly Dario Rincon Quintero, Omar Lengerke Perez, Camilo Leonardo Sandoval Rodriguez, Carlos Gerardo Cardenas Arias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Analysis of the Energy Potential of a Tangential Microturbine for Application in a Passivhaus Environment",
+   "anio": "2020",
+   "medio": "Recent Advances in Electrical Engineering, Electronics and Energy",
+   "autores": "Javier Ascanio Villabona, Luis Alfonso del Portillo Valdes, Omar Lengerke Perez, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Trends in Technological Advances in Food Dehydration, Identifying the Potential Extrapolated to Cocoa Drying: A Bibliometric Study",
+   "anio": "2020",
+   "medio": "Recent Advances in Electrical Engineering, Electronics and Energy",
+   "autores": "Arly Dario Rincon Quintero, Luis Alfonso del Portillo Valdes, Alexander Meneses Jacome, Camilo Leonardo Sandoval Rodriguez, Wilmar Leonardo Rondon Romero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Development of a Fresnel Artisanal System for the Production of Hot Water or Steam",
+   "anio": "2020",
+   "medio": "Recent Advances in Electrical Engineering, Electronics and Energy",
+   "autores": "Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Miguel Arlenzo Duran Sarmiento, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Characterization of Mechanical Properties of Materials Composed of Epoxy Resin Reinforced with Carbon Fiber and Polyurethane Foam, Epoxy Resin Reinforced with Carbon Fiber and Aluminum Honey-Comb and Polyester Resin Reinforced with Glass Fiber with Polyurethane Foam for an Electric Sports Vehicle for Academic Purposes",
+   "anio": "2020",
+   "medio": "Artificial Intelligence, Computer and Software Engineering Advances",
+   "autores": "Diana Carolina Dulcey Diaz, Omar Lengerke Perez, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Carlos Gerardo Cardenas Arias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño y Montaje de un Banco de Pruebas para Detección y Clasificación de Fallas en Rodamientos de Bola para Máquinas Rotativas",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Jessica Gissella Maradey Lazaro, Carlos Fabian Melgarejo Agudelo, John Jairo Blanco Rodriguez, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo ROBOT cuadrúpedo controlado por aplicativo móvil para Sensado de humedad en cultivos de terreno accidentado.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Miguel Arlenzo Duran Sarmiento, Carlos Andres Angulo Julio",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de colector solar lineal cilíndrico parabólico para el calentamiento de agua y o la generación de vapor-agua.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Brayan Eduardo Tarazona Romero, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Roughness 1.0: Banco para el estudio de la calidad superficial en metales-Rugosidad.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Diana Carolina Dulcey Diaz, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero, Efren David Montes Vera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de colector solar lineal tipo Fresnel para la generación de vapor-agua.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Brayan Eduardo Tarazona Romero, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de un sistema de control para resistencias de calentadores de agua por medio de dispositivos eléctricos y electrónicos.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Oscar Arnulfo Acosta Cardenas, Jairo Gomez Tapias, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo experimental destinado a la demostración de las leyes de Fourier y enfriamiento de newton, aplicando transferencia de calor en estado estacionario.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Oscar Arnulfo Acosta Cardenas, Carlos Andres Angulo Julio, Brayan Eduardo Tarazona Romero, Efren David Montes Vera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo para el estudio de generación de energía eléctrica según el Azimut y elevación de paneles fotovoltaicos.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "ShellSIIMA 3.0: Prototipo de careta impresa en 3D con la finalidad de disminuir la probabilidad de contagio por contacto directo debido al COVID-19.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Diana Carolina Dulcey Diaz, Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Alexander Quintero Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "HandleSIIMA 3.0: Prototipo de manija para uso en puertas con la finalidad de disminuir la probabilidad de contagio por contacto directo debido al COVID-19.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Diana Carolina Dulcey Diaz, Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Elkin Yesid Veslin Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo para la comparación del desempeño de un sistema convencional alternado de bombeo vs un sistema alternado controlado por un lazo cerrado de control.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Miguel Arlenzo Duran Sarmiento, Arly Dario Rincon Quintero, Luis Alberto Laguado Villamizar, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de un sistema ACS por circulación forzada a través de la simulación de la radiación solar",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Brayan Eduardo Tarazona Romero, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de un sistema para el monitoreo, conexión segura y didáctica del emparalelamiento de transformadores trifásicos.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Miguel Arlenzo Duran Sarmiento",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Revisión y establecimiento de estrategias a implementarse en los protocolos de seguridad para el personal que presta servicios de salud del Instituto de Salud de Bucaramanga",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Diana Carolina Dulcey Diaz, Oscar Arnulfo Acosta Cardenas, Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento, Carlos Andres Angulo Julio, Camilo Leonardo Sandoval Rodriguez, Carlos Gerardo Cardenas Arias, David Javier Rincon Adarme, Brayan Eduardo Tarazona Romero, Gloria Imirida Dulcey Angarita",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Innovación en el proceso de inducir fallas de desgaste en pista externa e interna en rodamientos de bolas",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Proyecto Educativo del Programa PEP Ingeniería Electromecánica y Tecnología en Operación y Mantenimiento Electromecánico",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Javier Ascanio Villabona, Oscar Arnulfo Acosta Cardenas, Luis Alberto Laguado Villamizar, Camilo Leonardo Sandoval Rodriguez, Diana Carolina Dulcey Diaz, Carlos Gerardo Cardenas Arias, Cristian Orlando Martin Moreno, Jairo Ivan Florez Barrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Desarrollo, monitoreo, análisis y almacenamiento de datos de tensión, corriente, potencia y temperatura en tiempo real por medio de sensores recolectores controlados a través de una placa Arduino para panel solar flexible",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Loreto Valenzuela Gutierrez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Medición y visualización inalámbrica de variables requeridas en el proceso de incubación de pollos y accionamiento remoto de los elementos",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Loreto Valenzuela Gutierrez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Estudio de viabilidad del uso de energías renovables, como alternativa de solución para cubrir la demanda eléctrica del Instituto Politécnico Bucaramanga",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Obdulio Solano Ruiz, Loreto Valenzuela Gutierrez, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Alexander Quintero Ruiz, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Sisautvdf1.0 – desarrollo de un sistema automático de variación de velocidad de un motor de inducción asíncrono trifásico utilizando sensor fotoeléctrico de rotación y convertidor de frecuencia como herramienta practica en los accionamientos eléctricos industriales.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Arly Dario Rincon Quintero, David Javier Rincon Adarme, Jairo Gomez Tapias, Oscar Arnulfo Acosta Cardenas, Obdulio Solano Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Sistema de control difuso por medio de simulación para planta piloto de presión y caudal",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Alexander Quintero Ruiz, Loreto Valenzuela Gutierrez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Obtención automática de capnografías volumétricas",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Alexander Quintero Ruiz, Loreto Valenzuela Gutierrez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Implementación de estrategias de control de flujo mediante técnica regulatoria clásica y técnica avanzada H2 en la planta piloto de emulación de riego del laboratorio de automatización",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Alexander Quintero Ruiz, Loreto Valenzuela Gutierrez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Estudio del consumo actual y la demanda potencial energética de la Fundación Chikimania en la ciudad de Bucaramanga como base para la implementación de una solución mediante el aprovechamiento de la energía solar",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Obdulio Solano Ruiz, Loreto Valenzuela Gutierrez, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Alexander Quintero Ruiz, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Implementación de un módulo de transferencia de energía automático para el laboratorio de accionamientos eléctricos de las UTS",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Loreto Valenzuela Gutierrez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Sistema manual de distribución de presión hidráulica comprimida para la verificación de sellos en válvulas de corte",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona, Miguel Arlenzo Duran Sarmiento, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Loreto Valenzuela Gutierrez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Procedimiento experimental para la demostración de las leyes de Fourier y enfriamiento de Newton, aplicando diferentes materiales, basados en la ecuación de calor y resistencias térmicas.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Miguel Arlenzo Duran Sarmiento, Obdulio Solano Ruiz, Carlos Andres Angulo Julio, Jairo Gomez Tapias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "AerodynamicSIIMA 1.0: Procedimiento para determinación del diseño aerodinámico para la carrocería de un vehículo deportivo.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Diana Carolina Dulcey Diaz, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño e implementación de un sistema SCADA para la supervisión del funcionamiento de los distintos bancos que se encuentran en el laboratorio de automatización industrial de las Unidades Tecnologicas de Santander.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Elkin Yesid Veslin Diaz, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "NDTSIIMA 1.0 : Sistema para la determinación de resistencia estructural de un chasis por medio de ensayos no destructivos.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Diana Carolina Dulcey Diaz, Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Camilo Leonardo Sandoval Rodriguez, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Construcción de una base de datos para el procesamiento y almacenamiento de los resultados obtenidos por las pruebas del proyecto plataforma piezoeléctrica a través del programa Microsoft Access.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Jairo Gomez Tapias, Brayan Eduardo Tarazona Romero, Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Desarrollo de una estación para la medición de condiciones ambientales en las Unidades Tecnológicas de Santander, utilizando telemetría y gestión de base de datos con RASPBERRY PI.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, David Javier Rincon Adarme, Luis Alberto Laguado Villamizar, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "COMPOSITESIIMA 1.0: Proceso para la selección y caracterización de materiales compuestos con aplicaciones automotrices: Caso prototipo vehículo deportivo.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Diana Carolina Dulcey Diaz, Arly Dario Rincon Quintero, Julian Fernando Ordonez Duran, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "ShellMethodology1.0. Metodología para la estimación del estado de carga y Descarga del stock de baterías de litio de un prototipo de vehículo Deportivo: selección y validación experimental para la competencia SHELL ECO MARATHON.",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Diana Carolina Dulcey Diaz, Jairo Gomez Tapias, Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Fortalecimiento y adecuación de equipos e infraestructura del laboratorio de física del departamento de ciencias básicas, para el mejoramiento de las capacidades institucionales y la investigación en las Unidades Tecnológicas de Santander - Bucaramanga",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · Desde 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "AUNAR ESFUERZOS PARA EL DESARROLLO Y FORTALECIMIENTO DE LA TRANSFORMACIÓN TECNOLÓGICA Y PROCESAMIENTO AVANZADO DE DATOS EXPERIMENTALES; MEDIANTE ACTIVIDADES DE DESARROLLO DE HERRAMIENTAS, EQUIPOS, TRANSFERENCIA DEL CONOCIMIENTO; EXPERIENCIA Y APLICACIÓN",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · Desde 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementar un manual de estandarización para el proceso de ensamble mecánico de envasadoras asépticas con empaque flexible, fabricadas por la empresa ESSI S.A.S, que instaure fichas técnicas de los procesos y los diferentes parámetros.",
+   "anio": "2019",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un sistema de control utilizando un sistema de control PLC LOGO RC-230 para un horno eléctrico tipo mufla con gradiente de temperatura variable para secado de pintura.",
+   "anio": "2019",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de valorización para la biomasa residual obtenida en el despulpado del cacao.",
+   "anio": "2019",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un sistema de control utilizando un PLC LOGO RC-230 para un horno eléctrico tipo mufla con gradiente de temperatura variable para secado de pintura.",
+   "anio": "2019",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Development of an artificial vision system that allows non-destructive testing on flat concrete slabs for surface crack detection by processing of digital images in MATLAB",
+   "anio": "2019",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Summit internacional de la construcción"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Elasticity modulus variation of the AISI SAE 1045 steel subjected to corrosion process by chloride using tension test destructive",
+   "anio": "2019",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional de petro-quimica y control de Procesos"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la corrosión en juntas soldadas de acero AISI/SAE 4140 en ambientes salinos.",
+   "anio": "2019",
+   "medio": "Bucaramanga · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X Congreso Internacional de Materiales CIM 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Implementación de un sistema de enfriamiento para desarrollar pruebas de fatiga por debajo de cero grados Celsius.",
+   "anio": "2019",
+   "medio": "Santa Marta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Simposio Internacional de Sistemas electromecánicos SISEM 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Obtención de un adoquín estandarizado bajo norma NTC2017, aprovechando residuos agrícola de biomasa provenientes de la cáscara de cacao y cascarilla de arroz.",
+   "anio": "2019",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Congreso Iberoamericano de Ingeniería Mecánica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Actualidad de la Ingeniería Mecánica en Iberoamérica",
+   "anio": "2019",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XIV Congreso Iberoamericano de Ingeniería Mecánica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Incidence of corrosion in low voltage electrical conductor",
+   "anio": "2019",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional de Electricidad electronica y Telecomunicaciones"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Building a prototype for functional analysis of the energy potential of the water flow in pipe ½ \"using microturbines applied to Unidades Tecnológicas de Santander",
+   "anio": "2019",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional de Electricidad electronica y Telecomunicaciones"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Obtención de un modelo termoplástico, aprovechando la ceniza de la biomasa proveniente del despulpado del cacao y el reciclaje de PET, mediante un horno compresor automatizado con Software LabView y Hardware Arduino",
+   "anio": "2019",
+   "medio": "Cuernavaca · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XV Congreso Internacional sobre Innovación y Desarrollo Tecnológico"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Characterization of the mechanical vibration signals associated with unbalance and misalignment in rotating machines, using the CEPSTRUM transformation and the principal component analysis",
+   "anio": "2019",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Congreso Internacional de Nuevas Tecnologías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Simposio Internacional de Sistemas electromecánicos SISEM 2019",
+   "anio": "2019",
+   "medio": "Santa Marta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Simposio Internacional de Sistemas electromecánicos SISEM 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Manufacture of hybrid pieces using recycled R-PET, polypropylene PP and cocoa pod husks ash CPHA, by pneumatic injection controlled with LabVIEW Software and Arduino Hardware.",
+   "anio": "2019",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Congreso Internacional de petro-quimica y control de Procesos"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Obtención de un modelo termoplástico, aprovechando la ceniza de la biomasa proveniente del despulpado del cacao y el reciclaje de PET, mediante un horno compresor automatizado con Software LabView y Hardware Arduino.",
+   "anio": "2019",
+   "medio": "Tecnologías útiles para la sustentabilidad energética para beneficio de la sociedad",
+   "autores": "Arly Dario Rincon Quintero, Alexander Meneses Jacome",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Obtención de un Adoquín estandarizado bajo la Norma NTC2017, aprovechando residuos agrícolas de biomasa provenientes de la cascara de cacao y la cascarilla de arroz.",
+   "anio": "2019",
+   "medio": "memorias XIV CIBIN CIBEM Cartagena 2019",
+   "autores": "Arly Dario Rincon Quintero, Alexander Meneses Jacome, Luis Alfonso del Portillo Valdes",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo para el desarrollo de un manual de prácticas relacionadas a los procesos de selección, tostado, descascarillado y molienda del cacao para el laboratorio de automatización de las Unidades Tecnologicas de Santander",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Diana Carolina Dulcey Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de un banco de pruebas para prácticas de automatización industrial mediante un PLC SIEMENS S7 1200 con pantalla HMI y montaje de prototipo de un sistema de almacenamiento AS RS utilizando el programador TÍA PORTAL",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Carlos Gerardo Cardenas Arias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Puesta a punto del equipo permeámetro de aire del laboratorio optimización de producción & recobro mejorado centro de innovación y tecnología (ICP).",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Elkin Garcia Hernandez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Puesta a punto del equipo viscosímetro del laboratorio optimización de producción & recobro mejorado centro de innovación y tecnología (ICP).",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Julian Armando Gomez Castellanos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Innovación procedimental para el registro calificado del programa de Ingeniería Electromecánica en las Unidades Tecnológicas de Santander",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Oscar Arnulfo Acosta Cardenas, Cristian Orlando Martin Moreno, Miguel Arlenzo Duran Sarmiento, Jairo Ivan Florez Barrera, Luis Alberto Laguado Villamizar",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Innovación procedimental para el registro calificado del programa de Tecnología en Operación y Mantenimiento Electromecánico en las Unidades Tecnológicas de Santander",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Oscar Arnulfo Acosta Cardenas, Luis Alberto Laguado Villamizar, Cristian Orlando Martin Moreno, Camilo Leonardo Sandoval Rodriguez, Miguel Arlenzo Duran Sarmiento, Jairo Ivan Florez Barrera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Implementación de una pantalla electrónica digital LOVATO DMG 6 para la medición de parámetros eléctricos de diferentes tipos de carga en el laboratorio de medidas eléctricas de las Unidades Tecnológicas de Santander",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Carlos Gerardo Cardenas Arias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño e implementación del recurso documental para la operación de mantenimiento de la impresora de inyección de tinta sobre la tela ARTRIX de la marca DGEN",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Diana Carolina Dulcey Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Implementación del sistema de control eléctrico y de instrumentación de una planta piloto para producción de cincuenta litros de cerveza artesanal",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Carlos Gerardo Cardenas Arias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Aplicación del programador lógico lenguaje LADDER y FAB para mando electroneumáticos.",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Javier Ascanio Villabona, Diana Carolina Dulcey Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Implementación de un sistema de mando remoto para la conexión y desconexión de pilotos por medio de aplicativo app, componentes eléctricos y electrónicos, en el laboratorio de accionamientos eléctricos de las Unidades Tecnológicas de Santander sede Bucaramanga",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Arly Dario Rincon Quintero, Diana Carolina Dulcey Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Procedimiento de estudio de las variables termodinámicas para el diseño de un prototipo destinado al secado del cacao, mediante un sistema sostenible que aproveche la biomasa residual del sector cacaotero y el potencial energético solar",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Desarrollo de un manual de prácticas relacionadas a los procesos de selección, tostado, descascarillado y molienda del cacao para el laboratorio de automatización de las Unidades Tecnologicas de Santander",
+   "anio": "2019",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Carlos Gerardo Cardenas Arias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo y fortalecimiento conjunto de capacidades tecnológicas y de herramientas de sistemas de gestión para el sector Oil y Gas, mediante actividades de desarrollo y transferencia tecnológica.",
+   "anio": "2019",
+   "medio": "Investigación, desarrollo e Innovación · 2019–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO EXPERIMENTAL COMPARATIVO PARA INTERCAMBIADORES DE CALOR, CORAZA - TUBOS, DOBLE TUBO Y PLACAS CON FLUIDOS DE TRABAJO, LECHE Y SALMUERA.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de una maquina vibro-compactadora hidráulica para la obtención de adoquines basados en la NTC 2017",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de los procesos térmicos en un tanque rígido aplicando las leyes de la termodinámica para análisis de fluidos de transferencia de calor.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un sistema de control para un banco de transferencia de calor por medio de accionamientos eléctricos.",
+   "anio": "2018",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de irreversibilidades en un sistema doble propósito refrigeración-calefacción usando como fluido de trabajo R-422D y válvula inversora de cuatro vías aplicando leyes termodinámicas.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación De Un Horno Deshumidificador Para Secado De Cacao Y Otros Productos Agroindustriales Aplicando Energías Alternativas.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE DISCONTINUIDADES EN MUESTRAS UNIDAS POR MEDIO DEL PROCESO POR ARCO REVESTIDO BAJO NORMATIVIDAD AWS D1.1/D1.1M:2010.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de la conductividad térmica de materiales empleados en la construcción mediante pruebas experimentales basadas en la ley de Fourier y el calor de fusión del agua para el programa de tecnología en operación y mantenimiento electromecánico de las Unidades Tecnológicas De Santander.",
+   "anio": "2018",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un módulo para determinar los coeficientes de convección por el método de Wilson, destinado al laboratorio de térmicas de las UTS.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Revisión de la literatura científica referente al potencial energético de los colectores solares de disco parabólico como base para el desarrollo de futuros prototipos en el sector residencial.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño y construcción de un banco de pruebas en superficies extendidas para determinar parámetros de caracterización, coeficiente de transferencia de calor por convección y perfiles térmicos en configuraciones de aletas con variaciones dimensionales geométricas y de material.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diagnóstico y mantenimiento correctivo de la maquinaria en la planta de procesamiento y conservación de carne y productos cárnicos – Avidesa Mac pollo s.a.\"",
+   "anio": "2018",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un sistema de aprovechamiento energético para bicicletas estáticas en un gimnasio, aplicando un análisis de inversión con tecnologías alternativas.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de los materiales de última tecnología aplicados en los motores Stirling para el aprovechamiento de la energía térmica en fuentes alternativas, mediante la revisión técnica de referencias científicas.",
+   "anio": "2018",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Extracción de rangos característicos a las condiciones de desbalanceo y desalineación en máquinas rotativas a partir de coeficientes Cepstrum.",
+   "anio": "2018",
+   "medio": "Varadero · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Convención Internacional de Ingenierías de Cuba 2018-1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño y construcción de un prototipo triturador para el aprovechamiento y reciclaje de materiales polímeros (PET), aplicando tracción humana.",
+   "anio": "2018",
+   "medio": "Varadero · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Convención Internacional de Ingenierías de Cuba 2018-2"
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo para el análisis de las variables eléctricas generadas de una turbina eólica vertical con aspas en espiral.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Banco de pruebas para el estudio de fenómenos convectivos de transferencia de materia asociados a mecanismos tribológicos erosivos en seco en diferentes superficies, mediante aplicación de flujo de aire unidireccional.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Diana Carolina Dulcey Diaz, Obdulio Solano Ruiz, Luis Alberto Laguado Villamizar",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Equipo para enfriar por espreado el producto generado por una extrusora.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Obdulio Solano Ruiz, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo para detección de fugas con maniobra automática de cierre y supervisión remota aplicado.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Alexander Quintero Ruiz, Arly Dario Rincon Quintero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de medición de nivel de líquidos en tanques por medio de sensores ultrasónicos con visualización en tiempo real.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Banco de pruebas automatizado mediante Software LabView y Hardware Arduino, destinado al estudio de las propiedades termodinámicas de fluidos de transferencia de calor con nanopartículas.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Obdulio Solano Ruiz, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "AWS 1.0 PROCEDIMIENTO PARA EL ESTUDIO DE DISCONTINUIDADES EN MUESTRAS UNIDAS POR MEDIO DEL PROCESO POR ARCO REVESTIDO BAJO NORMATIVIDAD AWS D1.1/D1.1M:2010.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Diana Carolina Dulcey Diaz, Arly Dario Rincon Quintero, Oscar Arnulfo Acosta Cardenas, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PECOS 3.0 PROCEDIMIENTO EXPERIMENTAL PARA DETERMINAR LAS CARACTERISTICAS DE UNA ONDA SISMICA.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Camilo Leonardo Sandoval Rodriguez, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROINYEPET3.0 PROCEDIMIENTO PARA LA AUTOMATIZACIÓN DE UNA INYECTORA DE TEREFTALATO DE POLIETILENO PET (RECICLADO) APLICANDO SOFTWARE LABVIEW POR MEDIO DE UN MÓDULO INTEGRADO DE HARDWARE ARDUINO.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Diana Carolina Dulcey Diaz, Oscar Arnulfo Acosta Cardenas, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROBANKI 2.0 PROCEDIMIENTO PARA LA DETERMINACIÓN DE LA EFICIENCIA DE UNA TURBINA DE FLUJO CRUZADO MICHELL BANKI EN LA PRODUCCIÓN DE ENERGIA",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Luis Alberto Laguado Villamizar, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DESARROLLO DE UN SISTEMA APLICADO A LA SEGURIDAD RESIDENCIAL PARA DETECCIÓN DE FUGAS DE GAS CON MANIOBRA AUTOMATICA DE CIERRE Y SUPERVISIÓN REMOTA",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Jairo Gomez Tapias, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "VINCULACIÓN DE LA TELEOPERACIÓN, LAS APLICACIONES MÓVILES Y LA ADQUISICIÓN DE DATOS EN EL DESARROLLO DE UN PROTOTIPO DE VEHÍCULO MÓVIL PARA LA CAPTURA Y ALMACENAMIENTO DE VARIABLES ATMOSFÉRICAS QUE SE EMPLEARÁN COMO COMPLEMENTO A LOS ACTIVOS DE LOS LABORATORIOS DE INGENIERÍA ELECTROMECÁNICA",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "APLICACIÓN DE SENSORES INDUCTIVOS, CAPACITIVOS Y FOTOELÉCTRICOS EN MEDIDAS DE PROXIMIDAD USADOS EN ACCIONAMIENTOS INDUSTRIALES.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Jairo Gomez Tapias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "INNOBTADO 1.2 PROCESO DE INNOVACION EN LA PRODUCCION DE ADOQUINES BASADOS EN LA NTC 2017 MEDIANTE UNA MAQUINA VIBRO-COMPACTADORA HIDRÁULICA.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO E IMPLEMENTACIÓN DE SISTEMAS DE CONTROL AUTOMÁTICO PARA MANIOBRA DE MOTORES ELÉCTRICOS UTILIZANDO UN CONTROLADOR LÓGICO PROGRAMABLE UNITRONIC PLC + HMI Y SU SOFTWARE VISILOGIC",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Arly Dario Rincon Quintero, Jairo Gomez Tapias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "TECNIFICACIÓN PARA LA EVALUACIÓN Y MONITOREO DE PARÁMETROS ELÉCTRICOS EN REDES TRIFÁSICAS EN BAJA TENSIÓN.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Jairo Gomez Tapias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "INVERSOR1.0 PROCEDIMIENTO PARA LA EVALUACIÓN DE IRREVERSIBILIDADES EN UN SISTEMA DOBLE PROPÓSITO REFRIGERACIÓN-CALEFACCIÓN USANDO COMO FLUIDO DE TRABAJO R-422D Y VÁLVULA INVERSORA DE CUATRO VÍAS APLICANDO LEYES TERMODINÁMICAS.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Diana Carolina Dulcey Diaz, Oscar Arnulfo Acosta Cardenas, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO DE UN SISTEMA DE CONTROL DE PRESIÓN Y CAUDAL PARA UN BANCO DE EMULACIÓN DE RIEGO EMPLEANDO UN PLC MITSUBISHI (FX3G-14MR/ES) Y SU MANIPULACIÓN A TRAVÉS DE UN PC (COMPUTADOR PORTÁTIL).",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Arly Dario Rincon Quintero, Alexander Quintero Ruiz, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO DE SISTEMAS DE CONTROL AUTOMATICO PARA EL ARRANQUE DE MOTORES TRIFASICOS EMPLEANDO EL PROGRAMADOR Y TERMINAL DE DIALOGO SAMBA PLC SM 3.5 J-T20",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Alexander Quintero Ruiz, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona, Arly Dario Rincon Quintero, Jairo Gomez Tapias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "BLAST-AIR 1.0 PROCEDIMIENTO EXPERIMENTAL PARA ESTUDIO DE FENOMENOS CONVECTIVOS DE TRANSFERENCIA DE MATERIA ASOCIADOS A MECANISMOS TRIBOLOGICOS EROSIVOS EN SECO EN DIFERENTES SUPERFICIES MEDIANTE APLICACIÓN DE FLUJO DE AIRE UNIDIRECCIONAL.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PEVCM 3.0 PROCEDIMIENTO EXPERIMENTAL PARA DETERMINAR LA VELOCIDAD DE CORROSIÓN EN MATERIALES METÁLICOS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Camilo Leonardo Sandoval Rodriguez, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MECOLLECTOR 1.0 PROCEDIMIENTO METODOLÓGICO PARA INVESTIGACIÓN TECNICO CIENTÍFICA ENFOCADA EN LOS MATERIALES DE CONSTRUCCIÓN Y LA EFICIENCIA ENERGETICA DE COLECTORES DE CANAL PARABOLICO.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Luis Alberto Laguado Villamizar, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PEVFF 3.0 PROCEDIMIENTO EXPERIMENTAL PARA DETERMINAR LAS VARIABLES DE TEMPERATURA Y PRESIÓN EN EL SISTEMA DE FRENO POR FRICCIÓN",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Camilo Leonardo Sandoval Rodriguez, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DESARROLLO DE UN SISTEMA DE CONTROL DE CAUDAL EN EL BANCO DE EMULACIÓN DE RIEGO DE LAS UNIDADES TECNOLÓGICAS DE SANTANDER, MEDIANTE UN MEDIDOR DE CAUDAL, UN PLC SIEMENS S7-1200, Y LA VISUALIZACIÓN DEL PROCESO EN UNA PANTALLA HMI KTP 400.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Alexander Quintero Ruiz, Arly Dario Rincon Quintero, Brayan Eduardo Tarazona Romero, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROHORNOPET 2.0 PROCEDIMIENTO PARA LA AUTOMATIZACIÓN DE UN HORNO DE COMPRESIÓN DE PET (TEREFTALATO DE POLIETILENO), MEDIANTE SOFTWARE LABVIEW Y MODULO INTEGRADO CON HARDWARE ARDUINO, CONTROLANDO EL SISTEMA DE COMPRESIÓN BASADOS EN EL PRINCIPIO DE PASCAL",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "CONVEALETAS1.0 – PROCEDIMIENTO PARA REALIZAR PRUEBAS EXPERIMENTALES EN SUPERFICIES EXTENDIDAS DETERMINANDO PARÁMETROS DE CARACTERIZACIÓN, COEFICIENTE DE TRANSFERENCIA DE CALOR POR CONVECCIÓN Y PERFILES TÉRMICOS EN CONFIGURACIONES DE ALETAS CON VARIACIONES DIMENSIONALES GEOMÉTRICAS Y DE MATERIAL",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PEPR 3.0 PROCEDIMIENTO EXPERIMENTAL PARA OBTENER POLIETILENO REFORZADO CON FIBRA DE PIÑA.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Camilo Leonardo Sandoval Rodriguez, Javier Ascanio Villabona",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO DE UN MODELO PEDAGÓGICO INNOVADOR PARA LAS UTS",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Karim Senhadji Navarro, Alexander Meneses Jacome, Mauricio Andres Ruiz Ochoa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROFLUID1.0 PROCEDIMIENTO PARA EL ANALISIS DEL COMPORTAMIENTO DE FLUIDOS DE TRANSFERENCIA DE CALOR CON NANOPARTÍCULAS MEDIANTE CONTROL DE VARIABLES CON SOFTWARE LABVIEW Y HARDWARE ARDUINO.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Diana Carolina Dulcey Diaz, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MECOLLECTOR 2.0 PROCESO METODOLOGICO PARA REVISIÓN CIENTÍFICA REFERENTE AL POTENCIAL ENERGÉTICO DE LOS COLECTORES SOLARES DE DISCO PARABÓLICO COMO BASE PARA EL DESARROLLO DE FUTUROS PROTOTIPOS EN EL SECTOR RESIDENCIAL.",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Luis Alberto Laguado Villamizar, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "RESISTENCE1.0 PROCESO DE OPTIMIZACIÒN DEL SISTEMA DE ADQUISICIÓN DE DATOS DEL EQUIPO DE TORSIÓN TNSDW2",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Diana Carolina Dulcey Diaz, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROCEDIMIENTO TECNICO PARA EL ARRANQUE AUTOMATICO DE MOTORES TRIFÁSICOS DE INDUCCIÓN A TENSIÓN REDUCIDA (ARRANQUE POR AUTOTRANSFORMADOR).",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Jairo Gomez Tapias, Javier Ascanio Villabona, Diana Carolina Dulcey Diaz, Luis Alberto Laguado Villamizar, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación de un centro de acopio energético proveniente de fuentes de energía no convencionales en organizaciones dedicadas a la educación superior: Estudio piloto en Unidades Tecnológicas de Santander",
+   "anio": "2018",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO Y CARACTERIZACIÓN DE MATERIALES COMPUESTOS A PARTIR DE RESIDUOS SÓLIDOS",
+   "anio": "2018",
+   "medio": "Investigación, desarrollo e Innovación · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un módulo para determinar los coeficientes de convección por el método de Wilson, destinado al laboratorio de térmicas de las UTS",
+   "anio": "2017",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un sistema que provea agua caliente a los equipos de un banco global de transferencia de calor y masa, aplicando ley de ohm y la primera ley de la termodinámica.",
+   "anio": "2017",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de una maquina inyectora de polímeros mediante la teoría de transferencia de calor, para el aprovechamiento de los residuos PET en una línea de producción en las Unidades Tecnológicas de Santander.",
+   "anio": "2017",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un horno deshumidificador para secado de cacao y otros productos agroindustriales aplicando energías alternativas.",
+   "anio": "2017",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE LA CONVECCIÓN EXTERNA FORZADA Y CONVECCIÓN NATURAL MEDIANTE UN TÙNEL DE PRUEBAS AUTOMATIZADO UTILIZANDO EL PROGRAMA LABVIEW POR MEDIO DE UN MÓDULO INTEGRADO CON HARDWARE ARDUINO.",
+   "anio": "2017",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE FENOMENOS CONVECTIVOS DE TRANSFERENCIA DE MATERIA ASOCIADOS A MECANISMOS TRIBOLÓGICOS EROSIVOS EN SECO EN DIFERENTES SUPERFICIES MEDIANTE APLICACIÓN DE FLUJO DE AIRE UNIDIRECCIONAL",
+   "anio": "2017",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE LA ESTRUCTURA DE UN BANCO GLOBAL DE TRANSFERENCIA DE CALOR APLICANDO CÁLCULOS ESTRUCTURALES Y SIMULACIÓN EN SOLIDWORKS® DESTINADO A PRÁCTICAS DE LABORATORIO",
+   "anio": "2017",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Automatización de una inyectora de tereftalato de polietileno PET (reciclado) aplicando software LabVIEW por medio de un módulo integrado de hardware Arduino.",
+   "anio": "2017",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un prototipo triturador para el aprovechamiento de materiales polímeros (PET), como componente destinado a una línea de reciclaje en las Unidades Tecnológicas De Santander (UTS)",
+   "anio": "2017",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterización de un nuevo material compuesto de cemento y cenizas obtenidas de la cascara de cacao y cascarilla de arroz para la elaboración de adoquines no estructurales.",
+   "anio": "2017",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Automatización de un horno de compresión de PET (Teraftalato de Polietileno), mediante software LabVIEW y modulo integrado con hardware Arduino, controlando el sistema de compresión basados en el principio de Pascal.",
+   "anio": "2017",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UNA MAQUINA VIBRO-COMPACTADORA HIDRÁULICA PARA LA OBTENCIÓN DE ADOQUINES BASADOS EN LA NTC 2017",
+   "anio": "2017",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DEL SISTEMA ENFRIAMIENTO DEL AGUA CON TEMPERATURA ESTABLE PARA EL BANCO GLOBAL DE TRANSFERENCIA DE CALOR DE LAS UNIDADES TECNOLÓGICAS DE SANTANDER SEDE BARRANCABERMEJA.",
+   "anio": "2017",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO Y MANTENIMIENTO CORRECTIVO DE LA MAQUINARIA EN LA PLANTA DE PROCESAMIENTO Y CONSERVACIÓN DE CARNE Y PRODUCTOS CÁRNICOS – AVIDESA MAC POLLO S.A.",
+   "anio": "2017",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un banco de pruebas basculante en acero inoxidable para el estudio de la convección externa forzada basado en ecuaciones experimentales.",
+   "anio": "2017",
+   "medio": "Tecnología Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MANTENIMIENTO PREDICTIVO, PREVENTIVO Y CORRECTIVO DE LAS MAQUINAS Y/O EQUIPOS DE LA PLANTA DE BENEFICIO DE LA EMPRESA AVIDESA MAC POLLO S.A.",
+   "anio": "2017",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación Energética y Ambiental de los Dispositivos denominados “Criadoras” en la Industria Avícola",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPLEMENTACIÓN DE UN EQUIPO INTEGRAL MECÁNICO Y CON MANDOS ELECTRÓNICOS PARA CONTROLAR EL PESO, REALIZAR UNA MEZCLA HOMOGÉNEA Y DOSIFICAR EL ALIMENTO BALANCEADO PARA ANIMALES BOVINOS",
+   "anio": "2017",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Educación en Ingeniería ACOFI 2017-1"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "REVISIÓN TÉCNICO-CIENTÍFICA DE LA LITERATURA REFERENTE A COLECTORES SOLARES DE CANAL PARABÓLICO, COMO MARCO DE TRABAJO PARA EL DESARROLLO FUTURO DE PROTOTIPOS INNOVADORES DE ESTE TIPO DE TECNOLOGÍA",
+   "anio": "2017",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Educación en Ingeniería ACOFI 2017-2"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IMPLEMENTACIÓN DE UN BANCO PARA GENERACIÓN DE ENERGÍA ELÉCTRICA A PARTIR DE UN MOTOR DE COMBUSTIÓN INTERNA DE 5.5 HP UTILIZANDO COMBUSTIBLE GASIFICADO POR MEDIO DE UN REACTOR PANTONE",
+   "anio": "2017",
+   "medio": "Cartagena de Indias · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Educación en Ingeniería ACOFI 2017-3"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Implementación de un banco para la generación de energía eléctrica a partir de un motor de combustión interna de 5.5 HP utilizando combustible gasificado por medio de un reactor Pantone",
+   "anio": "2017",
+   "medio": "las facultades de Ingeniería Y su compromiso con la sociedad",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "IMPLEMENTACIÓN DE UN EQUIPO INTEGRAL MECÁNICO Y CON MANDOS ELECTRÓNICOS PARA CONTROLAR EL PESO, REALIZAR UNA MEZCLA HOMOGÉNEA Y DOSIFICAR EL ALIMENTO BALANCEADO PARA ANIMALES BOVINOS",
+   "anio": "2017",
+   "medio": "las facultades de Ingeniería Y su compromiso con la sociedad",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Revisión técnico-científica de la literatura referente a colectores solares de canal parabólico, como marco de trabajo para el desarrollo futuro de prototipos innovadores de este tipo de tecnología",
+   "anio": "2017",
+   "medio": "las facultades de Ingeniería Y su compromiso con la sociedad",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de un Reactor Pantone articulado a un motor de combustión interna de 5.5 hp, acoplado a un generador eléctrico para la producción de energía (Tipo planta eléctrica), a partir de combustible gasificado ajustado para una operación eficiente con 70% H2O + 30% Gasolina.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Diana Carolina Dulcey Diaz, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Banco didáctico para el análisis cinemático de mecanismos de levas.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Luis Alberto Laguado Villamizar, Arly Dario Rincon Quintero, Diana Carolina Dulcey Diaz, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo para la emulación de movimientos de apertura y cierre de una mano mecánica a partir del sensado de señales electromiografías. En el tercio proximal del antebrazo.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Alexander Quintero Ruiz, Jairo Gomez Tapias, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Banco de pruebas automatizado con software LabView y hardware Arduino para determinar el coeficiente de transferencia de calor por convección natural en tubos inclinados.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Camilo Leonardo Sandoval Rodriguez, Luis Alberto Laguado Villamizar, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de túnel de pruebas basculante automatizado utilizando el programa Labview por medio de un módulo integrado con hardware Arduino, destinado al estudio de la convección externa forzada en diferentes configuraciones geométricas.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Diana Carolina Dulcey Diaz, Obdulio Solano Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "EQUIPO INTEGRAL CON MANDOS ELECTRÓNICOS DESTINADO AL CONTROL DE PESO DE COMPONENTES, MEZCLA HOMOGÉNEA Y DOSIFICACIÓN DE ALIMENTO BALANCEADO PARA BOVINOS",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "APLICACIÓN DE UN MODELO ROBOTICO FUNCIONAL PARA POSICIONAMIENTO DE UN SENSOR LASER UTILIZADO EN PRUEBAS SISMICAS EN EL LABORATORIO DE SALUD ESTRUCTURAL",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Brayan Eduardo Tarazona Romero, Camilo Leonardo Sandoval Rodriguez, Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "GUÍA PEDAGÓGICA PARA LA ENSEÑANZA DE LA ASIGNATURA TRANSFERENCIA DE CALOR EN EL PROGRAMA DE INGENIERÍA ELECTROMECÁNICA.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "INNOGRANES 1.0 PROCEDIMIENTO TÉCNICO PARA PRUEBAS DE MECANISMOS CON ENGRANES MEDIANTE UN BANCO EXPERIMENTAL.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Luis Alberto Laguado Villamizar, Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "INNOVACIÓN PARA PRUEBAS DE POSICIONAMIENTO DE UN CILINDRO NEUMÁTICO EN EL LABORATORIO DE AUTOMATIZACIÓN INDUSTRIAL (IMPLEMENTACION DE HARDWARE).",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Gilberto Andres Duarte Anaya, Alexander Quintero Ruiz, Brayan Eduardo Tarazona Romero, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "INNOVACIÓN PARA EL POSICIONAMIENTO DE UN CILINDRO NEUMÁTICO INDUSTRIAL , A TRAVES DEL DESARROLLO DE UNA INTERFAZ GRAFICA PARA ADQUISICIÓN DE DATOS",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Gilberto Andres Duarte Anaya, Alexander Quintero Ruiz, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "PROEXKA1.0 PROCEDIMIENTO EXPERIMENTAL PARA LA DETERMINACION DE LA CONDUCTIVIDAD TÉRMICA DE LOS ACEROS AISI SAE 1045 Y 4140 MEDIANTE EL MÉTODO DE BARRAS CONCÉNTRICAS CORTADAS.",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Wilmar Leonardo Rondon Romero, Carlos Gerardo Cardenas Arias, Diana Carolina Dulcey Diaz, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ELIMINACIÓN DE OLOR EN LAGUNAS DE OXIDACIÓN DE LA PTAR SALGUERO DEL MUNICIPIO DE VALLEDUPAR - CESAR POR MEDIO DE FILTRO DE CARBÓN ACTIVADO",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · Desde 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Mantenimiento Correctivo y Preventivo de Plantas de Iluminación",
+   "anio": "2016",
+   "medio": "Tecnología Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y CONSTRUCCIÓN DE UN BANCO TIPO TORRE DE ENFRIAMIENTO ADHERIDO A UN BANCO INTEGRAL DE TRANSFERENCIA MEDIANTE LA TEORÍA DE MERKEL PARA EL LABORATORIO DE TÉRMICAS DE LAS UNIDADES TECNOLÓGICAS DE SANTANDER.",
+   "anio": "2016",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN BANCO EXPERIMENTAL PARA DETERMINAR EL COEFICIENTE DE TRASFERENCIA DE CALOR POR CONDUCCIÓN MEDIANTE EL MÉTODO DE PLACA PLANA EN MATERIALES EMPLEADOS EN LA CONSTRUCCIÓN PARA EL PROGRAMA DE INGENIERÍA ELECTROMECÁNICA DE LAS UNIDADES TECNOLÓGICAS DE SANTANDER.",
+   "anio": "2016",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REVISIÓN BIBLIOGRAFICA DE LAS ALTERNATIVAS DE APLICACIÓN DEL RECICLAJE PRIMARIO, SECUNDARIO Y TERCIARIO DEL TEREFTALATO DE POLIETILENO (PET)",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UNA MAQUINA COMPRESORA, APLICANDO LA TEORÍA DE TRANSFERENCIA DE CALOR PARA EL APROVECHAMIENTO DE LOS RESIDUOS PET EN UNA LÍNEA DE PRODUCCIÓN EN LAS UNIDADES TECNOLÓGICAS DE SANTANDER.",
+   "anio": "2016",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN BANCO PARA GENERACIÓN DE ENERGÍA ELÉCTRICA A PARTIR DE UN MOTOR DE COMBUSTIÓN INTERNA DE 5.5 HP UTILIZANDO COMBUSTIBLE GASIFICADO POR MEDIO DE UN REACTOR PANTONE.",
+   "anio": "2016",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE RECOLECCIÓN DE AGUAS LLUVIAS PARA SU APROVECHAMIENTO EN LA FINCA EL GUAMO - BUENAVISTA, ARATOCA SANTANDER",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL IMPACTO AMBIENTAL Y ECONÓMICO ASOCIADO AL CONSUMO ENERGÉTICO EN EL EDIFICIO A DE LAS UNIDADES TECNOLÓGICAS DE SANTANDER, SEDE PRINCIPAL BUCARAMANGA, 2016",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un equipo para determinar el coeficiente de transferencia de calor por convección natural en tubos inclinados.",
+   "anio": "2016",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y CONSTRUCCIÓN DE UN PROTOTIPO DEL VEHÍCULO DE TRACCIÓN MECÁNICA UNIDADES TECNOLÓGICAS DE SANTANDER",
+   "anio": "2016",
+   "medio": "Tecnología Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un banco de pruebas para evaluar la eficiencia de una turbina de flujo cruzado Michell Banki acoplada a un generador de 2.9 kw y un tablero de carga, simulando la caída de agua con una motobomba, aplicando la Ley de Ohm y la variación de caudal.",
+   "anio": "2016",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CAPTACIÓN DE LA HUMEDAD DEL AIRE COMO ESTRATEGIA DE APROVECHAMIENTO EN EL MUNICIPIO LOS SANTOS",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REVISIÓN SISTEMÁTICA DE LA LITERATURA EN COLECTORES SOLARES DE CANAL PARABÓLICOS COMO MARCO DE TRABAJO PARA EL DESARROLLO FUTURO DE PROTOTIPOS Y CONSTRUCCIÓN DE ESTE TIPO DE DISPOSITIVOS.",
+   "anio": "2016",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Sistema hidráulico utilizando el método de conservación de la energía de Bernoulli y la ecuación de Darcy-Weisbach, para la distribución eficiente y efectiva de Gas Licuado de Petróleo GLP a granel en un auto-tanque.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Carlos Gerardo Cardenas Arias, Camilo Leonardo Sandoval Rodriguez, Obdulio Solano Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Equipo para acelerar los procesos de corrosión por cloruros.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Luis Alberto Laguado Villamizar, Oscar Arnulfo Acosta Cardenas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Equipo para probar materiales rugosos que sirvan para transmitir o eliminar movimiento por fricción.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Oscar Arnulfo Acosta Cardenas, Diana Carolina Dulcey Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo para la evaluación de estrategias de control en sistemas sub-actuados empleando un péndulo invertido traslacional.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Alexander Quintero Ruiz, Obdulio Solano Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Equipo para replicar y estudiar movimientos sísmicos o vibratorios en dos direcciones horizontales y en dirección vertical.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero, Luis Alberto Laguado Villamizar, Camilo Leonardo Sandoval Rodriguez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de vehículo de tracción mecánica (VTM) con motor de combustión interna de 250 cc y normas de seguridad.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Oscar Arnulfo Acosta Cardenas, Luis Alberto Laguado Villamizar, Wilmar Leonardo Rondon Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Diseño y Fabricación de una Maquina centrifuga de velocidad variable para dar acabado superficial a implantes médicos mecanizados en tornos de control numérico (CNC), cumpliendo lo estipulado en el capítulo 3 del decreto 4725 de 2005.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Oscar Arnulfo Acosta Cardenas, Carlos Gerardo Cardenas Arias, Wilmar Leonardo Rondon Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Prototipo de Turbina tipo Michell-Banki aplicando el manual de diseño, estandarización y fabricación de equipos para pequeñas centrales hidroeléctricas-Olade.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Carlos Gerardo Cardenas Arias, Oscar Arnulfo Acosta Cardenas, Obdulio Solano Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO Y CONSTRUCCIÓN DE UN INTERCAMBIADOR DE DOBLE TUBO PARA FINES ACADÉMICOS",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "EQUIPO DE PRUEBAS AUTOMATIZADO PARA EL CÁLCULO DEL COEFICIENTE DE TRANSFERENCIA DE CALOR POR CONVECCIÓN A TRAVÉS DE LA PLATAFORMA LABVIEW Y HARDWARE ARDUINO",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "Planta piloto para el estudio de las condiciones de operación de sistemas rotativos empleando un sistema de adquisición de datos e interfaz grafica.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Jairo Gomez Tapias, Alexander Quintero Ruiz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "EQUIPO PARA MEDIR LA CONDUCTIVIDAD TÉRMICA DE LOS MATERIALES EMPLEADOS EN LA CONSTRUCCIÓN",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "BANCO GLOBAL PARA EL ESTUDIO DE LA TRANSFERENCIA DE CALOR",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "CARACTERIZACIÓN DE LAS SEÑALES DE UN ANALIZADOR DE VIBRACIONES MEDIANTE LA TRANSFORMADA DE WAVELET GENERADAS POR DISCONTINUIDADES TIPO GRIETAS Y FISURAS EN ESTRUCTURAS DE HORMIGON.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Brayan Eduardo Tarazona Romero, Camilo Leonardo Sandoval Rodriguez, Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "APLICACIÓN DE UN SISTEMA DE VISION ARTIFICIAL PARA EL PROCESAMIENTO DIGITAL DE IMÁGENES EN MATLAB PARA LA DETECCION DE DISCONTINUIDADES SUPERFICIALES EN PLACAS PLANAS DE HORMIGON",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Brayan Eduardo Tarazona Romero, Camilo Leonardo Sandoval Rodriguez, Carlos Gerardo Cardenas Arias, Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "INNOVACIÓN PARA EL ANÁLISIS EN SEÑALES DE VIBRACIONES MECÁNICAS MEDIANTE LA TRANSFORMADA DE FOURIER CAUSADAS POR EL DESBALANCEO Y DESALINEAMIENTO.",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Javier Ascanio Villabona, Camilo Leonardo Sandoval Rodriguez, Arly Dario Rincon Quintero, Alexander Quintero Ruiz, Brayan Eduardo Tarazona Romero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACIÓN DE LA HUELLA DE CARBONO DE LA UNIVERSIDAD POPULAR DEL CÉSAR SEDES CAMPUS UNIVERSITARIO SÁBANAS, CAMPUS DEPORTIVO PARQUE LA VALLENATA Y GRANJA EXPERIMENTAL EN VALLEDUPAR – CESAR",
+   "anio": "2016",
+   "medio": "Investigación, desarrollo e Innovación · 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "CARACTERIZACIÓN DE RESIDUOS SÓLIDOS EN EL RELLENO SANITARIO REGIONAL DE BOSCONIA EN EL MARCO DEL ESQUEMA REGIONAL DE ASEO DEL DEPARTAMENTO DEL CESAR",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · Desde 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Implementación de estructuras, máquinas y equipos con sistemas electromecánicos y termo-fluidos, aplicando energías alternativas y materiales estructurales, orientados a la competitividad del sector productivo",
+   "anio": "2016",
+   "medio": "Investigación, desarrollo e Innovación · 2016–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DE LA ESTRUCTURA DE UN BANCO GLOBAL DE TRANSFERENCIA DE CALOR PARA ENSAYOS DE LABORATORIO EN EL PROGRAMA DE INGENIERIA ELECTROMECANICA",
+   "anio": "2015",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y CONSTRUCCION DE UN REACTOR PANTONE PARA COMBUSTIBLE GASIFICADO ACOPLADO A UN MOTOR DE COMBUSTION INTERNA DE 5.5 HP, BASADO EN EL PROTOTIPO DE PAUL PANTONE",
+   "anio": "2015",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y CONSTRUCCIÓN DE UNA TURBINA DE FLUJO TRANSVERSAL PARA EL LABORATORIO DE HIDRÁULICA DE LAS UNIDADES TECNOLÓGICAS DE SANTANDER",
+   "anio": "2015",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN BANCO DE PRUEBAS AUTOMATIZADO PARA EL CÁLCULO DEL COEFICIENTE DE TRANSFERENCIA DE CALOR POR CONVECCIÓN A TRAVÉS DE LA PLATAFORMA LABVIEW Y HARDWARE ARDUINO",
+   "anio": "2015",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APLICACIÓN DE LA FORMACIÓN ACADÉMICA ADQUIRIDA COMO TECNÓLOGO ELECTROMECÁNICO DE LAS UTS EN LA INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE SISTEMAS DE REFRIGERACIÓN Y AIRE ACONDICIONADO AL SERVICIO DE LA EMPRESA AYRCOL S.A.S. EN LA CIUDAD DE BUCARAMANGA SANTANDER.",
+   "anio": "2015",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACION DE UN INTERCAMBIADOR DE CALOR POR DOBLE TUBO, PARA ENSAYOS DE LABORATORIO EN EL PROGRAMA DE INGENIERÍA ELECTROMECANICA",
+   "anio": "2015",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS COMPARATIVO DEL IMPACTO AMBIENTAL Y ECONÓMICO ENTRE UN SISTEMA INTERCONECTADO DE REDES ELÉCTRICAS Y LA IMPLEMENTACIÓN DE PANELES SOLARES, VEREDAS AGUALINDA Y LA AHUYAMERA, MUNICIPIO DE CIMITARRA, SANTANDER",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EJECUCION DEL PLAN DE MANTENIMIENTO PREVENTIVO DE EQUIPOS DE AIRE ACONDICIONADO DE LA EMPRESA KLIMA Y KONFORT LTDA",
+   "anio": "2015",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y CONSTRUCCIÓN DE UN SISTEMA HIDRÁULICO UTILIZANDO EL MÉTODO DE CONSERVACIÓN DE LA ENERGÍA DE BERNOULLI Y LA ECUACION DE DARCY-WEISBACHV PARA LA DISTRIBUCION DE GAS LP A GRANEL DE UN AUTOTANQUE",
+   "anio": "2015",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN BANCO DE PRUEBAS PARA LA DETERMINACIÓN DEL COEFICIENTE DE TRANSFERENCIA DE CALOR POR CONVECCIÓN FORZADA A TRAVÉS DEL MÉTODO GRAFICO DE WILSON",
+   "anio": "2015",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño y construcción de un vehículo de tracción mecánica VTM",
+   "anio": "2015",
+   "medio": "Tecnología En Operación y Mantenimiento Electromecánico · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA DE UN PLAN DE EFICIENCIA Y AHORRO DE ENERGÍA ELÉCTRICA EN EL EDIFICIO A DE LAS UNIDADES TECNOLÓGICAS DE SANTANDER",
+   "anio": "2015",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "EQUIPO QUE PERMITE DETERMINAR EN FORMA EXPERIMENTAL LA CONDUCTIVIDAD TÉRMICA DE LOS ACEROS AISI SAE 1045 Y 4140 MEDIANTE EL MÉTODO DE BARRAS CONCÉNTRICAS CORTADAS",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "DISEÑO Y CONSTRUCCIÓN DE UN INTERCAMBIADOR DE CORAZA Y TUBOS PARA FINES ACADÉMICOS E INVESTIGATIVOS",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero, Luis Hernando Montoya Armenta",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN INTERCAMBIADOR DE CALOR DE CORAZA Y TUBOS PARA PRUEBAS DE LABORATORIO EN LAS UNIDADES TECNOLÓGICAS DE SANTANDER",
+   "anio": "2014",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN BANCO DE PRUEBAS QUE PERMITA DETERMINAR EN FORMA EXPERIMENTAL LA CONDUCTIVIDAD TÉRMICA DE LOS ACEROS AISI SAE 1045 Y 4140 MEDIANTE EL MÉTODO DE BARRAS CONCÉNTRICAS CORTADAS PARA FORTALECER LOS CONOCIMIENTOS TEÓRICOS DE TRANSFERENCIA DE CALOR EN LAS UNIDADES TECNOLÓGICAS DE SA",
+   "anio": "2014",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y FABRICACION DE UNA MAQUINA CENTRIFUGA DE VELOCIDAD VARIABLE PARA DAR ACABADO SUPERFICIAL A IMPLANTES MÉDICOS MECANIZADOS EN TORNOS DE CONTROL NUMÉRICO (CNC)",
+   "anio": "2014",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN INTERCAMBIADOR DE CALOR POR PLACAS PARA ENSAYOS DE LABORATORIO EN LAS UNIDADES TECNOLÓGICAS DE SANTANDER.",
+   "anio": "2014",
+   "medio": "Ingeniería Electromecánica · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE UNA CALDERA DE LECHO FLUIDO PARA LA COMBUSTIÓN DE BIOMASA",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE PROCESO Y DISTRIBUCION DE PLANTA PARA LA GRANJA PORCICOLA SAN MARTIN DEL CORREGIMIENTO NOREAN DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2012",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y CONSTRUCCION DE UN EQUIPO FERMENTADOR DISCONTINUO, PARA EL PROGRAMA DE INGENIERÍA AGROINDUSTRIAL DE LA UPC AGUACHICA",
+   "anio": "2011",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y CONSTRUCCIÓN DE UN PASTEURIZADOR DE FLUJO CONTINUO POR MICROONDAS",
+   "anio": "2011",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "INNOVACION EN EL DISEÑO Y CONSTRUCCION DE UN EQUIPO FERMENTADOR DE LACTEOS TIPO DISCONTINUO",
+   "anio": "2011",
+   "medio": "UPCIENCIA",
+   "autores": "Arly Dario Rincon Quintero, Hermides Antonio Pacheco Torres, Rafael Mauricio Dominguez Fajardo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "EQUIPO FERMENTADOR DE LÁCTEOS TIPO DISCONTINUO",
+   "anio": "2011",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "EQUIPO EMPLEADO EN LA PASTERIZACIÓN DE LÁCTEOS MEDIANTE MICROONDAS",
+   "anio": "2011",
+   "medio": "",
+   "autores": "Arly Dario Rincon Quintero",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO, CALCULO Y CONSTRUCCION DE UN MOLEDOR DESINTEGRADOR Y PICADOR DE MARTILLOS PARA FOLLAJE Y FORRAJE",
+   "anio": "2005",
+   "medio": "Investigación y desarrollo · 2005",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II CONGRESO NACIONAL DE INGENIERIA MECANICA",
+   "anio": "2003",
+   "medio": "Cúcuta · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

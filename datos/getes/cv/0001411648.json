@@ -1,0 +1,237 @@
+{
+ "nombre": ["Rocio Ropero Pallares"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN DESARROLLO SOSTENIBLE Y MEDIO AMBIENTE",
+   "institucion": "Centro De Investigaciones Universidad De Manizales",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "1998"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "TECNOLOGIA EN PRODUCCION AGROPECUARIA",
+   "institucion": "Universidad Francisco De Paula Santander Ocaña",
+   "anio": "1996"
+  }
+ ],
+ "lineas": ["CONSERVACION Y RECUPERACION DE ECOSISTEMAS ESTRATEGICOS", "APROVECHAMIENTO SOSTENIBLE DE LA BIOMASA", "MANEJO AGROSOSTENIBLE DE CULTIVOS DE CLIMA CALIDO ", "GESTIÓN AMBIENTAL Y DESARROLLO HUMANO SOSTENIBLE", "PRODUCCIÓN AGROPECUARIA SOSTENIBLE "],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DEL USO DE LOS RECURSOS ECO SISTÉMICOS DEL HUMEDAL EL GALLINAZO EN AGUACHICA CESAR.",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · Desde 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“LA PIÑA ORNAMENTAL ananas nanus, COMO CULTIVO PROMISORIO EN EL TROPICO”",
+   "anio": "2019",
+   "medio": "Montería · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI SIMPOSIO INTERNACIONAL AGROALIMENTARIO."
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFECTOS DEL CARBÓN ACTIVADO RESIDUAL EN VEGETALES",
+   "anio": "2019",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA CACOTA DE ALGODÓN PARA LA PRODUCCIÓN DE HONGOS COMESTIBLES Pleorotus Ostreatus",
+   "anio": "2019",
+   "medio": "Manizales · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "8 Congreso Internacional de Desarrollo Sostenible y Medio Ambiente. Cambio climático en las perspectivas de los Objetivos de Desarrollo Sostenible - ODS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "APROVECHAMIENTO DE LA CACOTA DE ALGODÓN PARA LA PRODUCCIÓN DE HONGOS COMESTIBLES",
+   "anio": "2019",
+   "medio": "Manizales · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "8 Congreso Internacional de Desarrollo Sostenible y Medio Ambiente. Cambio climático en las perspectivas de los Objetivos de Desarrollo Sostenible - ODS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "La investigación aplicada al desarrollo agro industrial, al medio ambiente y la apropiación de las tecnologías de la información y la comunicación",
+   "anio": "2019",
+   "medio": "Aguachica · Compilador de memorias , Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ANÁLISIS DE LA PERMANENCIA ESTUDIANTIL EN EL PROGRAMA DE INGENIERÍA AMBIENTAL Y SANITARIA EN LA UPC AGUACHICA",
+   "anio": "2019",
+   "medio": "Upciencia",
+   "autores": "Rocio Ropero Pallares, Gloria Patricia Saldana Astorga, Carlos Andres Jalabe Saldana",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "BIOSISTEMA INTEGRADO A PARTIR DEL APROVECHAMIENTO DE RESIDUOS ORGÁNICOS EN EL MUNICIPIO DE AGUACHICA",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BIOSISTEMA INTEGRADO A PARTIR DEL APROVECHAMIENTO DE LAS AGUAS RESIDUALES EN LA RESTAURACIÓN DE ECOSISTEMAS INTERVENIDOS",
+   "anio": "2018",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I ENCUENTRO INTERNACIONAL DE INVESTIGACIÓN EN INGENIERÍAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BIOSISTEMA INTEGRADO A PARTIR DEL APROVECHAMIENTO DE RESIDUOS ORGÁNICOS EN EL MUNICIPIO DE AGUACHICA",
+   "anio": "2018",
+   "medio": "Aguachica · Compilador de memorias , Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFECTO DEL CARBÓN ACTIVADO RESIDUAL EN LA GERMINACIÓN Y CRECIMIENTO DE FORRAJE DE MAIZ HIDROPONICO",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "DIPLOMADO EN INVESTIGACIÓN",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Rocio Ropero Pallares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA CACOTA DE ALGODÓN PARA LA PRODUCCIÓN DE HONGOS COMESTIBLES Pleorotus Ostreatus",
+   "anio": "2017",
+   "medio": "Aguachica · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "LA INVESTIGACIÓN COMO INCLUSIÓN PARA LA PAZ Y DESARROLLO SOSTENIBLE"
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACION DE LA CACOTA DE ALGODÓN COMO SUSTRATO PARA LA PRODUCCION DEL HONGO COMESTIBLE Pleurotus ostreatus EN AGUACHICA CESAR.",
+   "anio": "2017",
+   "medio": "Ingenie-Revista De Lafacultad De Ingenierias Y Tecnologicas",
+   "autores": "Rocio Ropero Pallares",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTA DE MEJORAMIENTO PARA LOS SISTEMAS DE TRATAMIENTO DE AGUAS RESIDUALES VIA PUERTO MOSQUITO Y JERUSALEN DEL AREA URBANA DEL MUNICIPIO DE AGUACHICA, CESAR",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CACOTA DE ALGODÓN COMO SUSTRATO PARA LA PRODUCCIÓN DEL HONGO COMESTIBLE Pleurotus Ostreatus EN AGUACHICA, CESAR",
+   "anio": "2015",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "BIOSISTEMA INTEGRADO PARA LA PRODUCCIÓN DE HONGOS COMESTIBLES DEL GÉNERO Pleurotus Y BIOABONO A PARTIR DE LA CACOTA DE ALGODÓN",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015–2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN VIVERO EN LA UPC AGUACHICA",
+   "anio": "2014",
+   "medio": "Tecnología Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION TECNICA DE LA PIÑA ORNAMENTAL (Ananás nanus), COMO FLOR DE CORTE EN EL MUNICIPIO DE AGUACHICA CESAR",
+   "anio": "2014",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN TÉCNICA Y ECONÓMICA DEL MÉTODO DE CULTIVO BIOINTENSIVO EN EL MUNICIPIO DE AGUACHICA, CESAR.",
+   "anio": "2014",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO TÉCNICO PARA LA PRODUCCION FORESTAL MEDIANTE EL APROVECHAMIENTO DE LAS AGUAS RESIDUALES URBANAS TRATADAS DEL MUNICIPIO DE AGUACHICA",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DEL SISTEMA DE GESTIÓN AMBIENTAL (SGA) EN LA EMPRESA AGROINDUSTRIAL BUFASAN.",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LOS PROCESOS DE POLINIZACIÓN NATURAL Y ARTIFICIAL EN CACAOS (Teobroma cacao L) CLONADO EN EL MUNICIPIO DE SAN MARTIN CESAR",
+   "anio": "2011",
+   "medio": "Tecnologia Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

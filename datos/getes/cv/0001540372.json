@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Luis Carlos Rodriguez Barbosa"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Luis Carlos Rodriguez Barbosa"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?view_op=list_works&hl=es&user=8yiJal4AAAAJ",
@@ -38,12 +32,8 @@
    "anio": ""
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Libros",
@@ -110,4 +100,3 @@
   }
  ]
 }
-

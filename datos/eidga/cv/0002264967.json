@@ -1,0 +1,61 @@
+{
+ "nombre": ["Irina Suarez Chacon"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0009-0009-5431-6741",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Libros",
+   "titulo": "Fortalecimiento de las competencias en ciencias sociales implementando el aprendizaje cooperativo como estrategia didáctica a través de una página web interactiva",
+   "anio": "2026",
+   "medio": "Fondo Editorial de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm",
+   "autores": "Irina Suarez Chacon, Dagoberto Lozano Rivera, Emir Geancarlos Quintero Solano, Carlos Adrian Trigos Cervera, Ricardo Jesus Lobo Canizares, Guillermo Eduardo Sinning Guerrero, Johon Mario Gonzalez Diaz, Angelica Gomez Lozano",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Aprovechamiento sostenible de residuos de Citrus sinensis en el marco de la economía circular: una revisión sistemática.",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigacion En Ingenierias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Revisión sistemática de las posibles contaminación electromagnética en la salud humana",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VIII Encuentro Internacional de Investigacion En Ingenierias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación sistemática de la Viabilidad del fique (Furcraea andina) como material sostenible para la fabricación de bolsas de té",
+   "anio": "2025",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II Congreso Internacional de Posgrado"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Biosólidos del desafío a la oporunidad a la agricultura",
+   "anio": "2024",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "webinar: La convergerncia entre la Microbiología y la Agroindustria"
+  }
+ ]
+}

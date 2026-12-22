@@ -1,0 +1,75 @@
+{
+ "nombre": ["Elis Rosa Castilla Núñez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN CIENCIAS AMBIENTALES",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Salud Familiar Y Comunitaria",
+   "institucion": "FUNDACIÓN UNIVERSIDAD DEL NORTE",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "MICROBIOLOGIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2010"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": ["PROYECCIÓN SOCIAL- TRABAJO COMUNITARIO,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2022"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IDENTIFICACIÓN DE CEPAS NATIVAS EN SALAS BLANCAS DEL LABORATORIO DE MICROBIOLOGÍA DE UNA EMPRESA FARMACÉUTICA EN CHÍA, CUNDINAMARCA",
+   "anio": "2025",
+   "medio": "Microbiologia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IDENTIFICACIÓN DE CEPAS NATIVAS EN SALAS BLANCAS DEL LABORATORIO DE MICROBIOLOGÍA DE UNA EMPRESA FARMACÉUTICA EN CHÍA, CUNDINAMARCA",
+   "anio": "2025",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Simposio de Investigación y Jornada de Internacionalización de la Facultad de Ciencias Básicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Transversalidad ambiental curricular en el Programa de Microbiología de la Universidad Popular del Cesar en relación a los objetivos de desarrollo sostenible",
+   "anio": "2024",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "11va JORNADA DE INVESTIGACIÓN E INTERNACIONALIZACIÓN DE LA FACULTAD DE CIENCIAS DE LA SALUD Y I SIMPOSIO DE INVESTIGACIÓN Y JORNADA DE INTERNACIONALIZACIÓN DE LA FACULTAD DE CIENCIAS BÁSICAS DE LA UNIVERSIDAD POPULAR DEL CESAR"
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Salud y bienestar, integrando la ciencia",
+   "anio": "2024",
+   "medio": "",
+   "autores": "Elis Rosa Castilla Nunez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ZONIFICACIÓN HIGIÉNICA Y MONITOREO AMBIENTAL DE PATÓGENOS EN UNA PLANTA PANIFICADORA UBICADA EN TOCANCIPÁ-CUNDINAMARCA",
+   "anio": "2023",
+   "medio": "Microbiologia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

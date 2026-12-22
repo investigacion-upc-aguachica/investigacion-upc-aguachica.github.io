@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Daneisy Ibarra Carvajalino"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Daneisy Ibarra Carvajalino"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://orcid.org/0000-0002-5820-7421",
@@ -34,12 +28,8 @@
    "anio": "2006"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-
- ],
+ "lineas": [],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Ponencias y eventos",
@@ -187,4 +177,3 @@
   }
  ]
 }
-

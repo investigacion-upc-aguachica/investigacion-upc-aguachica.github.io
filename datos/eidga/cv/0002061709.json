@@ -1,0 +1,78 @@
+{
+ "nombre": ["Sixta Esperanza Lizeth Acosta Garay"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización en Sistemas Integrados de Gestión",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA",
+   "anio": "2022"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ADMINISTRACION DE EMPRESAS",
+   "institucion": "UNIVERSIDAD EAN",
+   "anio": "2002"
+  }
+ ],
+ "lineas": ["Economia circular y sostenible", "Sistemas Integrados de Gestión", "Educación y Formación para la Innovación"],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desafíos en la gestión documental de las organizaciones del sector de la construcción en Colombia: Estrategias para mejorar la productividad y la eficiencia",
+   "anio": "2025",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI Encuentro Internacional de Investigación “Gestión del cambio para la sostenibilidad socioeconómica de las Naciones”"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Desafíos en la gestión documental de las organizaciones del sector de la construcción en Colombia: estrategias para mejorar la productividad",
+   "anio": "2025",
+   "medio": "GESTIÓN DEL CAMBIO PARA LA SOSTENIBILIDAD SOCIOECONÓMICA DE LAS NACIONES",
+   "autores": "Sixta Esperanza Lizeth Acosta Garay",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Manejo del estrés laboral como mecanismo de resiliencia de organizaciones educativas",
+   "anio": "2024",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V encuentro internacional de investigación \"Globalización e Interconexión procesos Claves de las naciones para el logro de los Objetivos de Desarrollo Sostenible (ODS)\""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "INTEGRACIÓN DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN EN LA IMPLEMENTACIÓN DEL MIPG: REFLEXIONES Y BUENAS PRÁCTICAS,",
+   "anio": "2024",
+   "medio": "ISBN: 978-980-7857-77-2",
+   "autores": "Sixta Esperanza Lizeth Acosta Garay",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "MODULO INTRODUCCION DE SISTEMAS INTEGRADOS DE GESTIÓN",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Sixta Esperanza Lizeth Acosta Garay",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "CAPACITACION PROFESORAL EN ACREDITACION DE PROGRAMAS EN ALTA CALIDAD",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Sixta Esperanza Lizeth Acosta Garay",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

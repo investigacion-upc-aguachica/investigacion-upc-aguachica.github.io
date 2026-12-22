@@ -1,0 +1,29 @@
+{
+ "nombre": ["Alberto Mario Ayos Oñate"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "maestria en ciencias ambientales",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": ""
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y SANITARIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Secundario",
+   "titulo": "",
+   "institucion": "INSTITUCIÓN EDUCATIVA NACIONAL LOPERENA",
+   "anio": "2012"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": []
+}

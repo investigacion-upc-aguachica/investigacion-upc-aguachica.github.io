@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Kelly Viviana Duarte Chaudruc"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Kelly Viviana Duarte Chaudruc"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -37,12 +29,8 @@
    "anio": "2008"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-  "Mejor ponencia en el IV congreso internacional \"tendencias en la investigación universitaria una visión desde Latinoamérica\",Alianza de Investigadores Internacionales SAS - Octubre de 2023"
- ],
+ "lineas": [],
+ "reconocimientos": ["Mejor ponencia en el IV congreso internacional \"tendencias en la investigación universitaria una visión desde Latinoamérica\",Alianza de Investigadores Internacionales SAS - Octubre de 2023"],
  "productos": [
   {
    "tipo": "Trabajos dirigidos",
@@ -172,4 +160,3 @@
   }
  ]
 }
-

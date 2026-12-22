@@ -1,0 +1,1344 @@
+{
+ "nombre": ["Yim Rodriguez Diaz"],
+ "categoria": ["Investigador Asociado (I)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://scholar.google.com/citations?hl=es&user=lG8IEyYAAAAJ&view_op=list_works&gmla=AElLoL1OkklK9ZOOAlP9SCX1UTFz2HyzV2BUjQaFn4pqZ6cWQZNbyGof0ODc9LQQdePLUBEkf6DaqX-MgVRz8odqP1S4Grm94nsGbfSt",
+   "red": "Google Scholar"
+  },
+  {
+   "url": "https://www.researchgate.net/profile/Yim-Rodriguez-2?ev=hdr_xprf",
+   "red": "ResearchGate"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN EDUCACIÓN",
+   "institucion": "Universidad Pedagógica Experimental Libertador - Instituto de Mejoramiento Profesional del Magisterio",
+   "anio": "2023"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Ingeniería Ambiental",
+   "institucion": "Universidad Del Zulia",
+   "anio": "2011"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERO DEL MEDIO AMBIENTE",
+   "institucion": "",
+   "anio": "2002"
+  }
+ ],
+ "lineas": ["Tratamiento de Aguas", "Gestión Ambiental"],
+ "reconocimientos": ["Profesor Emerito,UNIVERSIDAD POPULAR DEL CESAR - Abril de 2026"],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Jatropha curcas y Moringa oleifera como coagulantes naturales para la remoción de turbidez en agua destinada al consumo humano",
+   "anio": "2026",
+   "medio": "Revista Colombiana De Biotecnología",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE INFORMACIÓN (SOFTWARE) PARA EL CONTROL DE INVENTARIO Y ÓRDENES DE SERVICIO",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA DE GESTIÓN DE INVENTARIOS Y ALMACÉN",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SIMULADOR LOGÍSTICO INTEGRAL PARA CONTROL DE INVENTARIO, PEDIDOS Y KPIS",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA PARA EL CONTROL DE FLOTAS DE VEHÍCULOS",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "SISTEMA CALCULADOR DE COSTOS DE FLOTA",
+   "anio": "2026",
+   "medio": "",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Propuestas orientadoras efectivas aplicadas a la política ambiental universitaría",
+   "anio": "2025",
+   "medio": "Montería · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso Internacional de Ingeniería Sostenible y V Seminario nacional de Gestión y Control de la Contaminación Ambiental"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "CRITICAL THINKING AS A FUNDAMENTAL TOOL IN CONTEMPORARY HIGHER EDUCATION: CONCEPTUALIZATION, CHARACTERISTICS, IMPORTANCE AND DIMENSIONS",
+   "anio": "2025",
+   "medio": "INTERNATIONAL JOURNAL OF APPLIED MATHEMATICS",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "10.12732/ijam.v38i4s.291",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DIAGNÓSTICO SOCIOAMBIENTAL DE LA MINERÍA TRADICIONAL DECLARADAS Y DELIMITADAS COMO ÁREAS DE RESERVA ESPECIAL EN EL DISTRITO DE RIOHACHA LA GUAJIRA",
+   "anio": "2025",
+   "medio": "Revista Politécnica",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "10.33571/rpolitec.v21n41a1",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Effective Guiding Proposals Applied to University Environmental Policy: A Response to the Challenges of Global Environmental Awareness",
+   "anio": "2025",
+   "medio": "JOURNAL OF POSTHUMANISM",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "10.63332/joph.v5i9.3409",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Gestión Educativa Orientada a la Calidad de un Programa de Salud",
+   "anio": "2025",
+   "medio": "FONDO EDITORIAL de la Universidad Nacional Experimental Sur del Lago Jesús María Semprúm (UNESUR)",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Indicadores de contaminación en sistemas loticos: un estudio de caso en la cuenca media del río Cesar",
+   "anio": "2025",
+   "medio": "EIDEC",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EL LIDERAZGO AMBIENTAL UNA ESTRATEGIA PEDAGÓGICA PARA FORMACIÓN DE GUARDIANES AMBIENTALES",
+   "anio": "2024",
+   "medio": "Valledupar · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ciencias Ambientales SUE-Caribe: contribución al Estudio de los Sistemas Ambientales del Caribe Colombiano: memorias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA HUERTA ESCOLAR COMO HERRAMIENTA INNOVADORA PARA FORTALECER EL APRENDIZAJE CIENTÍFICO",
+   "anio": "2024",
+   "medio": "Valledupar · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ciencias Ambientales SUE-Caribe: contribución al Estudio de los Sistemas Ambientales del Caribe Colombiano: memorias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ELECTROCOAGULACIÓN COMO SOLUCIÓN SOSTENIBLE PARA EL MANEJO DE EFLUENTES EN LA INDUSTRIA LÁCTEA",
+   "anio": "2024",
+   "medio": "Valledupar · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ciencias Ambientales SUE-Caribe: contribución al Estudio de los Sistemas Ambientales del Caribe Colombiano: memorias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "V Seminario Internacional de Ciencias Ambientales SUE-Caribe: contribución al Estudio de los Sistemas Ambientales del Caribe Colombiano: memorias",
+   "anio": "2024",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DEL PARADIGMA CERO RESIDUOS A TRAVÉS DE LA ESTRATEGIA DE LAS TRES 'R' EN LA IED DE BONDA, SEDE INMACULADA CONCEPCIÓN DE LA CIUDAD DE SANTA MARTA",
+   "anio": "2024",
+   "medio": "Valledupar · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ciencias Ambientales SUE-Caribe: contribución al Estudio de los Sistemas Ambientales del Caribe Colombiano: memorias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IDENTIFICACIÓN DE MACRÓFITAS EN LA CIENAGA DE LA ZAPATOSA ZONAS DE INFLUENCIA CHIMICHAGUA, CHIRIGUANÁ E INTERCEPCIÓN CON EL RIO CESAR",
+   "anio": "2024",
+   "medio": "Valledupar · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ciencias Ambientales SUE-Caribe: contribución al Estudio de los Sistemas Ambientales del Caribe Colombiano: memorias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA LÚDICA COMO ESTRATEGIA TIC (KAHOOT) EN LA ENSEÑANZA DE LAS CIENCIAS NATURALES",
+   "anio": "2024",
+   "medio": "Valledupar · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ciencias Ambientales SUE-Caribe: contribución al Estudio de los Sistemas Ambientales del Caribe Colombiano: memorias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "LA TRANSFORMACIÓN DE LOS RESIDUOS SÓLIDOS COMO ESTRATEGIA PEDAGÓGICA CONDUCENTE A UNA ECONOMÍA CIRCULAR",
+   "anio": "2024",
+   "medio": "Valledupar · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ciencias Ambientales SUE-Caribe: contribución al Estudio de los Sistemas Ambientales del Caribe Colombiano: memorias"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROCESOS FORMATIVOS HACIA LA SOSTENIBILIDAD AMBIENTAL EN LOS PROGRAMAS ACADÉMICOS: UN ENFOQUE BIBLIOMÉTRICO",
+   "anio": "2024",
+   "medio": "Valledupar · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "V Seminario Internacional de Ciencias Ambientales SUE-Caribe: contribución al Estudio de los Sistemas Ambientales del Caribe Colombiano: memorias"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estimation of Biomass and Forest Carbon in the Tropical Dry Forest of the Sicarare Wetland in Valledupar, Cesar",
+   "anio": "2024",
+   "medio": "LETTERS IN HIGH ENERGY PHYSICS",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Documentary Analysis of the Treatment of Industrial Effluents Using the Electrocoagulation Process",
+   "anio": "2024",
+   "medio": "LETTERS IN HIGH ENERGY PHYSICS",
+   "autores": "Yim Rodriguez Diaz, Oscar David Beleno Diaz",
+   "doi": "10.52783/lhep.2024.1525",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Macrophytes in Natural and Artificial Wetlands: A Review of Their Adaptability and Resilience",
+   "anio": "2024",
+   "medio": "LETTERS IN HIGH ENERGY PHYSICS",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "10.52783/lhep.2024.1546",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Water Quality Assessment Using the Water Quality Index (WQI – IDEAM) in the Lower Basin of the Cesar River, Colombia",
+   "anio": "2024",
+   "medio": "LETTERS IN HIGH ENERGY PHYSICS",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "10.52783/lhep.2024.1538",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Historical Evolution and Sustainable Transformation of the Sugar Industry in the Cauca Valley (Colombia): Four Centuries of Innovation and Challenges",
+   "anio": "2024",
+   "medio": "LETTERS IN HIGH ENERGY PHYSICS",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "10.52783/lhep.2024.1290",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Strategic Proposals to Diversify Environmental Sustainability Training in Engineering Academic Programs and their Articulation with the Productive Sector of Cesar",
+   "anio": "2024",
+   "medio": "LETTERS IN HIGH ENERGY PHYSICS",
+   "autores": "Oriana Carolina Jurado Fuentes, Yim Rodriguez Diaz",
+   "doi": "10.52783/lhep.2024.1281",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "La huerta escolar como estrategia pedagógica en el aprendizaje científico de los estudiantes de séptimo grado en la Institución Educativa Silvestre Dangond de Villanueva, la Guajira",
+   "anio": "2023",
+   "medio": "Maestría En Pedagogía Ambiental Para El Desarrollo Sostenible · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de la conciencia ambiental como una estrategia pedagógica para la sensibilización ecológica en la Institución Educativa departamental Jhon F Kennedy",
+   "anio": "2023",
+   "medio": "Maestría En Pedagogía Ambiental Para El Desarrollo Sostenible · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de didácticas académicas apoyadas en recursos tecnologías de la información y comunicación como estrategia pedagógica en la enseñanza de las ciencias naturales en la Institución Etnoeducativa Técnica José Celestino Mutis sede Escuela Rural Mixta de los Corazones",
+   "anio": "2023",
+   "medio": "Maestría En Pedagogía Ambiental Para El Desarrollo Sostenible · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": ": Los guardianes ambientales, una estrategia pedagógica de liderazgo para el uso, mejoramiento y conservación de las zonas verdes en la Institución Educativa Técnica Agropecuaria de Puerto Venecia – ACHÍ – Bolívar",
+   "anio": "2023",
+   "medio": "Maestría En Pedagogía Ambiental Para El Desarrollo Sostenible · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Las tres \"R – - reducir, reutilizar y reciclar – como estrategia de educación ambiental para la gestión sostenible de los residuos sólidos en la Institución Educativa Distrital de Bonda, sede 4 Inmaculada Concepción de Santa Marta",
+   "anio": "2023",
+   "medio": "Maestría En Pedagogía Ambiental Para El Desarrollo Sostenible · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "CAFEÍNA Y TRICLOSÁN CONTAMINANTES EMERGENTES PRESENTES EN LA CUENCA MEDIA DEL RIO CESAR",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "X ENCUENTRO LATINOAMERICANO DE SEMILLEROS, GRUPOS Y LÍDERES DE INVESTIGACIÓN 2023"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VARIABILIDAD DE ESPECIES MACROFITAS PREDOMINANDTES EN LA ZONA DE INFLUENCIA DEL MUNICIPIO DE CHIRIGUANA, CIENAGA LA ZAPATOSA",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO SEMILLEROS Y JOVENES DE INVESTIGACIÓN 2023"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VARIABILIDAD DE ESPECIES DE MACRÓFITAS EN LA ZONA DE INFLUENCIA INTERSECCIÓN DEL RIO CESAR CON LA CIÉNAGA DE ZAPATOSA, UBICADA EN SALOA, CORREGIMIENTO DE CHIMICHAGUA",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO SEMILLEROS Y JOVENES DE INVESTIGACIÓN 2023"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VARIABILIDAD DE ESPECIES MACROFITAS PREDOMINANDTES EN LA ZONA DE INFLUENCIA DEL MUNICIPIO DE CHIRIGUANA, CIENAGA LA ZAPATOSA",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII jornada de socialización de resultados de investigación"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VARIABILIDAD DE ESPECIES DE MACRÓFITAS EN LA ZONA DE INFLUENCIA DE CHIMICHAGUA",
+   "anio": "2023",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "THE EXPO SEMILLEROS Y JOVENES DE INVESTIGACIÓN 2023"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Water quality indices (WQI) and contamination indices (WPI) a bibliographic review",
+   "anio": "2023",
+   "medio": "Tecnura",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Almidones orgánicos como alternativa en la elaboración de plásticos biodegradables",
+   "anio": "2023",
+   "medio": "FONDO EDITORIAL DE LA UNIVERSIDAD NACIONAL EXPERIMENTAL SUR DEL LAGO JESUS MARIA SEMPRUM (UNESUR) SANTA BARBARA DEL ZULIA-ESTADO ZULIA VENEZUELA",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Principios orientadores del docente frente a la educación humanizada: una mirada desde la formación superior",
+   "anio": "2023",
+   "medio": "Fondo Editorial Universitario de la Universidad Nacional Experimental “Jesús María Semprúm”,",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Índices de Calidad de Agua en un sistema lótico: estudio de caso río Cesar - Colombi",
+   "anio": "2023",
+   "medio": "Gestión del Conocimiento. Perspectiva Multidisciplinaria (",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "REMOCIÓN DE METALES PESADOS PRESENTES EN AGUAS RESIDUALES PROVENIENTES DE POZOS DE PERFORACIÓN DE PETRÓLEO Y GAS A TRAVÉS DE COAGULANTES NATURALES A BASE DE ALMIDÓN DE YUCA Y Opuntia ficus indica EN EL MUNICIPIO DE SAHAGÚN, CÓRDOBA.",
+   "anio": "2023",
+   "medio": "REVISTA LASIRC",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "CAFEÍNA Y TRICLOSÁN CONTAMINANTES EMERGENTES PRESENTES EN LA CUENCA MEDIA DEL RÍO CESAR",
+   "anio": "2023",
+   "medio": "REVISTA LASIRC",
+   "autores": "Yim Rodriguez Diaz, Manuel Marimon Angulo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "TRANSVERSALIDAD AMBIENTAL CURRICULAR EN EL PROGRAMA DE MICROBIOLOGÍA DE LA UNIVERSIDAD POPULAR DEL CESAR EN RELACIÓN A LOS OBJETIVOS DE DESARROLLO SOSTENIBLE",
+   "anio": "2022",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA USANDO ELÍNDICE DE CALIDAD DEL AGUA (ICA) EN LA CUENCAMEDIA DEL RÍO CESAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA DE LA CUENCAMEDIA DEL RÍO CESAR MEDIANTE ÍNDICES DECONTAMINACIÓN AMBIENTAL (ICOs)",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFECTIVIDAD DE COAGULANTES NATURALES EXTRAÍDOS DE LAS SEMILLAS DE PRUNUS PÉRSICA Y PERSEA AMERICANA PARA LA REMOCIÓN DE TURBIDEZ DE AGUAS CRUDAS EN EL RÍO JEWRWA, RESGUARDO ARHUACO, MUNICIPIO DE PUEBLO BELLO, CESAR.",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL TRATAMIENTO DE EFLUENTES A TRAVÉS DE LA ELECTROCOAGULACIÓN EN AGUAS DE PROCESOS CÁRNICOS EN EL MUNICIPIO DE CODAZZI",
+   "anio": "2022",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DE LA FIJACIÓN DE CARBONO POR MACRÓFITAS EN LA CIÉNAGA DE LA ZAPATOSA",
+   "anio": "2022",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL TRATAMIENTO DE EFLUENTES DE INDUSTRIAS LÁCTEAS MEDIANTE EL PROCESO DE ELECTROCOAGULACIÓN",
+   "anio": "2022",
+   "medio": "Maestria En Ciencias Ambientales · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PROPUESTAS ORIENTADORAS PARA DIVERSIFICAR EN LOS PROGRAMAS ACADÉMICOS LOS COMPONENTES FORMATIVOS HACIA LA SOSTENIBILIDAD AMBIENTAL ARTICULADA CON EL SECTOR PRODUCTIVO DEL CESAR EN LA FACULTAD DE INGENIERÍA Y TECNOLÓGICAS DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2022",
+   "medio": "Maestria En Ciencias Ambientales · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD HIDRICA A PARTIR DEL ÍNDICE DE CALIDAD DE AGUA (ICA-IDEAM) E ÍNDICES DE CONTAMINACIÓN (ICO) EN LA CUENCA BAJA DEL RÍO CESAR",
+   "anio": "2022",
+   "medio": "Maestria En Ciencias Ambientales · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTADIO INICIAL DE LA CALIDAD DEL AGUA EN LA CUENCA BAJA DEL RÍO GUATAPURÍ USANDO EL ÍNDICE DE CALIDAD DEL AGUA (ICA).",
+   "anio": "2022",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI jornada de socialización de resultados de investigación y memorias con ISSN THE EXPO SEMILLEROS Y JÓVENES INVESTIGADORES 2022"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE LA VAINA Y SAVIA DEL SAMANEA SAMAN COMO COAGULANTE NATURAL PARA EL TRATAMIENTO DE LAS AGUAS DEL RIO CASACARA JURISDICCIÓN DEL MUNICIPIO DE AGUSTÍN CODAZZI, DEPARTAMENTO DEL CESAR",
+   "anio": "2022",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI jornada de socialización de resultados de investigación y memorias con ISSN THE EXPO SEMILLEROS Y JÓVENES INVESTIGADORES 2022"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "“INFLUENCIA DE LA PTAR EL SALGUERO EN LA VARIABILIDAD DE CONTAMINANTES EMERGENTES EN LA CUENCA MEDIA DEL RÍO CESAR”",
+   "anio": "2022",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Foro Nacional del Agua: “Agua y biodiversidad: un asunto del desarrollo sostenible”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PRIMER ESTADIO EVALUATIVO DE LAS CONDICIONES DE CALIDAD DEL AGUA Y DE CONTAMINACIÓN DEL FLUIDO EN LA CUENCA MEDIA DEL RÍO CESAR",
+   "anio": "2022",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XI Foro Nacional del Agua: “Agua y biodiversidad: un asunto del desarrollo sostenible”"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESTADÍO INICIAL DE LA CALIDAD DEL AGUA DE LA CUENCA BAJA DEL RÍO GUATAPURÍ MEDIANTE ÍNDICES DE CONTAMINACIÓN AMBIENTAL (ICOS)",
+   "anio": "2022",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VI jornada de socialización de resultados de investigación y memorias con ISSN THE EXPO SEMILLEROS Y JÓVENES INVESTIGADORES 2022"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EFICIENCIA DEL CARDÓN GUAJIRO Y QUITOSANO EN REMOCIÓN DE PARAMETROS FISICOQUÍMICOS EN AGUAS RESIDUALES DOMESTICAS",
+   "anio": "2022",
+   "medio": "Revista Politécnica",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "LA SOSTENIBILIDAD DEL TRANSPORTE URBANO PARA LA PROMOCIÓN DEL TURISMO",
+   "anio": "2022",
+   "medio": "Revista Electrónica Actividad Física Y Ciencias",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Análisis del plátano y banano (Musa paradisiaca L.) como coagulante para el tratamiento de afluentes",
+   "anio": "2022",
+   "medio": "INFORMACION TECNOLOGICA",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Quitosano aplicado en el tratamiento del agua residual de la producción de aceite de palma",
+   "anio": "2022",
+   "medio": "AGRONOMIA MESOAMERICANA",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "10.15517/am.v33i1.44288",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACIÓN DE LA FIJACIÓN DE CARBONO POR MACROFITAS EN LA CIENAGA DE LA ZAPATOSA Y SU RELEVANCIA PARA COMBATIR LOS EFECTOS DEL CAMBIO CLIMÁTICO -ODS 13",
+   "anio": "2022",
+   "medio": "Investigación y desarrollo · 2022–2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD AMBIENTAL DE LAS AGUAS SUPERFICIALES EN LA SUBCUENCA MEDIA DEL RÍO CESAR EMPLEANDO LOS ÍNDICES DE CALIDAD DE AGUA (ICA) E ÍNDICES DE CONTAMINACIÓN (ICO).",
+   "anio": "2021",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EL CAMBIO CLIMÁTICO EN LA FORMACIÓN DE PROFESORES DE FÍSICA",
+   "anio": "2021",
+   "medio": "Publicación Artículo En El Boletín Redipe 803",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Electrocoagulation as an alternative treatment for mixed wastewater originated in the dairy and meat processing industry",
+   "anio": "2021",
+   "medio": "Tecnura",
+   "autores": "Yim Rodriguez Diaz, Luis Hernando Montoya Armenta",
+   "doi": "10.14483/22487638.15769",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "TEORÍA DE ACCIÓN DE ARGYRIS Y SCHÖN EN LA IMPLEMENTACIÓN DE LAS POLÍTICAS AMBIENTALES DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021",
+   "medio": "Sinopsis Educativa: Revista Venezolana De Investigación",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD AMBIENTAL DE LAS AGUAS SUPERFICIALES EN LA SUBCUENCA MEDIA DEL RÍO CESAR EMPLEANDO LOS ÍNDIES DE CALIDAD DE AGUA ICA E ÍNDICES DE CONTAMINACIÓN ICO",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Efectos de las crecidas en el transporte de material particulado y carbono orgánico. Caso del río Oka (País Vasco, España)",
+   "anio": "2020",
+   "medio": "Tecnura",
+   "autores": "Yim Rodriguez Diaz, Luis Hernando Montoya Armenta",
+   "doi": "10.14483/22487638.15759",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "INGENIERÍA AMBIENTAL: APLICACIONES DE COAGULANTES EN EL TRATAMIENTO DEL AGUA PARA CONSUMO HUMANO: UN ENFOQUE EN EL USO SOSTENIBLE DE COAGULANTES NATURALES",
+   "anio": "2020",
+   "medio": "Eco e ediciones",
+   "autores": "Yim Rodriguez Diaz, Juan Pablo Rodriguez Miranda",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "LINEAMIENTOS PARA EL DESARROLLO DE LA DIMENSIÓN AMBIENTAL EN EL INSTITUTO NACIONAL DE FORMACIÓN TÉCNICA PROFESIONAL DE SAN JUAN.",
+   "anio": "2019",
+   "medio": "Maestria En Ciencias Ambientales · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IDENTIFICACIÓN Y CUANTIFICACIÓN DE CONTAMINANTES EMERGENTES EN MUESTRAS DE AGUA DEL RÍO CESAR Y RÍO GUATAPURÍ POR CROMATOGRAFÍA LÍQUIDA.",
+   "anio": "2019",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFICACIA DE UN ELECTROCOAGULADOR PARA REMOVER HIERRO Y TURBIDEZ EN EFLUENTES DE DRENAJES ÁCIDOS PRODUCIDOS EN UNA MINA CARBONÍFERA DE LA JAGUA.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VARABILIDAD DE CONTAMINATES EMERGENTES EN LA CUENCA BAJA DEL RIO GUATAPURI DEL AREA DE INFLUENCIA DEL BALNEARIO HURTADO DEL MUNICIPIO DE VALLEDUPAR.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN INSTITUCIONAL DE GESTION AMBIENTAL EN LA INSTITUCION EDUCATIVA FRANCISCO MOLINA SANCHEZ DEL MUNICIPIO DE VALLEDUPAR-CESAR.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DEL COMPORTAMIENTO HIDRAULICO DE LA PLANTA DE TRATAMIENTO DE AGUA POTABLE LA GOTA FRIA EN VALLEDUPAR- CESAR.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación de la calidad del agua y su relación con metales en sólidos en suspensión en los ríos Tucuy, Maracas y Calenturitas, en el departamento del Cesar",
+   "anio": "2019",
+   "medio": "Maestria En Ciencias Ambientales · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Eficiencia de la aplicación de policloruro de aluminio en post-tratamiento de aguas industriales en palma de aceite",
+   "anio": "2019",
+   "medio": "TEMAS AGRARIOS",
+   "autores": "Yim Rodriguez Diaz, Alcides Torregroza Mozo",
+   "doi": "10.21897/rta.v24i2.2068",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MODELO PARA LA SENSIBILIZACIÓN ESTUDIANTIL EN MANEJO DE RESIDUOS SÓLIDOS EN LA UNIVERSIDAD POPULAR DEL CESAR BASADO EN SU NIVEL DE CONCIENCIA AMBIENTAL",
+   "anio": "2018",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE LOS COAGULANTES NATURALES (JATROPHA CURCAS, MORINGA Y LA MUSA PARADISIACA L.) EN EL PROCESO DE COAGULACIÓN - FLOCULACIÓN, EN AGUAS CRUDAS DEL RIO GUATAPURÍ EN VALLEDUPAR, CESAR",
+   "anio": "2018",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE PLÁSTICOS ELABORADOS A PARTIR DE LOS ALMIDONES DE: YUCA, ÑAME, PAPA, Y MANGO EN LA CIUDAD DE VALLEDUPAR.",
+   "anio": "2018",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ACTUALIZACIÓN DEL PLAN DE MANEJO AMBIENTAL DE LA PLANTA DE SACRIFICIO DE LA EMPRESA COOLESAR",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL RIESGO AMBIENTAL ASOCIADO A METALES EN LOS SEDIMENTOS DE LA CUENCA ALTA Y BAJA DEL RÍO SORORIA UBICADO EN LA JAGUA DE IBIRICO - CESAR.",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN DE LADRILLO ECOLÓGICO REUTILIZANDO MATERIALES A BASE DE PLÁSTICO “PET” EN EL MUNICIPIO DE VALLEDUPAR, CESAR.",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE ESTRATEGIAS PARA LA RECUPERACION DE LA RONDA HIDRICA DE LA MICROCUENCA ALTA “PORTOBELO” EN EL CORREGIMIENTO LAS MINAS DE IRACAL DEL MUNICIPIO DE PUEBLO BELLO-CESAR.",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO HIDRÁULICO PARA EL APROVECHAMIENTO SOSTENIBLE E IDENTIFICACIÓN DE LAS ZONAS DE RIESGO EN EL TRAMO LA REPRESA – LOS PINOS EN LA CUENCA ALTA DEL RÍO ARIGUANÍ, EN EL MUNICIPIO PUEBLO BELLO – CESAR.",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN UN ELECTROCOAGULADOR TIPO BACH, CON ELECTRODOS DE HIERROS CONECTADO EN PARALELO A ESCALA LABORATORIO PARA EL TRATAMIENTO DE LOS EFLUENTES DE LA PLANTA PILOTO DE LÁCTEOS Y CÁRNICOS DE LA UNIVERSIDAD POPULAR DEL CESAR SEDE SABANAS.",
+   "anio": "2017",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la producción de biomasa y proteína unicelular de Geotrichum candidum variando los factores temperatura, pH y concentración de melaza en lactosuero de quesería en el municipio de Valledupar",
+   "anio": "2017",
+   "medio": "Maestria En Ciencias Ambientales · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia de coagulantes en el tratamiento de aguas residuales asociadas a la producción de aceites de palma en Palmacará Cesar",
+   "anio": "2016",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficacia de la enea en humedales artificiales con lecho de tapas plásticas para remover nutrientes del efluente de la PTAR El Salguero",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del tratamiento con microorganismos eficientes (EM) para la producción de compost, a partir de residuos orgánicos del establecimiento comercial Surtifruver de Valledupar – Cesar",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Comportamiento hidráulico y análisis de los parámetros fisicoquímicos y microbiológicos en la acequia Las Mercedes de Valledupar - tramo Rosario Norte 1 hasta invasión Brisas de la Popa",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Comportamiento hidráulico y análisis de los parámetros fisicoquímicos y microbiológicos en la acequia Las Mercedes de Valledupar- Batallón La Popa",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la capacidad de remoción de metales pesados de dos especies vegetales Heliconia psittacorum y Typha latifolia en el lixiviado del relleno sanitario “Los Corazones” de Valledupar – Cesar",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación del sistema de gestión ambiental en la empresa M.S. Construcciones S.A. en el municipio de Valledupar",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación plan institucional de gestión ambiental (PIGA) de la Institución Educativa San José en el municipio de La Paz – Cesar",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Extracción y uso de la Mangífera índica como coagulante natural en el agua cruda del río Guatapurí - Cesar",
+   "anio": "2016",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICIENCIA DEL POLICLORURO DE ALUMINIO EN EL POSTTRATAMIENTO DE AGUAS INDUSTRIALES DE ACEITE DE PALMA",
+   "anio": "2016",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "La Ciencia y su Impacto en el Postconflicto"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comportamiento de un polímero natural (Quitosano) durante el post-tratamiento de aguas asociadas a la producción de aceite de palma",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1er Seminario Nacional Control de la Contaminación Ambiental \"Tecnología para el tratamiento de agua\""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Optimización de la PTAR del área de lavado de la base operativa de Aseo del Norte S.A. E.S.P.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Perfil hidráulico y análisis fisicoquímico y microbiológico de la Acequia Las Mercedes - tramo La Victoria.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Uso de coagulantes orgánicos e inorgánicos en el proceso físico-químico coagulación - floculación del afluente de un sistema lótico.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Uso del proceso de compostaje para disposición de biosólidos generados en la planta de tratamiento de aguas residuales municipales.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Elaboración del programa de uso eficiente y ahorro del agua (PUEAA) en la institución Casd Simón Bolívar, ubicada en el municipio de Valledupar.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación de la efectividad de la tuna Cochenillifera como coagulante para remoción de turbidez en la cuenca alta del río Guatapurí",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Aprovechamiento de los residuos sólidos orgánicos generados en la central de abastos de Valledupar -Mercabastos- utilizando el proceso de compostaje.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de factibilidad de un plan piloto de gestión integral de residuos sólidos domiciliarios en los barrios Doce de Octubre y Simón Bolívar en el municipio de Valledupar.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de bioabono a través del proceso de compostaje aplicado a residuos orgánicos domiciliarios en el municipio de Pueblo Bello.",
+   "anio": "2015",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Uso de critérios de qualidade microbiológica para determinar o tipo de biossólido em uma estação de tratamento de águas residuais",
+   "anio": "2015",
+   "medio": "Pelotas · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XXIV Congreso de Iniciaçao Cientifica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Eficiencia del quitosano como coagulante orgánico en el post-tratamiento de aguas residuales industriales de palma de aceite",
+   "anio": "2015",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "JORNADA DE SOCIALIZACIÓN DE RESULTADOS DE PROYECTOS DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Uso de un polímero natural (quitosano) como coagulante durante el tratamiento de agua para consumo",
+   "anio": "2015",
+   "medio": "Ingeniare",
+   "autores": "Yim Rodriguez Diaz, Walner Lopez Mena, Guillermo Antonio de la Cruz Frias",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DEL PROCESO DE COMPOSTAJE COMO ESTRATEGIA DE DISPOSICIÓN SEGURA DE BIOSÓLIDOS PRODUCIDOS EN LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES (PTAR) DEL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2015",
+   "medio": "The Expo 2015",
+   "autores": "Yim Rodriguez Diaz, Miguel David Fuentes Guevara, Luz Anays Ballesteros Galvis, Ivan Jose Lopez Salas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Quitosano: un coagulante natural alternativo para el tratamiento de aguas con alta turbidez",
+   "anio": "2015",
+   "medio": "Redieluz, Sembrando La Investigación Estudiantil",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "EVALUACIÓN DE EFICACIA DE TAPAS PLÁSTICAS COMO LECHO EN HUMEDALES DE FLUJO SUB-SUPERFICIAL PARAAGUAS RESIDUALES CON BAJA CARGA ORGÁNICA",
+   "anio": "2015",
+   "medio": "The Expo 2015",
+   "autores": "Yim Rodriguez Diaz, Walner Lopez Mena",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia de la moringa oleifera como coagulante durante el tratamiento de agua cruda de la cuenca del río Guatapurí",
+   "anio": "2014",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Eficacia del quitosano como coagulante en el pos-tratamiento de aguas residuales municipales",
+   "anio": "2014",
+   "medio": "Santa Marta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Seminario Internacional de Gestión Ambiental & II Seminario de Ciencias Ambientales SUE-Caribe"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Tratamiento de aguas crudas usando quitosano como coagulante orgánico",
+   "anio": "2014",
+   "medio": "Santa Marta · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "VII Seminario Internacional de Gestión Ambiental & II Seminario de Ciencias Ambientales SUE-Caribe"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Eficacia del quitosano como coagulante en el post-tratamiento de aguas residuales municipales",
+   "anio": "2014",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Investigación: La Investigación Científica en el Tercer Milenio"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Eficacia del quitosano como coagulante orgánico en el tratamiento de aguas crudas con alta turbidez",
+   "anio": "2014",
+   "medio": "Villanueva · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Encuentro Internacional de Investigación: La Investigación Científica en el Tercer Milenio"
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Eficacia del quitosano como coagulante en el post-tratamiento de aguas residuales municipales",
+   "anio": "2014",
+   "medio": "“La Investigación Científica En El Tercer Milenio”:La Investigación Como Proceso De Competitividad, Desarrollo Tecnológico Y Científico De La Sociedad",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Eficacia del quitosano como coagulante orgánico en el tratamiento de aguas crudas con alta turbidez",
+   "anio": "2014",
+   "medio": "“La Investigación Científica En El Tercer Milenio”:La Investigación Como Proceso De Competitividad, Desarrollo Tecnológico Y Científico De La Sociedad",
+   "autores": "Yim Rodriguez Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación del plan de gestión integral de residuos sólidos del Centro Recreacional La Pedregosa “Caja de Compensación Familiar del Cesar”",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia del quitosano como coagulante para el pos-tratamiento de aguas residuales municipales.",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Formulación de un plan de gestión integral de residuos sólidos para la terminal de transporte de la ciudad de Valledupar",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Tratamiento de aguas crudas usando quitosano como coagulante orgánico",
+   "anio": "2013",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Disposición de biosólidos generados por la planta de tratamientos de aguas residuales (PTAR) del municipio de Valledupar usando el proceso de compostaje",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Tratamiento de aguas de producción de aceite de palma con coagulantes orgánicos e inorgánicos",
+   "anio": "2013",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Tratamiento de aguas residuales y crudas usando quitosano como coagulante orgánico",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Gestión ambiental para el manejo de los residuos sólidos tipo llanta en el municipio de la Jagua de Ibirico, Cesar",
+   "anio": "2012",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación del PGIRH para la Clínica Diagnóstico Oral IPS en el municipio de Riohacha (La Guajira)",
+   "anio": "2012",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un programa de ahorro y uso eficiente del agua para la empresa prestadora de servicios públicos de acueducto y alcantarillado de la cabecera municipal de La Paz, EMPAZ S.A. E.S.P.",
+   "anio": "2012",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Eficiencia del Quitosano como coagulante en el tratamiento de aguas asociadas a la producción de petróleo mediano",
+   "anio": "2012",
+   "medio": "Impacto Cientifico",
+   "autores": "Yim Rodriguez Diaz, Yaxcelis Caldera Marin, Hernando Onate Barraza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Eficiencia del quitosano como coagulante en el tratamiento de las aguas asociadas a la producción de aceite de palma",
+   "anio": "2011",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFICIENCIA DE COAGULATES ORGANICOS E INORGANICOS EN EL TRATAMIENTO DE AGUAS ASOCIADAS A LA PRODUCCIÓN DE ACEITE DE PALMA",
+   "anio": "2011",
+   "medio": "Maestria En Ciencias Ambientales · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICIENCIA DEL POLICLORURO DE ALUMINIO DURANTE EL TRATAMIENTO DE AGUAS DE BAJA TURBIDEZ ASOCIADAS A LA PRODUCCIÓN DE PETROLEO",
+   "anio": "2011",
+   "medio": "Cabimas · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV JORNADAS DE LIANCOL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "EFICIENCIA DEL COAGULANTE POLICLORURO DE ALUMINIO DURANTE TRATAMIENTO DE AGUAS RESIDUALES DE UNA INDUSTRIA AVICOLA",
+   "anio": "2011",
+   "medio": "Cartagena de Indias · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV JORNADAS LIANCOL"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IV JORNADAS DEL LIANCOL",
+   "anio": "2011",
+   "medio": "Cabimas · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EFICIENCIA DEL SULFATO DE ALUMINIO DURANTE EL TRATAMIENTO DE AGUAS RESIDUALES DE UNA INDUSTRIA AVÍCOLA",
+   "anio": "2011",
+   "medio": "Impacto Cientifico",
+   "autores": "Yim Rodriguez Diaz, Hernando Onate Barraza, Yaxcelis Caldera Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "EFICIENCIA DEL QUITOSANO COMO COAGULANTE DURANTE EL TRATAMIENTO DE AGUAS DE BAJA TURBIDEZ ASOCIADAS A LA PRODUCCIÓN DEL PETRÓLEO",
+   "anio": "2011",
+   "medio": "Revista Tecnocientifica Uru. Universidad Rafael Urdaneta. Facultad De Ingenierias",
+   "autores": "Yim Rodriguez Diaz, Yaxcelis Caldera Marin, Hernando Onate Barraza",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "2. EFICIENCIENCIA DEL CACTUS GUAJIRO COMO COAGULANTE EN AGUAS ASOCIADAS A LA PRODUCCIÓN DE ACEITE DE PALMA.",
+   "anio": "2010",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACION DE UN SISTEMA INTEGRADO DE GESTION DE CALIDAD, SEGURIDAD INDUSTRIAL, SALUD OCUPACIONAL Y MEDIO AMBIENTE SUSTENTADO EN LOS ESTANDARES INTERNACIONALES ISO 9001:2008, ISO 14001:2004 Y OHSAS 18001:2007, PARA LA EMPRESA AGROVERDE",
+   "anio": "2010",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFICIENCIENCIA DEL QUITOSANO COMO COAGULANTE EN AGUAS ASOCIADAS A LA PRODUCCIÓN DE ACEITE DE PALMA.",
+   "anio": "2010",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFICIENCIENCIA DEL POLICLORURO DE ALUMINIO COMO COAGULANTE EN AGUAS ASOCIADAS A LA PRODUCCIÓN DE ACEITE DE PALMA.",
+   "anio": "2010",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EFICIENCIENCIA DEL SULFATO DE ALUMINIO DE ALUMINIO COMO COAGULANTE EN AGUAS ASOCIADAS A LA PRODUCCIÓN DE ACEITE DE PALMA.",
+   "anio": "2010",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TRATAMIENTO DE AGUAS DE PRODUCCIÓN DE PETRÓLEO DE BAJA TURBIDEZ CON QUITASANO COMO COAGULANTE",
+   "anio": "2010",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV JORNADAS INTERNACIONALES Y PRIMER CONGRESO INTERCIONAL DE POSTGRADO E INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EFICIENCIA DEL QUITOSANO COMO COAGULANTE EN EL TRATAMIENTO DE AGUAS ASOCIADAS A LA PRODUCCIÓN DE PETRÓLEO",
+   "anio": "2010",
+   "medio": "Investigación y desarrollo · 2010–2011",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

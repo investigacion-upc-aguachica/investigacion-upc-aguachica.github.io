@@ -1,0 +1,93 @@
+{
+ "nombre": ["Sergio Andres Mendoza Tafur"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN GESTIÓN AMBIENTAL",
+   "institucion": "Fundación Universitaria del Área Andina. Sede Valledupar",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AMBIENTAL Y SANITARIA",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2015"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Condiciones Laborales de los Profesionales de la Salud que Trabajan con Pacientes Afectados por la Covid-19",
+   "anio": "2023",
+   "medio": "Revista Electrónica Actividad Física Y Ciencias",
+   "autores": "Sergio Andres Mendoza Tafur",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Condiciones Laborales de los Profesionales de la Salud que Trabajan con Pacientes Afectados por la Covid-19",
+   "anio": "2023",
+   "medio": "Revista Electrónica Actividad Física Y Ciencias",
+   "autores": "Sergio Andres Mendoza Tafur",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "LA SOSTENIBILIDAD DEL TRANSPORTE URBANO PARA LA PROMOCIóN DEL TURISMO",
+   "anio": "2022",
+   "medio": "Revista Electrónica Actividad Física Y Ciencias",
+   "autores": "Sergio Andres Mendoza Tafur",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "LA SOSTENIBILIDAD DEL TRANSPORTE URBANO PARA LA PROMOCIóN DEL TURISMO",
+   "anio": "2022",
+   "medio": "Revista Electrónica Actividad Física Y Ciencias",
+   "autores": "Sergio Andres Mendoza Tafur",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "GESTIÓN INTEGRAL DE LOS RESIDUOS SÓLIDOS GENERADOS POR ATENCIÓN EN SALUD ANTE EL SARS-COV-2 EN EL E.S.E. CENTRO DE SALUD PAZ DEL RIO Y LA SEDE SIMÓN BOLÍVAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PLAN ESTRATÉGICO DE LAS ALTERNATIVAS DE PRODUCCIÓN MÁS LIMPIA Y TECNOLOGÍAS AMBIENTALES DEL PROYECTO HOSPITAL VERDE Y SALUDABLE DE LA E.S.E HOSPITAL ROSARIO PUMAREJO DE LÓPEZ",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "ARTICULACION DE LA POLITICA NACIONAL DE GESTION AMBIENTAL URBANA EN LA PLANIFICACION TERRITORIAL DE VALLEDUPAR, CESAR - COLOMBIA",
+   "anio": "2021",
+   "medio": "Revista Agunkuyâa Areandina",
+   "autores": "Sergio Andres Mendoza Tafur",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

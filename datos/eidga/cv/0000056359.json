@@ -1,0 +1,96 @@
+{
+ "nombre": ["José Miguel Pinto Gómez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGRICOLA",
+   "institucion": "Fundación Universitaria de San Gil - UNISANGIL",
+   "anio": ""
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingeniria Ambiental",
+   "institucion": "Fundación Universitaria de San Gil - UNISANGIL",
+   "anio": ""
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "El Ecodiseño: un llamado a la conciencia en el uso de polímeros biodegradables y no biodegradables",
+   "anio": "2024",
+   "medio": "Gestión Y Ambiente",
+   "autores": "Jose Miguel Pinto Gomez",
+   "doi": "10.15446/1.110077",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I ENCUENTRO TRASLOCAL LATINOAMERICANO DE SEMILLEROS DE INVESTIGACION",
+   "anio": "2023",
+   "medio": "Fusagasugá · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI CONGRESO INTERNACIONAL \"TENDENCIAS EN LA INVESTIGACION UNIVERSITARIA UNA VISION LATINOAMRICA\"",
+   "anio": "2023",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ENCUENTRO INTERNACIONAL DE INEVESTIGACION EN INGENIERIAS",
+   "anio": "2023",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ANÁLISIS DE LA DESHIDRATACIÓN DE ALIMENTOS A VELOCIDAD CONSTANTE MEDIANTE CURVAS DE SECADO",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Jose Miguel Pinto Gomez, Dagoberto Lozano Rivera, Marly Dodino Pedraza, Yina Paola Ortega Santiago",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EVALUACIÓN DE LA LIBERACIÓN DE METILENO EN MEDIOS ÁCIDOS Y NEUTROS BAJO LA TÉCNICA DE ENCAPSULAMIENTO",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Jose Miguel Pinto Gomez, Yina Paola Ortega Santiago, Marly Dodino Pedraza, Dagoberto Lozano Rivera",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ESTRATEGIAS PARA EL DISEHO DE AGROMANTOS EN SUELOS DEGRADADOS: APROVECHAMIENTO DE RESIDUOS LACTEOS Y PROPUESTA DE VALOR\",",
+   "anio": "2023",
+   "medio": "Educación universitaria desde la responsabilidad social para la sostenibilidad",
+   "autores": "Jose Miguel Pinto Gomez, Yina Paola Ortega Santiago, Dagoberto Lozano Rivera, Sergio Andres Julio Rivas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "TERCER SIMPOSIO VIRTUAL",
+   "anio": "2022",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

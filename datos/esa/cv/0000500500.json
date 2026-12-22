@@ -1,0 +1,651 @@
+{
+ "nombre": ["Tirso Binicio Mestre Arzuaga"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Ciencias Ambientales",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2018"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "ZOOTECNIA",
+   "institucion": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+   "anio": "1993"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "ESPECIALIZACIÓN TÉCNICA EN PEDAGOGÍA Y ORIENTACIÓN DE LA FORMACIÓN PROFESIONAL INTEGRAL",
+   "institucion": "Servicio Nacional De Aprendizaje Sena Regional Cesar",
+   "anio": "2012"
+  }
+ ],
+ "lineas": ["Biotecnologia", "Alimentacion y Nutricion Animal.", "Alimentacion y Nutricion Animal.", "BIOTECNOLOGIA REPRODUCTIVA"],
+ "reconocimientos": ["APROBADO,Universidad Nacional Abierta y Distancia. Valledupar. - Noviembre de 2006", "Trabajo Meritorio Cali 4.6 sobre 5 ,UNIVERSIDAD POPULAR DEL CESAR - Febrero de 2022"],
+ "productos": [
+  {
+   "tipo": "Proyectos",
+   "titulo": "Optimización de la planta de alimentos balanceados y estación acuícola utilizando energías alternativas para fortalecer procesos de formación y el sector productivo.",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación del ensilado de subproductos de Tilapia roja (Oreochromis sp.) en dieta para gallinas ponedoras de raza Isa Brown.",
+   "anio": "2020",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "TECNOLOGIA INTERCULTURALIDAD Y NATURALEZA",
+   "anio": "2019",
+   "medio": "grupo editorial ibáñez",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "ALTERNATIVAS NUTRICIONALES PARA LA CRÍA DE OVINOS DE PELOS EN COMUNIDADES INDÍGENA WAYUU DEL DEPARTAMENTO DE LA GUAJIRA",
+   "anio": "2019",
+   "medio": "tecnolgia,interculturalidad y naturaleza",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "RESPUESTA A VARIABLES BIOMÉTRICAS UTILIZANDO EL HONGO GEOTRICHUM SPP CULTIVADO EN LACTOSUERO EN GALLINAS PONEDORAS",
+   "anio": "2019",
+   "medio": "tecnolgia,interculturalidad y naturaleza",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Desarrollo de sistemas alimenticios sostenibles con frutos leguminosos nativos con potencial silvopastoril en explotacion ovina de Valledupar.",
+   "anio": "2018",
+   "medio": "Neiva knowledge time 2018 : investigación para la formación",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "PRODUCCION Y TRANSFORMACIÓN DE LECHE CAPRINA EN SISTEMA SILVOPASTORIL SEMINTENSIVO CON PRADERAS ASOCIADAS POR Clitoria ternatea, leucaena leucocephala, cassia emarginata y panicum maximun",
+   "anio": "2018",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "MODELO INTEGRADO PARA LA REVALORACIÓN DE RESIDUOS DE LAS INDUSTRIAS PISCÍCOLA Y AVÍCOLA BASADO EN UN ENFOQUE AGROAMBIENTAL",
+   "anio": "2018",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de variables biométricas en gallinas ponedoras utilizando una dieta con prteina unicelular cultivada en lactosuero en valledupar",
+   "anio": "2017",
+   "medio": "Valledupar · Asistente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I Congreso de Biotecnología y Agroindustria"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Suplementación con harina de frutos de algarrobillo (pithecellobium saman), sobre la ganancia de peso en ovinos en condiciones de pastoreo semi-extensivo",
+   "anio": "2016",
+   "medio": "Revista Colombiana De Zootecnia",
+   "autores": "Tirso Binicio Mestre Arzuaga, Alvaro Vicente Araujo Guerra, Luz Elvira Alvarez Miranda",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LA PRODUCCIÓN DE BIOMASA Y PROTEÍNA UNICELULAR DE Geotrichum candidum VARIANDO LOS FACTORES TEMPERATURA, pH Y CONCENTRACIÓN DE MELAZA EN LACTOSUERO DULCE DE QUESERÍA EN EL MUNICIPIO DE VALLEDUPAR - CESAR.",
+   "anio": "2016",
+   "medio": "Investigación, desarrollo e Innovación · 2016–2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "NUTRICIÓN Y SUPLEMENTACIÓN EN GANADO BOVINO",
+   "anio": "2015",
+   "medio": "",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Desarrollo de Sistemas Alimenticios Sostenibles con Frutos Leguminosos Nativos con Potencial Silvopastoril en la Explotación Ovina de Valledupar",
+   "anio": "2015",
+   "medio": "Valledupar · Ponente , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Encuentro de Semileros y Grupos de Investigación de la Región Caribe"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Segundo Simposio Nacional de Formación con Calidad y Pertinencia",
+   "anio": "2015",
+   "medio": "Medellín · Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "Segundo Simposio Nacional de Formación con Calidad y Pertinencia"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Sistema de Gestión Ambiental Basado en las Herramientas de Producción mas Limpia Aplicado para las Pymes del Sector Lácteo del Municipio de Valledupar, Cesar.",
+   "anio": "2015",
+   "medio": "Maracaibo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I Encuentro Colombo Venezolano de Ingeniería y Educaciòn"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Encuentro Colombo Venezolano de Ingeniería y Educaciòn",
+   "anio": "2015",
+   "medio": "Maracaibo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Nutrición y Alimentación de Hatos de Leche en Condiciones de Clima Cálido-",
+   "anio": "2015",
+   "medio": "Barranquilla · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación de la producción de biomasa unicelular Geotrichum candidum en lactosuero variando la concentración de nutrientes",
+   "anio": "2015",
+   "medio": "Memorias Del 1 Encuentro Internacional De Grupos De Investigación",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Evaluación de un sistema alimenticio sostenible a partir del fruto del Caranganito cassia emarginata en la explotación ovina en el municipio de Valledupar",
+   "anio": "2015",
+   "medio": "Memorias Segundo Simposio Nacional.Formación con Calidad y Perinencia",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de Sistemas Alimenticios Sostenibles con Frutos Leguminosos Nativo Con Potencial Silvopastoril En La Explotación Ovina de Valledupar.",
+   "anio": "2015",
+   "medio": "Investigación y desarrollo · 2015",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "ALIMENTACIÓN BOVINA",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación De La Producción De Biomasa Unicelular GeotrichumCandidum En Lactosuero Variando La Concentracion De Nutrientes",
+   "anio": "2014",
+   "medio": "Pasto · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "1 Encuentro Internacional de Grupos de Investigaciòn"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Seminario \"Avances del modelo agroindustrial de brasil basado en la investigación cientifica",
+   "anio": "2014",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación Biotecnologica De La Producción De Geotrichumcandidum En Lactosuero de Queseria en el Municipio de Valledupar.",
+   "anio": "2014",
+   "medio": "Maracaibo · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "I JORNADA BINACIONAL DE INVESTIGACIÒN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "VI CONGRESO IBEROAMERICANO EN SOCOTE",
+   "anio": "2014",
+   "medio": "Valledupar · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño De Un Sistema De Gestión Ambiental Basado En La Herramientas Producción Mas Limpia Aplicado Para Las Pymes Del Sector Lácteo Del Municipio De Valledupar-Cesar-Colombia",
+   "anio": "2014",
+   "medio": "Maracaibo · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I JORNADA BINACIONAL DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I JORNADA BINACIONAL DE INVTIGACIÓN DE LA URBE (CIDETU)",
+   "anio": "2014",
+   "medio": "Maracaibo · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I JORNADA BINACIONAL DE INVESTIGACIÓN"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "IX Cngreso Virtual VUAD. Impacto y Tendencias del Conocimiento, las Tecnologìas y las Estrategias de Especializaciòn Inteligente para El Desarrollo Sostenible",
+   "anio": "2014",
+   "medio": "Montería · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EVALUACIÓN BIOTECNOLÓGICA DE LA PRODUCCIÓN DE Geotrichun candidum EN LACTOSUERO DE QUESERÍA EN EL MUNICPIO DE VALLEDUPAR",
+   "anio": "2014",
+   "medio": "Memorias I Jornada De Investigación De La Urbe (Cihe)",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "DISEÑO DE UN SISTEMA DE GESTIÓN AMBIENTAL BASADO EN LA HERRAMIENTAS PRODUCCIÓN MÁS LIMPIA APLICADO PARA LAS PYMES DEL SECTOR LÁCTEO DEL MUNICIPIO DE VALLEDUPAR-CESARCOLOMBIA R",
+   "anio": "2014",
+   "medio": "Memorias I Jornada De Investigación De La Urbe (Cihe)",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "NIVEL AVANZADO - ADMINISTRAR MEDICAMENTOS O INMUNOBIOLOGICOS EN ESPECIE ANIMAL SEGÚN NORMATIVA VIGENTE.",
+   "anio": "2014",
+   "medio": "",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Granja Porcicola San Miguel",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · Desde 2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Básico en Producción de Pastos y Forrajes para la Alimentación Animal",
+   "anio": "2013",
+   "medio": "",
+   "autores": "Tirso Binicio Mestre Arzuaga",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LAS VARIABLES BIOMETRICAS EN GALLINAS PONEDORAS, UTILIZANDO UNA DIETA CON PROTEINA UNICELULAR CULTIVADA EN EL LACTOSUERO EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2013",
+   "medio": "Ingenieria Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Evaluación de la producción de biomasa unicelular Geotrichum candidum en lactosuero variando la concentración de Nutrientes",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IMPLEMENTACION DE SISTEMAS ALIMENTICIOS SOSTENIBLES A PARTIR DE MATERIAL VEGETATIVO NATIVO CON POTENCIAL SILVOPASTORAL EN LA EXPLOTACION OVINA DEL CESAR",
+   "anio": "2013",
+   "medio": "Investigación y desarrollo · 2013–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACIÓN Y EVALUACIÓN DE UN CONCENTRADO A PARTIR DE LA PROTEINA DEL Geotrichum sp CULTIVADO EN LACTOSUERO PARA CODORNICES EN LA CIUDAD DE VALLEDUPAR – CESAR – COLOMBIA",
+   "anio": "2012",
+   "medio": "Ingenieria Agroindustrial",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Elaboración y Evaluación de un Concentrado a partir de la Proteina Geotrichun sp cultivado en Lactosuero para Coodornices en Postura.",
+   "anio": "2012",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "evaluación de parametro biometricos en niveles de btón de oro (tithonia diversifolia) para dietas de conejos (oryctolagus cuniculus) nueva zelanda en el municipio de valledupar",
+   "anio": "2012",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Elaboración y Evaluación de un concentrado para codornices a partir de la proteína geotrichum sp cultivado en lactosuero",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACION DE UN SISTEMA ALIMENTICIO SOSTENIBLE A PATIR DEL FRUTO DEL CARANGANITO (cassia emarginata) EN LA EXPLOTACION OVINA EN EL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2012",
+   "medio": "Investigación, desarrollo e Innovación · 2012–2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SUPLEMENTACION DE OVINOS AFRICANOS (CAMUROS) EN LA ETAPA DE LEVANTE EN SEMICONFINAMIENTO CON HARINA DE DESECHOS DEL FRIJOL COMO FUENTE DE PROTEINA EN LA ZONA SUR DEL MUNICIPIO DE FONSECA - GUAJIRA",
+   "anio": "2009",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluacion de un concentrado para cerdos de levante utilizando semilla de tamarindo ( Tamarindus indica) en en el Municipio de Barranquilla.",
+   "anio": "2007",
+   "medio": "Industrializacion de Subproductos Agropecuarios.",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Respuesta a la utilizacion de levadura sacharomice cereviacea como complemento nutricional con el fin de evaluar la produccion de carne y leche en vacas doble proposito en la region norte del departamento del cesar",
+   "anio": "2007",
+   "medio": "Industrializacion de Subproductos Agropecuarios.",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de factibilidad y dise;o tecnico de un matadero para el beneficio de aves en el Municipio de manaure, Cesar.",
+   "anio": "2007",
+   "medio": "Diseño y Construccion de Equipos Agroindustriales",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Mejoramiento de dietas liquidas utilizando el hongo Geotrichum Sp en Ceba de cerdos.",
+   "anio": "2007",
+   "medio": "engormix.com",
+   "autores": "Tirso Binicio Mestre Arzuaga, Jaslibeth Franco",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Rendimiento y Desarrollo Productivo de Lechones DestetosUtilizando Suero, Lavaza VS Suero, Lavaza y Alimento Concentrado.",
+   "anio": "2006",
+   "medio": "Curso de Pregrado de Zootecnia. Valledupar. · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Empleo de alternativas nutricionales utilizando materias primas de la region en el balance de dietas para cerdos en la fase de levante de la Raza Landrace XPietran.",
+   "anio": "2006",
+   "medio": "Industrializacion de Subproductos Agropecuarios. · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estudio de factibilidad para el montaje de una Granja integral en el establecimiento Penitenciario y carcelario de alta y Mediana seguridad en el Municipio de valledupar.",
+   "anio": "2006",
+   "medio": "Industrializacion de Subproductos Agropecuarios. · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Produccion y Comercializacion de abono organico a traves de la explotacion de la Lombriz Roja Californiana en el Municipio de Valledupar.",
+   "anio": "2006",
+   "medio": "Tecnologia En Produccion Animal. · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Montaje de una Empresa productora y Comercializadora de huevos de Codorniz en el Municipio de valledupar, cesar.",
+   "anio": "2006",
+   "medio": "Tecnologia En Produccion Animal. · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS COMPARATIVO DEL SUPLEMENTO MINERAL BIOGAN -A CON SAL MINERAL COMERCIAL EN LEVANTE DE NOVILLAS",
+   "anio": "2006",
+   "medio": "Curso de Pregrado de Zootecnia. Valledupar. · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Procesos de Transfornacion de Productos de la Agroindustria.",
+   "anio": "2006",
+   "medio": "Investigación y desarrollo · Desde 2006",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "APROVECHAMIENTO DEL LACTOSUERO COMO MEDIO DE CULTIVO DEL HONGO Geotrichum sp EN DIETAS `PARA CERDOS DE LEVANTE EN EL MUNICIPIO DE VALLEDUPAR",
+   "anio": "2005",
+   "medio": "Industrializacion de Subproductos Agropecuarios. · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Sustitucion de torta de soya en dietas alimenticias para pollos de engorde en la etapa de crecimiento utilizando el hongo Geotrichum SP en la Ciudad de Valledupar.",
+   "anio": "2005",
+   "medio": "Industrializacion de Subproductos Agropecuarios. · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Caracterizacion de las propiedades fisico-quimicas y Microbiologicas de los contenidos ruminales frescos y ensilados en los Bovinos sacrificados en el frigorico Coolesar del Municipio de Valledupar.",
+   "anio": "2005",
+   "medio": "Industrializacion de Subproductos Agropecuarios. · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "produccion y Comercializacion de Silo de sorgo Forrajero en bolsas plasticas para la alimentacion Bovina.",
+   "anio": "2005",
+   "medio": "Tecnologia En Produccion Animal.",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Desarrollo de Proyectos Formativos en el Programa de Zootecnia.",
+   "anio": "2004",
+   "medio": "Investigación y desarrollo · Desde 2004",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Taller Didàctica en la Educaciòn Superior",
+   "anio": "2003",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Uso de las Herramientas Bàsicas de Informàtica",
+   "anio": "2003",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Muestra Agroindustrial",
+   "anio": "2003",
+   "medio": "Armenia · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Pedagogìa Universitaria",
+   "anio": "2002",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Rendimiento y Desarrollo Productivo de Lechones DestetosUtilizando Suero, Lavaza VS Suero, Lavaza y Alimento Concentrado.",
+   "anio": "2000",
+   "medio": "Curso de Pregrado de Zootecnia. Valledupar. · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Procesos de Transfornacion de Productos de la Agroindustria.",
+   "anio": "2000",
+   "medio": "Investigación y desarrollo · Desde 2000",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Producciòn de Leche en el tropico. La experiencia Australiana",
+   "anio": "1998",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario Internacional"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Formaciòn Pedagògica Bàsica",
+   "anio": "1998",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Avances y E4xperiencias en las Empresas Ganaderas",
+   "anio": "1996",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminario Internacional Ceba Bovina Intensiva y Semiintensiva, Alternativa Rentable al año 2000",
+   "anio": "1996",
+   "medio": "Pereira · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Seminario Taller",
+   "anio": "1986",
+   "medio": "Palmira · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

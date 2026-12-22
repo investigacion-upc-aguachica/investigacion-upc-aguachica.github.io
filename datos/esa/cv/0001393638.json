@@ -1,0 +1,117 @@
+{
+ "nombre": ["Maria Liliana Mejia Daza"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN PEDAGOGÍA AMBIENTAL PARA EL DESARROLLO SOSTENIBLE",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2021"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACIÓN EN PEDAGOGÍA AMBIENTAL",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2017"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "ESPECIALIZACION EN GERENCIA EN SEGURIDAD Y SALUD EN EL TRABAJO",
+   "institucion": "FUNDACION UNIVERSITARIA DEL AREA ANDINA",
+   "anio": "2016"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingeniería Ambiental y Sanitario",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2007"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA IMPLEMENTACIÓN DE NEGOCIOS VERDES EN EL CORREGIMIENTO DE LA MESA, JURISDICCIÓN DEL MUNICIPIO DE VALLEDUPAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LOS NIVELES DE RUIDO EN LA ZONA COMERCIAL DEL MUNICIPIO DE LA PAZ CESAR.",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CONTAMINACIÓN ACÚSTICA EN LA INTERSECCIÓN DE LAS RUTNAS NACIONALES 80 Y 45 EN BOSCONIA, CESAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN PLAN DE GESTIÓN DEL RIESGO Y DE DESASTRE DE ACUERDO CON EL DECRETO 2157 DE 2017 PARA LA EMPRESA EMDUPAR S.A.E.S.P.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE RUIDO E ILUMINACIÓN EN LA SEDE DE BELLAS ARTES DE LA UNIVERSIDAD POPULAR DEL CESAR.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ELABORACION DEL PLAN DE EMERGENCIA Y CONTINGENCIA DE LAS SEDES ALTERNAS DE LA ALCALDIA MUNICIPAL DE PLATO MAGDALENA",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IDENTIFICACIÓN Y CARACTERIZACIÓN DE ESCENARIOS DE RIESGOS EN LA PARTE MEDIA ALTA DEL RIO GUATAPURI, ENTRE LOS CORREGIMIENTOS DE GUATAPURI Y CHEMESQUEMENA",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REFORMULACION DEL PROYECTO AMBIENTAL ESCOLAR (PRAE) EN LA INSTITUCIÓN EDUCATIVA ENRIQUE PUPO MARTINEZ EN EL MUNICIPIO DE VALLEDUPAR-CESAR",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANÁLISIS DE RIESGOS DE DESASTRES LOCALIZADOS EN LA INSTITUCIÓN HOSPITALARIA ROSARIO PUMAREJO DE LOPEZ EN LA CIUDAD DE VALLEDUPAR CESAR",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

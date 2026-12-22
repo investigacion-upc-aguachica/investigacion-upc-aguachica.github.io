@@ -1,0 +1,216 @@
+{
+ "nombre": ["Orlando Enrique Rubiano Lara"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "GESTION AMBIENTAL",
+   "institucion": "Fundación Universidad Areandina",
+   "anio": "2025"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "MODELO DE AGRICULTURA REGENERATIVA EN EL CULTIVO DE ALGODONEROS EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2026",
+   "medio": "Respuestas",
+   "autores": "Orlando Enrique Rubiano Lara",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DE UN PLAN ESTRATÉGICO DE GOBERNANZA FORESTAL PARA EL CONTROL DE LA DEFORESTACIÓN POR PARTE DE CORPOCESAR EN EL MUNICIPIO DE VALLEDUPAR.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA EFICIENCIA DE LA ESPECIE ZEA MAYS (MAIZ), Y PHASEOLUS VULGARIS (FRIJOL), PARA LA RECUPERACIÓN DE SUELOS COMPACTADOS POR GANADERIA EN LA FINCA LA FORTUNA, GUACOCHE, CESAR.",
+   "anio": "2024",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL POTENCIAL AGRONÓMICO DEL CULTIVO DE Plukenetia volubilis (SACHA INCHI), ESTABLECIDO EN EL CORREGIMIENTO DE MARIANGOLA, MUNICIPIO DE VALLEDUPAR, COMO ALTERNATIVA PARA DIVERSIFICAR LA CADENA PRODUCTIVA DE OLEAGINOSAS.",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IDENTIFICACIÓN DE MICROORGANISMOS PARA RECUPERACIÓN DE SUELOS AFECTADOS POR INCENDIOS FORESTALES EN EL ECOPARQUE LOS BESOTES DE VALLEDUPAR.",
+   "anio": "2023",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RECUPERACION DEL SUELO ESTÉRIL MEDIANTE EL PROCESO DE BIORREMEDIACION POR MEDIO DE LA GUAZUMA ULMIFOLIA (GUACIMO) Y LA ESPECIE CARDAMINOPSIS ARENOSA EN EL CORREGIMIENTO DE GUAYMARAL CESAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "SENSIBILIZACION DEL PROGRAMA DEL USO EFICIENTE Y AHORRO DEL AGUA (PUEAA), A LA POBLACION DEL CORREGIMIENTO DE SAN ROQUE, MUNICIPIO DE CURUMANI CESAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LA HUELLA HÍDRICA DEL CULTIVO DE CAFÉ DE LA FINCA LA LIBERTAD UBICADA EN LA VEREDA TIERRA NUEVA DEL MUNICIPIO DE URUMITA LA GUAJIRA",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RECUPERACION DE SUELOS COMPACTADOS POR CONSECUENCIA DE LA ACTIVIDAD GANADERA MEDIANTE LA COMBINACION DE PASTOS BRACHIARIAS Y EL CULTIVO DE GUANDU EN LA PARCELA LA CONQUISTA UBICADA EN LA VEREDA EL 5 DE LA SERRANÍA DEL PERIJÁ",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "VALORACION ECONÓMICA Y AMBIENTAL DEL SERVICIO ECOSISTÉMICO DE ABASTECIMIENTO DE AGUA DEL POZO \"MARIA LA TABLA\" DE LOS HABITANTES DEL MUNICIPIO DE EL PASO CESAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUAR LA HUELLA HÍDRICA DEL CONJUNTO RESIDENCIAL \"ALTOS DE ZIRUMA III DE LA CIUDAD DE VALLEDUPAR CESAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FITORREMEDIACION A ESCALA PILOTO EN SUELOS CONTAMINADOS POR EL PLAGUICIDA DDT A PARTIR DEL \"zea mays\" EN LAS ANTIGUAS INSTALACIONES DEL COLEGIO ANTONIO GALO LAFAURIE DEL MUNICIPIO DE CODAZZI CESAR",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTUDIO DE LA CALIDAD DE LOS SUELOS AGRÍCOLAS EMPLEANDO COMO SISTEMA DE RIEGO LAS AGUAS RESIDUALES DEPURADAS EN LAS ZONA ARROZAL LA ANTIOQUEÑA EN EL MUNICIPIO DE CURUMANI CESAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RECUPERACION DE SUELOS COMPACTADOS POR GANADERIA MEDIANTE LA APLICACION DE BIOCOMPOST Y SIEMBRA DE LA GRAMINEA BRACHIARIA DECUMBENS EN LA PARCELA VILLA VITELBA DEL MUNICIPIO DE ASTRE CESAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "REHABILITACION DE SUELOS DEGRADADOS A TRAVÉS DE ABONO ORGÁNICO Y AZUFRE ELEMENTAL EN LA FINCA LAS ÁNIMAS REGIÓN LAS TRUPÍAS DEL MUNICIPIO DE SAN DIEGO CESAR",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Recuperación del suelo por enmienda orgánica y micorrizas Trichoderma harzianum en las plantaciones de palma africana en las inmediaciones del municipio de Agustín Codazzi.",
+   "anio": "2020",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DE LA CONTAMINACIÓN AUDITIVA EN HORARIOS CRÍTICAS DEL SECTOR DE CINCO (5) ESQUINAS (VALLEDUPAR -CESAR)",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RECUPERACION DE SUELOS COMPACTADOS POR EL USO DE MAQUINARIA AGRICOLA MEDIANTE COMPOST Y BIOCARBON A ESCALA DE PARCELA EN LA FINCA LA GLORIA, MARIANGOLA - CESAR",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RECUPERACIÓN DE SUELOS COMPACTADOS POR EL USO DE MAQUINARIA AGRÍCOLA MEDIANTE COMPOST Y BIOCARBON.",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DETERMINACIÓN DE CARBONO ORGÁNICO (COS) EN SUELO DESERTIFICADO POR CULTIVO DE ALGODÓN COMPARANDOLO CON OTROS CULTIVOS EN LA ZONA DEL MUNICIPIO DE AGUSTÍN CODAZZI CESAR",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "RECUPERACIÓN DE P, CA Y K EN SUELOS AFECTADOS POR INCENDIOS FORESTALES A TRAVÉS DE LA INCORPORACIÓN DE MATERIAL ORGÁNICO (CEREZA DE CAFÉ), EN LA FINCA MONTE RUBIO DE ASTREA CESAR",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otros artículos",
+   "titulo": "Recuperación de P, Ca y K en suelos afectados por incendios forestales a través de la incorporación de material orgánico (cereza de café), en la finca Montería de Astrea Cesar",
+   "anio": "2018",
+   "medio": "The Expo 2015",
+   "autores": "Orlando Enrique Rubiano Lara, Gustavo Andres Aguilar Barahona, William Farid Zambrano Guillen",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

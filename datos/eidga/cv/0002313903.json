@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Carlos Mauricio Pacheco Sarabia"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Carlos Mauricio Pacheco Sarabia"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?hl=es&user=mNnnA_QAAAAJ&view_op=list_works&gmla=AEk_c1s3NgQERy451bSIvvkpF2dfjJ8Eb3OKJtXpckWa3bOvw0tFIX7Ce2pK1-dkmKibBfc9pXMCTH56Cpdlkd6AM-pDJNC88GUpFfWR",
@@ -36,21 +30,8 @@
    "anio": "2013"
   }
  ],
- "lineas": [
-
- ],
- "reconocimientos": [
-  "director de proyecto ,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2025",
-  "Ponente: La Omnicanalidad Como Estrategia Innovadora En La Gestión Del Community Manager Para El Posicionamiento De Comercios En Aguachica, Colombia¿,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2025",
-  "Ponente: El Efecto Anestésico De La Ia Sobre El Pensamiento Crítico En La Educación Superior En Colombia, 7mo. Coloquio Nacional y 5to. Coloquio Internacional Interuniversitario: ¿Generación de Conocimiento Colectivo¿, Administración y Recursos Humanos,Univ. Veracruzana - Noviembre de 2025",
-  "Ponente: La Gestión Del Community Manager En El Posicionamiento Del Sector Comercio En Aguachica Cesar, Sexto coloquio nacional y cuarto internacional interuniversitario,Universidad Politécnica de Tlaxcala - Diciembre de 2024",
-  "Ponente: Implementación De Un Sistema Erp (Odoo) Para Fomentar Un Desarrollo Innovador En Los Procesos De Facturación, Inventario Y Costos En La Empresa Mr Frap, VII I Coloquio Internacional Interuniversitario De Investigación CACE 2024,UNIVERSIDAD POPULAR DEL CESAR - Mayo de 2025",
-  "Organizador: 3 Encuentro Nacional De Semilleros Y Joven Investigador 2024,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2024",
-  "director de proyecto ,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2025",
-  "publicación artículo de Investigación: Revista Multidisciplinaria Voces de América y el Caribe,Plataforma de Acción, Gestión e Investigación Social S.A.S. - Febrero de 2026",
-  "Organizador: 2 Coloquio Infantil De Investigacion ,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2024",
-  "Organizador: VII Encuentro Internacional De Cace 2024,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2024"
- ],
+ "lineas": [],
+ "reconocimientos": ["director de proyecto ,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2025", "Ponente: La Omnicanalidad Como Estrategia Innovadora En La Gestión Del Community Manager Para El Posicionamiento De Comercios En Aguachica, Colombia¿,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2025", "Ponente: El Efecto Anestésico De La Ia Sobre El Pensamiento Crítico En La Educación Superior En Colombia, 7mo. Coloquio Nacional y 5to. Coloquio Internacional Interuniversitario: ¿Generación de Conocimiento Colectivo¿, Administración y Recursos Humanos,Univ. Veracruzana - Noviembre de 2025", "Ponente: La Gestión Del Community Manager En El Posicionamiento Del Sector Comercio En Aguachica Cesar, Sexto coloquio nacional y cuarto internacional interuniversitario,Universidad Politécnica de Tlaxcala - Diciembre de 2024", "Ponente: Implementación De Un Sistema Erp (Odoo) Para Fomentar Un Desarrollo Innovador En Los Procesos De Facturación, Inventario Y Costos En La Empresa Mr Frap, VII I Coloquio Internacional Interuniversitario De Investigación CACE 2024,UNIVERSIDAD POPULAR DEL CESAR - Mayo de 2025", "Organizador: 3 Encuentro Nacional De Semilleros Y Joven Investigador 2024,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2024", "director de proyecto ,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2025", "publicación artículo de Investigación: Revista Multidisciplinaria Voces de América y el Caribe,Plataforma de Acción, Gestión e Investigación Social S.A.S. - Febrero de 2026", "Organizador: 2 Coloquio Infantil De Investigacion ,UNIVERSIDAD POPULAR DEL CESAR - Septiembre de 2024", "Organizador: VII Encuentro Internacional De Cace 2024,UNIVERSIDAD POPULAR DEL CESAR - Noviembre de 2024"],
  "productos": [
   {
    "tipo": "Otros artículos",
@@ -144,4 +125,3 @@
   }
  ]
 }
-

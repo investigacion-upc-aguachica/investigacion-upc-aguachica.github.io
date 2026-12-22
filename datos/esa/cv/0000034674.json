@@ -1,0 +1,596 @@
+{
+ "nombre": ["Aleana Beatriz Cahuana Mojica"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://orcid.org/0000-0001-8312-3396",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialista En Gestión Ambiental",
+   "institucion": "FUNDACION UNIVERSITARIA DEL AREA ANDINA",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "Ingeniería Ambiental y Sanitario",
+   "institucion": "UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2007"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "DETERMINACIÓN DE LOS ÍNDICES BMWP/COL, (QBR), (IHF) E ICO EN VALLEDUPAR, COLOMBIA.",
+   "anio": "2022",
+   "medio": "Revista Politécnica",
+   "autores": "Aleana Beatriz Cahuana Mojica",
+   "doi": "10.33571/rpolitec.v18n35a8",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Diseño de un Filtro a escala piloto para el Tratamiento del agua cruda Para el Beneficio del Café en la Finca “El Cielo” en el Municipio de Manaure, Cesar.",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Aleana Beatriz Cahuana Mojica",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Sistema de tratamiento a escala piloto para las aguas residuales agroindustriales (aguas mieles) para la producción de café",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Aleana Beatriz Cahuana Mojica",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Eventos artísticos",
+   "titulo": "III Foro Regional del Agua Uso sostenible y recuperación del recurso hídrico. Una visión desde el Caribe y el Centro Colombiano",
+   "anio": "2021",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CONTAMINACIÓN SONORA DEL ÁREA URBANA DEL MUNICIPIO DE BECERRIL, POR INFLUENCIA DEL TRÁFICO VIAL DEL TRAMO SAN ROQUE - LA PAZ, (RUTA NACIONAL 49) DEL DEPARTAMENTO DEL CESAR, COLOMBIA.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL SISTEMA DE GESTIÓN INTEGRADO DE ACUERDO A LAS NORMAS ISO 9001:2015 ISO 14001:2015 E ISO 45001:2018 PARA LA EMPRESA MEG OBRAS S.A.S.",
+   "anio": "2020",
+   "medio": "Ingenieria Ambiental y Sanitaria",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Encuentro 2020: Egresados, empresario, docentes y estudiantes del programa de Ingeniería Ambiental y Sanitaria",
+   "anio": "2020",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Influencia de la Variabilidad climática en los conflictos socioambientales en el complejo cenagoso de la Zapatosa, municipio de Chiriguaná Cesar",
+   "anio": "2020",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SEMINARIO SOSTENIBILIDAD Y GESTIÓN AMBIENTAL \"EL MUNDO DE LA CIENCIA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño del Plan Ambiental de Valledupar (PAV) Departamento del Cesar",
+   "anio": "2020",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SEMINARIO SOSTENIBILIDAD Y GESTIÓN AMBIENTAL \"EL MUNDO DE LA CIENCIA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Diseño de un sistema de tratamiento a escala piloto para las aguas residuales agroindustriales (aguas Mieles) generadas en la producción de café en la finca el cielo en el Municipio de Manaure, Cesar",
+   "anio": "2020",
+   "medio": "Valledupar · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SEMINARIO SOSTENIBILIDAD Y GESTIÓN AMBIENTAL \"EL MUNDO DE LA CIENCIA\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la vulnerabilidad socio- ambiental ante amenazas naturales y antrópicas en el corregimiento de La Loma de Calenturas, Cesar",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II JORNADA CIENTIFICA Y TECNOLOGICA \"ENFRENTANDO NUEVOS RETOS\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Producción limpia como estrategia PUEAA y PUEAE en la Universidad Nacional Abierta y a Distancia UNAD CEAD Valledupar",
+   "anio": "2020",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II JORNADA CIENTIFICA Y TECNOLOGICA \"ENFRENTANDO NUEVOS RETOS\""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluación de la contaminación por metales en agua y sedimento de las fuentes hídricas",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación en Ingenierías"
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA PRESTACIÓN DEL SERVICIO DE LA EMPRESA ASEO DEL NORTE S.A. E.S.P. EN LA CIUDAD DE VALLEDUPAR",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "PRODUCCIÓN LIMPIA COMO ESTRATEGIA DE USO EFICIENTE Y AHORRO DE ENERGIA (PUEAE) Y USO EFICIENTE Y AHORRO DE AGUA (PUEAA) EN LA UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA (UNAD) CEAD VALLEDUPAR.",
+   "anio": "2019",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ANALISIS DE LAS ESTRATEGIAS DE RECOLECCION DE LOS RESIDUOS Y/O DESECHOS PELIGROSOS DE ENVASES Y EMPAQUES DE PLAGUICIDAS EN LACIUDAD DE VALLEDUPAR",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA GESTIÓN AMBIENTAL DEL SIVA S.A.S. PARA LA PUESTA EN MARCHA DEL TRANSPORTE MASIVO EN LA CIUDADDE VALLEDUPAR",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Conflictos socio-ambientales en el complejo cenagoso la zapatosa (ciénaga grande, chepito, el rubio, los solos, pajaral, limpia, matapalma, los mosquitos) en el municipio de chiriguaná cesar",
+   "anio": "2019",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "II FORO REGIONAL DEL AGUA: SUSTENTABILIDAD DEL RECURSO HIDRICO Y SEGURIDAD ALIMENTARIA EN LA ZONA NORTE DE COLOMBIA - UNIVERSIDAD CENTRAL Y UNIVERSIDAD POPULAR DEL CESAR, VALLEDUPAR 03 Y 04 DE OCTUBRE DE 2019"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Refuerzo en el manejo y uso de los instrumentos establecidos en la Estación climatológica y meteorológica",
+   "anio": "2019",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Capacitación en el manejo de los instrumentos y toma de datos – Estación Meteorológica y Climatológica"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Charla y Sendero ecológico",
+   "anio": "2019",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Conmemoración del día mundial de la vida silvestre"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "adquirir las destrezas y competencias en los equipos de medición de fenómenos meteorológicos",
+   "anio": "2019",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Visitas interinstitucional a la estación Meteorológica y Climatológica en las instalaciones del CEAD Valledupar"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DISEÑO DE UN SISTEMA DE ASPERSIÓN PARA EL MANEJO ADECUADO Y REUTILIZACIÓN DEL LIXIVIADO TRATADO DE UN RELLENO SANITARIO.",
+   "anio": "2019",
+   "medio": "Investigación y desarrollo · 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Gestión de Proyectos Ambientales",
+   "anio": "2018",
+   "medio": "",
+   "autores": "Aleana Beatriz Cahuana Mojica",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN FILTRO A ESCALA PILOTO PARA EL TRATAMIENTO DE AGUA CRUDA PARA EL BENEFICIO DEL CAFÉ EN LA FINCA “EL CIELO” EN EL MUNICIPIO DE MANAURE, CESAR.",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE TRATAMIENTO A ESCALA PILOTO PARA LAS AGUAS RESIDUALES AGROINDUSTRIALES (AGUAS MIELES) GENERADAS EN LA PRODUCCIÓN DE CAFÉ EN LA FINCA “EL CIELO” EN EL MUNICIPIO DE MANAURE, CESAR.",
+   "anio": "2018",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA DEL RÍO CALENTURITAS EN EL DEPARTAMENTO DEL CESAR, IMPLEMENTANDO EL ÍNDICE DE CALIDAD DEL AGUA (ICA) Y LOS ÍNDICES DE CONTAMINACIÓN (ICOs) PARA COLOMBIA",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "CONFLICTOS SOCIO-AMBIENTALES EN EL COMPLEJO CENAGOSO LA ZAPATOSA (CIENAGA GRANDE, CHEPITO, EL RUBIO, LOS SOLOS, PAJARAL, LIMPIA, MATAPALMA, LOS MOSQUITOS) EN EL MUNICIPIO DE CHIRIGUANÁ CESAR",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA VULNERABILIDAD SOCIOAMBIENTAL ANTE AMENAZAS NATURALES Y ANTRÓPICAS EN EL CORREGIMIENTO DE LA LOMA DE CALENTURAS, CESAR",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "ESTRATEGIAS DE PRODUCCIÓN MAS LIMPIA Y CRITERIOS AMBIENTALES EN LA PLANTA DE BENEFICIO DE GANADO DE COOLESAR EN EL MUNICIPIO DE VALLEDUPAR- CESAR",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DEL PLAN AMBIENTAL DE VALLEDUPAR (PAV) DEPARTAMENTO DEL CESAR",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de estrategias para la aplicación de producción más limpia (PML), apoyado en la herramienta Errria, como alternativa de sostenibilidad de las explotaciones de arcilla en la vereda las Casitas del municipio de Valledupar Cesar.",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Impacto social del egresado del programa de ingeniería ambiental y sanitaria de la Universidad Popular del Cesar",
+   "anio": "2018",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Manejo integral de residuos Sólidos en Colombia",
+   "anio": "2018",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "capacitación docentes del SENA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Indice de la calidad de las fuentes hidricas en centro del departamento",
+   "anio": "2018",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Conversatorio Problemáticas Ambientales en el Departamento del Cesar"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Riesgo ambiental asociado a metales en sedimentos de los ríos Tucuy, Maracas y Calenturitas en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinación de la calidad del agua y metales en sólidos en suspensión en los ríos Tucuy, Maracas y Calenturitas, en el departamento del Cesar",
+   "anio": "2018",
+   "medio": "Valledupar · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IV Seminario Nacional en Hidrología y Contaminantes Ambientales"
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DETERMINACIÓN DE LA CALIDAD DEL AGUA Y METALES EN SÓLIDOS EN SUSPENSIÓN EN LOS RÍOS TUCUY, MARACAS Y CALENTURITAS, EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DEL RIESGO AMBIENTAL ASOCIADO A LA PRESENCIA DE METALES EN LOS SEDIMENTOS DE LOS RÍOS TUCUY, MARACAS Y CALENTURITAS EN EL DEPARTAMENTO DEL CESAR",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · Desde 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño y construcción de una estación meteorológica y climatológica en las instalaciones de la universidad Nacional Abierta y a Distancia, CEAD.",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de estrategias para la aplicación de producción más limpia (PML), apoyado en la herramienta Errria, como alternativa de sostenibilidad de las explotaciones de arcilla en la vereda las Casitas del municipio de Valledupar Cesar.",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IMPACTO SOCIAL DEL EGRESADO DEL PROGRAMA DE INGENIERÍA AMBIENTAL Y SANITARIA DE LA UNIVERSIDAD POPULAR DEL CESAR",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA DEL RÍO CALENTURITAS EN EL DEPARTAMENTO DEL CESAR, IMPLEMENTANDO EL ÍNDICE DE CALIDAD DEL AGUA (ICA) Y LOS ÍNDICES DE CONTAMINACIÓN (ICOs) PARA COLOMBIA",
+   "anio": "2018",
+   "medio": "Investigación y desarrollo · 2018–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Gestión e Impacto Ambiental",
+   "anio": "2017",
+   "medio": "",
+   "autores": "Aleana Beatriz Cahuana Mojica",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO DE UN SISTEMA DE ASPERSIÓN PARA EL MANEJO ADECUADO Y REUTILIZACIÓN DEL LIXIVIADO TRATADO DE UN RELLENO SANITARIO.",
+   "anio": "2017",
+   "medio": "Ingeniería Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACION DEL RIESGO AMBIENTAL ASOCIADO A METALES EN LOS SOLIDOS EN SUSPENSIÓN DE LOS RIOS TUCUY, MARACAS Y CALENTURITAS EN EL DEPARTAMENTO DEL CESAR.",
+   "anio": "2017",
+   "medio": "Ingeniería Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DIAGNÓSTICO AMBIENTAL DE LA ZONA ALTA Y MEDIA DEL MUNICIPIO DE MANAURE PARA LOS FACTORES SUELO, AGUA, AIRE, FAUNA Y FLORA.",
+   "anio": "2017",
+   "medio": "Ingeniería Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis de Alternativas para la Remoción de Cloruros presentes en las Aguas Residuales Industriales de Producción del Campo Cicuco Ecopetrol S.A.",
+   "anio": "2017",
+   "medio": "Ingeniería Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "DISEÑO Y CONSTRUCCIÓN DE UNA ESTACIÓN METEOROLÓGICA Y CLIMATOLÓGICA EN LAS INSTALACIONES DE LA UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA, CEAD VALLEDUPAR",
+   "anio": "2017",
+   "medio": "Ingeniería Ambiental · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Desarrollo sostenible en el marco del proyecto pequeñas donaciones desde las comunidades del distrito de Buenaventura",
+   "anio": "2017",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "WATER ENVIRONMENT FEDERATION",
+   "anio": "2017",
+   "medio": "Cartagena de Indias · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MASTER CLASS",
+   "anio": "2017",
+   "medio": "Cartagena de Indias · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "60 congreso internacional Agua, Saneamiento, Ambiente y Energías Renovables",
+   "anio": "2017",
+   "medio": "Cartagena de Indias · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Coloquio de Aguas Urbanas",
+   "anio": "2017",
+   "medio": "Cartagena de Indias · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III CONGRESO MUNDIAL DE EDUCACIÓN SUPERIOR A DISTANCIA \"DESAFÍOS DE LA UNIVERSIDAD EN LA GLOBALIDAD \"",
+   "anio": "2017",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diagnóstico ambiental de la zona alta y media del municipio de Manaure para los factores suelo, agua, aire, fauna y flora",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Análisis de alternativas para la remoción de cloruros presentes en las aguas residuales industriales de producción del campo Cicuco Ecopetrol S.A.",
+   "anio": "2017",
+   "medio": "Investigación y desarrollo · 2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Diseño de Plantas de Tratamiento Agua Residual Domestica",
+   "anio": "2016",
+   "medio": "",
+   "autores": "Aleana Beatriz Cahuana Mojica",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "temáticas en general sobre las afectaciones al Rio Cesar",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "El primer foro sobre la recuperación del Rio Cesar"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Determinación de la calidad del agua y metales en sólidos en suspensión en los ríos Tucuy, Maracas y Calenturitas, en el departamento del Cesar",
+   "anio": "2016",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": "Seminario en Hidrología y Contaminantes Ambientales (SHICA 2016)."
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "IMPLEMENTACIÓN DE UN MERCADO CAMPESINO TEMPORAL SOSTENIBLE PARA PERSONAS VICTIMAS DE LA VIOLENCIA EN EL MUNICIPIO EL DORADO - META",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "DESARROLLO SOSTENIBLE EN EL MARCO DEL PROYECTO PEQUEÑAS DONACIONES DESDE LAS COMUNIDADES DEL DISTRITO DE BUENAVENTURA",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2017",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "IMPLEMENTACIÓN DE UN MERCADO CAMPESINO TEMPORAL SOSTENIBLE PARA PERSONAS VÍCTIMAS DE LA VIOLENCIA EN EL MUNICIPIO EL DORADO - META",
+   "anio": "2015",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "FORO AMBIENTAL SOBRE MONITOREO DE AGUAS SUBTERRANEAS",
+   "anio": "2015",
+   "medio": "Valledupar · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

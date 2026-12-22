@@ -1,0 +1,883 @@
+{
+ "nombre": ["Margarita del Rosario Salazar Sanchez"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [
+  {
+   "url": "https://www.researchgate.net/profile/Margarita-Salazar-4",
+   "red": "ResearchGate"
+  },
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=57188582383",
+   "red": "Scopus"
+  },
+  {
+   "url": "https://orcid.org/0000-0002-3636-2922",
+   "red": "ORCID"
+  }
+ ],
+ "formacion": [
+  {
+   "nivel": "Doctorado",
+   "titulo": "DOCTORADO EN CIENCIAS AGRARIAS Y AGROINDUSTRIALES",
+   "institucion": "UNIVERSIDAD DEL CAUCA",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRIA EN RECURSOS HIDROBIOLOGICOS CONTINENTALES",
+   "institucion": "UNIVERSIDAD DEL CAUCA",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Especialización",
+   "titulo": "Especialización Tecnica en Desarrollo de Sistemas de Información Geográfica",
+   "institucion": "Servicio Nacional De Aprendizaje Sede Popayan",
+   "anio": "2013"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "BIOLOGIA",
+   "institucion": "UNIVERSIDAD DEL CAUCA",
+   "anio": "2008"
+  },
+  {
+   "nivel": "Técnico - nivel superior",
+   "titulo": "Tecnologo en Producción Agrícola",
+   "institucion": "SERVICIO NACIONAL DE APRENDIZAJE SENA",
+   "anio": "2010"
+  }
+ ],
+ "lineas": ["Ecología de Poblaciones", "Recursos Hidrobiológicos Continentales", "Limnología", "Ecología acuática", "Ecología", "Ecología de comunidades Planctónicas", "Biomoléculas", "Biodegradación de polímeros"],
+ "reconocimientos": ["Proyecto de grado beneficiario de la Convocatoria UESS- 2018 VRI-Unicauca,UNIVERSIDAD DEL CAUCA - Agosto de 2018", "Becaria Convocatoria 002 de 2015 para la Formación de capital humano - Doctorados Nacionales, en el Marco del proyecto \"Investigación y Desarrollo de Empaques Biodegradables\",UNIVERSIDAD DEL CAUCA - Junio de 2015", "Beca-trabajo estudiante de Maestría,UNIVERSIDAD DEL CAUCA - Agosto de 2011", "Beneficiaria del programa Jovenes investigadores e innovadores \"Virginia Gutierrez de Pineda\",Ministerio de Ciencia, Tecnología e Innovación. - Enero de 2012"],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "obtención, procesamiento y formulación de un recubrimiento de frutas basado en mucílago de cacao, pectina de cáscara de cacao y fase lipídica",
+   "anio": "2025",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Extracción y caracterización de fibra dietaria a partir de vaina de arveja (Pisum sativum L) para su aplicacion en productos horneados",
+   "anio": "2025",
+   "medio": "Saltillo · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Biodegradación de polímeros y huella de carbono",
+   "anio": "2025",
+   "medio": "Saltillo · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comparación de la Eficiencia Productiva de Tilapia Roja en Sistemas de Geomembrana con Tecnología Biofloc y Raceways",
+   "anio": "2025",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Margarita del Rosario Salazar Sanchez, Ingris Yohana Hernandez Martinez, Luis Francisco Pereira Florez",
+   "doi": "10.24054/bistua.v23i1.2936",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Análisis de biodegradación de residuos de plátano : perspectivas y desafíos",
+   "anio": "2025",
+   "medio": "Estrategias socioambientales y de biotransformación en el cultivo de plátano (Musa paradisiaca L.)",
+   "autores": "Rosmery Carolina Imbachi Hoyos, Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de la producción de tilapia roja (oreochromis sp) criados con tecnologia biofloc",
+   "anio": "2024",
+   "medio": "Revista Eia",
+   "autores": "Margarita del Rosario Salazar Sanchez, Erimar Carolina Bracho Colina, Ingris Yohana Hernandez Martinez",
+   "doi": "10.24050/reia.v21i42.1761",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Evaluación de la tasa de preñez mediante la inseminación artificial a tiempo fijo en vacas doble propósito",
+   "anio": "2024",
+   "medio": "Revista Eia",
+   "autores": "Margarita del Rosario Salazar Sanchez, Erimar Carolina Bracho Colina, Ingris Yohana Hernandez Martinez",
+   "doi": "10.24050/reia.v21i42.1761",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Advances in sampling methods for the characterisation of microplastics in river ecosystems",
+   "anio": "2024",
+   "medio": "Revista Ambiental Agua, Aire Y Suelo",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Rosmery Carolina Imbachi Hoyos",
+   "doi": "10.24054/raaas.v15i1.2834",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Assessment of HACCP plans and Colombian regulations in municipal cattle slaughterhouses for the assurance of standardised food safety and quality management systems",
+   "anio": "2024",
+   "medio": "HELIYON",
+   "autores": "Margarita del Rosario Salazar Sanchez, Sandra Morales Velasco, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.heliyon.2024.e40944",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Cuentos. Literatura ficticia: Una estrategia hacia la escritura académica",
+   "anio": "2024",
+   "medio": "Universidad Popular del Cesar",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Ingris Yohana Hernandez Martinez, Rocio Ropero Pallares, Lida Mercedes Tellez Rincon, Juan Pablo Ospino Rodriguez, Maria Alejandra Porras Sanchez, Anyel Daniela Quinonez Huertas, Mishell Fernanda Daza Caviedes, Maria Jose Bello Sanchez, Breisy Tatiana Chogo Contreras, Brayan Armando Martinez Posada, Vanessa Laura Segura Paez, Kevin Alfonso Martinez Posada, Jose Luis Olarte Merchan",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Sustainable Use of Andean Tubers: Nutritional, Bioactive, and Functional Properties",
+   "anio": "2024",
+   "medio": "Sustainable Environment and Health",
+   "autores": "Steffanny Sanchez Portillo, Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Raul Rodriguez Herrera, Adriana Carolina Flores Gallegos",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Materiales biodegradables",
+   "anio": "2023",
+   "medio": "Popayán · Organizador , Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "I CONGRESO INTERNACIONAL DE POLÍMEROS Y ALIMENTOS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "TRENDS IN THE USE OF MANGO WASTE FOR THE PRODUCTION OF NON-FOOD MATERIALS",
+   "anio": "2023",
+   "medio": "@Limentech",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque",
+   "doi": "10.24054/limentech.v21i2.2742",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Obtención de ensilaje biológico a partir de fermentación láctica de residuos pesqueros",
+   "anio": "2023",
+   "medio": "Bistua Revista De La Facultad De Ciencias Basicas",
+   "autores": "Margarita del Rosario Salazar Sanchez, Ingris Yohana Hernandez Martinez, Jeannie Vilardy Naranjo, Iris Karine Martinez Quintero, Rodrigo Rene Cuello Marin",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Andean Tubers, Morphological Diversity, and Agronomic Management: A Review",
+   "anio": "2023",
+   "medio": "PLANT SCIENCE TODAY",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Raul Rodriguez Herrera, Steffanny Sanchez Portillo",
+   "doi": "10.14719/pst.2504",
+   "evento": ""
+  },
+  {
+   "tipo": "Libros",
+   "titulo": "Biodegradable Polymers Concepts and Applications",
+   "anio": "2023",
+   "medio": "Crc Press-Taylor & Francis Group",
+   "autores": "Margarita del Rosario Salazar Sanchez, Raul Rodriguez Herrera, Jose Fernando Solanilla Duque, Jorge Arturo Canas Montoya",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Biodegradation of Polymers",
+   "anio": "2023",
+   "medio": "Biodegradable Polymers: Concepts and Applications",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Sarai Agustin Salazar",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DE UN JABÓN DE TOCADOR CON COLÁGENO OBTENIDO A PARTIR DE ESCAMAS DE PESCADO",
+   "anio": "2022",
+   "medio": "Ingeniería Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DE LA CALIDAD DEL AGUA EN LA CIÉNAGA BAQUERO (GAMARRA- CESAR) MEDIANTE LOS ÍNDICES BMWP/COL, ÍNDICE DE CALIDAD DEL AGUA (ICA) E ÍNDICE DE CONTAMINACIÓN (ICO)",
+   "anio": "2022",
+   "medio": "Ingenieria Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "página web del Congreso internacional de polímeros y alimentos",
+   "anio": "2022",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Ulomoides dermestoides Coleopteran action on Thermoplastic Starch/Poly (lactic acid) films biodegradation: a novel, challenging and sustainable approach for a fast mineralization process",
+   "anio": "2022",
+   "medio": "CARBOHYDRATE POLYMERS",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.carbpol.2021.118989",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Study of morphological, structural, and thermal changes of biodegradable material in simulated natural environmental conditions",
+   "anio": "2022",
+   "medio": "ENVIRONMENTAL QUALITY MANAGEMENT",
+   "autores": "Margarita del Rosario Salazar Sanchez, Rosmery Carolina Imbachi Hoyos, Jose Fernando Solanilla Duque",
+   "doi": "10.1002/tqem.21854",
+   "evento": ""
+  },
+  {
+   "tipo": "Tecnología e innovación",
+   "titulo": "MÉTODO DE OBTENCIÓN DE NANOPARTÍCULAS DE CELULOSA OBTENIDAS A PARTIR DE CÁSCARA DE CACAHUATE (Arachis hypogaea L.).",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Margarita del Rosario Salazar Sanchez, Raul Rodriguez Herrera, Jose Fernando Solanilla Duque, Jorge Arturo Canas Montoya",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Congreso Internacional de polímeros y Alimentos",
+   "anio": "2022",
+   "medio": "Investigación, desarrollo e Innovación · 2022–2023",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Propiedades fisicoquímicas, bioactivas y nutrimentales de Ullucus tuberosus y Arracacia xanthorrhiza para el desarrollo de un snack funcional",
+   "anio": "2021",
+   "medio": "Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Obtención de papel artesanal a partir de hidrólisis básica de tusa de maíz (Zea Mays Linneo 1953) y evalaución de las características mecánicas al usar almidón de yuca (Manihot esculenta Crantz 1766) como aglutinante",
+   "anio": "2021",
+   "medio": "Ingeniería Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Comparación entre la inseminación artificial a tiempo fijo e inseminación a celo detectado en vacas y novillas en la finca Villa Ricardo, Pelaya Cesar",
+   "anio": "2021",
+   "medio": "Tecnología Agropecuaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Implementación de un programa de transferencia de embriones en la hacienda la Candelaria",
+   "anio": "2021",
+   "medio": "Tecnología Agropecuaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Análisis comparativo entre la inseminación artificial a tiempo fijo e inseminación artificial a celo detectado en vacas y novillas en la finca Villa Ricardo, Pelaya Cesar",
+   "anio": "2021",
+   "medio": "Tecnología Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Diseño de un sistema interconectado de biodigestión anaerobia a partir de residuos pecuarios y vegetales para la producción de biogás y bioabono en la finca San Francisco Cesar",
+   "anio": "2021",
+   "medio": "Ingenieria Ambiental y Sanitaria · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Evaluación en el crecimiento del maíz (Zea Mays) hidroponico, en diferentes sustratos para la producción de biomasa",
+   "anio": "2021",
+   "medio": "Tecnología Agropecuaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "PROPUESTA DE MANEJO AMBIENTAL PARA UNA UNIDAD PRODUCTORA DE PALMA AFRICANA EN TUMACO (NARIÑO)",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL DE INVESTIGADORES 2021. RED LASIRC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "MEJORAMIENTO DE LA TASA DE PREÑEZ MEDIANTE LA INSEMINACIÓN ARTIFICIAL A TIEMPO FIJO EN VACAS DOBLE PROPÓSITO",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": "IV CONGRESO INTERNACIONAL DE INVESTIGADORES 2021. RED LASIRC"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Internacionalización de experiencias académicas e investigativas y estrategias pedagógicas en tiempos de Covid-19 y Pos-pandemia",
+   "anio": "2021",
+   "medio": "Valledupar · Ponente magistral",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Ensilado biológico obtenido a partir de residuos generados por la actividad pesquera de Gamarra, Cesar",
+   "anio": "2021",
+   "medio": "Medellín · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XVI Encuentro Nacional y IX Internacional de Investigaciones de las Ciencias Pecuarias ENICIP 2021"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I Simposio virtual: UN PASO HACIA LA SOSTENIBILIDAD AGROINDUSTRIAL",
+   "anio": "2021",
+   "medio": "Aguachica · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Potential of lignocellulosic residues from coconut, fique, and sugar cane as substrates for pleurotus and ganoderma in the development of biomaterials",
+   "anio": "2021",
+   "medio": "ENVIRONMENTAL QUALITY MANAGEMENT",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Raul Rodriguez Herrera",
+   "doi": "10.1002/tqem.21826",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Madurez Tecnológica de las empresas avícolas de Maracaibo, Estado Zulia, Venezuela",
+   "anio": "2021",
+   "medio": "REVISTA COLOMBIANA DE CIENCIAS PECUARIAS",
+   "autores": "Margarita del Rosario Salazar Sanchez, Erimar Carolina Bracho Colina, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "VIABILIDAD AGRONÓMICA DE LODOS DE MINERÍA DE ORO COMO SUSTRATO EN ALMÁCIGOS DE COFFEA ARÁBICA L",
+   "anio": "2021",
+   "medio": "LOS SECTORES DE LA ECONOMÍA Y LA INDUSTRIA DE FRENTE AL DESARROLLO SOSTENIBLE",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jessica Viviana Franco Caicedo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "PROPUESTA DE MANEJO AMBIENTAL PARA UNA UNIDAD PRODUCTORA DE PALMA AFRICANA EN TUMACO (NARIÑO)",
+   "anio": "2021",
+   "medio": "“CIENCIA, LA TECNOLOGÍA Y LA INNOVACIÓN: CONSTRUCCIÓN DEL CONOCIMIENTO DE LA COLOMBIA DEL FUTURO”",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "MEJORAMIENTO DE LA TASA DE PREÑEZ MEDIANTE LA INSEMINACIÓN ARTIFICIAL A TIEMPO FIJO EN VACAS DOBLE PROPÓSITO",
+   "anio": "2021",
+   "medio": "“COMUNICACIÓN DE LA CIENCIA EN LA ERA DIGITAL”",
+   "autores": "Margarita del Rosario Salazar Sanchez, Ingris Yohana Hernandez Martinez, Erimar Carolina Bracho Colina",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Piscicultura artesanal en sistema Biofloc una alternativa agroalimentaria",
+   "anio": "2021",
+   "medio": "",
+   "autores": "Margarita del Rosario Salazar Sanchez, Ingris Yohana Hernandez Martinez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Caracterización de microplásticos en la Ciénega el Baquero (Cesar)",
+   "anio": "2021",
+   "medio": "Investigación, desarrollo e Innovación · Desde 2021",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BIODEGRADATION OF BIODEGRADABLE MATRIZ OBTAINED FROM CASSAVA STARCH)",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación de Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "BIODEGRADACIÓN DE ESPUMADOS OBTENIDOS A PARTIR DEL ALMIDÓN DE YUCA",
+   "anio": "2020",
+   "medio": "Aguachica · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III Encuentro Internacional de Investigación de Ingenierías"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "III Encuentro Internacional de Investigación de Ingenierías",
+   "anio": "2020",
+   "medio": "Aguachica · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Apropiación social",
+   "titulo": "ASESORIA EN ANALISIS COMPARATIVO ENTRE LA INSEMINACIÓN ARTIFICIAL A TIEMPO FIJO E INSEMINACIÓN ARTIFICIAL A CELO DETECTADO EN VACAS Y NOVILLAS",
+   "anio": "2020",
+   "medio": "",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Biogenerated polymers: an enviromental alternative",
+   "anio": "2020",
+   "medio": "DYNA",
+   "autores": "Margarita del Rosario Salazar Sanchez, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque, Raul Rodriguez Herrera",
+   "doi": "10.15446/dyna.v87n214.82163",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "HISTOLOGY IN INSECTS: TRENDS AND SOME RECOMMENDATIONS",
+   "anio": "2020",
+   "medio": "SYLWAN",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jose Fernando Solanilla Duque, Leidy Tatiana Garces Castano, Jairo Alfonso Vasquez Lopez",
+   "doi": "10.26202/sylwan.2019042",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Lactic Acid Fermentation as a Tool for Obtaining Bioactive Compounds from Cruciferous",
+   "anio": "2020",
+   "medio": "Bioprocessing of Agri-Food Residues for Production of Bioproducts",
+   "autores": "Margarita del Rosario Salazar Sanchez, Adriana Carolina Flores Gallegos, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Use of Renewable Feedstock",
+   "anio": "2020",
+   "medio": "Green Chemistry and Applications",
+   "autores": "Margarita del Rosario Salazar Sanchez, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Instructivos y manuales de análisis de biodegradación aerobia y anaerobia",
+   "anio": "2020",
+   "medio": "",
+   "autores": "Margarita del Rosario Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "ANALISIS COMPARATIVO ENTRE LA INSEMINACIÓN ARTIFICIAL A TIEMPO FIJO E INSEMINACIÓN ARTIFICIAL A CELO DETECTADO EN VACAS Y NOVILLAS",
+   "anio": "2020",
+   "medio": "Investigación y desarrollo · Desde 2020",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Determinación de la viabilidad agronómica de lodos de minería de oro como sustrato en almácigos de coffea arábica L. variedad Colombia en el municipio de Suárez (Cauca)",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "FORMULACIÓN DE UN PLAN DE MANEJO AMBIENTAL PARA LA UNIDAD PRODUCTORA DE PALMA AFRICANA DE LA EMPRESA PALMASUR SAT, MUNICIPIO DE TUMACO - NARIÑO",
+   "anio": "2019",
+   "medio": "Ingeniería Ambiental y Sanitaria · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MORFOLOGÍA E HISTOLOGÍA DE VÍAS DIGESTIVAS EN COLEÓPTERO (Tenebrionidae)Y SUS EFECTOS EN UNA DIETA CON BIOPOLÍMEROS",
+   "anio": "2019",
+   "medio": "Biologia · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Structural changes of cassava starch and polylactic acid films submitted to biodegradation process",
+   "anio": "2019",
+   "medio": "INTERNATIONAL JOURNAL OF BIOLOGICAL MACROMOLECULES",
+   "autores": "Margarita del Rosario Salazar Sanchez, Hector Samuel Villada Castillo, Jose Fernando Solanilla Duque",
+   "doi": "10.1016/j.ijbiomac.2019.01.187",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Biobased Nanoemulsions: Concept, Formulation, and Applications",
+   "anio": "2019",
+   "medio": "Nanobiotechnology in Bioformulations",
+   "autores": "Margarita del Rosario Salazar Sanchez, Raul Rodriguez Herrera, Jose Fernando Solanilla Duque",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Efecto de la asimilación de un polímero como dieta de un coleoptero (Tenebrionidae)",
+   "anio": "2019",
+   "medio": "Investigación, desarrollo e Innovación · 2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "BIODEGRADACIÓN DE ESPUMADOS OBTENIDOS A PARTIR DEL ALMIDÓN DE YUCA",
+   "anio": "2018",
+   "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Macroinvertebrate and Periphyton Community Composition and Structure of the Ejido River, Popayan - Cauca",
+   "anio": "2018",
+   "medio": "Revista De Ciencias",
+   "autores": "Margarita del Rosario Salazar Sanchez, Sandra Morales Velasco",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Estructura superficial de una película de almidón de yuca y ácido poliláctico sometida a biodegradación",
+   "anio": "2017",
+   "medio": "Ingenieria Agroindustrial · Coturor/asesor",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Evaluation of heat shrinkage storage in biodegradable films obtain with cassava starch and polylactic acid",
+   "anio": "2017",
+   "medio": "Erding · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "2nd Innovations in Food Packaging, Shelf Life and Food Safety Conference"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Comportamiento de la temperatura de fusión en una bolsa de almidón de yuca en un vivero",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Asistente , Compilador de memorias , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL EN INVESTIGACIÓN E INNOVACIÓN EN CIENCIA Y TECNOLOGÍA DE ALIMENTOS Y II SEMINARIO INTERNACIONAL DE EMPAQUES BIOEGRADABLES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio preliminar de biodegradación de una película de ácido poliláctico y almidón termoplástico de yuca",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "II SEMINARIO INTERNACIONAL DE EMPAQUES BIODEGRADABLES"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Preliminary study of biodegradation of poly (lactic acid) and thermoplastic cassava starch film",
+   "anio": "2016",
+   "medio": "Bogotá, D.c. · Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "III CONGRESO INTERNACIONAL EN INVESTIGACIÓN E INNOVACIÓN EN CIENCIA Y TECNOLOGÍA DE ALIMENTOS"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Macroinvertebrate and Periphyton Community Composition and Structure of the Ejido River, Popayan-Cauca",
+   "anio": "2016",
+   "medio": "Revista De Ciencias",
+   "autores": "Margarita del Rosario Salazar Sanchez, Sandra Morales Velasco",
+   "doi": "10.1145/2024670",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Deterioro de una bolsa biodegradable de almidón de yuca con ácido poliláctico en un vivero",
+   "anio": "2016",
+   "medio": "VITAE",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jhon Jairo Palechor Trochez, Hector Samuel Villada Castillo, Alcy Rene Ceron Mosquera",
+   "doi": "10.1145/01214004",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Comportamiento de la temperatura de fusión en una bolsa de almidón de yuca en un vivero",
+   "anio": "2016",
+   "medio": "AGRONOMIA COLOMBIANA",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jhon Jairo Palechor Trochez, Hector Samuel Villada Castillo, Evelyn Melissa Alegria Vivas",
+   "doi": "10.1145/1064427",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Estudio preliminar de biodegradación de una película de ácido poliláctico y almidón termoplástico de yuca",
+   "anio": "2016",
+   "medio": "AGRONOMIA COLOMBIANA",
+   "autores": "Margarita del Rosario Salazar Sanchez, Jhon Jairo Palechor Trochez, Hector Samuel Villada Castillo, Ricardo Camacho Munoz",
+   "doi": "10.1145/1064427",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "TRANSPORTE DE MATERIA ORGANICA PARTICLULADA EN UNA CORRIENTE ALTOANDINA: QUEBRADA ARRAYANALES (CAUCA - COLOMBIA)",
+   "anio": "2014",
+   "medio": "Revista Biotecnología En El Sector Agropecuario Y Agroindustrial",
+   "autores": "Margarita del Rosario Salazar Sanchez, Apolinar Figueroa Casas, Monica Patricia Valencia Rojas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Investigación y desarrollo de empaques biodegradables",
+   "anio": "2014",
+   "medio": "Investigación y desarrollo · Desde 2014",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Caracterización fisicoquimica y biologica de un sector de la microcuenca del río Ejido (comunas 7, 8 y 9) municipio de popayán, cauca- colombia",
+   "anio": "2012",
+   "medio": "Cali · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XLVII Congreso Nacional de Ciencias Biologicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Amphipodos de un ecosistema altoandino",
+   "anio": "2012",
+   "medio": "Cali · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XLVII Congreso Nacional de Ciencias Biologicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "AMPHIPODOS EN UN ECOSISTEMA ALTOANDINO, RIO PIEDRAS-CAUCA",
+   "anio": "2012",
+   "medio": "Cali · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XLVII Congreso de Ciencias Biologicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Caracterización fisicoquimica y biologica de un sector de la microcuenca del río Ejido (comunas 7, 8 y 9) municipio de popayán, cauca- colombia",
+   "anio": "2012",
+   "medio": "Cali · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XLVII Concgreso de Ciencias Biologicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESPECIES DE HYALLELA (AMPHIPODA) DE UN ECOSISTEMA ACUÁTICO ALTOANDINO, COLOMBIANO",
+   "anio": "2012",
+   "medio": "Cali · Asistente , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "XLVII Concgreso de Ciencias Biologicas"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "ESPECIES DE HYALLELA (AMPHIPODA) DE UN ECOSISTEMA ACUÁTICO ALTOANDINO, COLOMBIANO",
+   "anio": "2012",
+   "medio": "Popayán · Asistente , Organizador , Ponente",
+   "autores": "",
+   "doi": "",
+   "evento": "IX Simposio de Investigaciones en Ciencias Biológicas"
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Aspectos ecológicos y distribución geográfica de carrangenophytas.",
+   "anio": "2012",
+   "medio": "REVISTA LUNA AZUL",
+   "autores": "Margarita del Rosario Salazar Sanchez, Raul A Salazar Sanchez",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Diatomeas perifíticas de lagos con diferente estado trófico en el departamento del Cauca (Colombia).",
+   "anio": "2012",
+   "medio": "REVISTA LUNA AZUL",
+   "autores": "Margarita del Rosario Salazar Sanchez, Sandra Morales Velasco",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Consultorías e informes",
+   "titulo": "Plan de monitoreo integral del recurso hídrico cuenca del rio las piedras (PMIRH)",
+   "anio": "2012",
+   "medio": "",
+   "autores": "Margarita del Rosario Salazar Sanchez, Apolinar Figueroa Casas, Monica Patricia Valencia Rojas",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Influencia de la actividad antrópica sobre una comunidad de Amphipodos en un ecosistema alto andino, río Piedras – Cauca",
+   "anio": "2012",
+   "medio": "Investigación y desarrollo · 2012–2013",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "COMPOSICIÓN, DINÁMICA Y ABUNDANCIA DE LA COMUNIDAD FITOPLANCTÓNICA DE UNA LAGUNA CON AGUAS DE ORIGEN VOLCÁNICO",
+   "anio": "2011",
+   "medio": "REVISTA LUNA AZUL",
+   "autores": "Margarita del Rosario Salazar Sanchez, Gerardo Ignacio Naundorf Sanz, Mario Medina Tombe, Mario Fernando Medina Tombe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "COMPOSITION, DYNAMIC AND ABUNDANCE OF THE PHYTOPLANKTON COMMUNITY OF LAGOON WITH WATERS OF VOLCANIC ORIGIN",
+   "anio": "2011",
+   "medio": "REVISTA LUNA AZUL",
+   "autores": "Margarita del Rosario Salazar Sanchez, Gerardo Ignacio Naundorf Sanz, Mario Medina Tombe",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "APORTES DE MATERIA ORGANICA PARTICULADA A UN ECOSISTEMA ACUÁTICO ALTOANDINO",
+   "anio": "2011",
+   "medio": "Investigación y desarrollo · 2011–2012",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "I curso internacional Biología y taxonomía de Cladóceros neo tropicales",
+   "anio": "2010",
+   "medio": "Popayán · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "II INTERCAMBIO INTERNACIONAL DE AGROECOLOGÍA",
+   "anio": "2009",
+   "medio": "Pitalito · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio de las comunidades planctónicas y sus relaciones ecológicas en la laguna termal articifial Aguas Tibias, Coconuco, Cauca",
+   "anio": "2008",
+   "medio": "Cali · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "IIIV SEMINARIO COLOMBIANO DE LIMNOLOGÍA"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Variación temporal de la eficiencia fotosintética en la laguna “Aguas Tibias” por medio de la relación productividad primaria / biomasa",
+   "anio": "2008",
+   "medio": "Bogotá, D.c. · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "IIIV SEMINARIO COLOMBIANO DE LIMNOLOGÍA y I REUNION INTERNACIONAL DE CUENCAS BAJAS Y ZONAS ESTUARINAS"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "Estudio limnológico de la laguna termal de origen volcánico Aguas Tibias, Coconuco, municipio de Puracé",
+   "anio": "2008",
+   "medio": "Medellín · Asistente",
+   "autores": "",
+   "doi": "",
+   "evento": "Primer Congreso Nacional de Cienagas y Lagunas de Colombia, Homenaje al Prof. Dr. Thomas Van der Hammen"
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "\"BIOLOGIA, SALUD Y ÉTICA\"",
+   "anio": "2005",
+   "medio": "Popayán · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Ponencias y eventos",
+   "titulo": "\"BIODIVERSIDAD, CONSERVACION Y DESARROLLO SOSTENIBLE\"",
+   "anio": "2004",
+   "medio": "Popayán · Organizador",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

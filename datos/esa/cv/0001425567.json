@@ -1,13 +1,7 @@
 {
- "nombre": [
-  "Dagoberto Lozano Rivera"
- ],
- "categoria": [
-  "Investigador Junior (IJ)"
- ],
- "actualizado": [
-  "2026-12-14"
- ],
+ "nombre": ["Dagoberto Lozano Rivera"],
+ "categoria": ["Investigador Junior (IJ)"],
+ "actualizado": ["2026-12-22"],
  "enlaces": [
   {
    "url": "https://scholar.google.com/citations?user=hRbYVLIAAAAJ&hl=es",
@@ -23,15 +17,15 @@
   },
   {
    "nivel": "Maestría/Magister",
-   "titulo": "MAESTRÍA EN RECURSOS DIGITALES APLICADOS A LA EDUCACIÓN",
-   "institucion": "UNIVERSIDAD DE CARTAGENA",
-   "anio": "2025"
-  },
-  {
-   "nivel": "Maestría/Magister",
    "titulo": "MAESTRIA EN GERENCIA ADMINISTRATIVA",
    "institucion": "URBE UNIVERSIDAD RAFAEL BELLSO CHAZIN",
    "anio": "2017"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN RECURSOS DIGITALES APLICADOS A LA EDUCACIÓN",
+   "institucion": "UNIVERSIDAD DE CARTAGENA",
+   "anio": "2025"
   },
   {
    "nivel": "Especialización",
@@ -64,13 +58,8 @@
    "anio": "2025"
   }
  ],
- "lineas": [
-  "sistemas integrados de gestión "
- ],
- "reconocimientos": [
-  "Primer lugar en el 4 encuentro nacional de semilleros y joven investigador ,UNIVERSIDAD POPULAR DEL CESAR - Mayo de 2025",
-  "Tesis meritoria ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2022"
- ],
+ "lineas": ["sistemas integrados de gestión "],
+ "reconocimientos": ["Tesis Meritoria,UNIVERSIDAD POPULAR DEL CESAR - Diciembre de 2026", "Primer lugar en el 4 encuentro nacional de semilleros y joven investigador ,UNIVERSIDAD POPULAR DEL CESAR - Mayo de 2025", "Tesis meritoria ,UNIVERSIDAD POPULAR DEL CESAR-SECCIONAL AGUACHICA - Mayo de 2022"],
  "productos": [
   {
    "tipo": "Trabajos dirigidos",
@@ -149,6 +138,15 @@
    "titulo": "ENLACE NORMATIVO ENTRE EL SISTEMA INTEGRADO DE GESTIÓN CON EL PROGRAMA INTERNO DE CERTIFICACIÓN ITALCOL EN PLANTAS GIRÓN",
    "anio": "2025",
    "medio": "Ingenieria Agroindustrial · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "EVALUACIÓN DEL EFECTO DEL BUTILHIDROXITOLUENO (BHT) EN LA CALIDAD DE BIODIESEL DE SEGUNDA GENERACIÓN DERIVADO DE GRASA BOVINA",
+   "anio": "2025",
+   "medio": "Ingenieria Agroindustrial · Coturor/asesor",
    "autores": "",
    "doi": "",
    "evento": ""
@@ -578,20 +576,20 @@
   },
   {
    "tipo": "Artículos científicos",
-   "titulo": "El Ecodiseño: un llamado a la conciencia en el uso de polímeros biodegradables y no biodegradables.",
-   "anio": "2023",
-   "medio": "Gestión Y Ambiente",
-   "autores": "Dagoberto Lozano Rivera",
-   "doi": "10.15446/ga.v26n1.110077",
-   "evento": ""
-  },
-  {
-   "tipo": "Artículos científicos",
    "titulo": "Análisis de las competencias del perfil de egreso del ingeniero agroindustrial",
    "anio": "2023",
    "medio": "Mundo Fesc",
    "autores": "Dagoberto Lozano Rivera",
    "doi": "10.61799/2216-0388.1351",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "El Ecodiseño: un llamado a la conciencia en el uso de polímeros biodegradables y no biodegradables.",
+   "anio": "2023",
+   "medio": "Gestión Y Ambiente",
+   "autores": "Dagoberto Lozano Rivera",
+   "doi": "10.15446/ga.v26n1.110077",
    "evento": ""
   },
   {
@@ -956,4 +954,3 @@
   }
  ]
 }
-

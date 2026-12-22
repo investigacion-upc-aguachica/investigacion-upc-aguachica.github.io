@@ -1,0 +1,174 @@
+{
+ "nombre": ["Jose Alberto Baldiris Corrales"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": [
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "Máster en Gestión Integrada: Medio Ambiente, Calidad y Prevención",
+   "institucion": "Universidad Internacional Iberoamericana - UNINI",
+   "anio": "2019"
+  },
+  {
+   "nivel": "Maestría/Magister",
+   "titulo": "MAESTRÍA EN GESTIÓN DE LA CALIDAD DE LOS ALIMENTOS",
+   "institucion": "Universidad Del Sinu - Seccional Cartagena",
+   "anio": "2024"
+  },
+  {
+   "nivel": "Pregrado/Universitario",
+   "titulo": "INGENIERIA AGROINDUSTRIAL",
+   "institucion": "UNIVERSIDAD DE SUCRE",
+   "anio": "2012"
+  }
+ ],
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Influence of low-temperature blanching on rheological behavior, pasting, and powder flow properties of creole yam (Dioscorea alata) flours",
+   "anio": "2026",
+   "medio": "BRAZILIAN JOURNAL OF FOOD TECHNOLOGY",
+   "autores": "Diofanor Acevedo Correa, Jose Alberto Baldiris Corrales",
+   "doi": "10.1590/1981-6723.0042026",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "Environmental impacts of intensive chemical fertilizer use in maize (zea mays) in bolivar and the colombian caribbean: a scoping review of soil, water and nutrient – enrichment pathways",
+   "anio": "2026",
+   "medio": "SCIENTIFIC CULTURE",
+   "autores": "Ana Beatriz Martinez Medrano, Jose Alberto Baldiris Corrales",
+   "doi": "10.5281/zenodo.12426452",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Efecto del tratamiento por congelación al vacío (liofilización) sobre las propiedades reológicas colorimétricas y funcionales del almidón extraído de la harina de ahuyama variedad pastelito (Cucurbita moschata D.).",
+   "anio": "2025",
+   "medio": "Investigación y desarrollo · Desde 2025",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Central Agroindustrial en mahates BOlivar",
+   "anio": "2024",
+   "medio": "Arquitectura",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "INFLUENCIA DE LAS PROPIEDADES TERMO-REOLÓGICAS Y MORFOLÓGICAS DE LA HARINA DE ÑAME DIAMANTE (Dioscorea alata L.) EN LOS CAMBIOS DE TEXTURA FINAL DE LAS MASAS SIN GLUTEN",
+   "anio": "2024",
+   "medio": "Investigación y desarrollo · 2024",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Diplomado en objetivos de desarrollo sostenible",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Jose Alberto Baldiris Corrales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Curso de protección y conservación de alimentos",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Jose Alberto Baldiris Corrales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Artículos científicos",
+   "titulo": "ADSORCION DE COBRE Y ETANOL POR COCO BICHE (Cocos Nucifera L.) EN UNA BEBIDA ALCOHOLICA ARTESANAL, NEQUE",
+   "anio": "2023",
+   "medio": "INTERCIENCIA",
+   "autores": "Jose Alberto Baldiris Corrales, Diofanor Acevedo Correa, Diana Carolina Mantilla Escalante",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "EVALUACIÓN DEL EFECTO DE LA ADICIÓN DE GEL DE ALOE (Aloe barbadensis miller) EN LAS CARACTERÍSTICAS DEL YOGURT",
+   "anio": "2023",
+   "medio": "Avances científicos y tecnológicos en ciencias agrícolas",
+   "autores": "Jose Alberto Baldiris Corrales, Ana Beatriz Martinez Medrano, Natalia Paola Guzman Diaz",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Ñeque, bebida alcohólica artesanal ¿Es seguro su consumo?",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Jose Alberto Baldiris Corrales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Otras publicaciones",
+   "titulo": "Caracterización y comparación de los procesos de producción de Ñeque en Rocha, Bolívar, Colombia",
+   "anio": "2023",
+   "medio": "",
+   "autores": "Jose Alberto Baldiris Corrales, Diofanor Acevedo Correa",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Cursos dictados",
+   "titulo": "Diplomado en objetivos de desarrollo sostenible",
+   "anio": "2022",
+   "medio": "",
+   "autores": "Jose Alberto Baldiris Corrales",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Plataforma raíces-huertos urbanos como estrategia pedagógica que contribuya a la adopción voluntaria de conductas alimentarias y consumo consiente, promoviendo el cuidado medioambiental a través de presaberes agrícolas",
+   "anio": "2021",
+   "medio": "Nutrición y Dietética · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Capítulos de libro",
+   "titulo": "Conductas Innovativas En Empresas Prestadoras De Servicios Metalmecánicos y De Construcción",
+   "anio": "2021",
+   "medio": "THE FIRST LACCEI INTERNATIONAL MULTI-CONFERENCE ON ENTREPRENEURSHIP, INNOVATION, AND REGIONAL DEVELOPMENT “Ideas to Overcome and Emerge from the Pandemic Crisis”",
+   "autores": "Jose Alberto Baldiris Corrales, Yunellis del Carmen Burgos Pereira, Amaral Enrique Martinez Lugo",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Diseño de un Balanced Scorecard para medir factores de innovación y conductas innovativas para empresas metalmecánicas",
+   "anio": "2021",
+   "medio": "Investigación y desarrollo · 2021–2022",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Proyectos",
+   "titulo": "Propuesta de Diseño de un Sistema de Gestión Integrada de Calidad, Medio Ambiente y Prevención de Riesgos Laborales para la Plaza de Mercado Público de la Ciudad de Sincelejo - Colombia",
+   "anio": "2016",
+   "medio": "Investigación y desarrollo · 2016–2019",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

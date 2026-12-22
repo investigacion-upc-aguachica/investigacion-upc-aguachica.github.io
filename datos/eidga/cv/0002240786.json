@@ -1,0 +1,38 @@
+{
+ "nombre": ["Jesus Alfredo Sanchez Sanchez"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
+ "formacion": {},
+ "lineas": [],
+ "reconocimientos": [],
+ "productos": [
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Gestiom Logistica de la planificacion de proyectos en el sector construccion en el municipio Maracaibo.",
+   "anio": "2022",
+   "medio": "Administracion de Empresas · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "Factores de desercion estudiantil en el Instituto Universitario de Tecnologia de Maracaibo (IUTM)",
+   "anio": "2018",
+   "medio": "Doctorado En Educacion · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  },
+  {
+   "tipo": "Trabajos dirigidos",
+   "titulo": "MODELO DEL USO DE LA TIC COMO HERRAMIENTA PARA LA CALIDAD EDUCATIVA EN EL INSTITUTO UNIVERSITARIO DE TECNOLOGIA DE MARACAIBO",
+   "anio": "2015",
+   "medio": "Doctorado En Educacion · Tutor principal",
+   "autores": "",
+   "doi": "",
+   "evento": ""
+  }
+ ]
+}

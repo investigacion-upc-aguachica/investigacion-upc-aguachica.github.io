@@ -1,16 +1,8 @@
 {
- "nombre": [
-  "Sergio Iván Guarín Santiago"
- ],
- "categoria": [
-  ""
- ],
- "actualizado": [
-  "2026-12-14"
- ],
- "enlaces": [
-
- ],
+ "nombre": ["Sergio Iván Guarín Santiago"],
+ "categoria": [""],
+ "actualizado": ["2026-12-22"],
+ "enlaces": [],
  "formacion": [
   {
    "nivel": "Maestría/Magister",
@@ -31,13 +23,8 @@
    "anio": "2014"
   }
  ],
- "lineas": [
-  "Educación ambiental ",
-  "Aprovechamiento de residuos"
- ],
- "reconocimientos": [
-
- ],
+ "lineas": ["Educación ambiental ", "Aprovechamiento de residuos"],
+ "reconocimientos": [],
  "productos": [
   {
    "tipo": "Artículos científicos",
@@ -167,4 +154,3 @@
   }
  ]
 }
-
