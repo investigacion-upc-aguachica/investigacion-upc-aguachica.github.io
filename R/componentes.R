@@ -181,10 +181,19 @@ portada_general <- function() {
 }
 
 # --- Ficha de un integrante, con los datos de su CvLAC -------------------------
+# Tienen ficha los integrantes actuales con CvLAC público. contenido/<id>/fichas.csv es solo para
+# excepciones: escribir bien un nombre, fijar su dirección o quitar la ficha (publicar = no).
 fichas <- function(id) {
-  if (!file.exists(file.path(RAIZ, "contenido", id, "fichas.csv"))) return(data.frame(cod_rh = character(), slug = character(), nombre = character()))
-  f <- leer("contenido", id, "fichas.csv")
-  f[f$publicar == "si" & file.exists(file.path(RAIZ, "datos", id, "cv", paste0(f$cod_rh, ".json"))), ]
+  i <- leer("datos", id, "integrantes.csv")
+  f <- data.frame(cod_rh = sub(".*cod_rh=", "", i$cvlac), nombre = i$nombre)
+  f$slug <- gsub("[^a-z]+", "-", tolower(chartr("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunAEIOUUN", f$nombre)))
+  f$slug <- ifelse(duplicated(f$slug), paste0(f$slug, "-", f$cod_rh), f$slug)
+  if (file.exists(file.path(RAIZ, "contenido", id, "fichas.csv"))) {
+    x <- leer("contenido", id, "fichas.csv"); m <- match(f$cod_rh, x$cod_rh)
+    for (v in c("nombre", "slug")) { k <- !is.na(m) & x[[v]][m] != ""; k[is.na(k)] <- FALSE; f[[v]][k] <- x[[v]][m[k]] }
+    f <- f[!f$cod_rh %in% x$cod_rh[x$publicar == "no"], ]
+  }
+  f[file.exists(file.path(RAIZ, "datos", id, "cv", paste0(f$cod_rh, ".json"))), ]
 }
 propio <- function(x) {                        # nombres de instituciones escritos todo en mayúscula
   y <- gsub("(*UCP)(^|[\\s-])(\\w)", "\\1\\U\\2", tolower(x), perl = TRUE)
@@ -192,7 +201,7 @@ propio <- function(x) {                        # nombres de instituciones escrit
   ifelse(x == toupper(x), y, x)
 }
 FICHA_ORDEN <- c("Artículos científicos", "Otros artículos", "Libros", "Capítulos de libro", "Otras publicaciones", "Proyectos",
-                 "Ponencias y eventos", "Tecnología e innovación", "Consultorías e informes", "Apropiación social", "Trabajos dirigidos", "Cursos dictados")
+                 "Ponencias y eventos", "Eventos artísticos", "Tecnología e innovación", "Consultorías e informes", "Apropiación social", "Trabajos dirigidos", "Cursos dictados")
 ficha <- function(id, cod) {
   g <- grupo_datos(id); f <- fichas(id); f <- f[f$cod_rh == cod, ]
   d <- fromJSON(file.path(RAIZ, "datos", id, "cv", paste0(cod, ".json")))
@@ -221,12 +230,14 @@ ficha <- function(id, cod) {
        paste0('<a href="', esc(en$url), '">', esc(en$red), "</a>", collapse = ""), "</p></div></header>", nav_grupo(id, "integrantes", "../"))
   fo <- tab(d$formacion); if (NROW(fo)) fo <- fo[grepl("^(Posdoc|Doctorado|Maestr|Especiali|Pregrado|T[eé]cn)", fo$nivel) & fo$titulo != "", ]
   rec <- d$reconocimientos
+  lista <- function(titulo, li, n = 6) if (length(li)) paste0("<section><h2>", titulo, "</h2><ul>", paste0(head(li, n), collapse = ""), "</ul>",
+    if (length(li) > n) paste0('<details class="resto"><summary>Ver ', length(li) - n, " más</summary><ul>", paste0(li[-(1:n)], collapse = ""), "</ul></details>"), "</section>")
   html('<div class="perfil">',
-       if (NROW(fo)) paste0("<section><h2>Formación</h2><ul>", paste0('<li><strong>', esc(oracion(fo$titulo)), "</strong><span>", esc(sub("/.*", "", fo$nivel)), " · ", esc(propio(fo$institucion)),
-         ifelse(fo$anio == "", "", paste0(" · ", fo$anio)), "</span></li>", collapse = ""), "</ul></section>"),
-       if (length(d$lineas)) paste0("<section><h2>Líneas de investigación</h2><ul>", paste0("<li><strong>", esc(oracion(d$lineas)), "</strong></li>", collapse = ""), "</ul></section>"),
-       if (length(rec)) paste0("<section><h2>Reconocimientos</h2><ul>", paste0("<li><strong>", esc(sub(",[^,]*$", "", rec)), "</strong><span>",
-         esc(propio(sub(" - [^-]*$", "", sub(".*,", "", rec)))), " · ", esc(tolower(sub(".* - ", "", rec))), "</span></li>", collapse = ""), "</ul></section>"), "</div>")
+       lista("Formación", if (NROW(fo)) paste0("<li><strong>", esc(oracion(fo$titulo)), "</strong><span>", esc(sub("/.*", "", fo$nivel)), " · ", esc(propio(fo$institucion)),
+             ifelse(fo$anio == "", "", paste0(" · ", fo$anio)), "</span></li>")),
+       lista("Líneas de investigación", if (length(d$lineas)) paste0("<li><strong>", esc(oracion(d$lineas)), "</strong></li>")),
+       lista("Reconocimientos", if (length(rec)) paste0("<li><strong>", esc(sub(",[^,]*$", "", rec)), "</strong><span>",
+             esc(propio(sub(" - [^-]*$", "", sub(".*,", "", rec)))), " · ", esc(tolower(sub(".* - ", "", rec))), "</span></li>")), "</div>")
   tp <- intersect(FICHA_ORDEN, p$tipo); ancla <- function(t) tolower(gsub("[^A-Za-z]+", "-", chartr("áéíóúñ", "aeioun", t)))
   if (length(tp)) html('<nav class="indice" aria-label="Producción">', paste0('<a href="#', ancla(tp), '">', tp, " <span>", vapply(tp, function(t) sum(p$tipo == t), 0L), "</span></a>", collapse = ""), "</nav>")
   for (t in tp) {

@@ -3,7 +3,8 @@
 #   Entrada : grupos.csv (solo los grupos con activo = si)
 #   Salida  : datos/<id>/grupo.csv, lineas.csv, integrantes.csv, productos.csv,
 #             proyectos.csv, redes.csv
-#             datos/<id>/cv/<cod_rh>.json   hojas de vida de contenido/<id>/fichas.csv (publicar = si)
+#             datos/<id>/cv/<cod_rh>.json   hoja de vida de cada integrante actual, salvo
+#             los que tengan publicar = no en contenido/<id>/fichas.csv
 #   Uso     : Rscript R/actualizar.R              descarga de ScienTI
 #             Rscript R/actualizar.R carpeta      lee <carpeta>/<nro>.html y <cod_rh>.html ya descargados
 #
@@ -17,7 +18,7 @@
 # =====================================================================
 URL_G <- "https://scienti.minciencias.gov.co/gruplac/jsp/visualiza/visualizagr.jsp?nro="
 URL_C <- "https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh="
-options(timeout = 180)
+options(timeout = 120)
 Sys.setenv(TZ = "America/Bogota")        # la fecha de actualización es la de Colombia
 
 # --- Utilidades ---------------------------------------------------------
@@ -35,6 +36,9 @@ limpiar <- function(x) {
   for (e in names(ENT)) x <- gsub(paste0("&", e, ";"), ENT[[e]], x, fixed = TRUE)
   if (any(grepl("&#[0-9]+;", x))) x <- vapply(x, function(z) {
     for (n in unique(regmatches(z, gregexpr("&#[0-9]+;", z))[[1]])) z <- gsub(n, intToUtf8(as.integer(gsub("\\D", "", n))), z, fixed = TRUE); z }, "", USE.NAMES = FALSE)
+  roto <- c("Ã¡" = "á", "Ã©" = "é", "Ã\u00ad" = "í", "Ã³" = "ó", "Ãº" = "ú", "Ã±" = "ñ", "Ã“" = "Ó", "Ã‘" = "Ñ")   # tildes dañadas en ScienTI
+  if (any(grepl("Ã", x, fixed = TRUE))) for (r in names(roto)) x <- gsub(r, roto[[r]], x, fixed = TRUE)
+  x <- gsub("\U10019F", "ti", x, fixed = TRUE)          # ligadura "ti" que algunos pegan desde un PDF
   x <- gsub("[[:cntrl:]\u00a0]+", " ", x, perl = TRUE)
   trimws(gsub("\\s+", " ", x, perl = TRUE))
 }
@@ -220,14 +224,14 @@ procesar <- function(html, fecha = Sys.Date()) {
 }
 
 # --- Recorrido por los grupos activos ---------------------------------------
-descargar <- function(url, minimo = 5000) {
+descargar <- function(url, minimo = 5000, intentos = 3) {
   f <- tempfile(fileext = ".html")
-  for (intento in 1:3) {
+  for (intento in seq_len(intentos)) {
     e <- tryCatch(download.file(url, f, mode = "wb", quiet = TRUE, method = "libcurl",
                     headers = c("User-Agent" = "Mozilla/5.0 (Grupos de investigacion UPC Aguachica)")),
                   error = function(e) 1L, warning = function(w) 1L)
     if (identical(as.integer(e), 0L) && file.size(f) > minimo) break
-    if (intento < 3) Sys.sleep(20 * intento)
+    if (intento < intentos) Sys.sleep(20 * intento)
   }
   if (!file.exists(f) || file.size(f) < minimo) stop("ScienTI no respondió")
   f
@@ -237,7 +241,7 @@ fecha_de <- function(f) as.Date(format(file.mtime(f), "%Y-%m-%d"))     # fecha e
 if (sys.nframe() == 0) {
   source("R/cvlac.R", encoding = "UTF-8")
   arg <- commandArgs(trailingOnly = TRUE)
-  traer <- function(url, archivo, minimo = 5000) if (length(arg)) file.path(arg[1], archivo) else { Sys.sleep(3); descargar(url, minimo) }
+  traer <- function(url, archivo, ...) if (length(arg)) file.path(arg[1], archivo) else { Sys.sleep(2); descargar(url, ...) }
   g <- leer("grupos.csv"); g <- g[g$activo == "si" & g$nro != "", ]
   fallos <- character()
   for (i in seq_len(nrow(g))) {
@@ -255,24 +259,34 @@ if (sys.nframe() == 0) {
     }, error = function(e) { message("  ERROR: ", conditionMessage(e)); FALSE })
     if (!ok) fallos <- c(fallos, g$sigla[i])
 
-    # hojas de vida de los integrantes con ficha
+    # hojas de vida de los integrantes actuales
+    if (!file.exists(file.path(dir, "productos.csv"))) next
+    fi <- leer(file.path(dir, "integrantes.csv")); fi$cod_rh <- sub(".*cod_rh=", "", fi$cvlac)
     ff <- file.path("contenido", g$id[i], "fichas.csv")
-    if (!file.exists(ff) || !file.exists(file.path(dir, "productos.csv"))) next
-    fi <- leer(ff); fi <- fi[fi$publicar == "si", ]
-    nombres <- unique(clave(unlist(strsplit(leer(file.path(dir, "productos.csv"))$autores, ", "))))
+    if (file.exists(ff)) { no <- leer(ff); fi <- fi[!fi$cod_rh %in% no$cod_rh[no$publicar == "no"], ] }
+    aut <- unique(unlist(strsplit(leer(file.path(dir, "productos.csv"))$autores, ", ")))
+    nombres <- structure(clave(aut), pila = unique(toupper(sin_tilde(sub(" .*", "", aut)))))
     dir.create(file.path(dir, "cv"), showWarnings = FALSE)
+    viejos <- list.files(file.path(dir, "cv"), "\\.json$", full.names = TRUE)      # ya no son integrantes o no quieren ficha
+    unlink(viejos[!sub("\\.json$", "", basename(viejos)) %in% fi$cod_rh])
+    malos <- character(); seguidos <- 0
     for (j in seq_len(nrow(fi))) {
+      if (seguidos == 5) { message("  ScienTI dejó de responder: se dejan los demás CvLAC como estaban"); malos <- c(malos, fi$nombre[j:nrow(fi)]); break }
+      sal <- file.path(dir, "cv", paste0(fi$cod_rh[j], ".json"))
       ok <- tryCatch({
-        f <- traer(paste0(URL_C, fi$cod_rh[j]), paste0(fi$cod_rh[j], ".html"), 2000)
+        f <- traer(paste0(URL_C, fi$cod_rh[j]), paste0(fi$cod_rh[j], ".html"), minimo = 2000, intentos = 2)
         cv <- procesar_cv(leer_html(f), fecha_de(f), nombres)
-        sal <- file.path(dir, "cv", paste0(fi$cod_rh[j], ".json"))
-        if (is.null(cv$productos)) cv$productos <- data.frame()
-        if (file.exists(sal) && nrow(cv$productos) < 0.5 * NROW(jsonlite::fromJSON(sal)$productos)) stop("llegaron muchos menos productos que la vez anterior")
-        con <- file(sal, open = "w", encoding = "UTF-8"); writeLines(jsonlite::toJSON(cv, pretty = 1), con); close(con)
-        message("  CvLAC ", fi$nombre[j], ": ", nrow(cv$productos), " productos"); TRUE
+        if (is.null(cv)) { unlink(sal); message("  CvLAC privado, sin ficha: ", fi$nombre[j]) } else {
+          if (is.null(cv$productos)) cv$productos <- data.frame()
+          if (file.exists(sal) && nrow(cv$productos) < 0.5 * NROW(jsonlite::fromJSON(sal)$productos)) stop("llegaron muchos menos productos que la vez anterior")
+          con <- file(sal, open = "w", encoding = "UTF-8"); writeLines(jsonlite::toJSON(cv, pretty = 1), con); close(con)
+        }
+        seguidos <- 0; TRUE
       }, error = function(e) { message("  ERROR en el CvLAC de ", fi$nombre[j], ": ", conditionMessage(e)); FALSE })
-      if (!ok) fallos <- c(fallos, fi$nombre[j])
+      if (!ok) { malos <- c(malos, fi$nombre[j]); seguidos <- seguidos + 1 }
     }
+    message("  CvLAC leídos: ", nrow(fi) - length(malos), " de ", nrow(fi), if (length(malos)) paste0(". Quedan con los datos anteriores: ", paste(malos, collapse = ", ")))
+    if (length(malos) > 0.2 * nrow(fi)) fallos <- c(fallos, paste("CvLAC de", g$sigla[i]))   # unos pocos no dan la corrida por fallida
   }
   if (length(fallos)) { message("Sin actualizar: ", paste(fallos, collapse = ", ")); quit(status = 1) }
 }

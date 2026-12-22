@@ -1,5 +1,5 @@
 # Lectura de la hoja de vida pública (CvLAC). La usa R/actualizar.R, que carga antes las utilidades.
-#   procesar_cv(html, fecha) devuelve una lista: categoría, enlaces, formación, líneas,
+#   procesar_cv(html, fecha) devuelve NULL si la persona la tiene privada, o una lista: categoría, enlaces, formación, líneas,
 #   reconocimientos y productos. No se leen nacionalidad, sexo, experiencia laboral, actividades
 #   de jurado ni los nombres de los estudiantes de los trabajos dirigidos.
 
@@ -10,7 +10,7 @@ SECCIONES_CV <- c(
   "Capitulos de libro" = "Capítulos de libro",
   "Documentos de trabajo" = "Otras publicaciones", "Otra producción blibliográfica" = "Otras publicaciones",
   "Ediciones/revisiones" = "Otras publicaciones", "Boletines" = "Otras publicaciones",
-  "Proyectos" = "Proyectos", "Eventos científicos" = "Ponencias y eventos",
+  "Proyectos" = "Proyectos", "Eventos científicos" = "Ponencias y eventos", "Eventos artísticos" = "Eventos artísticos",
   "Consultorías" = "Consultorías e informes", "Informes técnicos" = "Consultorías e informes",
   "Informes de investigación" = "Consultorías e informes", "Concepto técnico" = "Consultorías e informes",
   "Softwares" = "Tecnología e innovación", "Prototipos" = "Tecnología e innovación",
@@ -51,6 +51,7 @@ leer_producto_cv <- function(b, tipo, seccion, nombres) {
                    paste(Filter(nzchar, c(nombre_propio(prog), extraer(gsub("¦", " ", x), "Dirigió como: ([^,]*),"))), collapse = " · ")))
   }
   x <- limpiar(gsub("¦", " ", x, fixed = TRUE))
+  if (tipo == "Eventos artísticos") return(fila_cv(tipo, extraer(x, "^Nombre del evento: (.*?) Fecha de inicio:"), extraer(x, "Fecha de inicio: ?((?:19|20)\\d{2})")))
   if (grepl("^Nombre del (producto|libro):", x)) {
     t <- extraer(x, "^Nombre del (?:producto|libro): (.*?), Fecha de presentación:")
     return(fila_cv(tipo, t, extraer(x, "Fecha de presentación: ((?:19|20)\\d{2})"), extraer(x, "Editorial: (.*?)\\s*,?\\s*$")))
@@ -70,15 +71,38 @@ leer_producto_cv <- function(b, tipo, seccion, nombres) {
       return(fila_cv(tipo, r[3], an, medio, sub(",\\s*$", "", r[2]), sub("[.;,)]+$", "", extraer(cola, "DOI: *(10\\.\\S+)"))))
     }
   }
+  if (grepl("\"", x, fixed = TRUE) && grepl("Fecha de presentación:", x)) {
+    r <- regmatches(x, regexec("^(?:(.*?), )?\"(.*)\"\\s*\\.?\\s*Fecha de presentación: ?((?:19|20)\\d{2})", x, perl = TRUE))[[1]]
+    if (length(r) == 4) return(fila_cv(tipo, r[3], r[4], "", r[2]))
+  }
+  if (grepl("Institución solicitante:", x)) {
+    q <- quitar_autores(sub("\\.*\\s*Institución solicitante:.*$", "", x), nombres)
+    return(fila_cv(tipo, q$titulo, extraer(x, "Fecha de envío: ?\\S* ?- ?((?:19|20)\\d{2})"), "", q$autores))
+  }
   cab <- sub("\\s*\\.? ?En: .*$", "", sub(",? (Nombre comercial|Finalidad|contrato/registro):.*$", "", x))
   q <- quitar_autores(cab, nombres)
   fila_cv(tipo, q$titulo, extraer(x, ", ?((?:19|20)\\d{2}) ?,"), "", q$autores)
 }
+# Un trozo es autor si está en la lista de nombres conocidos o si parece un nombre de persona: entre
+# tres y seis palabras en mayúscula y sin tildes (así los escribe ScienTI) que empiezan por un nombre de pila conocido,
+# o entre tres y cinco sin artículos ni preposiciones y que no empiezan como un título.
+NO_NOMBRE <- "\\b(DE|DEL|LA|LAS|EL|LOS|EN|Y|E|O|CON|PARA|POR|SOBRE|AL|A|UN|UNA)\\b|^(SOFTWARE|SIMULADOR|PLAN|DISENO|ANALISIS|ESTUDIO|MANUAL|SISTEMA|MAPA|INFORME|PROYECTO|PROGRAMA|CURSO|TALLER|DIPLOMADO|SEMINARIO|MODELO|GUIA|BASE|PLATAFORMA|APLICATIVO|DIAGNOSTICO|PROTOTIPO|MARCO|NIIF|[A-Z]*(CION|MIENTO))\\b"
 quitar_autores <- function(x, nombres) {
   p <- strsplit(sub(",\\s*$", "", x), ", ?")[[1]]; i <- 0
-  while (i < length(p) - 1 && clave(p[i + 1]) %in% nombres) i <- i + 1
+  pila <- attr(nombres, "pila")
+  es_autor <- function(z) clave(z) %in% nombres ||
+    (grepl("^[A-Z]+( [A-Z]+){2,5}$", trimws(z)) && (sub(" .*", "", trimws(z)) %in% pila || (lengths(strsplit(trimws(z), " ")) <= 5 && !grepl(NO_NOMBRE, trimws(z), perl = TRUE))))
+  while (i < length(p) - 1 && es_autor(p[i + 1])) i <- i + 1
   resto <- x; for (k in seq_len(i)) resto <- sub("^[^,]*,\\s*", "", resto)
   list(autores = paste(head(p, i), collapse = ", "), titulo = sub("[,\\s]+$", "", resto, perl = TRUE))
+}
+# autores que el mismo CvLAC nombra sin ambigüedad: antes de un título entre comillas, tutores y participantes
+nombres_en <- function(html) {
+  t <- gsub("(?s)Tipo:[^<]*<br\\s*/?>", "", html, perl = TRUE)
+  m <- function(p) regmatches(t, gregexpr(p, t, perl = TRUE))[[1]]
+  a <- c(sub("(?s)<blockquote>\\s*", "", m("(?s)<blockquote>\\s*[A-Z][A-Z, ]{8,600}(?=, *\")"), perl = TRUE),
+         sub(".*: *", "", m("Cotutor\\(es\\): *[A-Z][A-Z, ]{5,300}")), sub(".*</i>", "", m("<i>Nombre: *</i>[A-Z][A-Z ]{5,80}")))
+  a <- trimws(unlist(strsplit(a, ","))); unique(a[grepl("^[A-Z]+( [A-Z]+){1,5}$", a)])
 }
 
 procesar_cv <- function(html, fecha = Sys.Date(), nombres = character()) {
@@ -89,8 +113,12 @@ procesar_cv <- function(html, fecha = Sys.Date(), nombres = character()) {
   todas <- function(x, patron) regmatches(x, gregexpr(patron, x, perl = TRUE))[[1]]
   h <- parte("Hoja de vida")
   nombre <- limpiar(sub("(?s).*?<td>\\s*Nombre\\s*</td>\\s*<td>(.*?)</td>.*", "\\1", h, perl = TRUE))
-  if (h == "" || nombre == "" || nchar(nombre) > 100) stop("el CvLAC no está disponible o es privado")
-  yo <- clave(nombre); nombres <- unique(c(yo, nombres))
+  if (h == "" || nombre == "" || nchar(nombre) > 100) stop("la página del CvLAC llegó incompleta")
+  # quien pidió no mostrar su hoja de vida queda sin ficha
+  if (grepl("no est[^ ]* disponible por solicitud", limpiar(html))) return(NULL)
+  yo <- clave(nombre); vistos <- c(toupper(sin_tilde(nombre)), nombres_en(html))
+  pila <- unique(c(attr(nombres, "pila"), sub(" .*", "", vistos)))
+  nombres <- structure(unique(c(clave(vistos), nombres)), pila = pila)
   cat_ <- if (grepl("Categor", h)) extraer(limpiar(sub("(?s).*?Categor[^<]*</td>\\s*<td>(.*?)</td>.*", "\\1", h, perl = TRUE)), "^(.*?)\\s*(?:con vigencia.*)?$") else ""
 
   a <- todas(paste(parte("Redes sociales académicas"), parte("Identificadores de autor")), "(?s)<a [^>]*href=\"[^\"]*\"[^>]*>.*?</a>")
@@ -133,7 +161,7 @@ procesar_cv <- function(html, fecha = Sys.Date(), nombres = character()) {
     d$evento <- ""; d
   }))
   if (!is.null(prod)) {
-    prod <- prod[prod$titulo != "", ]
+    prod <- prod[nchar(prod$titulo) >= 5, ]           # registros vacíos o de prueba
     prod$titulo <- arreglar_signos(prod$titulo); prod$medio <- arreglar_signos(prod$medio); prod$evento <- arreglar_signos(prod$evento)
     prod$autores <- nombre_propio(prod$autores)
     prod <- prod[!duplicated(paste(prod$tipo, clave(prod$titulo), prod$anio, clave(prod$evento))), ]

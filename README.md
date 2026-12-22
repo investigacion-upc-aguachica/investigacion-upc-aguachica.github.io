@@ -4,7 +4,7 @@ Sitio de los grupos de investigación de la Universidad Popular del Cesar, Secci
 
 ## Actualización
 
-- **Automática:** el día 3 de cada mes, con `.github/workflows/publicar.yml`.
+- **Automática:** cada domingo en la madrugada, con `.github/workflows/publicar.yml`.
 - **A mano en GitHub:** Actions > Actualizar y publicar > Run workflow.
 - **Desde el PC, si ScienTI no le responde a GitHub:** `Rscript R/actualizar.R`, luego Commit y Push.
 
@@ -19,7 +19,7 @@ Si ScienTI falla, el sitio sigue publicado con los últimos datos buenos y la co
 | `contenido/econfi/semilleros.csv` | Semilleros del grupo |
 | `contenido/econfi/repetidos.csv` | Productos registrados dos veces con títulos distintos. Solo se unen las filas con `unir = si` |
 | `contenido/econfi/eventos.csv` | Eventos registrados con varios nombres. Cada fila trae el nombre que se muestra, el año y el patrón que reconoce sus variantes. Solo se unen las filas con `unir = si` |
-| `contenido/econfi/fichas.csv` | Integrantes con ficha propia: número de CvLAC, nombre en la dirección y nombre que se muestra. Solo salen las filas con `publicar = si` |
+| `contenido/econfi/fichas.csv` | Excepciones de las fichas. Cada integrante actual con CvLAC público tiene ficha; aquí se escribe bien un nombre o se quita una con `publicar = no` |
 
 Lo que está en `datos/` lo escribe el script; no se edita a mano. Para corregir un dato, se corrige en el CvLAC o el GrupLAC.
 
